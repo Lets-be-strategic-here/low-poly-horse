@@ -8,19 +8,23 @@ Where the work stands and how to pick it up. Say "resume" in a new session start
 | What | Where | State |
 |---|---|---|
 | Race mode: runners no longer pass through each other | PR #3, merged to `main` | Done. `node research/race-check.js .` must print `PASS` (447 races, 0 overlaps). |
-| The stopped verification run (batches 1-2 and 9-11) | branch `research-confirm` | Done. Votes in `research/confirm-round/decisions-g1g4.json`, applied to `data/horses.js`. |
+| The stopped verification run (batches 1-2 and 9-11) | PR #4, merged to `main` | Done. Votes in `research/confirm-round/decisions-g1g4.json`, applied to `data/horses.js`. |
 | New horses on the official page | `data/roster.js`, `data/horses.js` | One: **Win Marilyn** (#153, added 24 Oct 2026; the page had 175 characters = 153 real horses on 30 Nov). Checked by three independent readers. |
 | Missing research data | `data/horses.js`, `data/quirks.js` | 58 more quirks (146 of 153 horses have one), adult withers heights for 30 more stallions (41 have one), bridle colours for 14 early entries. |
 | ROADMAP research to-dos | `ROADMAP.md`, last section | First pass done: 57 ticked, 85 partly settled. |
+| Everything above | PR #3 and PR #4 | Both merged to `main` on 30 Nov 2026. |
 | Page check | — | All 153 horses build, whole strides, console clean (30 Nov). |
 
 ## Open, in the order to do it
 
-1. **ROADMAP second pass (may be half done).** An agent was updating the to-do section for the new data (heights,
-   bridles, a `### Horses (batch 20)` bullet for Win Marilyn, two stale bullets, missing bullets) and fixing six stale
-   `notes` strings in `data/horses.js` (Inari One, Stay Gold, El Condor Pasa, Mejiro Ryan, Narita Top Road, Eishin
-   Flash) when the session ended. Run `git status` and `git diff`: uncommitted changes to `ROADMAP.md` and
-   `data/horses.js` are that work. Check that the data still loads (153 horses), then commit or finish it.
+1. **ROADMAP second pass (not done).** It was started and then stopped before it changed anything, so the tree is
+   clean. Still to do in the to-do section of `ROADMAP.md`: tick or note the items today's data settles (the 30 new
+   withers heights, the 14 bridle colours), add a `### Horses (batch 20)` bullet for Win Marilyn from her
+   `uncertain` list, reword two stale bullets (Durandal's hood stripes and Furioso's 市松 hood are drawn now), and
+   add bullets for `uncertain` entries that have none (Daitaku Helios silks, Narita Taishin, Sakura Bakushin O,
+   Smart Falcon, Duramente LH, Gold City hood trim, Tokyo's landmarks and expressway). Also six `notes` strings in
+   `data/horses.js` contradict their own settled values and need rewording only: Inari One and Stay Gold (hood /
+   blinkers), El Condor Pasa (photos), Mejiro Ryan, Narita Top Road and Eishin Flash (face notes).
 2. **Counts in the docs.** `ROADMAP.md` still says 152 horses in its status block (lines 3, 44, 79, 208); it needs a
    batch 20 row (Win Marilyn, solid runners, gap research). `data/horses.js` has no "Batch 20" comment above Win
    Marilyn's entry.
