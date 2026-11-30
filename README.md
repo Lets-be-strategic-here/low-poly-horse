@@ -28,7 +28,7 @@ A low-poly 3D horse built with Three.js from primitive geometry. It walks or gal
   - The original countryside trail.
   - Race-day crowds along the rail and up the stands, biggest on Derby day.
   - Seasonal variants of the courses: Tokyo on Derby day, Nakayama in spring for the Satsuki Sho, Kyoto in spring for the Tenno Sho, and Hanshin in the rainy season for the Takarazuka Kinen, with rain that rakes past at racing speed, a grey sky over the Rokko hills, and clods flying off the soaked turf; and Oi on Tokyo Daishoten day (29 December), an afternoon race with the low winter sun behind the field and the white sand glowing cream.
-- **Race mode.** On a racecourse, **Field** runs a race against the 17 roster horses foaled closest to yours, each in its own coat, gear and silks: out of an 18-stall starting gate, into running-style order (逃げ in front, 追込 at the back) along the inner rail, then fanning out across the home straight as the closers come, past the winning post, and round again. A line at the top right shows your horse's place and the leader, then the result.
+- **Race mode.** On a racecourse, **Field** runs a race against the 17 roster horses foaled closest to yours, each in its own coat, gear and silks: out of an 18-stall starting gate, into running-style order (逃げ in front, 追込 at the back) along the inner rail, then fanning out across the home straight as the closers come, past the winning post, and round again. The runners are solid: nobody runs through anybody, so a horse that is shut in waits, eases back or goes round. A line at the top right shows your horse's place and the leader, then the result.
 - **Gaits.**
   - Four-beat lateral walk.
   - Two-beat diagonal trot (about 3.6 m/s) and three-beat canter with a lead (about 5 m/s).
