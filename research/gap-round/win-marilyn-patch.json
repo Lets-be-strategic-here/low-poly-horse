@@ -1,0 +1,12 @@
+[
+ {
+  "id": "win-marilyn",
+  "removeUncertain": [
+   "face.type"
+  ],
+  "addUncertain": [
+   "legs.RH height (pastern; one of three checks read fetlock)"
+  ],
+  "addSources": []
+ }
+]

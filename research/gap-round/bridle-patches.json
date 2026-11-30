@@ -1,0 +1,128 @@
+[
+ {
+  "id": "katsuragi-ace",
+  "set": {
+   "gear.bridle": "'#1f1b1a'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "sirius-symboli",
+  "set": {
+   "gear.bridle": "'#6b4c42'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "mejiro-ramonu",
+  "set": {
+   "gear.bridle": "'#5a3524'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "gold-city",
+  "set": {
+   "gear.bridle": "'#ececec'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "tamamo-cross",
+  "set": {
+   "gear.bridle": "'#0a5291'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "bamboo-memory",
+  "set": {
+   "gear.bridle": "'#e8e8d4'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "sakura-chiyono-o",
+  "set": {
+   "gear.bridle": "'#eeeee2'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "yaeno-muteki",
+  "set": {
+   "gear.bridle": "'#6a4436'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "daiichi-ruby",
+  "set": {
+   "gear.bridle": "'#1e1c1e'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "daitaku-helios",
+  "set": {
+   "gear.bridle": "'#1a1a1a'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "ikuno-dictus",
+  "set": {
+   "gear.bridle": "'#1c1c1c'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "ines-fujin",
+  "set": {
+   "gear.bridle": "'#1a1a1a'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "mejiro-mcqueen",
+  "set": {
+   "gear.bridle": "'#1e1e1e'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ },
+ {
+  "id": "mejiro-palmer",
+  "set": {
+   "gear.bridle": "'#1e1c1a'"
+  },
+  "removeUncertain": [
+   "gear.bridle"
+  ]
+ }
+]

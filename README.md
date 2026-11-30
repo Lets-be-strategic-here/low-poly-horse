@@ -7,14 +7,14 @@ A low-poly 3D horse built with Three.js from primitive geometry. It walks or gal
 ## What's in it
 
 - **Procedural horse.** Built in code from low-segment primitives with vertex sculpting and flat shading. There are no model or texture files. A hierarchical rig covers the spine, neck, head, ears, four legs, a chained tail and a mane.
-- **Real horses.** All 152 on the roster, from Byerley Turk (c.1680) to Forever Young (2021). Each one sets:
+- **Real horses.** All 153 on the roster, from Byerley Turk (c.1680) to Forever Young (2021). Each one sets:
   - coat, using the JBIS registry colour (鹿毛, 黒鹿毛, 芦毛 …);
   - face and leg markings;
   - size: height at the withers and race weight;
   - running style (逃げ, 先行, 差し or 追込);
   - racing gear (hood with its pattern, blinkers, bit-lifter, bridle…), the owner's silks (worn by the jockey on racecourses, read from the JRA notation, with reins from the bit to the rider's hands), and its number in its signature win (on the saddle cloth).
 
-  The values are researched and sourced; anything unconfirmed is listed in the horse's info card. The full build queue (152 horses) is in `data/roster.js`.
+  The values are researched and sourced; anything unconfirmed is listed in the horse's info card. The full build queue (153 horses) is in `data/roster.js`.
 - **Customization.** Coat presets and colour pickers, greyness and dapple sliders for greys, 10 face markings, white height per leg, height, weight, mane and tail length, and a gear toggle.
   - **Build:** neck, crest, head size, head profile (dished to Roman), ear size, set and tilt (pricked to lop), chest depth and width, barrel, hindquarters, withers, tuck-up, bone, hoof size and tail set.
   - **Running style:** head carriage (Oguri Cap's famously low head to high-headed), neck action, stride vs pitch, knee action, hind drive, low posture, roll, and ears and tail at speed. It shows a little at the walk and fully at racing speed.
@@ -53,7 +53,7 @@ A low-poly 3D horse built with Three.js from primitive geometry. It walks or gal
 | `index.html` | The engine: model, rig, gaits, IK, world kits and UI |
 | `data/horses.js` | Horse presets, with sources and uncertainties |
 | `data/locations.js` | Locations: course facts, lighting, layout and landmarks |
-| `data/roster.js` | All 152 real horses on the official list, in generation order |
+| `data/roster.js` | All 153 real horses on the official list, in generation order |
 | `data/quirks.js` | Researched build and running-style quirks per horse, with sources |
 | `research/anatomy-review/` | The anatomy to-do list (`ANATOMY-TODO.md`: verified findings with fix options to choose from), plus the contact sheets and joint measurements it was made from |
 | `research/quirks/` | The evidence behind `data/quirks.js` |
@@ -63,7 +63,7 @@ A low-poly 3D horse built with Three.js from primitive geometry. It walks or gal
 
 ## Status
 
-- **All 19 batches are done:** 152 of 152 horses (Byerley Turk to Forever Young), plus 23 locations: Hidaka in summer and in snow, the countryside trail, a beach at dawn, the Ritto hill gallop, the Tokyo paddock, the Tokyo, Nakayama, Kyoto, Hanshin and Chukyo racecourses, Oi, Kawasaki and Funabashi at night, Urawa at twilight, Morioka at night, Kanazawa and Saga, Tokyo on Derby day, Nakayama and Kyoto in spring, Hanshin in the rain, and Oi on Tokyo Daishoten day.
+- **All 20 batches are done:** 153 of 153 horses (Byerley Turk to Forever Young), plus 23 locations: Hidaka in summer and in snow, the countryside trail, a beach at dawn, the Ritto hill gallop, the Tokyo paddock, the Tokyo, Nakayama, Kyoto, Hanshin and Chukyo racecourses, Oi, Kawasaki and Funabashi at night, Urawa at twilight, Morioka at night, Kanazawa and Saga, Tokyo on Derby day, Nakayama and Kyoto in spring, Hanshin in the rain, and Oi on Tokyo Daishoten day.
 - **Batch 2 added** dappled grey coats (Oguri Cap, Tamamo Cross), cherry blossom at Hanshin, Kyoto's infield lake, and a reworked chest and forelimbs.
 - **Batch 3 added** a racing gallop at about 16 m/s (7 m strides), the default on racecourses.
 - **Batch 4 added** racing gear (hoods/メンコ in each horse's colours, blinkers, shadow rolls, bit-lifters, bridles, pompoms, bandages) and night racing under floodlights at Oi.
@@ -81,6 +81,7 @@ A low-poly 3D horse built with Three.js from primitive geometry. It walks or gal
 - **Batch 16 added** race-day crowds on the apron and up the stands, Gold Ship's tail ribbon, and Kyoto in spring.
 - **Batch 17 added** patterned hoods (stripes, hoops, checks, a centre stripe, a brow band, an X) and Nakayama for the Satsuki Sho.
 - **Batches 18–19 added** the last 13 horses (Kiseki to Forever Young), Oi on Tokyo Daishoten day (a low winter sun in daylight), smooth gait changes, the build and running-style controls with researched quirks for 122 horses, and the anatomy review (`research/anatomy-review/ANATOMY-TODO.md`, fixes for the owner to choose).
+- **Batch 20 (November 2026) added** Win Marilyn (#153, new on the official page), solid runners in race mode (nobody runs through anybody), the browser-confirm round (every open research item re-checked; mirrored leg markings and wrong faces fixed), second-pass quirks (146 horses now have at least one) and adult withers heights for 41 horses. `HANDOFF.md` says what is still open.
 - **Unconfirmed values:** a value the sources couldn't confirm is never presented as fact. Each one is flagged in the data's `uncertain` lists, shown on the horse's info card, and listed as a to-do in `ROADMAP.md`. Examples are which hind leg is white on Mr. C.B., and Saint Lite's silks.
 
 ## Run locally

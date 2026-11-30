@@ -1,0 +1,213 @@
+[
+ {
+  "id": "saint-lite",
+  "removeUncertain": [
+   "face.type",
+   "legs"
+  ],
+  "addSources": [
+   "https://www.jra.go.jp/gallery/dendo/horse02/"
+  ]
+ },
+ {
+  "id": "speed-symboli",
+  "set": {
+   "legs.LH": "'pastern'",
+   "legs.RH": "'pastern'"
+  },
+  "change": true,
+  "removeUncertain": [
+   "legs.LH",
+   "legs.RH"
+  ],
+  "addSources": [
+   "https://www.jra.go.jp/gallery/dendo/horse17/"
+  ],
+  "addUncertain": [
+   "face.type (one check saw a small star in the JRA gallery)",
+   "legs.LF height (one check read pastern, not coronet)"
+  ]
+ },
+ {
+  "id": "katsuragi-ace",
+  "removeUncertain": [
+   "legs.LH",
+   "legs.RH"
+  ],
+  "addSources": [
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980101425"
+  ]
+ },
+ {
+  "id": "mr-cb",
+  "set": {
+   "legs.LH": "'none'",
+   "legs.RH": "'pastern'"
+  },
+  "change": true,
+  "removeUncertain": [
+   "legs.LH"
+  ],
+  "addUncertain": [
+   "legs.RH (side read from two right-side photos; low-medium)"
+  ],
+  "addSources": [
+   "https://www.jra.go.jp/gallery/dendo/horse13/",
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980107022"
+  ]
+ },
+ {
+  "id": "symboli-rudolf",
+  "set": {
+   "legs.LH": "'fetlock'"
+  },
+  "change": true,
+  "removeUncertain": [
+   "legs.LH height"
+  ],
+  "addSources": [
+   "https://www.jra.go.jp/gallery/dendo/horse14/",
+   "https://commons.wikimedia.org/wiki/File:Symboli_rudolf.jpg"
+  ]
+ },
+ {
+  "id": "sirius-symboli",
+  "set": {
+   "silks.owner": "'和田共弘'",
+   "silks.desc": "'緑、白襷 (green, white sash)'"
+  },
+  "change": true,
+  "removeUncertain": [
+   "legs.RH",
+   "face.type shape",
+   "silks.owner",
+   "silks"
+  ],
+  "addSources": [
+   "https://www.jbis.or.jp/horse/0000147332/",
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1982103448"
+  ]
+ },
+ {
+  "id": "mejiro-ramonu",
+  "removeUncertain": [
+   "face.type (photo)",
+   "legs (photos"
+  ],
+  "addSources": [
+   "https://www.jra.go.jp/gallery/dendo/horse15/",
+   "https://commons.wikimedia.org/wiki/File:Mejiro_r.jpg"
+  ]
+ },
+ {
+  "id": "gold-city",
+  "set": {
+   "legs.LF": "'stocking'",
+   "legs.RF": "'pastern'",
+   "legs.LH": "'fetlock'",
+   "legs.RH": "'sock'",
+   "face.type": "'blaze'",
+   "face.notes": "'\"額から鼻筋へ白い流星\" (四白流星): one unbroken band of white from under the forelock down the nose, fairly narrow at eye level, widening below the noseband to cover the front of the muzzle and the nostrils; about a third of the face wide, so a blaze (unhooded 1989 photo; the white nose shows below the hood in the 1987 Derby photo).'",
+   "gear.hoodColors": "{ main: '#f0f0ec', trim: '#f0f0ec', ears: '#f0f0ec' }",
+   "gear.notes": "'White メンコ with ear covers in the 1986 Hanshin 3yo S; he also raced in light blue, mustard and yellow hoods.'"
+  },
+  "change": true,
+  "removeUncertain": [
+   "coat.reg",
+   "gear",
+   "legs heights"
+  ],
+  "addUncertain": [
+   "legs sides (medium)",
+   "legs.LH height (one check read pastern)",
+   "gear.hoodColors.trim (one check saw pale blue-grey edging round the eye cups of the white hood)"
+  ],
+  "addSources": [
+   "https://www.jbis.or.jp/horse/0000170831/",
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984105823",
+   "https://mille37717.livedoor.blog/archives/19778153.html"
+  ]
+ },
+ {
+  "id": "inari-one",
+  "removeUncertain": [
+   "face.type",
+   "legs.LH",
+   "gear.blinkers",
+   "silks.colors"
+  ],
+  "addSources": [
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984106229"
+  ]
+ },
+ {
+  "id": "tamamo-cross",
+  "removeUncertain": [
+   "coat.greyness"
+  ],
+  "addSources": [
+   "https://www.jra.go.jp/gallery/dendo/horse21/",
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984101673"
+  ]
+ },
+ {
+  "id": "bamboo-memory",
+  "set": {
+   "legs.LF": "'sock'",
+   "legs.RF": "'sock'",
+   "legs.LH": "'sock'",
+   "legs.RH": "'sock'"
+  },
+  "change": true,
+  "removeUncertain": [
+   "face.type",
+   "silks.desc",
+   "legs heights"
+  ],
+  "addUncertain": [
+   "legs.RF height (one check read stocking)"
+  ],
+  "addSources": [
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985104122"
+  ]
+ },
+ {
+  "id": "mejiro-ardan",
+  "removeUncertain": [
+   "face.type",
+   "legs",
+   "gear"
+  ],
+  "addSources": [
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985103406"
+  ]
+ },
+ {
+  "id": "oguri-cap",
+  "set": {
+   "coat.greyness": "0.3"
+  },
+  "change": true,
+  "removeUncertain": [
+   "coat.greyness",
+   "coat.mane",
+   "face.type",
+   "legs"
+  ],
+  "addSources": [
+   "https://www.jra.go.jp/gallery/dendo/horse21/"
+  ]
+ },
+ {
+  "id": "sakura-chiyono-o",
+  "removeUncertain": [
+   "face.type",
+   "legs",
+   "gear.shadowRoll",
+   "silks.colors"
+  ],
+  "addSources": [
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985100743"
+  ]
+ }
+]

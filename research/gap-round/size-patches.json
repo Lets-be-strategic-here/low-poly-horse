@@ -1,0 +1,504 @@
+[
+ {
+  "id": "sakura-bakushin-o",
+  "set": {
+   "size.withersCm": "162",
+   "size.notes": "'500 kg (Sprinters S 1993), 504 (1994): a big, powerful sprinter. Measured: 体高 162 cm (Adult stallion measurement listed on the JRHA (日本競走馬協会) \\'Stallions in Japan\\' stallion profile, retired-sire (功労馬) section. The same figure appears on the 2026 HTML page and in both the 2026 and 2022 PDF sheets. None of them gives a girth or cannon figure).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Sakura_Bakushin_O",
+   "https://cdn.jrha.or.jp/stallion_2026/pdf/black/Sakura_Bakushin_O.pdf",
+   "https://cdn.jrha.or.jp/stallion_2022/pdf/black/Sakura_Bakushin_O.pdf"
+  ]
+ },
+ {
+  "id": "fuji-kiseki",
+  "set": {
+   "size.withersCm": "163",
+   "size.notes": "'492 kg winning the Asahi Hai, 508 in the Yayoi Sho: big for a 2–3yo. Measured: 体高 163 cm (As a stallion: JRHA (Japan Racing Horse Association) \\'Stallions in Japan\\' directory page, listed under 功労馬 (Stallions of Merit). No measurement date is given. He went to stud in 1995 and died in 2015, so this is an adult at-stud figure, not a foal, yearling or sale measurement. The English page gives 16.0 1/2 hands (1.63 m) and the Japanese page gives 163 cm. English Wikipedia (\\'standing 1.63 metres high\\') cites this same JRHA page. Neither page gives girth or cannon figures).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Fuji_Kiseki",
+   "https://www.jrha.or.jp/stallion_e/horse/?name=Fuji_Kiseki",
+   "https://en.wikipedia.org/wiki/Fuji_Kiseki"
+  ]
+ },
+ {
+  "id": "king-halo",
+  "set": {
+   "size.withersCm": "165",
+   "size.notes": "'470 kg at his 1997 debut, the 1998 Derby and the 1999 Takarazuka Kinen. Up to 494 kg from late 1999. 490 kg (-4) when he won the 2000 Takamatsunomiya Kinen (en.netkeiba, JRA result). Measured: 体高 165 cm (As an adult stallion, from the JRHA (日本競走馬協会) \\'Stallions in Japan\\' catalogue, where he is listed as a pensioned stallion (繋養場所：功労馬). The 2026 and 2020 pedigree PDFs give the same height. No measurement date is given, and there are no girth or cannon figures).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=King_Halo",
+   "https://cdn.jrha.or.jp/stallion_2026/pdf/kettou/King_Halo.pdf",
+   "https://cdn.jrha.or.jp/stallion_2020/pdf/kettou/King_Halo.pdf"
+  ]
+ },
+ {
+  "id": "agnes-tachyon",
+  "set": {
+   "size.withersCm": "165",
+   "size.notes": "'500 kg in both 2000 races and 492 kg at the Yayoi Sho and the Satsuki Sho (en.netkeiba). That is above the Japanese average, and photos show a deep, well-muscled colt. No source gives his height, girth or cannon measurements. Measured: 体高 165 cm (Adult stallion figure from the JRHA \\'Stallions in Japan\\' directory, where he is listed as a 功労馬 (Stallion of Merit). He stood at stud 2002-2009 and died in 2009. The page gives no measurement date. No girth or cannon figure is given).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "http://www.jrha.or.jp/stallion/horse/?name=Agnes_Tachyon",
+   "http://www.jrha.or.jp/stallion_e/horse/?name=Agnes_Tachyon"
+  ]
+ },
+ {
+  "id": "jungle-pocket",
+  "set": {
+   "size.withersCm": "162",
+   "size.notes": "'470 kg in both the Derby and the 2001 JC. 456 at debut, 478 at peak in 2002. en.wikipedia gives \"16 hands\" (~163 cm), likely a generic figure, so it is not used. Measured: 体高 162 cm (adult, at stud; JRHA Stallions in Japan 2022 sheet).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://cdn.jrha.or.jp/stallion_2022/pdf/black/Jungle_Pocket.pdf",
+   "https://en.wikipedia.org/wiki/Jungle_Pocket"
+  ]
+ },
+ {
+  "id": "symboli-kris-s",
+  "set": {
+   "size.withersCm": "167",
+   "size.notes": "'Weighed 528-538 kg in his 4 G1 wins and 520-540 kg over his career (netkeiba). As a yearling he was \"脚の長い、ひょろっとした馬\"; at the races, big and imposing. Measured: 体高 167 cm (Adult stallion figure from the JRHA \\'Stallions in Japan\\' directory, where he is listed as a 功労馬 (Stallion of Merit). He entered stud in 2004 and died in 2020. The page gives no measurement date. No girth or cannon figure is given).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "http://www.jrha.or.jp/stallion/horse/?name=Symboli_Kris_S",
+   "http://www.jrha.or.jp/stallion_e/horse/?name=Symboli_Kris_S"
+  ]
+ },
+ {
+  "id": "neo-universe",
+  "set": {
+   "size.withersCm": "168",
+   "size.notes": "'Race weights 482 (Kisaragi Sho) to 500 kg (2004 Tenno Sho Spring). Satsuki Sho 488, Derby 486. ja.wiki: as a foal \"脚長でひょろりとした\"; later \"細身ながら骨格があり\" (lean but well-boned). Deeply angled hocks and a slightly weak-looking loin, \"サンデーサイレンスそっくり\". Measured: 体高 168 cm (Adult, at stud: JRHA (Japan Racing Horse Association) \\'Stallions in Japan\\' stallion profile for ネオユニヴァース. The page gives no measurement date. English Wikipedia\\'s \\'standing 16.2 hands high\\' (about 167.6 cm) cites the JRHA \\'Stallions in Japan 2012\\' page. No girth or cannon figure was found).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Neo_Universe",
+   "https://en.wikipedia.org/wiki/Neo_Universe"
+  ]
+ },
+ {
+  "id": "smart-falcon",
+  "set": {
+   "size.withersCm": "164",
+   "size.notes": "'Race-day 馬体重 from en.netkeiba: lightest 476 kg (2008 Satsuki Sho, turf), 484-508 kg in 2008-09, then 499-513 kg. Weights in the big wins: 2010 Tokyo Daishoten 502, 2011 Teio Sho 507, 2011 JBC Classic 510, 2011 Tokyo Daishoten 513 (his heaviest), 2012 Kawasaki Kinen 506. No height or girth measurements were found. Measured: 体高 164 cm (At stud: current LEX STUD (Rex Stud, レックススタッド) stallion profile, checked 2026-11-30. The page gives no date for the measurement, so this is his height as an adult stallion, not a figure from his racing years. No girth or cannon is listed). The JRHA Stallions in Japan 2024 sheet gives 165 cm.'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://stud.lex-inc.com/stallions/405/",
+   "https://cdn.jrha.or.jp/stallion_2024/pdf/black/Smart_Falcon.pdf"
+  ]
+ },
+ {
+  "id": "eishin-flash",
+  "set": {
+   "size.withersCm": "164",
+   "size.notes": "'netkeiba race-day 馬体重, JRA starts only: 496 at his debut (heaviest), 484 in the 2013 Mainichi Okan (lightest). 486 in both the 2010 Derby (-2, also on the JRA result page) and the 2012 Tenno Sho (Autumn) (-8). He mostly raced at 486-494. Weights for the Dubai and Hong Kong starts are not listed. No measurements were found. Measured: 体高 164 cm (At stud: JRHA \\'Stallions in Japan\\' catalogue pages for 2019 and 2024, when he stood at Lex Stud. Both give 164cm. Height only; no girth or cannon figure).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://cdn.jrha.or.jp/stallion_2019/pdf/black/Eishin_Flash.pdf",
+   "https://cdn.jrha.or.jp/stallion_2024/pdf/black/Eishin_Flash.pdf"
+  ]
+ },
+ {
+  "id": "rulership",
+  "set": {
+   "size.withersCm": "167",
+   "size.notes": "'Race-day 馬体重 (ja.wikipedia table and en.netkeiba agree): lightest 484 kg (2010 Derby), heaviest 514 kg (2012 Tenno Sho (Autumn), +18). 498 kg at the 2012 QEII Cup (HKJC declared weight 1100 lb, about 499 kg). 496 kg at the Nikkei Shinshun Hai and Kinko Sho, 504 kg at the AJCC. From 2011 on he raced at about 496-514 kg. No measurements found. build is chosen from these weights only. Measured: 体高 167 cm (At stud: the Shadai Stallion Station profile (to stud 2013) gives 167.0cm, and JRHA \\'Stallions in Japan 2026\\' gives 167cm. Height only).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://shadai-ss.com/stallion/rulership/",
+   "https://www.jrha.or.jp/stallion/horse/?name=Rulership"
+  ]
+ },
+ {
+  "id": "orfevre",
+  "set": {
+   "size.withersCm": "163",
+   "size.notes": "'Race-day 馬体重 from en.netkeiba (JRA starts only; the four French starts list no weight): 448 at his debut, 440 (-4) in the Satsuki Sho (his lightest), 444 (+4) in the Derby, 466 (+6) in the Kikuka Sho (his heaviest, matched in Arima 2013), 462 in Arima 2011, 456 in Takarazuka 2012, 458 in JC 2012, 464 in Osaka Hai 2013, 466 (0) in Arima 2013. The JRA Kikuka 2011 result page also gives 466. No measurements were found. build is inferred from the light race weights for a colt. Measured: 体高 163 cm (At stud: the Shadai Stallion Station profile (to stud 2014) gives 163.0cm, and JRHA \\'Stallions in Japan 2026\\' gives 163cm. Height only).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://shadai-ss.com/stallion/orfevre/",
+   "https://www.jrha.or.jp/stallion/horse/?name=Orfevre"
+  ]
+ },
+ {
+  "id": "fenomeno",
+  "set": {
+   "size.withersCm": "166",
+   "size.notes": "'Race-day 馬体重 from netkeiba (matches the ja.wiki table): 502 at his debut and again in Arima 2014 (his heaviest); 488 (-8) in the Nikkei Sho 2014 (his lightest); 490 in the Derby; 496 (+2) in Tenno Sho (Spring) 2013; 498 (+10) in Tenno Sho (Spring) 2014. Both Tenno Sho weights are confirmed by the JRA result pages. No measurements were found. Measured: 体高 166 cm (At stud: JRHA \\'Stallions in Japan\\' catalogue pages for 2019 and 2022, when he stood at Lex Stud. Both give 166cm. Height only).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://cdn.jrha.or.jp/stallion_2019/pdf/black/Fenomeno.pdf",
+   "https://cdn.jrha.or.jp/stallion_2022/pdf/black/Fenomeno.pdf"
+  ]
+ },
+ {
+  "id": "gold-ship",
+  "set": {
+   "size.withersCm": "167",
+   "size.notes": "'db.netkeiba race-day 馬体重: 502 at his debut, lightest 496 (2011 Cosmos Sho), heaviest 516 (2015 AJCC, +6). Weights in his G1 wins: Satsuki 498, Kikuka 500, Arima 2012 506, Takarazuka 2013 500, Takarazuka 2014 504 (-2), Tenno Sho (Spring) 2015 510. ja.wiki: his dam was a 500 kg+ 大型馬, and he 「想定に反して大きく産まれた」; 身体面: 「後肢の繋ぎが顕著に緩く」, slow to accelerate, with 「大きなストライド」. No measurements were found. Measured: 体高 167 cm (At stud at Big Red Farm: JRHA \\'Stallions in Japan 2026\\' profile. Height only).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Gold_Ship"
+  ]
+ },
+ {
+  "id": "hokko-tarumae",
+  "set": {
+   "size.withersCm": "167",
+   "size.notes": "'Race-day 馬体重 from db.netkeiba (the three Dubai starts were not weighed): 490 at his 2012 debut, a low of 478 (Apr 2012), 496 in the 2012 Leopard S, 489 in the 2013 Kashiwa Kinen, then 499-510 from mid-2013 on. Big wins: 501 (Teio Sho 2013), 508 (JBC 2013), 506 (Kawasaki 2014), 508 (Champions Cup 2014), 501 (Tokyo Daishoten 2014), 507 (Kawasaki 2015 and 2016), 502 (Teio Sho 2015). His heaviest was 510 in the 2015 Champions Cup. No measurements were found. Measured: 体高 167 cm (At stud at Yushun Stallion Station: JRHA \\'Stallions in Japan 2026\\' profile. Height only).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Hokko_Tarumae"
+  ]
+ },
+ {
+  "id": "copano-rickey",
+  "set": {
+   "size.withersCm": "169",
+   "size.girthCm": "195",
+   "size.cannonCm": "21",
+   "size.notes": "'Race-day 馬体重 from netkeiba: 520 at his debut (the lightest), 530 (+4) in the 2014 February S, 536 (-2) in the 2015 February S, 535 at JBC 2014, 524 at JBC 2015, 547 (+15) in the 2016 Teio Sho (the heaviest), 539 (-7) in the 2017 Tokyo Daishoten. He raced at 532-546 from 2016 on. No measurements were found. Measured: 体高 169 cm, 胸囲 195 cm, 管囲 21 cm (At stud: Breeders\\' Stallion Station profile (2026 fee year). JRHA \\'Stallions in Japan 2026\\' also gives 体高 169cm. The measurements carry no date, but he is a retired adult stallion).'"
+  },
+  "removeUncertain": [
+   "size.withersCm",
+   "size.girthCm",
+   "size.cannonCm"
+  ],
+  "addSources": [
+   "https://www.breeders.co.jp/pages/215/",
+   "https://www.jrha.or.jp/stallion/horse/?name=Copano_Rickey"
+  ]
+ },
+ {
+  "id": "epiphaneia",
+  "set": {
+   "size.withersCm": "162",
+   "size.notes": "'Race-day 馬体重 from netkeiba and the ja.wikipedia 競走成績 table: 490 (debut), 488, 486 (Radio NIKKEI Hai), 494 (Yayoi, +8, joint heaviest), 486 (Satsuki), 478 (Derby, -8, lightest), 480 (Kobe Shimbun Hai), 486 (Kikuka win, +6), 484 (Osaka Hai), 483 (QE2 Cup, Sha Tin), 490 (Tenno Sho Autumn), 492 (JC win, +2), 494 (Arima 2014). The JRA result pages confirm 486 for the Kikuka and 492 for the JC. No measurements were found. Measured: 体高 162 cm (At stud, from Shadai Stallion Station\\'s current stallion profile (no measurement date given). The page gives only 体高, with no girth or cannon figure).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://shadai-ss.com/stallion/epiphaneia/",
+   "https://www.jrha.or.jp/stallion/horse/?name=Epiphaneia"
+  ]
+ },
+ {
+  "id": "logotype",
+  "set": {
+   "size.withersCm": "166",
+   "size.notes": "'Race-day 馬体重 from netkeiba: 474 at his debut, 460 (-12) in the 2012 Clover Sho (his lightest), 482 (-4) in the Asahi Hai FS win, 486 (±0) in the Satsuki Sho win (also on the JRA result page), 484 in the Derby, then 488-502 from 2013 on (502 his heaviest). 496 (-2) in the 2016 Yasuda Kinen win (JRA result page). No measurements or physique text were found. Measured: 体高 166 cm (At stud, from the Rex Stud (レックススタッド, his station since 2023) stallion profile (no measurement date given). The page gives only 体高. His old Shadai SS page (2018-2022) now returns 404). The JRHA Stallions in Japan 2026 gives 168 cm.'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://stud.lex-inc.com/stallions/469/",
+   "https://www.jrha.or.jp/stallion/horse/?name=Logotype"
+  ]
+ },
+ {
+  "id": "satono-crown",
+  "set": {
+   "size.withersCm": "160",
+   "size.notes": "'Race-day 馬体重 (ja.wiki 競走成績 table, matching en.netkeiba): 468 at his debut (the lightest), 474 (Tokyo Sports Hai), 482 (Yayoi), 474 (Kyoto Kinen 2016), 477 (QEII Cup, Sha Tin), 484 (HK Vase), 490 (Kyoto Kinen 2017), 488 (+10, Takarazuka 2017 win), 498 (Tenno Sho Autumn 2017), 500 (+18, JC 2018, the heaviest). No measurements were found. Measured: 体高 160 cm (At stud, from Shadai Stallion Station\\'s current stallion profile (no measurement date given). The page gives only 体高).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://shadai-ss.com/stallion/satono-crown/",
+   "https://www.jrha.or.jp/stallion/horse/?name=Satono_Crown"
+  ]
+ },
+ {
+  "id": "satono-diamond",
+  "set": {
+   "size.withersCm": "165",
+   "size.girthCm": "190",
+   "size.cannonCm": "21",
+   "size.notes": "'Race-day 馬体重 from netkeiba (matches the JRA Kikuka page; France not weighed): 502 at his debut, 498 in the Kisaragi Sho (joint lightest), 504 Satsuki, 500 Derby, 498 (-2) in the Kikuka Sho win, 502 (+4) in the Arima 2016 win, 506 in 2017, 512 (+4) in the 2018 Kyoto Daishoten (heaviest), 506 in his final race (Arima 2018). No measurements were found; build comes from photos only: long-legged and long in the body, lean rather than heavy-set. Measured: 体高 165 cm, 胸囲 190 cm, 管囲 21 cm (At stud, from the Breeders\\' Stallion Station (Thoroughbred Breeders Club) stallion profile (no measurement date given)). The JRHA Stallions in Japan 2026 gives 167 cm.'"
+  },
+  "removeUncertain": [
+   "size.withersCm",
+   "size.girthCm",
+   "size.cannonCm"
+  ],
+  "addSources": [
+   "https://www.breeders.co.jp/pages/227/",
+   "https://www.jrha.or.jp/stallion/horse/?name=Satono_Diamond"
+  ]
+ },
+ {
+  "id": "kiseki",
+  "set": {
+   "size.withersCm": "164",
+   "size.girthCm": "183",
+   "size.cannonCm": "21",
+   "size.notes": "'Race-day 馬体重 from en.netkeiba (overseas starts not weighed): 494 at his debut, 482 (-4, 2017 Mainichi Hai, the lightest), 488 (+2) in the 2017 Kikuka Sho win (also on the JRA result page), 504 (+8) in the 2018 JC, 506 to 508 in 2019, 516 in the 2020 and 2021 Arima Kinen (the heaviest). No measurements were found. Measured: 体高 164 cm, 胸囲 183 cm, 管囲 21 cm (At stud, from the Breeders\\' Stallion Station (Thoroughbred Breeders Club) stallion profile (no measurement date given). He has stood there since 2022).'"
+  },
+  "removeUncertain": [
+   "size.withersCm",
+   "size.girthCm",
+   "size.cannonCm"
+  ],
+  "addSources": [
+   "https://www.breeders.co.jp/pages/213/",
+   "https://www.jrha.or.jp/stallion/horse/?name=Kiseki"
+  ]
+ },
+ {
+  "id": "efforia",
+  "set": {
+   "size.withersCm": "165",
+   "size.notes": "'Race-day 馬体重 from netkeiba: 516 at his debut, 504 (-10) in the Satsuki win (his lightest), 510 (Derby), 514 (+4) in the Tenno Sho (Autumn) win, 516 (+2) in the Arima 2021 win (also on the JRA result page), 532 (+12, Arima 2022, his heaviest). ja.wiki gives only yearling club-offer figures: 「体高158.0cm、胸囲176.5cm、管囲20.8cm、馬体重489kg」 (left out of the cm fields). ja.wiki (club catalogue): 「脚長で胴伸びの良い馬体」, hence rangy. Measured: 体高 165 cm (Adult height 165 cm from the Shadai Stallion Station stallion profile (at stud since 2023; measurement date not stated). The only published girth and cannon figures are yearling sale measurements (Carrot Club, 2019-08-22: 158.0 / 176.5 / 20.8 cm, 489 kg). They are not adult, so they stay null).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://shadai-ss.com/stallion/efforia/",
+   "https://ja.wikipedia.org/wiki/エフフォーリア",
+   "https://carrotclub.net/horse/201908-measure.asp",
+   "https://www.jrha.or.jp/stallion/horse/?name=Efforia"
+  ]
+ },
+ {
+  "id": "titleholder",
+  "set": {
+   "size.withersCm": "163",
+   "size.notes": "'Race-day 馬体重 (en.netkeiba, matching the ja.wiki 競走成績 table): 472 at his debut, a low of 462 in the 2021 Satsuki Sho, 464 (-2) in the Kikuka Sho win (also on the JRA result page), 474 in the 2022 Tenno Sho (Spring) win, 476 in the 2022 Takarazuka win, 478 in the 2023 Nikkei Sho (the heaviest), 474 in his final race (2023 Arima). ja.wiki: 「姉のメロディーレーンと違って馬格の心配もない」. No measurements were found. Measured: 体高 163 cm (Adult height 163 cm from the Rex Stud (Lex Inc.) stallion profile, published after he went to stud in 2024; measurement date not stated. No girth or cannon is published).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://stud.lex-inc.com/stallions/1075/",
+   "https://stud.lex-inc.com/stallions/",
+   "https://www.jrha.or.jp/stallion/horse/?name=Titleholder"
+  ]
+ },
+ {
+  "id": "zenno-rob-roy",
+  "set": {
+   "size.withersCm": "167",
+   "size.notes": "'en.netkeiba race weights: 488 (2003 Aoba Sho) to 520 (2005 Arima). The 2004 sweep: 498 Tenno Sho (Autumn), 502 Japan Cup, 508 Arima Kinen. Around 500 kg, a big frame. No body measurements are published. Measured: 体高 167 cm (adult, at stud; JRHA Stallions in Japan 2022 sheet).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://cdn.jrha.or.jp/stallion_2022/pdf/black/Zenno_Rob_Roy.pdf"
+  ]
+ },
+ {
+  "id": "furioso",
+  "set": {
+   "size.withersCm": "167",
+   "size.notes": "'en.netkeiba 馬体重: 488 kg at his 2006 debut, then 491-511 kg. 507 kg in the 2008 Teio Sho and 2011 Kawasaki Kinen, 505 kg in the 2010 Teio Sho. No measurements were found. Measured: 体高 167 cm (adult, at stud; JRHA Stallions in Japan 2024 sheet).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://cdn.jrha.or.jp/stallion_2024/pdf/black/Furioso.pdf"
+  ]
+ },
+ {
+  "id": "tosen-jordan",
+  "set": {
+   "size.withersCm": "165",
+   "size.notes": "'Race-day 馬体重 from netkeiba (db and en pages agree): lightest 470 kg (2008 Hopeful S), heaviest 496 kg (2010 Goryokaku S). He weighed 492 kg at his debut (derived from the 480(-12) at his maiden win). Weights at his wins: 478 kg in the 2011 Tenno Sho (Autumn) (-8), 484 kg in the AJCC, 486 kg in the Sapporo Kinen, 480 kg in the AR Kyowakoku Hai. He mostly raced at 476-490 kg. No measurements were found. Measured: 体高 165 cm (adult, at stud; JRHA Stallions in Japan 2019 sheet).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://cdn.jrha.or.jp/stallion_2019/pdf/black/Tosen_Jordan.pdf"
+  ]
+ },
+ {
+  "id": "transcend",
+  "set": {
+   "size.withersCm": "168",
+   "size.notes": "'netkeiba race-day 馬体重 (JRA and NAR starts; none given for Dubai): 508 at debut, lightest 506 (2009 Elm S, Musashino S), heaviest 522 (2012 JCD). At his G1 wins: 512 (JCD 2010), 514 (Feb S 2011), 518 (Nambu Hai 2011), 520 (JCD 2011). A big horse that looks long-legged and upright in the 2010 Aldebaran S photo. No measurements found. Measured: 体高 168 cm (adult, at stud; JRHA Stallions in Japan 2019 sheet).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://cdn.jrha.or.jp/stallion_2019/pdf/black/Transcend.pdf"
+  ]
+ },
+ {
+  "id": "victoire-pisa",
+  "set": {
+   "size.notes": "'Race-day 馬体重 from the ja.wikipedia 競走成績 table (JRA starts): 514 (debut), 516, 510, 518 (Radio NIKKEI Hai), 510 (Yayoi), 506 (Satsuki win), 502 (Derby), 510 (JC 2010), 512 (Arima 2010 win, +2, also on the JRA result page), 512 (Nakayama Kinen), 508 (JC 2011), 520 (Arima 2011). Not weighed in France or Dubai. ja.wiki 特徴 quotes 週刊競馬ブック: 「大型で跳びの大きい走法だが、上手く流れに乗る器用さがある」. The JRHA Stallions in Japan 2022 sheet gives the same 体高 172 cm.'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://cdn.jrha.or.jp/stallion_2022/pdf/black/Victoire_Pisa.pdf"
+  ]
+ },
+ {
+  "id": "cheval-grand",
+  "set": {
+   "size.withersCm": "164",
+   "size.notes": "'Race-day 馬体重 from netkeiba (matches the ja.wiki 競走成績 table): 464 at his debut (his lightest), 470 (-10) in the Hanshin Daishoten 2016 win, 474 (+6) in the AR Kyowakoku Hai win, 484 in Arima 2016 (his heaviest), 470 (-2) in the JC 2017 win (also on the JRA result page), and 468-474 through 2017-2019. No measurements or build descriptions were found. Measured: 体高 164 cm (adult, at stud; JRHA Stallions in Japan 2024 sheet).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://cdn.jrha.or.jp/stallion_2024/pdf/black/Cheval_Grand.pdf"
+  ]
+ },
+ {
+  "id": "mayano-top-gun",
+  "set": {
+   "size.withersCm": "165",
+   "size.notes": "'Race-day weight 430 kg (May 1995) to 472 kg (1996 Arima, +16). In his G1 wins he weighed 454 (Kikuka), 458 (1995 Arima), 454 (Takarazuka) and 458 (1997 Tenno Sho). ja.wikipedia says he carried his neck low (首が低かった), a habit from farm staff often stroking his nose, so it is posture rather than conformation. Photos show a lean, medium-framed horse with a medium head and nothing unusual about the neck, so no conf multipliers. Measured: 体高 165 cm (adult, at stud; JRHA Stallions in Japan 2026, listed as a pensioned sire (功労馬)).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Mayano_Top_Gun"
+  ]
+ },
+ {
+  "id": "stay-gold",
+  "set": {
+   "size.withersCm": "161",
+   "size.notes": "'Famously small: 408 kg (1998 Nikkei Sho) to 436 kg (2001 Nikkei Shinshun Hai). ja.wikipedia says 小柄な体躯. Weighed 430 kg in the 2000 Meguro Kinen and the 2001 HK Vase. Withers 15.3 hh (160 cm) comes from en.wikipedia only. Measured as an adult at stud: 体高 161 cm (JRHA Stallions in Japan 2026, listed as a pensioned sire (功労馬)); the earlier figure here was 160 cm.'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Stay_Gold"
+  ]
+ },
+ {
+  "id": "grass-wonder",
+  "set": {
+   "size.notes": "'Weighed 480 kg on debut, 486 kg for the Asahi Hai, 498 kg (1998 Arima), 504 kg (1999 Takarazuka) and 512 kg (1999 Arima), with a peak of 530 kg (2000 Nikkei Sho). Withers 15.3½ hh per en.wikipedia (about 161 cm). Trainer Ogata praised his high hocks, well-laid shoulder and very developed hindquarters. The JRHA Stallions in Japan 2026 gives the same 体高 161 cm.'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Grass_Wonder"
+  ]
+ },
+ {
+  "id": "special-week",
+  "set": {
+   "size.notes": "'Weights from en.netkeiba: 464 at his debut (1997) and the 1999 Arima; 486 at the 1999 Kyoto Daishoten. He weighed 468 in both the 1998 Derby and the 1999 JC, and 470 (-16) in the 1999 Tenno Sho Autumn (ja.wiki says the stable \"体を絞った\"). The 167 cm withers height comes from en.wikipedia only (\"16.1¾ hands\"). The JRHA Stallions in Japan 2026 gives the same 体高 167 cm.'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Special_Week"
+  ]
+ },
+ {
+  "id": "manhattan-cafe",
+  "set": {
+   "size.notes": "'Raced at 494 kg (Kikuka Sho), 504 (Arima Kinen) and 504 (Tenno Sho Spring). He came back +46 kg (502) after a summer break in Aug 2001. ja.wiki blames his weight losses on poor tolerance of travel and says his hooves were thin and flat \"like saucers\". withersCm is en.wiki\\'s 16.3 hh. The JRHA Stallions in Japan 2026 gives the same 体高 170 cm.'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Manhattan_Cafe"
+  ]
+ },
+ {
+  "id": "espoir-city",
+  "set": {
+   "size.withersCm": "167",
+   "size.notes": "'Race-day weights from en.netkeiba, 40 starts. He was 464-490 kg as a 3yo on turf (lightest 464 in Jun 2008), then 478-511 kg on dirt. Big wins: 2009 JCD 502, 2010 Feb S 498, Kashiwa 2009/2010/2012 486/496/495, Nambu Hai 2009/2012/2013 500/497/500, 2013 JBC Sprint 506. No measurements were found. Measured: 体高 167 cm (adult, at stud; JRHA Stallions in Japan 2026, standing at 優駿スタリオンステーション).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Espoir_City"
+  ]
+ },
+ {
+  "id": "duramente",
+  "set": {
+   "size.withersCm": "166",
+   "size.notes": "'Race-day 馬体重 from the ja.wiki 競走成績 table, matching netkeiba and the JRA Derby page: 480 (debut), 474 (maiden win, his lightest), 488 (St Paulia Sho), 488 (Kyodo Tsushin Hai), 486 (Satsuki win), 484 (-2, Derby win), 502 (+18, Nakayama Kinen after 9 months off, his heaviest), 498 (Takarazuka). ja.wiki: as a foal 「骨の成長が早かった反面やや馬体が薄く」. No measurements were found. Measured: 体高 166 cm (adult, at stud; JRHA Stallions in Japan 2026, listed as a pensioned sire (功労馬)).'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Duramente"
+  ]
+ },
+ {
+  "id": "kitasan-black",
+  "set": {
+   "size.withersCm": "172",
+   "size.notes": "'Race-day 馬体重 from netkeiba: 510 at his debut, a low of 504 (Feb and Mar 2015), 530 (-2, Kikuka win), 524 (Tenno Sho Spring 2016 win), 536 (-2, JC 2016 win), 542 in the 2017 Takarazuka, Tenno Sho (Autumn) and JC (his heaviest), 540 (-2) in his final race, the 2017 Arima (also on the JRA result page). ja.wiki measurements, taken at the end of his year at the 育成公社 (to Nov 2014, aged 2, before he raced): 「体高は164センチメートルから170センチメートルに伸び、体重は484キログラムから544キログラムに、胸囲は183センチメートルから190センチメートルにまで増大していた」. Also on ja.wiki: 「体高があって脚が長く」, 「キタサンブラックは、ブラックタイドを引き継いで大柄だった」, the trainer\\'s 「馬格があって品のある馬」. Measured as an adult at stud: 体高 172 cm (JRHA Stallions in Japan 2026, standing at 社台スタリオンステーション); the earlier figure here was 170 cm.'"
+  },
+  "removeUncertain": [
+   "size.withersCm"
+  ],
+  "addSources": [
+   "https://www.jrha.or.jp/stallion/horse/?name=Kitasan_Black"
+  ]
+ }
+]
