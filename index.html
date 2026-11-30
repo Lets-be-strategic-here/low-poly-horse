@@ -3488,15 +3488,22 @@ function planRace(entries, seed) {
     e.wob = [0.25 + 0.25 * rnd(), 0.3 + 0.3 * rnd(), rnd() * TAU]; // amplitude (m), rate (rad/s), phase
     e.slow = rnd() < 0.15 ? 1 + 1.5 * rnd() : 0;                    // a slow break costs a length or so
   }
+  // The camera watches the hero from the stand side, so nobody runs abreast outside it. A runner from a stall
+  // outside the hero's would end up there (below, the inner stall runs inside), so those keep out of the hero's
+  // row: clear of it in front, or behind.
+  const hero = entries.find((e) => e.hero), clear = RACE.spacing + 0.01;
+  for (const e of entries) {
+    if (e.hero || e.number < hero.number || Math.abs(e.c - hero.c) >= RACE.spacing) continue;
+    e.c = hero.c + (e.c < hero.c && hero.c >= clear ? -clear : clear);
+  }
   // Lanes in the back straight. Nobody is asked to cross a runner it is alongside: of two within RACE.spacing of
   // each other along the course, the one from the inner stall runs inside, and each takes the innermost lane that
   // allows (two in one lane are at least RACE.spacing apart, so the one behind tucks in once it is clear).
   const outside = (e, others) => 1 + Math.max(-1, ...others.filter((o) => Math.abs(o.c - e.c) < RACE.spacing).map((o) => o.lane));
   const field = entries.filter((e) => !e.hero).sort((a, b) => a.number - b.number);
   field.forEach((e, k) => { e.lane = outside(e, field.slice(0, k)); });
-  // The camera watches the hero from the stand side, so nobody runs abreast outside it: in the back straight it
-  // sits just outside its row, and off the home turn it comes wide round the field (a front-runner keeps its line).
-  const hero = entries.find((e) => e.hero);
+  // The hero sits just outside its row (all of it from inner stalls), and off the home turn it comes wide round
+  // the field (a front-runner keeps its line).
   hero.lane = outside(hero, field);
   // Off the home turn the field fans out across the course in the order it already runs in, from the rail outward
   // (lane by lane; in one lane the one in front keeps the inside and the one behind pulls out), so nobody crosses
@@ -3587,7 +3594,7 @@ function runRace(P) {
     // braking: no pair closes faster than it can stop in the room it has, and nobody runs at a rail
     for (let it = 0; it < 3; it++) {
       for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
-        if (Math.abs(s[i] - s[j]) > 3 * A || Math.abs(o[i] - o[j]) > 3 * B) continue;
+        if (Math.abs(s[i] - s[j]) > 4 * A || Math.abs(o[i] - o[j]) > 7 * B) continue; // further than any pair needs to stop in
         apart(i, j);
         const over = -(((vs[i] - vs[j]) / A) * nu + ((vo[i] - vo[j]) / B) * nv) - Math.sqrt(2 * RACE.brake * Math.max(d - 1, 0));
         if (over <= 0) continue;
@@ -4204,7 +4211,7 @@ renderer.setAnimationLoop((ts) => {
   if (playing) {
     const B = rig.blend, rate = B ? lerp(1 / B.from.period, 1 / rig.gait.period, smooth01(B.t / B.dur)) : 1 / rig.gait.period; // loops per second
     loopPhase = wrap01(loopPhase + dt * speed * rate);
-    raceT += (dt * speed * W * rate) / RACE.speed; // story time: ground covered at 16 m/s
+    if (raceOn()) raceT += (dt * speed * W * rate) / RACE.speed; // story time: ground covered at 16 m/s (it waits while the field is away)
     for (const r of [rig, ...extras.flatMap((e) => e.rigs)]) if (r.blend && (r.blend.t += dt * speed) >= r.blend.dur) r.blend = null;
   }
   applyPhase(loopPhase);

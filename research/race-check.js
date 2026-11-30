@@ -17,7 +17,7 @@ Function('window', fs.readFileSync(path.join(dir, 'data', 'horses.js'), 'utf8'))
 const ROSTER = w.HORSES.filter((h) => h && h.id && h.coat).sort((x, y) => (x.born ?? 9999) - (y.born ?? 9999) || x.en.localeCompare(y.en))
 const stubs = `
 const TAU = Math.PI * 2;
-const clamp = (x, lo, hi) => Math.min(hi, Math.max(lo, x)), lerp = (p, q, t) => p + (q - p) * t;
+const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x)), lerp = (p, q, t) => (1 - t) * p + t * q; // as THREE.MathUtils
 const smooth01 = (t) => (t <= 0 ? 0 : t >= 1 ? 1 : t * t * (3 - 2 * t));
 const smoothstep = (p, q, x) => smooth01((x - p) / (q - p));
 function mulberry32(a) { return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
@@ -66,7 +66,8 @@ for (let hi = 0; hi < NH; hi++) {
     api.setPlan(plan)
     tot.races++
     lanes.push(Math.max(...plan.filter((e) => !e.hero).map((e) => e.lane))); heroLanes.push(plan[0].lane)
-    let raceOverlap = false, prev = null, prev2 = null, prevYaw = null
+    let raceOverlap = false, prev = null, prev2 = null, prevYaw = null, off = 0, offMax = 0, offAny = 0, offAnyMax = 0, blocked = false
+    const offRun = plan.map(() => 0)
     for (let t = 0; t < RACE.secs - 0.06; t += DT) {
       const now = api.raceLayout(t), NEWH = html.includes('was = raceLayout(t - 0.1)'), soon = api.raceLayout(t + (NEWH ? 0.1 : 0.05)), was = NEWH ? api.raceLayout(t - 0.1) : now, win = NEWH ? 0.2 : 0.05
       const n = plan.length
@@ -100,12 +101,21 @@ for (let hi = 0; hi < NH; hi++) {
       }
       // how far each runner is from where the story wants it (after the field has settled)
       if (t > 16 && t < 22) plan.forEach((e, i) => { const [, o] = api.raceSpot(e, t); tot.maxDev = Math.max(tot.maxDev, Math.abs(o - now.outs[i])) })
-      // a runner abreast and outside the hero blocks the stand-side camera
-      if (t > 14) for (let i = 1; i < n; i++) if (Math.abs(now.xs[i]) < 2.2 && now.outs[i] > now.outs[0] + 0.2) { tot.heroOutside++; break }
+      // a runner abreast and outside the hero blocks the stand-side camera: counted in the settled back straight
+      if (t > 16 && t < 22) for (let i = 1; i < n; i++) if (Math.abs(now.xs[i]) < 2.2 && now.outs[i] > now.outs[0] + 0.2) { tot.heroOutside++; blocked = true; break }
+      // how long each runner stays away from its story spot (over 1 m sideways or 3 m along), longest spell
+      { const g0 = api.raceSpot(plan[0], t)[0]
+        plan.forEach((e, i) => { const [g, o] = api.raceSpot(e, t); const away = Math.abs(o - now.outs[i]) > 1 || Math.abs((i ? g0 - g : 0) - now.xs[i]) > 3 || (i === 0 && false)
+          offRun[i] = away ? offRun[i] + DT : 0
+          if (i === 0) offMax = Math.max(offMax, offRun[0]); else offAnyMax = Math.max(offAnyMax, offRun[i]) }) }
       prev2 = prev; prev = now; prevYaw = yaw
     }
     DEV_T.forEach((T, q) => { const L = api.raceLayout(T), g0 = api.raceSpot(plan[0], T)[0]; plan.forEach((e, i) => { const [g, o] = api.raceSpot(e, T); devs[q].lat.push(Math.abs(o - L.outs[i])); devs[q].lon.push(Math.abs((g0 - g) - L.xs[i])) }) })
     if (VERBOSE) for (const T of [21]) { const L = api.raceLayout(T), g0 = api.raceSpot(plan[0], T)[0]; plan.forEach((e, i) => { const [g, o] = api.raceSpot(e, T); const dl = o - L.outs[i], da = (g0 - g) - L.xs[i]; if (Math.abs(dl) > 1 || Math.abs(da) > 3) { console.log(`STUCK ${hero.id} race ${rn} t=${T}: ${e.h.id}${e.hero ? ' (HERO)' : ''} style ${e.style} story gap ${g.toFixed(1)} out ${o.toFixed(2)} lane ${e.lane} | actual x ${L.xs[i].toFixed(1)} (story ${(g0 - g).toFixed(1)}) out ${L.outs[i].toFixed(2)}`); const near = plan.map((f, j) => [f, j]).filter(([f, j]) => j !== i && Math.abs(L.xs[j] - L.xs[i]) < 7 && Math.abs(L.outs[j] - L.outs[i]) < 4).map(([f, j]) => `${f.h.id}${f.hero ? '(H)' : ''} dx ${(L.xs[j] - L.xs[i]).toFixed(1)} dz ${(L.outs[j] - L.outs[i]).toFixed(2)} lane ${f.lane}`); console.log('   near: ' + near.join(' ; ')) } }) }
+    tot.heroOff = Math.max(tot.heroOff || 0, offMax); tot.anyOff = Math.max(tot.anyOff || 0, offAnyMax)
+    if (offMax > 10) { tot.heroStuck = (tot.heroStuck || 0) + 1; tot.heroStuckAt = `${hero.id} race ${rn}` }
+    if (offAnyMax > 10) tot.anyStuck = (tot.anyStuck || 0) + 1
+    if (blocked) tot.blockedRaces = (tot.blockedRaces || 0) + 1
     if (raceOverlap) tot.racesWithOverlap++
     // finishing order at the post: does the order on the track match the planned places?
     const fin = api.raceLayout(RACE.post + 0.5)
@@ -119,7 +129,8 @@ console.log(`body overlaps (>3 cm): ${tot.overlapPF} pair-frames = ${(tot.overla
 console.log(`max depth ${tot.maxDepth.toFixed(3)} m at ${tot.worst}`)
 console.log('by phase: ' + PHASES.map(([nm], i) => `${nm}: ${tot.byPhase[i].pf} (max ${tot.byPhase[i].max.toFixed(2)})`).join(' | '))
 console.log(`out from rail: min ${tot.minOut.toFixed(2)} max ${tot.maxOut.toFixed(2)} | max lateral speed ${tot.maxLatSpeed.toFixed(2)} m/s, lateral accel ${tot.maxLatAcc.toFixed(1)} (hero ${tot.maxLatAccHero.toFixed(1)}) m/s2 | max rel speed ${tot.maxRelSpeed.toFixed(1)} m/s`)
-console.log(`max yaw ${(tot.maxYaw * 57.3).toFixed(1)} deg, max yaw rate ${(tot.maxYawRate * 57.3).toFixed(0)} deg/s | finishing order differs from plan in ${tot.orderMismatch}/${tot.races} races | max lateral distance from the story lane (t 16-22): ${tot.maxDev.toFixed(2)} m | frames with a runner abreast outside the hero: ${tot.heroOutside} (${pct(tot.heroOutside / tot.frames)})`)
+console.log(`max yaw ${(tot.maxYaw * 57.3).toFixed(1)} deg, max yaw rate ${(tot.maxYawRate * 57.3).toFixed(0)} deg/s | finishing order differs from plan in ${tot.orderMismatch}/${tot.races} races | max lateral distance from the story lane (t 16-22): ${tot.maxDev.toFixed(2)} m`)
+console.log(`hero: longest spell away from its story spot ${(tot.heroOff || 0).toFixed(1)} s; races with a spell over 10 s: ${tot.heroStuck || 0}${tot.heroStuckAt ? ' (last: ' + tot.heroStuckAt + ')' : ''}; races with a runner abreast outside it in the back straight (t 16-22): ${tot.blockedRaces || 0} | other runners: longest spell ${(tot.anyOff || 0).toFixed(1)} s, races with one over 10 s: ${tot.anyStuck || 0}`)
 
 const q = (a, f) => { const b = [...a].sort((x, y) => x - y); return b[Math.min(b.length - 1, Math.floor(f * b.length))] }
 console.log('distance from the story spot (m), by story time: sideways median / 90% / max, share over 0.5 m | along (relative to the hero) 90% / max')
@@ -128,3 +139,10 @@ DEV_T.forEach((T, i) => { const d = devs[i]; console.log(`  t=${String(T).padSta
 const hist = (a) => { const m = {}; for (const x of a) m[x] = (m[x] || 0) + 1; return Object.keys(m).sort((x, y) => x - y).map((k) => `${k}:${m[k]}`).join(' ') }
 console.log(`outermost lane of the field per race (0 = rail): ${hist(lanes)} | hero lane: ${hist(heroLanes)}`)
 console.log(`worst sideways accel at ${tot.accAt}; samples over 6 m/s2: ${tot.accSpikes || 0}`)
+const fails = []
+if (tot.overlapPF) fails.push(`${tot.overlapPF} overlapping pair-frames`)
+if (tot.orderMismatch) fails.push(`finishing order differs from the plan in ${tot.orderMismatch} races`)
+if (tot.heroStuck) fails.push(`the hero is away from its story spot for over 10 s in ${tot.heroStuck} races`)
+if (tot.blockedRaces) fails.push(`a runner is abreast outside the hero in the back straight in ${tot.blockedRaces} races`)
+console.log(fails.length ? 'FAIL: ' + fails.join('; ') : 'PASS: no overlaps, the planned finishing order, the hero on its story and in view')
+process.exitCode = fails.length ? 1 : 0
