@@ -230,6 +230,9 @@ Every item below is flagged in an entry's `uncertain` list in `data/horses.js` o
 When a primary source settles a value, fix it, remove it from `uncertain` and tick the box. Primary sources:
 JBIS, a JRA 顕彰馬 page, a netkeiba or keibabook race table, or a dated photo.
 
+In the browser-confirm round of October–November 2026 the research items below were re-checked: browser agents looked at photos and registry pages, and a skeptic, a blind reader and a tie-breaker then checked every proposed change before it reached the data.
+Ticked items say what settled them; a "Settled:" line under an open item lists the points that are done.
+
 ### Horses (batch 1)
 - [ ] **Byerley Turk.**
   - Foaling year: c.1679 or c.1680?
@@ -243,14 +246,15 @@ JBIS, a JRA 顕彰馬 page, a netkeiba or keibabook race table, or a dated photo
   - Face: none recorded, but not checked against the Wootton and Morier portraits.
   - The size of the tiny white patch inside the LH hoof.
 - [ ] **Saint Lite.**
-  - The small star and the clean legs come only from photos.
   - 500 kg is an estimate; no race weights exist from 1941.
   - Owner 加藤雄策's silks (青、黄袖、赤二本輪) come only from secondary summaries.
+  - Settled: the small star and the clean legs, from the JRA hall-of-fame portrait and a Commons photo.
 - [ ] **Speed Symboli.**
-  - Face: none, or a tiny star?
-  - Which legs are white. LF, LH and RH come only from the painting and one photo.
+  - Face: none, or a tiny star? One check saw a small star in the JRA hall-of-fame photos.
+  - LF height: coronet, or pastern as one check read.
   - The peak weight in the mid-460s is weakly sourced.
   - Did 和田共弘's silks have the red sleeve hoop?
+  - Settled: both hinds are white to the pastern, from the JRA hall-of-fame portrait and race photos and a JRA-VAN colour photo.
 - [ ] **Haiseiko.**
   - Race-day weights: only "500 kg+" at his debut and an unverified 516 kg.
   - The official registry wording of the silks (white, purple sleeves).
@@ -258,200 +262,265 @@ JBIS, a JRA 顕彰馬 page, a netkeiba or keibabook race table, or a dated photo
   - Race weights come only from the Japanese Wikipedia table; keibabook and netkeiba have no weights for 1976–77.
   - Race-day bandaging. Front bandages are confirmed only at the retirement gallop.
 - [ ] **Katsuragi Ace.**
-  - Hind-leg white. No white is seen on the forelegs.
   - The 1984 Arima menko pattern matching the silks is marked 要出典 (citation needed).
-- [ ] **Mr. C.B.** Which hind leg is white. LH is inferred from photos; no text names the side.
+  - Settled: neither hind is white either, so he has no leg white (netkeiba photos).
+- [ ] **Mr. C.B.** Which hind leg is white. The re-check moved the white from LH to RH (pastern), read from two right-side photos with low-medium confidence; no text names the side.
 - [ ] **Symboli Rudolf.**
-  - LH white height: pastern or short sock?
   - Which way the crescent (三日月) star points.
-- [ ] **Sirius Symboli.**
-  - Which hind leg is white: RH, medium confidence.
-  - The exact star shape.
-  - Whether the silks had the red sleeve hoop.
-  - The registered owner: 和田共弘 or シンボリ牧場?
+  - Settled: the LH white reaches the fetlock (JRA hall-of-fame portrait and a 1985 head-on photo; all three re-checks read fetlock).
+- [x] **Sirius Symboli.** Settled: the white hind is the RH (pastern) and the star is a plain star (netkeiba photos); the owner is 和田共弘 (JBIS) and the silks are 緑、白襷 with plain green sleeves, no red hoop (Commons silks image).
 - [ ] **Withers height (体高)** is undocumented for all of them except Saint Lite (166 cm) and Haiseiko (171 cm). The engine uses its default for the rest.
 
 ### Horses (batch 2)
-JBIS returned 403 for every batch-2 horse, so the registry colours come from netkeiba and Japanese Wikipedia.
-- [ ] **Mejiro Ramonu.** Star-and-stripe shape, and the leg whites (LF pastern, LH sock) are read from photos that mostly show her left side.
-- [ ] **Gold City.** Stripe width; all four whites are set to fetlock height from one small photo (四白).
-- [ ] **Inari One.** The LH coronet white comes from one magazine line; face unseen front-on; do the hood's eye pieces include blinker cups?
-- [ ] **Tamamo Cross.** Greyness (0.35 in spring 1988 → 0.5 by the Arima); mane and tail colours from photos; is there a face marking under the hood?
-- [ ] **Bamboo Memory.** Blaze width and the four white heights come from two small photos; silks wording read from an image.
-- [ ] **Mejiro Ardan.** Star and both hind pasterns come from one race photo of his left side.
-- [ ] **Oguri Cap.** Greyness and mane colour from photos; no face marking visible under the grey.
-- [ ] **Sakura Chiyono O.** No face or leg markings found; was the thick white noseband in the Derby photo a shadow roll?
+JBIS returned 403 for every batch-2 horse, so the registry colours come from netkeiba and Japanese Wikipedia. In the browser-confirm round JBIS opened in a real browser and confirmed Gold City's 栗毛.
+- [x] **Mejiro Ramonu.** Settled: a star and stripe, and white only on LF (pastern) and LH (sock), from the JRA hall-of-fame portrait and a Commons photo.
+- [ ] **Gold City.** Face width: the re-check made the stripe a blaze, about a third of the face wide, from one unhooded 1989 photo. LH height: fetlock, or pastern as one check read. The sides of the four whites are medium confidence.
+  - Settled: the whites are not all fetlock-high: LF stocking, RF pastern, RH sock, from several netkeiba photos.
+- [x] **Inari One.** Settled: the LH coronet is his only leg white and there is no face marking (netkeiba photos); the hood's eye openings are flat, so no blinker cups (a netkeiba race photo).
+- [ ] **Tamamo Cross.** Mane and tail colours from photos; is there a face marking under the hood?
+  - Settled: greyness about 0.35 in spring 1988 and 0.5 by the Arima, from netkeiba and JRA hall-of-fame photos.
+- [ ] **Bamboo Memory.** RF height: sock, or stocking as one check read.
+  - Settled: the blaze (a netkeiba stud photo), socks on all four legs (netkeiba photos from both sides and the front), and the silks wording (a netkeiba paddock photo).
+- [x] **Mejiro Ardan.** Settled: a small star, both hinds white to the pastern and clean forelegs, from several netkeiba photos.
+- [x] **Oguri Cap.** Settled: no face or leg white and a charcoal mane (JRA hall-of-fame photos); three re-checks put the 1988–89 greyness at 0.3 (it was 0.35).
+- [x] **Sakura Chiyono O.** Settled: no face or leg white (netkeiba photos); the white noseband is a flat leather one, not a shadow roll (a netkeiba photo).
 
 ### Horses (batch 3)
-- [ ] **Super Creek.** Star from photos (a small snip?); one white hind pastern, but which hind is a guess (LH); silks colours from a silks image.
-- [ ] **Yaeno Muteki.** Four white socks and the star-stripe-snip from photos (the hind whites look a little higher).
-- [ ] **Daiichi Ruby.** No face or leg white in her one photo (right side only); owner kanji 春雄 or 晴雄; silks from an image.
-- [ ] **Daitaku Helios.** No photo shows his lower legs clearly; do the hood's eye pieces include blinker cups?
-- [ ] **Ikuno Dictus.** The LF coronet comes from one low-resolution photo; does the stripe end in a snip?
+- [x] **Super Creek.** Settled: a small star with a small snip (Commons and uma-furusato stud photos); the only leg white is the LH pastern (a JRA-VAN race photo and stud photos); the silks match the JRA-VAN registry image.
+- [x] **Yaeno Muteki.** Settled: the star-stripe-snip and four socks, the hinds a little higher, from the JRA-VAN memorial photo and uma-furusato stud photos.
+- [ ] **Daiichi Ruby.** Face: no white seen, but not confirmed.
+  - Settled: no leg white (netkeiba photos); the owner is 辻本春雄 (JBIS); the silks match the JRA-VAN registry image.
+- [x] **Daitaku Helios.** Settled: no leg white, and the hood has no blinker cups, from the JRA-VAN photo of the 1992 Mile CS.
+- [x] **Ikuno Dictus.** Settled: the LF coronet is his only leg white, and the stripe does end in a snip (star-stripe-snip), from an uma-furusato stud photo of his head.
 - [ ] **Ines Fujin.** The star (en.wikipedia only) was always under his hood; the LF coronet comes from photo angles.
 - [ ] **Mejiro McQueen.** Greyness, dapple strength, and mane and tail colours from photos (greying from near black in 1990 to a dappled mid-dark grey by 1993).
-- [ ] **Mejiro Palmer.** Star-stripe from photos; the LH white is confirmed in text, but its height and the RH are judgement calls.
+- [ ] **Mejiro Palmer.** The RH (no white) rests on one small old photo.
+  - Settled: the star-stripe, the LF coronet and the LH pastern, from uma-furusato stud photos.
 
 ### Horses (batch 4)
-- [ ] **Mejiro Ryan.** Star or narrow stripe? The leg whites come from one side-on photo (left and right may be swapped).
-- [ ] **K.S.Miracle.** Face hidden by his hood; gear and silks from two photos of one race.
-- [ ] **Nice Nature.** Did he race in the green-and-red hood after mid-1994, or only parade in it?
-- [ ] **Tokai Teio.** Exact star-stripe shape; the RF white is the weakest call.
+- [ ] **Mejiro Ryan.** The leg whites come from one side-on photo (left and right may be swapped); one check read both fores to the fetlock and both hinds as socks.
+  - Settled: the face is a star-stripe-snip, from an uma-furusato stud photo of his head.
+- [ ] **K.S.Miracle.** Face hidden by his hood; gear from two photos of one race.
+  - Settled: the silks match the registry silks image on netkeiba.
+- [x] **Nice Nature.** Settled: he raced in it; a netkeiba photo shows it in the 1995 Japan Cup post parade.
+- [x] **Tokai Teio.** Settled: a star-stripe with no snip, and the RF pastern is right (the LF is clean), from uma-furusato stud photos.
 - [ ] **Twin Turbo.** Face hidden by the hood; blinkers in 1994–96 unchecked; the hood was white in 1991, blue in 1993 (the data uses blue).
-- [ ] **Yamanin Zephyr.** One white fore foot: RF or LF? Bandages are from the 1993 Yasuda Kinen only.
-- [ ] **Matikanetannhauser.** Which hind is white (one 2012 photo).
-- [ ] **Mihono Bourbon.** Height of the RH white (registry 右後一白).
+- [ ] **Yamanin Zephyr.** Bandages are from the 1993 Yasuda Kinen only.
+  - Settled: the white fore foot is the RF (pastern), from an uma-furusato stud photo.
+- [x] **Matikanetannhauser.** Settled: the RH (a sock), from uma-furusato stud photos.
+- [x] **Mihono Bourbon.** Settled: the RH white reaches the fetlock, from an uma-furusato stud photo.
 
 ### Horses (batch 5)
-- [ ] **Nishino Flower.** Face and legs from left-side photos only.
-- [ ] **Rice Shower.** Silks: race photos show blue / brown sash / red sleeves, but the registry text reads 青、赤襷、茶袖; gear changed race by race (the 1993 set is used).
-- [ ] **Sakura Bakushin O.** Leg whites (LF coronet, LH pastern) from small photos; side inferred.
-- [ ] **Biwa Hayahide.** Greyness, dapples, head lightness and leg whites from photos; the current registry silks image (white, red diamonds) disagrees with the 1993–94 photos (black, pink chevron).
-- [ ] **Narita Taishin.** Which hind is white (one paddock photo).
-- [ ] **North Flight.** Silks wording read from an image.
-- [ ] **Royce and Royce.** Face hidden by his hood; silks from a small image.
-- [ ] **Sakura Chitose O.** 黒鹿毛 (netkeiba) or 鹿毛 (Wikipedia)? JBIS would settle it.
+- [x] **Nishino Flower.** Settled: no face or leg white, from uma-furusato stud photos.
+- [ ] **Rice Shower.** Gear changed race by race (the 1993 set is used).
+  - Settled: he raced in blue, brown sash, red sleeves (a JRA-VAN photo of the 1992 Kikuka Sho and a dated 1993 Commons photo); the registry image has the red sash and brown sleeves.
+- [ ] **Sakura Bakushin O.** Which hind is white: the re-check moved it from LH to RH (a coronet), but the photos only lean RH. LF height: coronet, or pastern as one check read.
+  - Settled: the white fore is the LF, from uma-furusato stud photos from the front and both sides.
+- [ ] **Biwa Hayahide.** Leg whites from near-side photos (sides inferred); the JRA wording of his 1993–94 silks is inferred from photos.
+  - Settled: the coat values (greyness, dapples, head lightness) hold up in photos; the 1993–94 silks are black with a pink sawtooth yoke (a JRA-VAN photo of the 1993 Kikuka Sho and the Commons owner silks image), and the white, red-diamond image is the later registry silks.
+- [x] **Narita Taishin.** Settled: the LH (pastern), not the RH, from uma-furusato stud photos of both sides.
+- [x] **North Flight.** Settled: えんじ、水色一本輪、えんじ袖, matching the JRA-VAN registry silks image and the owner on JBIS.
+- [ ] **Royce and Royce.** Face hidden by his hood.
+  - Settled: the silks (yellow, two blue hoops, red sleeves) match the netkeiba registry image and race photos.
+- [x] **Sakura Chitose O.** Settled: 黒鹿毛, from JBIS.
 
 ### Horses (batch 6)
-- [ ] **Winning Ticket.** Face and legs from one race photo and two stud photos.
-- [ ] **Yukino Bijin.** Blaze shape and three white socks from photos; signature race for the cloth is the 1993 Oaks (2nd).
-- [ ] **Biko Pegasus.** No white seen anywhere; bridle colour from photos.
-- [ ] **Hishi Amazon.** Blue shade of the silks (the Commons image uses pure blue).
-- [ ] **Narita Brian.** Face shape (星額刺毛鼻梁鼻白) as drawn is approximate.
-- [ ] **Sakura Laurel.** Hind white heights (fetlock or pastern) from photos.
+- [x] **Winning Ticket.** Settled: no face or leg white, from Commons and netkeiba stud photos.
+- [x] **Yukino Bijin.** Settled: the blaze and socks on RF, LH and RH (LF clean), from netkeiba photos; number 9 matches netkeiba's 1993 Oaks race table.
+- [x] **Biko Pegasus.** Settled: no face or leg white and a tan bridle, from netkeiba and Commons photos.
+- [x] **Hishi Amazon.** Settled: a royal blue (#1f40a0), from a netkeiba race photo.
+- [x] **Narita Brian.** Settled: a small star and, separately, a narrow white patch on the lower bridge down between the nostrils, from a JRA hall-of-fame head-on photo of the 1994 Arima Kinen.
+- [x] **Sakura Laurel.** Settled: both hinds are white to the fetlock, from a large Commons stud photo.
 - [ ] **Samson Big.** No photo of the Kisaragi Sho itself; gear inferred from 1993–94 paddock shots.
-- [ ] **Fuji Kiseki.** RH white from low-res photos.
+- [x] **Fuji Kiseki.** Settled: the RH pastern, from netkeiba stud and 1995 Yayoi Sho paddock photos.
 - [ ] **Saint Lite.** His 1941 Derby number is not recorded anywhere (netkeiba shows 0), so his cloth shows only his name.
 
 ### Horses (batch 7)
-- [ ] **Genuine.** Snip and bare legs from stud photos; a lavender hood seen once in a paddock photo (left off).
-- [ ] **Hishi Akebono.** Star and leg white from photos (LH coronet is a low-confidence read); conf from photos; the JRA archive returned 403, so his number comes from ja.wikipedia and en.netkeiba.
-- [ ] **Marvelous Sunday.** Face unseen under the red knitted hood; hind white heights from two photos; dark mane from photos.
-- [ ] **Mayano Top Gun.** No face type for a stripe that runs over both lips, so `blaze`; leg heights mapped from the registry wording.
-- [ ] **Air Groove.** Face from one race photo; legs always wrapped; her yellow and blue mane bobbles have no engine field yet.
-- [ ] **Bubble Gum Fellow.** Face, legs and gear from photos; the blue shadow roll is certain only for 1995 to early 1996.
-- [ ] **Shinko Windy.** A black blinker hood with bare ears, read from one finish photo; star from retirement photos.
-- [ ] **Matikanefukukitaru.** Fore legs bandaged in every photo; LH white from one blurred photo.
+- [x] **Genuine.** Settled: the snip and bare legs (netkeiba photos); the lavender hood was paddock-only, and he raced bare-headed.
+- [ ] **Hishi Akebono.** Leg whites from photos: the white hind is now the LH pastern (side medium-low) and the RF is now clean (low); conf from photos.
+  - Settled: the star (netkeiba photos) and his number 8 in the 1995 Sprinters S (netkeiba race table).
+- [x] **Marvelous Sunday.** Settled: an irregular star (netkeiba head-on photos without the hood), LH sock and RH fetlock, and a dark brown mane, from netkeiba photos.
+- [ ] **Mayano Top Gun.** No face type for a stripe that runs over both lips, so `blaze`.
+  - Settled: the leg heights (LF stocking, RF pastern, LH sock, RH clean), from a dated 1996 Commons photo.
+- [ ] **Air Groove.** Legs always wrapped; her yellow and blue mane bobbles have no engine field yet.
+  - Settled: the blaze, from netkeiba photos.
+- [ ] **Bubble Gum Fellow.** Gear from photos; the blue shadow roll is certain only for 1995 to early 1996.
+  - Settled: the star-stripe and no leg white, from netkeiba photos.
+- [x] **Shinko Windy.** Settled: the black blinker hood with bare ears (a netkeiba photo of the 1997 February S finish) and the star (netkeiba photos).
+- [ ] **Matikanefukukitaru.** Fore legs bandaged in every photo.
+  - Settled: the white hind is the RH (pastern), not the LH, from a Commons paddock photo of the 1999 Tenno Sho (Spring).
 - [ ] **Darley Arabian / Godolphin Barb.** `conf.profile` follows the breed type (Arabian dish, Barb convex face); the portraits differ.
 
 ### Horses (batch 8)
-- [ ] **Mejiro Bright.** Star from one photo; legs from photos; the 1998 Takarazuka weight is missing.
-- [ ] **Mejiro Dober.** No race photo of her lower legs; bandages seen only at her retirement ceremony.
-- [ ] **Seeking the Pearl.** No frontal photo (face); her silks changed pattern between 1997 and 1998; the netkeiba photo pages show another horse.
-- [ ] **Silence Suzuka.** The hood covers the upper face; the white left hind may be a bandage rather than a sock.
-- [ ] **Stay Gold.** Face and legs from small photos; the navy hood is from the 1999 Arima, not confirmed for the Hong Kong Vase; his blinker was on the left eye only (drawn as a pair).
-- [ ] **Taiki Shuttle.** LH white placed from two race photos; the netkeiba photos show another horse.
-- [ ] **El Condor Pasa.** netkeiba and JRA-VAN link a blue-and-white silks image, but race photos show yellow, blue and red; no photo of his 1997–98 races.
-- [ ] **Grass Wonder.** Hind coronets hidden by grass in the stud photos; gear from the 1999 Arima only.
+- [ ] **Mejiro Bright.** One hind is white to the pastern; it is put on RH from right-side photos only, and the other hind may have a small white coronet.
+  - Settled: the star (netkeiba photos) and the 1998 Takarazuka weight, 470 kg (netkeiba race table).
+- [ ] **Mejiro Dober.** RH white height (pastern; low-medium confidence).
+  - Settled: clean forelegs and white hind pasterns, from netkeiba photos; on race days she wore white wraps with green stripes (netkeiba G1 paddock photos).
+- [x] **Seeking the Pearl.** Settled: no face white, from a netkeiba photo; the netkeiba photos do show her (one carries her 1999 Yasuda Kinen cloth); the 1997 silks (red, light-blue stars and sleeves) are confirmed and kept, with the later change noted in the data.
+- [ ] **Silence Suzuka.** The hood covers the upper face.
+  - Settled: the white hind is the RH, a sock of real hair (irregular top, pale hoof), not a bandage; the LH is dark (netkeiba paddock photos).
+- [ ] **Stay Gold.** His blinker was on the left eye only (drawn as a pair).
+  - Settled: the star-stripe, LF pastern and RF coronet (netkeiba photos); Hong Kong Vase photos (Getty, HKJC) show the dark navy hood with the left blinker cup.
+- [x] **Taiki Shuttle.** Settled: the LH white (to the fetlock), in netkeiba race photos and a dated 1998 Commons photo.
+- [x] **El Condor Pasa.** Settled: yellow, blue and red, from netkeiba photos of the 1998 NHK Mile Cup paddock (the linked blue-and-white image belongs to another owner); no hood in 1997–98.
+- [ ] **Grass Wonder.** Gear from the 1999 Arima only.
+  - Settled: a white RH coronet and a clean LH, from netkeiba stud photos.
 
 ### Horses (batch 9)
-- [ ] **King Halo.** Face hidden by his hood; one white hind lower leg in a small photo (marking or bandage); the white polka dots on his hood are not drawn.
-- [ ] **Phalaenopsis.** Coat 黒鹿毛 (netkeiba) vs 鹿毛 (ja.wikipedia); the browband hides the forehead.
-- [ ] **Seiun Sky.** Greyness from photos; the silks' hoop colour (teal in photos, blue or purple in the sources).
-- [ ] **Special Week.** Face and the white hind pastern from small race photos (the side is a guess).
-- [ ] **Tsurumaru Tsuyoshi.** One racing photo; no frontal view of the face.
+- [ ] **King Halo.** LH height: pastern or fetlock (the checks split 2-2); the white polka dots on his hood are not drawn.
+  - Settled: no face white (an uma-furusato stud close-up); both hinds are white hair, not bandages, the RH to the fetlock (an uma-furusato stud photo).
+- [x] **Phalaenopsis.** Settled: 黒鹿毛 (JBIS), and no face white in uma-furusato stud photos.
+- [ ] **Seiun Sky.** The silks' hoop colour (teal in photos, blue or purple in the sources).
+  - Settled: greyness 0.3 for 1998, from a JRA-VAN photo of the Satsuki Sho and a Commons photo.
+- [x] **Special Week.** Settled: a star-stripe-snip (an uma-furusato stud close-up); the white hind pastern is the RH, as three re-checks of stud and race photos agreed.
+- [x] **Tsurumaru Tsuyoshi.** Settled: a small star under the forelock, from an uma-furusato head close-up.
 - [ ] **Admire Vega.** One leg photo (retirement ceremony): the white hind's side is a best guess; the pompom and fore bandages seen there are left off.
-- [ ] **Haru Urara.** Her face is always under the hood; the hood's printed pattern is drawn plain; jockey silks, not an owner's.
-- [ ] **Meisho Doto.** Foreleg whites from recent farm photos (bandaged in races).
+- [ ] **Haru Urara.** The hood's printed pattern is drawn plain; jockey silks, not an owner's.
+  - Settled: no face or leg white, from a 2021 Commons photo.
+- [x] **Meisho Doto.** Settled: LF coronet, both hinds pastern and a clean RF, from uma-furusato stud photos.
 - [ ] **netkeiba photo pages.** For most horses since batch 8 the show_photo pages show a different horse; agents now check the coat first.
 
 ### Horses (batch 10)
-- [ ] **Narita Top Road.** Face and foreleg whites from two race photos; whether the stripe reaches the muzzle.
-- [ ] **T.M. Opera O.** The white fore is read as RF from the JRA portrait (could be LF); the coat's tone rests on one quote.
-- [ ] **Agnes Digital.** Which hind is fetlock-high and which a sock, read from one paddock stride; the white hood is paddock-only.
+- [x] **Narita Top Road.** Settled: the stripe ends below the noseband and the muzzle is dark; LF pastern and RF coronet; from uma-furusato stud photos.
+- [ ] **T.M. Opera O.** The coat's tone rests on one quote.
+  - Settled: the white fore is the RF (fetlock), from two right-side uma-furusato stud photos.
+- [ ] **Agnes Digital.** The hind heights (LH sock, RH fetlock) are medium confidence; the white hood is paddock-only.
+  - Settled: the leg whites were mirrored; they are RF sock, LH sock, RH fetlock and a clean LF, from uma-furusato stud photos of both sides.
 - [ ] **Air Shakur.** Bandaged above the pasterns in every photo; the white hind may be RH.
 - [ ] **Tap Dance City.** Coat tone from photos; silks hexes sampled from race photos.
-- [ ] **Agnes Tachyon.** The height of the white on both hinds is estimated; a tiny star may hide under the forelock.
+- [ ] **Agnes Tachyon.** A tiny star may hide under the forelock.
+  - Settled: both hinds are white to the fetlock, from uma-furusato stud photos.
 - [ ] **Believe.** The hood's red X strap is drawn as plain trim; the hood is not confirmed for the 2002 Sprinters S.
-- [ ] **Calstone Light O.** Legs from one paddock photo (hinds hidden); left and right fore judged from which crosses in front.
+- [ ] **Calstone Light O.** RH height: stocking (three later checks) or sock (the first check).
+  - Settled: the hinds show in uma-furusato stud photos (the RH white high up the cannon, a small LH coronet), and the fore sides stand.
 
 ### Horses (batch 11)
-- [ ] **Dantsu Flame.** Both hinds white; which is which judged from the gait; the hood hides the top of the blaze.
-- [ ] **Jungle Pocket.** Legs from one side photo; a small hind coronet cannot be ruled out.
+- [ ] **Dantsu Flame.** Both hinds white, one to the fetlock and one to mid-cannon; which is which is still open (four checks split 2-2, so the data keeps LH fetlock, RH sock); the hood hides the top of the blaze.
+- [x] **Jungle Pocket.** Settled: no leg white, from a large Commons photo of the 2001 Derby.
 - [ ] **Manhattan Cafe.** Bandaged in every race; the bandages' black stripes and his tail-root tuft are not drawn.
-- [ ] **Durandal.** Leg sides could be mirrored; the black stripes on his yellow hood are not drawn.
-- [ ] **Fine Motion.** Leg whites from one paddock photo under wraps; silks from the netkeiba graphic.
-- [ ] **Hishi Miracle.** Greyness from photos; the white hind pastern placed as LH.
-- [ ] **No Reason.** Only two photos; a tiny fleck may be a star.
-- [ ] **Symboli Kris S.** Coat tone from photos and the trainer's "black and big".
+- [ ] **Durandal.** RF height (pastern or fetlock) and LH height (fetlock or sock): the checks split; the black stripes on his yellow hood are not drawn.
+  - Settled: the leg sides were mirrored; the white is on RF and LH, not LF and RH (front views in uma-furusato and netkeiba stud photos).
+- [ ] **Fine Motion.** Silks from the netkeiba graphic; the fore heights (pastern, or fetlock as one check read).
+  - Settled: the white hind is the LH (fetlock) and the RH is clean, from uma-furusato stud photos of both sides.
+- [ ] **Hishi Miracle.** The white hind pastern placed as LH.
+  - Settled: greyness 0.25, from dated 2004 Commons photos.
+- [ ] **No Reason.** Only two photos of his legs.
+  - Settled: no star; the specks in uma-furusato stud photos are scars.
+- [x] **Symboli Kris S.** Settled: a very dark, almost black tone, from uma-furusato stud photos.
 
 ### Horses (batch 12)
 - [ ] **Tanino Gimlet.** Leg whites from one 2026 photo partly hidden by plants; which hind is which is a guess.
-- [ ] **Admire Groove.** The hood hides the forehead and the forelegs are always bandaged; the hind whites may be bandages; the "RK" monogram on her hood is not drawn.
-- [ ] **Neo Universe.** Face from one stud photo; hind whites from one paddock photo.
-- [ ] **Still in Love.** Star from one photo; darker mane from photos.
-- [ ] **Zenno Rob Roy.** Registry gives 左後一白; the height is read from photos.
-- [ ] **Sweep Tosho.** Blaze or long star-stripe; her JRA silks wording is reconstructed from photos.
-- [ ] **Air Messiah.** The hood hides the forehead in every photo.
-- [ ] **Cesario.** Legs bandaged in every photo, so her natural markings are unknown.
+- [ ] **Admire Groove.** A white RF coronet over a pale hoof (low-medium); the hind heights (both read as fetlock, one check read RH pastern); the "RK" monogram on her hood is not drawn.
+  - Settled: the face is a star-stripe-snip (unhooded 2007 uma-furusato photos), and the hind whites are real hair, not bandages.
+- [x] **Neo Universe.** Settled: the star and both hinds white to the fetlock (fores dark), from several netkeiba photos.
+- [x] **Still in Love.** Settled: the star and the darker mane, from netkeiba photos.
+- [x] **Zenno Rob Roy.** Settled: the LH white reaches the pastern; the re-check of netkeiba stud photos kept pastern over a proposed coronet.
+- [ ] **Sweep Tosho.** Her JRA silks wording is reconstructed from photos; one check saw the stripe end in a snip.
+  - Settled: a star-stripe, not a blaze, from netkeiba photos of the 2004 Oaks paddock and the farm.
+- [x] **Air Messiah.** Settled: a star with a short stripe, from unhooded 2007 uma-furusato stud photos.
+- [ ] **Cesario.** Both hinds are white; which is taller is not settled (the data has LH fetlock, RH pastern).
+  - Settled: white on both hinds and dark fores, from 2008 uma-furusato stud photos.
 
 ### Horses (batch 13)
-- [ ] **Daring Heart.** The hood covers the forehead in every photo; the thin nose line may be hood or noseband trim; bandages vary by race.
-- [ ] **Rhein Kraft.** The white hind (RH over LH) is read from how the legs overlap in two photos; a star may hide under the paddock hood.
-- [ ] **Fusaichi Pandora.** The face comes from one farm photo that may not be her; her hood hides it in every race photo.
-- [ ] **Kawakami Princess.** No source gives markings; the hood covers the forehead; by 2007 the hood had turquoise ear covers.
-- [ ] **Aston Machan.** Face from one photo; bandages hid her legs in every photo.
-- [ ] **Daiwa Scarlet.** Face and legs from photos only; striped bandages hide any leg white.
-- [ ] **Dream Journey.** The small star is from one photo.
-- [ ] **Furioso.** These are jockey 戸崎圭太's NAR silks (the notation is built from Wikipedia's wording); his checkerboard (市松) hood is drawn plain.
+- [ ] **Daring Heart.** Bandages vary by race.
+  - Settled: a star narrowing into a stripe that ends above the nostrils, so the nose line is a marking, not trim (an unhooded 2008 uma-furusato photo); no leg white.
+- [x] **Rhein Kraft.** Settled: the white hind is the RH (fetlock), from a right-side 2006 Victoria Mile paddock photo and a Commons photo; a star-stripe shows in unhooded netkeiba photos.
+- [x] **Fusaichi Pandora.** Settled: the star-stripe, from netkeiba photos.
+- [ ] **Kawakami Princess.** By 2007 the hood had turquoise ear covers.
+  - Settled: no face or leg white, from a netkeiba photo.
+- [ ] **Aston Machan.** A white RF coronet is possible (a pale striped hoof in bandaged photos).
+  - Settled: the star-stripe-snip, and both hinds white to the fetlock, from netkeiba photos of the 2007 Sprinters S with bare hinds.
+- [ ] **Daiwa Scarlet.** RH height: sock (two checks) or fetlock (one).
+  - Settled: the star-stripe, and white on both hinds with dark fores, from uma-furusato and netkeiba photos.
+- [x] **Dream Journey.** Settled: the small star, from several netkeiba photos.
+- [ ] **Furioso.** His checkerboard (市松) hood is drawn plain.
+  - Settled: 戸崎圭太's NAR silks are 青、赤星散 (ja.wikipedia and a 2008 Commons photo).
 
 ### Horses (batch 14)
 - [ ] **Vodka.** Raced bandaged in every photo; the white coronets on LF and LH come from the JRA Hall of Fame oil portrait and pale hooves; the near-black tone is from photos.
-- [ ] **Casino Drive.** Face and leg whites from one paddock photo (the blaze may be a star-stripe-snip; LF/RH read from the stride); saddle number 1 in the Peter Pan rests on ja.wikipedia's table alone (Equibase returned 403); his silks in the US races are not checked.
-- [ ] **Espoir City.** Face from photos; senko over nige is a count of his corner positions, while ja.wikipedia leans 逃げ.
-- [ ] **Smart Falcon.** No text gives his silks notation: 「桃、黒元禄」 is read from the netkeiba colours image; the sleeves may carry a black hoop. Legs from one paddock photo.
+- [ ] **Casino Drive.** His silks in the US races are not checked.
+  - Settled: the blaze, LF sock and RH fetlock (netkeiba photos), and number 1 in the 2008 Peter Pan (a New York Times race photo).
+- [x] **Espoir City.** Settled: a star-stripe-snip (a head-on netkeiba stud photo), and senko from his netkeiba corner positions (first at the first call in 14 races, second or third in 17).
+- [x] **Smart Falcon.** Settled: 桃、黒元禄 with plain pink sleeves (a netkeiba photo of the 2010 Tokyo Daishoten), and no leg white (netkeiba photos).
 - [ ] **Buena Vista.** The white hind pastern shows only in left-side photos (LH inferred); her paddock hood is not drawn.
-- [ ] **Nakayama Festa.** Star from one photo; before late 2009 he raced in 和泉信子's silks 「白、赤星散、袖赤一本輪」.
-- [ ] **Red Desire.** Face and legs from the 2009 Shuka Sho photos only (bandaged).
-- [ ] **Tosen Jordan.** Leg whites from photos; the white hind may be LH rather than RH.
+- [x] **Nakayama Festa.** Settled: the star, from several netkeiba photos; a netkeiba photo of the 2009 St Lite Kinen confirms the earlier 和泉信子 silks.
+- [ ] **Red Desire.** Legs from the 2009 Shuka Sho photos only (bandaged).
+  - Settled: a star, from netkeiba photos of the 2009 Oka Sho and her debut.
+- [x] **Tosen Jordan.** Settled: the white hind is the RH (pastern), and both fores are white to the fetlock, from netkeiba photos.
 
 ### Horses (batch 15)
-- [ ] **Transcend.** Face and the white RF pastern from photos; these are the owner's current 水色 silks (an older 青 version existed); his number is from the 2011 JCD (3 in 2010).
-- [ ] **Wonder Acute.** Face, legs and gear are not checked against any photo; 「桃、白菱山形」 is read from the Commons silks image, not an official string; the red stripe on his white hood is not drawn.
-- [ ] **Curren Chan.** Greyness and the silvery tail from photos (a small star may not show on a grey); the black-and-gold hood of her 2011 Hanshin Himba S is left off.
-- [ ] **Eishin Flash.** Face from side views only; he may have worn a black hood in the 2012 Japan Cup paddock.
-- [ ] **Rose Kingdom.** His silks are taken from the other Sunday Racing entries (they match the photo); his paddock-only black hood is not drawn.
-- [ ] **Rulership.** The face is from one small front view; legs bandaged in every photo.
-- [ ] **Victoire Pisa.** The white hind is put on LH by perspective; the silks colours come from the Commons image; his Dubai World Cup number (6) is not used.
-- [ ] **Orfevre.** The side of the white hind is read from perspective; the paler golden ends of his tail are not drawn; he may have raced hooded in the 2012 Tenno Sho (Spring).
+- [x] **Transcend.** Settled: the star-stripe and the RF pastern (JBIS photos); the silks 水色、赤十字襷、赤袖水色一本輪 (ja.wikipedia's page on the owner); number 16 in the 2011 JCD (netkeiba race table).
+- [ ] **Wonder Acute.** RH: one check saw a white pastern in a stud photo; the ear covers were bare in the 2012 JBC Classic but white in other photos; the red stripe on his white hood is not drawn.
+  - Settled: a star-stripe-snip (uma-furusato stud photos); the white striped hood with open eye holes, no blinkers (JBIS and netkeiba race photos); 「桃、白菱山形」, confirmed in JBIS photos and an owners' database.
+- [ ] **Curren Chan.** A small star may not show on a grey.
+  - Settled: greyness 0.3 and the silvery tail (JBIS and Commons photos); she ran her signature 2011 Sprinters S bare-headed, so the black-and-gold hood (2011 Hanshin Himba S, 2012 Takamatsunomiya Kinen) stays off.
+- [x] **Eishin Flash.** Settled: no face or leg white (JBIS and stud photos), and no hood in his races.
+- [x] **Rose Kingdom.** Settled: the Sunday Racing silks 黒、赤十字襷、袖黄縦縞 (JBIS); JBIS photos leave the black hood as paddock-only.
+- [x] **Rulership.** Settled: the star-stripe and no leg white, from JBIS photos.
+- [ ] **Victoire Pisa.** His Dubai World Cup number (6) is not used.
+  - Settled: the white hind is the LH (pastern), from an uma-furusato photo of the near side; the silks colours check out in JBIS photos.
+- [ ] **Orfevre.** The paler golden ends of his tail are not drawn; he may have raced hooded in the 2012 Tenno Sho (Spring).
+  - Settled: the white hind is the LH (sock), from a JBIS stud photo of the near side.
 
 ### Horses (batch 16)
-- [ ] **Win Variation.** No G1 win: his number is from the 2011 Aoba Sho (GII); the small star is from one stallion photo and may be scar hair; the white hind is put on RH by perspective; the black stripes on his red hood are drawn as trim.
-- [ ] **Fenomeno.** The white coronet is put on RH by perspective; the silks colours are reused from the other Sunday Racing entries.
-- [ ] **Gentildonna.** The star is from one presentation photo (hidden under her hood in races); the white hind is put on RH by perspective; the yellow mark on her hood is not drawn.
-- [ ] **Gold Ship.** Greyness is set for 2014 (he whitened from about 0.35 to 0.7 while racing); the snip is read from pink muzzle skin; the "Gold Ship" lettering on his hood is not drawn; he raced bare-faced before December 2013.
-- [ ] **Hokko Tarumae.** The stripe shows only below his hood; the leg whites are read between bandages and ankle boots; the turquoise stripes on his orange hood are drawn as trim.
+- [ ] **Win Variation.** The small star is from one stallion photo and may be scar hair; the black stripes on his red hood are drawn as trim.
+  - Settled: the white hind is the RH (fetlock), from an uma-furusato front view; with no G1 win, his number 4 from the 2011 Aoba Sho (GII) matches the netkeiba race table.
+- [x] **Fenomeno.** Settled: the RH coronet (uma-furusato stud photos) and the Sunday Racing silks (JBIS).
+- [ ] **Gentildonna.** The yellow mark on her hood is not drawn.
+  - Settled: the star (a JBIS photo of the 2012 Shinzan Kinen) and the RH pastern (a JBIS photo of the 2012 Oaks).
+- [ ] **Gold Ship.** The "Gold Ship" lettering on his hood is not drawn.
+  - Settled: greyness 0.6 for 2014 and the snip, from JBIS photos; he raced bare-faced before December 2013.
+- [ ] **Hokko Tarumae.** The turquoise stripes on his orange hood are drawn as trim.
+  - Settled: a star plus a separate stripe ending in a snip, and LF, LH and RH white to the fetlock, from uma-furusato stud photos (December 2022).
 - [ ] **Verxina.** Always hooded, so a star can't be ruled out; the blue X on her hood is drawn as trim only; 「水色、青鋸歯形、白袖青二本輪」 is read from the silks image, not an official text.
-- [ ] **Copano Rickey.** The white hind is put on LH from three photos; 「黄、赤一本輪、黄袖」 is Wikipedia's wording (JRA's order may differ); he raced hooded (perhaps with blinkers) from 2016.
-- [ ] **Epiphaneia.** The star may be a star with a short stripe; the tongue tie is not drawn.
+- [ ] **Copano Rickey.** He raced hooded (perhaps with blinkers) from 2016.
+  - Settled: the LH pastern (a netkeiba conformation photo of the near side), and 「黄、赤一本輪、黄袖」 (ja.wikipedia's page on the owner).
+- [ ] **Epiphaneia.** The tongue tie is not drawn.
+  - Settled: a plain star, from a JBIS photo.
 
 ### Horses (batch 17)
-- [ ] **Logotype.** Always hooded, so a star can't be ruled out; the badge and "T" patch on his hood are not drawn.
-- [ ] **Sounds of Earth.** No graded win: his number is from the 2015 Arima Kinen (2nd); the small star and the white hinds are from small photos; his later black hood (2017-18) is not drawn. Teruya Yoshida's silks are written 「黄、黒縦縞、赤袖」 here and 「黄、黒縦縞、袖赤」 in an older entry (the same silks).
-- [ ] **Cheval Grand.** The blaze may be a star-stripe-snip; ja.wikipedia now lists him as a gelding (he raced entire); his paddock hood with the X is left off.
-- [ ] **Duramente.** The brown hood is read from photos only; a star under it can't be ruled out.
+- [ ] **Logotype.** The badge and "T" patch on his hood are not drawn.
+  - Settled: no star, from uma-furusato stud photos.
+- [ ] **Sounds of Earth.** The height of the white on both hinds is unseen (above the ankle boots); his later black hood (2017-18) is not drawn.
+  - Settled: the small star and white on both hinds (JBIS photos); number 9 in the 2015 Arima Kinen (netkeiba race table); Durandal's entry now uses the same wording, 「黄、黒縦縞、赤袖」 (ja.wikipedia).
+- [ ] **Cheval Grand.** His paddock hood with the X is left off.
+  - Settled: a blaze (a JBIS photo of the 2017 Japan Cup); JBIS lists him as 牡 (entire).
+- [x] **Duramente.** Settled: the brown hood with brown ear covers (four JBIS race photos from 2015), and a small star under it (a 2019 netkeiba stud photo).
 - [ ] **Kitasan Black.** Height (170 cm) and girth (190 cm) were measured at two, before he raced; the white hind is put on LH from two photos.
-- [ ] **Satono Crown.** A tiny pale fleck under the forelock may be a very small star; the sheepskin tufts on his noseband are not drawn.
-- [ ] **Satono Diamond.** The text says 流星 but the photos show only a diamond-shaped star.
+- [ ] **Satono Crown.** The sheepskin tufts on his noseband are not drawn.
+  - Settled: no star; the pale flecks are only flecks in uma-furusato stud photos.
+- [x] **Satono Diamond.** Settled: a star only, no stripe, from uma-furusato stud photos.
 - [ ] **Vivlos.** The coronet/pastern split between the hinds is read from which leg overlaps the other; the white label on her hood is not drawn.
 
 ### Horses (batch 18)
-- [ ] **Kiseki** (キセキ): coat.reg (JBIS 403; ja.wiki and en.netkeiba agree), coat.tone, face.type, legs.LF, legs.RF, legs.LH, legs.RH, style.secondary, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.bridle, gear.bitLifter, gear.bandages, silks.desc, silks.colors.
-- [ ] **Blast Onepiece** (ブラストワンピース): coat.reg (JBIS not read), coat.tone, face.type, legs.LF, legs.RF, legs.LH, legs.RH, conf.head (magnitude), style.secondary, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.shadowRoll (hex from photos), gear.bridle, gear.bitLifter, silks.colors.
-- [ ] **Lucky Lilac** (ラッキーライラック): coat.tone, face.type, legs.LF, legs.RF, legs.LH, legs.RH, style.secondary, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.hoodColors, gear.bridle, gear.bitLifter, silks.colors.
-- [ ] **Chrono Genesis** (クロノジェネシス): coat.reg (JBIS not read directly), coat.greyness, coat.tail, face.type, legs.LF, legs.RF, legs.LH, legs.RH, style.secondary, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.bridle, gear.reins, gear.bitLifter, silks.colors.
-- [ ] **Gran Alegria** (グランアレグリア): coat.tone, face.type, legs.LF, legs.RF, legs.LH, legs.RH, style.secondary, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.bridle, gear.bitLifter, silks.colors, saddleNumber (choice of signature race).
-- [ ] **Almond Eye** (アーモンドアイ): a possible snip under the small star; 先行 for her peak (2018 Japan Cup on) but 差し in the 2018 classics; hood trim colour and bridle; coat registry not read (JBIS 403).
-- [ ] **Curren Bouquetd'or** (カレンブーケドール): face unknown (hooded in every usable photo); which hind is white (put on RH); the forelegs were bandaged in photos (one fore hoof looks pale); hood seen at the Shuka Sho, not checked for the Oaks.
-- [ ] **Loves Only You** (ラヴズオンリーユー): the small star is from distant photos; which fore and hind are white (put on LF and LH; another leg may have a white coronet); her gear in the 2019 Oaks itself; the red-and-white bridle is drawn red, the breastplate not at all.
+- [ ] **Kiseki** (キセキ): size.build, size.withersCm, size.girthCm, size.cannonCm, silks.desc, silks.colors.
+  - Settled: coat.reg 黒鹿毛 (JBIS), coat.tone, face.type (star), legs (no white), style.secondary, gear.bridle, gear.bitLifter (none) and gear.bandages (white with two green bands), from netkeiba and Commons Japan Cup paddock photos.
+- [ ] **Blast Onepiece** (ブラストワンピース): conf.head (magnitude), size.build, size.withersCm, size.girthCm, size.cannonCm, silks.colors (light blue sampled #38c8ee to #5ec4e8 across six photos; the hazy Arima light washes it out).
+  - Settled: coat.reg 鹿毛 (JBIS), coat.tone, face.type (none), legs (no white), style.secondary, gear.shadowRoll (green), gear.bridle and gear.bitLifter (none), from Commons photos and netkeiba.
+- [ ] **Lucky Lilac** (ラッキーライラック): face.type, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.hoodColors, silks.colors.
+  - Settled: coat.tone, legs (no white), style.secondary, gear.bridle (black) and gear.bitLifter (none), from Commons photos and netkeiba.
+- [ ] **Chrono Genesis** (クロノジェネシス): coat.tail, size.build, size.withersCm, size.girthCm, size.cannonCm, silks.colors.
+  - Settled: coat.reg 芦毛 (JBIS), coat.greyness, face.type (star), legs (no white), style.secondary, gear.bridle, gear.reins (orange) and gear.bitLifter (none), from Commons photos and netkeiba.
+- [ ] **Gran Alegria** (グランアレグリア): size.build, size.withersCm, size.girthCm, size.cannonCm, gear.bitLifter, silks.colors.
+  - Settled: coat.tone, face.type (star), legs (LH and RH coronets, from a JRA photo of the 2020 Yasuda Kinen), style.secondary, gear.bridle, and saddleNumber 11 for the 2020 Yasuda Kinen (netkeiba).
+- [x] **Almond Eye** (アーモンドアイ): Settled: a star with a snip (Commons retirement-ceremony photos); 先行 with 差し as the second style, from netkeiba corner positions; an all-black hood and a black bridle (Commons paddock photos); 鹿毛 (JBIS).
+- [ ] **Curren Bouquetd'or** (カレンブーケドール): face unknown (hooded in almost every photo; one check saw a star and stripe in two unhooded race photos); LH height (pastern or fetlock; the checks split).
+  - Settled: the white hind is the LH, not the RH, and the LF is white to the pastern (Commons and netkeiba photos of the 2019 Shuka Sho and 2020 Arima Kinen); she wore the black hood in the 2019 Oaks too (netkeiba photos).
+- [ ] **Loves Only You** (ラヴズオンリーユー): LH height (sock or fetlock); RH (one check saw a white coronet); the red-and-white bridle is drawn red, the breastplate not at all.
+  - Settled: a star joined to a narrow stripe (a netkeiba photo from the 2019 Oaks presentation); the white legs are LF and LH; she ran the 2019 Oaks bare-headed, as her menko came off before the start (netkeiba photos).
 - [ ] **Oi on Tokyo Daishoten day**: the base Oi entry's sun bearing (-161) does not fit the course (about -20 in the OSM frame; cosmetic, as the base is lit by floodlights); whether the floodlights are on at 15:40; leafless winter trees need a new kit; the race title printed on the saddle cloth is not drawn.
 
 ### Horses (batch 19)
-- [ ] **Marche Lorraine** (マルシュロレーヌ): coat.reg (JBIS not read), coat.tone, face.type, legs.LF, legs.RF, legs.LH, legs.RH, style.secondary, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.hoodColors (BC photos only 480 px; one ear cover white), gear.bridle, gear.blinkers, gear.bitLifter, gear.bandages (none seen at Del Mar; bandaged at the Heian S), silks.colors.
-- [ ] **Daring Tact** (デアリングタクト): coat.reg (JBIS 403; en.netkeiba says "Dark Bay"), coat.tone, face.type, legs.LF, legs.RF, legs.LH, legs.RH, style.secondary, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.bridle, gear.bitLifter, silks.colors.
-- [ ] **Efforia** (エフフォーリア): coat.reg (JBIS 403, from ja.wiki/netkeiba), coat.tone, face.type, legs.LF, legs.RF, legs.LH, legs.RH, style.secondary, size.build, size.withersCm (only a yearling figure, 158.0), size.girthCm (only a yearling figure, 176.5), size.cannonCm (only a yearling figure, 20.8), gear.shadowRoll, gear.bridle, gear.reins, gear.bitLifter, silks.colors.
-- [ ] **Titleholder** (タイトルホルダー): coat.reg (JBIS not read), coat.tone, face.type, legs.LF, legs.RF, legs.LH, legs.RH, style.secondary, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.hoodColors.ears, gear.shadowRoll, gear.blinkers, gear.bridle, gear.bitLifter, silks.desc (word order), silks.colors.
-- [ ] **Forever Young** (フォーエバーヤング): coat.reg (JBIS 403), coat.tone, face.type, legs.LF, legs.RF, legs.LH, legs.RH, size.typicalKg (prep-race weight; not weighed abroad), size.build, size.withersCm, size.girthCm, size.cannonCm, gear.hoodColors (the centre pattern approximates the white face panel), gear.bridle, gear.bitLifter, gear.bandages, silks.colors.
+- [ ] **Marche Lorraine** (マルシュロレーヌ): coat.tone, face.type, style.secondary, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.hoodColors.ears (left ear cover white, right red; one colour drawn), gear.bitLifter, silks.colors.
+  - Settled: coat.reg 鹿毛 (JBIS), legs (no white), the white hood with red trim, a red bridle, no blinkers and no bandages at Del Mar, from JRA photos of the 2021 Breeders' Cup Distaff.
+- [ ] **Daring Tact** (デアリングタクト): coat.tone, legs.LH, legs.RH, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.bitLifter, silks.colors.
+  - Settled: coat.reg 青鹿毛 (JBIS), a tiny star and clean forelegs (netkeiba photos), style.secondary, a black bridle.
+- [ ] **Efforia** (エフフォーリア): coat.tone, size.build, size.withersCm (only a yearling figure, 158.0), size.girthCm (only a yearling figure, 176.5), size.cannonCm (only a yearling figure, 20.8), gear.reins, silks.colors.
+  - Settled: coat.reg 鹿毛 (JBIS), face.type (none), the white hind is the LH (pastern), not the RH (Commons photos of the 2021 Derby paddock), style.secondary, gear.shadowRoll, gear.bridle and gear.bitLifter (none).
+- [ ] **Titleholder** (タイトルホルダー): coat.tone, legs.LF, legs.RF (the RF may have a small white coronet), legs.LH / legs.RH (the white hind coronet is put on RH from one head-on stud photo), size.build, size.withersCm, size.girthCm, size.cannonCm, gear.shadowRoll (a white sheepskin pad on a crossed noseband, not a shadow roll; not drawn), gear.bitLifter, silks.desc (word order), silks.colors.
+  - Settled: coat.reg 鹿毛 (JBIS), face.type (star-stripe-snip, from a Commons close-up in the 2021 Derby paddock), style.secondary, gear.hoodColors.ears, gear.blinkers (none) and gear.bridle.
+- [ ] **Forever Young** (フォーエバーヤング): coat.tone, size.typicalKg (prep-race weight; not weighed abroad), size.build, size.withersCm, size.girthCm, size.cannonCm, gear.bitLifter, silks.colors.
+  - Settled: coat.reg 鹿毛 (JBIS), no face or leg white (JRA photos of the 2025 Breeders' Cup Classic), the red hood with a white centre panel (Commons), a red bridle with white piping, no bandages.
 
 ### Hood patterns
 - [ ] Not drawn: lettering (Ines Fujin's "AF", Nice Nature, Gold Ship, Copano Rickey), King Halo's polka dots, Haru Urara's Hello Kitty face, emblems (Dantsu Flame, Gentildonna, Curren Chan), Admire Groove's "RK" monogram, Twin Turbo's ringed ear covers, Wonder Acute's second (red) stripe colour. Paddock-only patterned hoods (Air Groove's band, Sweep Tosho's checks, Still in Love's cross) stay off because those horses raced bare-headed.
@@ -471,25 +540,37 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
 - [ ] The rider turns against the back's pitch at the irons and the hands follow the mouth (B15), but the body still rises and falls with the back; a jockey's knees take up the bounce too. The arms slide as rigid pieces (no elbow). Reins and pushing are in (B15); the whip, rein covers and a rider for the paddock (mounting at 「とまれ」) are still to do.
 
 ### Locations
-- [ ] **Tokyo.** Stand colours, Mt Fuji's bearing, and the infield pond's position.
-- [ ] **Nakayama.** Stand colours and length; the backdrop.
-- [ ] **Kyoto.** Stand colours and floors (6 or 7); the lake's size and distance (±15 m from the aerial); the big screen really stands on the lake's near shore; needs kits for Benten island, fountains, 淀の坂 and the poplar wall.
+- [ ] **Tokyo.** The stand's roof and seat colours are not re-sampled.
+  - Settled: the stand's body and glass colours (2022 Commons photos); Mt Fuji's bearing (+66 in the scene frame, from OSM); there is no infield pond (the garden pond is behind the stands, per ja.wikipedia and the GSI aerial), so it is gone.
+- [ ] **Nakayama.** Seat colours (mostly blue with red, green and orange blocks) are not sampled; the backdrop's ranges and skyline are by eye; the screen may really stand inside the dirt course near the 1st corner (not moved).
+  - Settled: the stand's body, roof and glass colours (a 2026 Commons photo) and its length, ~320 m (OSM).
+- [ ] **Kyoto.** Stand colours (the glass looks darker in shade, about #263d4b) and floors (6 or 7); the big screen really stands on the lake's near shore, ~78 m out, but is drawn at 300 m because the backdrop does not scroll; needs kits for Benten island, fountains, 淀の坂 and the poplar wall.
+  - Settled: the lake's size (510 × 120 m) and distance (near shore ~85 m from the turf inner rail), from OSM.
 - [ ] **Hanshin.** Stand colours and size; the straight's profile (±0.2 m); needs a cherry-tree row along the outer rail.
-- [ ] **Kawasaki / Funabashi.** Floodlight and screen details from photos; stand orientation read from aerials; the NAR saddle-cloth convention is assumed to match Oi's.
+- [ ] **Kawasaki / Funabashi.** Funabashi's floodlights and screen are from photos; the stand orientation of both is read from aerials; Kawasaki's masts stand only along the back straight and the turns (OSM), but the engine draws them on both sides, and its screen really stands ~190 m out.
+  - Settled: Kawasaki's 36 floodlight masts and its ~74 m screen are mapped in OSM; the NAR saddle cloths are checked per track (ja.wikipedia's ゼッケン page): Kawasaki 紫紺 with yellow text, Funabashi 深緑 with yellow text.
 - [ ] **Oi.** Floodlight count, height and colour (no published spec); the screen's real size and position; skyline bearings; needs kits for the lit Tokyo Monorail, the L-WING roof and the left-handed course.
-- [ ] **Chukyo.** Course widths (secondary source); stand size and colours; only the 2.0 m climb 340–240 m out is sourced in the straight's profile; needs kits for the Pegasus membrane-fin roof and Twin Hat.
+- [ ] **Chukyo.** Stand size and colours; only the 2.0 m climb 340–240 m out is sourced in the straight's profile; needs kits for the Pegasus membrane-fin roof and Twin Hat.
+  - Settled: the course widths, from JRA (turf A 28–30 m, B 25–27 m; dirt 25 m).
 - [ ] **Urawa.** The sun is raised from 1.5° to 8° for readable shading; floodlights and stand size from photos; skyline bearings; needs kits for the topiary and the dark slab stand roof.
-- [ ] **Kanazawa.** The 2026 JBC post time is from the announced schedule; JBC Classic cloth text colour (yellow assumed; the Sprint and Ladies' used white); Hakusan's bearing; the screen and board really stand ~30 m inside the rail; needs kits for the kawara tiled roofs, topiary and the inner training track.
+- [ ] **Kanazawa.** JBC Classic cloth text colour: yellow, from 2013 Commons photos (medium confidence; the Sprint and Ladies' used white); the screen and board really stand ~30 m inside the rail; needs kits for the kawara tiled roofs, topiary and the inner training track.
+  - Settled: the 16:25 post time (the Kanazawa racecourse's race page) and Hakusan's bearing (OSM).
 - [ ] **Saga.** Floodlight count and height from a photo; stand floors and colours from photos; needs kits for the red-brick stand, the infield playground and pergola.
 - [ ] **Ritto hill gallop.** The course's four grade sections are squeezed into one 300 m loop; the time (22 Oct, 07:00) is chosen within the sourced hours; hedge heights, utility-pole spacing and the 200 m board spacing are read from photos and the aerial; the G1-winner training cloth's stars are not drawn; needs kits for riders in coloured helmets and vests and the 坂路 stand at the top.
 - [ ] **Snowy field.** Snow depth is a compromise between the coast (15–28 cm) and the valleys; colours sampled from a Biei photo; the one Urakawa winter photo shows weathered grey fences and an unrugged horse; rug colours, buildings and trees are not sourced; larch windbreaks need a kit.
-- [ ] **Beach.** The shoreline bearing (±10°) and the sun's position are computed; sand and sea colours are sampled from photos exposed for the sky; dune distance, pines and driftwood are guesses; needs a sun-glitter path on the sea and wet sand.
+- [ ] **Beach.** The sun's position is computed; sand and sea colours are sampled from photos exposed for the sky; dune distance, pines and driftwood are guesses; needs a sun-glitter path on the sea and wet sand.
+  - Settled: the shoreline bearing (~34°) comes from OSM coastline ways, not ±10° from photo GPS tags.
 - [ ] **Tokyo paddock.** The ring is a stadium fitted to a 0.49 m/px aerial (the real ends are flatter); the lane width varies (2.4 m on the straights, 4–5 m at the ends); the walking direction is read from two photos; terrace rows, screen size and the stand behind are estimates; the hero keeps the number of its own signature win on the Derby cloth; needs kits for the stand's deck balconies, the lawn numbers and lettering, the Tokinominoru statue, jockeys and handlers.
-- [ ] **Hanshin in the rain.** The light, sky, fog and rain strength are look values for a tsuyu overcast, not measured; turf, lawn and clod colours are read off June 2026 photos; umbrellas in the crowd are not drawn and the puddles (B15) are scattered at random; the Takarazuka Kinen runs on the inner course, whose straight is shorter than the outer course's profile used here.
-- [ ] **Tokyo on Derby day.** The sun keeps the base Tokyo entry's bearing offset, but OpenStreetMap puts the straight at ~268° true, so the real Derby sun would be at +85° in the scene frame (the Japan Cup sun at +122°) and Fuji at about +66°: the base Tokyo bearings need re-deriving. Light and colours are look values from Derby-day photos; the C-course rail 6 m out is not drawn.
-- [ ] **Kyoto in spring.** The sun bearing relies on the base entry's stand facing (~145° from the aerial); light and colours are look values from 2023–2025 photos; the crowd size is a guess; the flower beds by the winning post, the C-course rail and the tall hedge along the dirt course need kits.
-- [ ] **Nakayama in spring.** The sun bearing keeps the base entry's offset; the elevation is the real 31° while the base raises its December sun; light and colours are look values from 2022–2025 photos; the crowd size is a guess; the magenta azalea bank inside the dirt course and the paddock flower beds need kits.
-- [ ] **Morioka.** Mt Iwate really stands behind the stand (bearing ~178°) and is moved across the infield as artistic licence; floodlight count, height and colour are not published; the screen's size and the pond are read from the aerial; needs kits for the V-shaped glass atrium, the pale inner ring and the forest behind the back straight.
+- [ ] **Hanshin in the rain.** The light, sky, fog and rain strength are look values for a tsuyu overcast, not measured; turf, lawn and clod colours are read off June 2026 photos; umbrellas in the crowd are not drawn and the puddles (B15) are scattered at random.
+  - Settled: the entry now has the inner course's own 356.5 m straight and its profile, from the JRA course chart (±0.2 m).
+- [ ] **Tokyo on Derby day.** Light and colours are look values from Derby-day photos; the C-course rail 6 m out is not drawn.
+  - Settled: the Tokyo bearings are re-derived from OSM: the Derby sun at +85 and Fuji at +66 in the scene frame, and the base entry's Japan Cup sun at +121.
+- [ ] **Kyoto in spring.** Light and colours are look values from 2023–2025 photos; the crowd size is a guess; the flower beds by the winning post, the C-course rail and the tall hedge along the dirt course need kits.
+  - Settled: the sun bearing (−59) is recomputed from the stand facing measured in OSM (143–144°).
+- [ ] **Nakayama in spring.** The elevation is the real 31° while the base raises its December sun; light and colours are look values from 2022–2025 photos; the crowd size is a guess; the magenta azalea bank inside the dirt course and the paddock flower beds need kits.
+  - Settled: the sun bearing (−24) is recomputed from the stand facing measured in OSM (105°).
+- [ ] **Morioka.** Mt Iwate really stands behind the stand and is moved across the infield as artistic licence; floodlight count, height and colour are not published; the screen's size and the pond are read from the aerial; needs kits for the V-shaped glass atrium, the pale inner ring and the forest behind the back straight.
+  - Settled: Mt Iwate's real bearing (+179 in the scene frame, 25.8 km away), from OSM.
 
 ### Source access (affects every batch)
 - JBIS (jbis.or.jp) returns 403 to WebFetch. Read it through Playwright.

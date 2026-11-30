@@ -289,3 +289,37 @@ The **quirk-research workflow** (`research/workflows/horse-quirk-research.js`, 3
 - **Efforia**: Long-legged and long-bodied [脚長で胴伸びの良い馬体], per the Carrot Club yearling catalog quoted in Wikipedia. ([source](https://ja.wikipedia.org/wiki/エフフォーリア))
 - **Titleholder**: Habitually stood with his forelegs set forward, leaning forward [前肢を前踏み / 前方にせり出すように立っていた]. ([source](https://www.sponichi.co.jp/gamble/news/2021/12/21/kiji/20211220s00004000506000c.html))
 - **Forever Young**: Massive overall frame, described as imposing [馬体は雄大そのもの]. ([source](https://keiba.sponichi.co.jp/news/20260109s00004048374000c))
+
+## Second pass (30 Nov 2026)
+
+The first pass found nothing it could source for 30 roster horses. The **gap-research workflow** (`research/workflows/horse-gap-research.js`) researched those horses again, five to a researcher, from jockey and trainer interviews, race reviews, conformation columns and stud profiles, and a skeptic re-read every cited page.
+
+- **58 quirks** on **24 horses** survived (verified or adjusted). 16 map onto a control; the rest show on the horse card under "Known for".
+- Still without a sourced quirk: Byerley Turk, Bubble Gum Fellow, Tsurumaru Tsuyoshi, Fusaichi Pandora, Curren Chan, Rose Kingdom, Marche Lorraine.
+
+| # | Horse | Build | Running style | Known for (no control) |
+|---|---|---|---|---|
+| 24 | Ikuno Dictus (イクノディクタス) |  |  | 1 |
+| 30 | Nice Nature (ナイスネイチャ) |  |  | 3 |
+| 34 | Matikanetannhauser (マチカネタンホイザ) |  |  | 2 |
+| 42 | Royce and Royce (ロイスアンドロイス) |  |  | 1 |
+| 47 | Hishi Amazon (ヒシアマゾン) |  |  | 1 |
+| 70 | Seiun Sky (セイウンスカイ) |  | earsAtSpeed -0.4 | 3 |
+| 71 | Special Week (スペシャルウィーク) | barrel 0.97 | earsAtSpeed -0.25, stride 1.04 | 1 |
+| 75 | Meisho Doto (メイショウドトウ) |  |  | 4 |
+| 81 | Agnes Tachyon (アグネスタキオン) |  | stride 1.04 | 3 |
+| 90 | No Reason (ノーリーズン) |  |  | 2 |
+| 92 | Tanino Gimlet (タニノギムレット) |  | stride 1.06 | 3 |
+| 95 | Still in Love (スティルインラブ) |  |  | 1 |
+| 98 | Air Messiah (エアメサイア) |  |  | 2 |
+| 100 | Daring Heart (デアリングハート) |  |  | 1 |
+| 101 | Rhein Kraft (ラインクラフト) |  |  | 1 |
+| 104 | Aston Machan (アストンマーチャン) |  | stride 0.9 | 1 |
+| 109 | Casino Drive (カジノドライヴ) |  |  | 2 |
+| 111 | Smart Falcon (スマートファルコン) |  |  | 2 |
+| 125 | Fenomeno (フェノーメノ) |  | stride 1.07 | 2 |
+| 130 | Copano Rickey (コパノリッキー) | hindquarters 1.04 |  | 1 |
+| 132 | Logotype (ロゴタイプ) | hindquarters 1.07 | bodyLow 0.4 | 2 |
+| 133 | Sounds of Earth (サウンズオブアース) |  | bodyLow 0.4 | 1 |
+| 137 | Satono Crown (サトノクラウン) | barrel 1.04 | stride 1.06 | 2 |
+| 150 | Win Marilyn (ウインマリリン) | chestDepth 1.08, hindquarters 0.97 |  | 0 |

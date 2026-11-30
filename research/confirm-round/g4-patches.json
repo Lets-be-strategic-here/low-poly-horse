@@ -1,0 +1,258 @@
+[
+ {
+  "id": "king-halo",
+  "change": true,
+  "set": {
+   "legs.LH": "'fetlock'",
+   "legs.RH": "'fetlock'"
+  },
+  "removeUncertain": [
+   "face.type",
+   "legs"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000294840.html?gallery",
+   "https://www.jbis.or.jp/horse/0000294840/"
+  ],
+  "addUncertain": [
+   "legs.LH height (pastern or fetlock; checkers split 2-2, the white sits a little lower than on the RH)"
+  ]
+ },
+ {
+  "id": "phalaenopsis",
+  "removeUncertain": [
+   "coat.reg",
+   "face.type",
+   "legs"
+  ],
+  "addSources": [
+   "https://www.jbis.or.jp/horse/0000295505/",
+   "https://uma-furusato.com/search_horse/0000295505.html?gallery"
+  ]
+ },
+ {
+  "id": "seiun-sky",
+  "removeUncertain": [
+   "coat.greyness"
+  ],
+  "addSources": [
+   "https://jra-van.jp/fun/memorial/img/horses/l_1995107393.jpg"
+  ]
+ },
+ {
+  "id": "special-week",
+  "change": true,
+  "set": {
+   "face.type": "'star-stripe-snip'",
+   "face.notes": "'Stud close-up (uma-furusato): a broad irregular star running into a stripe that narrows under the noseband and ends as a white snip between the nostrils. en.wikipedia calls it \"a white blaze\".'"
+  },
+  "removeUncertain": [
+   "face.type",
+   "legs"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000293624.html?gallery",
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1995103211"
+  ]
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "change": true,
+  "set": {
+   "face.type": "'star'",
+   "face.notes": "'A small, crisp white star just under the forelock (uma-furusato head close-up); no stripe or snip. Not visible side-on in race photos.'"
+  },
+  "removeUncertain": [
+   "face.type"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000298659.html?gallery"
+  ]
+ },
+ {
+  "id": "admire-vega",
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000309184.html?gallery"
+  ]
+ },
+ {
+  "id": "haru-urara",
+  "removeUncertain": [
+   "face.type",
+   "legs"
+  ],
+  "addSources": [
+   "https://commons.wikimedia.org/wiki/File:Haru_Urara_20210518_1.JPG"
+  ]
+ },
+ {
+  "id": "meisho-doto",
+  "removeUncertain": [
+   "legs"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000310442.html?gallery"
+  ]
+ },
+ {
+  "id": "narita-top-road",
+  "change": true,
+  "set": {
+   "legs.RF": "'coronet'"
+  },
+  "removeUncertain": [
+   "face.type",
+   "legs"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000304230.html?gallery"
+  ]
+ },
+ {
+  "id": "tm-opera-o",
+  "removeUncertain": [
+   "legs.RF"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000302080.html?gallery"
+  ]
+ },
+ {
+  "id": "agnes-digital",
+  "change": true,
+  "set": {
+   "legs.LF": "'none'",
+   "legs.RF": "'sock'",
+   "legs.LH": "'sock'",
+   "legs.RH": "'fetlock'"
+  },
+  "removeUncertain": [
+   "legs.LH / legs.RH"
+  ],
+  "addUncertain": [
+   "legs.LH / legs.RH heights (medium)"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000321138.html?gallery"
+  ]
+ },
+ {
+  "id": "agnes-tachyon",
+  "removeUncertain": [
+   "legs.LH / legs.RH"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000324933.html?gallery"
+  ]
+ },
+ {
+  "id": "calstone-light-o",
+  "change": true,
+  "set": {
+   "legs.RH": "'stocking'",
+   "legs.LH": "'coronet'"
+  },
+  "removeUncertain": [
+   "face.type",
+   "legs"
+  ],
+  "addUncertain": [
+   "legs.RH height (the first check read sock; three later checks read stocking)"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000326684.html?gallery"
+  ]
+ },
+ {
+  "id": "dantsu-flame",
+  "removeUncertain": [
+   "legs.LH / legs.RH"
+  ],
+  "addUncertain": [
+   "legs.LH / legs.RH (both hinds white, one to the fetlock and one to mid-cannon; four checks split 2-2 on which is which, so the data keeps LH fetlock, RH sock)"
+  ],
+  "addSources": [
+   "https://commons.wikimedia.org/wiki/File:DantsuFlame-2003-5-4.jpg",
+   "https://uma-furi.com/wp-content/uploads/2023/06/FH020021.jpg"
+  ]
+ },
+ {
+  "id": "jungle-pocket",
+  "removeUncertain": [
+   "legs"
+  ],
+  "addSources": [
+   "https://commons.wikimedia.org/wiki/File:Jungle_Pocket.jpg"
+  ]
+ },
+ {
+  "id": "durandal",
+  "change": true,
+  "set": {
+   "legs.LF": "'none'",
+   "legs.RF": "'fetlock'",
+   "legs.LH": "'sock'",
+   "legs.RH": "'none'",
+   "face.type": "'star-stripe-snip'",
+   "face.notes": "'Unhooded stud photos (uma-furusato, netkeiba): a wider star between the eyes narrows to a thin stripe down the nasal bone and reaches the muzzle, with pink skin between the nostrils. It stays well under the width of the nasal bone, so a stripe, not a blaze. Legs: white on the RF and the LH only (diagonal), the LH clearly higher; the front views settle the sides (white fore on the viewer’s left, white hind on the viewer’s right).'"
+  },
+  "removeUncertain": [
+   "legs",
+   "face.type"
+  ],
+  "addSources": [
+   "https://commons.wikimedia.org/wiki/File:Durandal-2004-11-21.jpg",
+   "https://uma-furusato.com/search_horse/0000619835.html?gallery",
+   "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1999106756"
+  ],
+  "addUncertain": [
+   "legs.RF height (pastern or fetlock; checkers split)",
+   "legs.LH height (fetlock or sock; checkers split)"
+  ]
+ },
+ {
+  "id": "fine-motion",
+  "change": true,
+  "set": {
+   "legs.LH": "'fetlock'",
+   "legs.RH": "'none'"
+  },
+  "removeUncertain": [
+   "legs"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000704208.html?gallery"
+  ],
+  "addUncertain": [
+   "face.type (one check saw a stripe joining the star and the snip)",
+   "legs.LF / legs.RF heights (one check read fetlock, not pastern)"
+  ]
+ },
+ {
+  "id": "hishi-miracle",
+  "removeUncertain": [
+   "coat.greyness"
+  ],
+  "addSources": [
+   "https://commons.wikimedia.org/wiki/File:Hishi_Miracle_20041031P1.jpg"
+  ]
+ },
+ {
+  "id": "no-reason",
+  "removeUncertain": [
+   "face.type"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000616476.html?gallery"
+  ]
+ },
+ {
+  "id": "symboli-kris-s",
+  "removeUncertain": [
+   "coat.tone"
+  ],
+  "addSources": [
+   "https://uma-furusato.com/search_horse/0000700008.html?gallery"
+  ]
+ }
+]

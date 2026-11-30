@@ -64,13 +64,13 @@ window.HORSES = [
     silks: { owner: '加藤雄策', desc: '青、黄袖、赤二本輪 (blue, yellow sleeves, two red hoops)', colors: ['#1f3f99', '#f2c500', '#c8102e'] },
     career: '1941 Satsuki Sho, Tokyo Yushun (by 8 lengths) and Kikuka Sho: Japan’s first Triple Crown. 12 starts, 9 wins.',
     sources: ['https://ja.wikipedia.org/wiki/セントライト', 'https://en.wikipedia.org/wiki/Saint_Lite', 'https://www.jra.go.jp/gallery/dendo/horse02/'],
-    uncertain: ['face.type', 'legs', 'size.typicalKg', 'silks'],
+    uncertain: ['size.typicalKg', 'silks'],
   },
   {
     id: 'speed-symboli', en: 'Speed Symboli', jp: 'スピードシンボリ', born: 1963, sex: 'male',
     coat: { reg: '黒鹿毛', key: 'kurokage', tone: 0.3, notes: 'Reddish dark bay in the painting; very dark in photos.' },
     face: { type: 'none', notes: 'None, or a tiny star.' },
-    legs: { LF: 'coronet', RF: 'none', LH: 'coronet', RH: 'coronet' },
+    legs: { LF: 'coronet', RF: 'none', LH: 'pastern', RH: 'pastern' },
     style: { primary: 'sashi', why: 'Won both Arima Kinen from mid-pack or further back; sat 2nd at times early in his career.' },
     size: { weightKg: [436, 465], typicalKg: 450, withersCm: null, build: 'rangy', notes: '436 kg at the 1966 Derby; mid-460s at his peak (weakly sourced). Long-legged, long-backed stayer.' },
     gear: { shadowRoll: false, blinkers: false, hood: false, bridle: '#e8e4da', notes: 'Light-coloured bridle.' },
@@ -78,7 +78,7 @@ window.HORSES = [
     saddleNumber: 9, // 1969 Arima Kinen (race-result page)
     career: 'Tenno Sho (Spring) 1967, Takarazuka Kinen 1970, Arima Kinen 1969 and 1970; ran in the 1969 King George VI and the Arc.',
     sources: ['https://ja.wikipedia.org/wiki/スピードシンボリ', 'https://en.wikipedia.org/wiki/Speed_Symboli', 'https://www.jra.go.jp/gallery/dendo/horse17/'],
-    uncertain: ['face.type', 'legs.LF', 'legs.LH', 'legs.RH', 'size.weightKg[1]', 'silks (red sleeve hoop?)'],
+    uncertain: ['face.type', 'legs.LF', 'size.weightKg[1]', 'silks (red sleeve hoop?)', 'face.type (one check saw a small star in the JRA gallery)', 'legs.LF height (one check read pastern, not coronet)'],
   },
   {
     id: 'haiseiko', en: 'Haiseiko', jp: 'ハイセイコー', born: 1970, sex: 'male',
@@ -116,40 +116,40 @@ window.HORSES = [
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'senko', secondary: 'nige', why: 'Usually sat 3rd–4th and pounced; led by 10+ lengths in the 1984 Japan Cup and led the 1984 Arima.' },
     size: { weightKg: [472, 508], typicalKg: 508, withersCm: null, build: 'rangy', notes: '508 kg in the Japan Cup. Long-legged and lanky.' },
-    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f4f2ec', trim: '#f4f2ec', ears: '#f4f2ec' }, notes: 'White hood with thick ear padding in the 1984 Japan Cup; reins ~30 cm longer than normal.' },
+    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f4f2ec', trim: '#f4f2ec', ears: '#f4f2ec' }, notes: 'White hood with thick ear padding in the 1984 Japan Cup; reins ~30 cm longer than normal.', bridle: '#1f1b1a' },
     silks: { owner: '野出一三', desc: '水色、桃襷、桃袖 (light blue, pink sash, pink sleeves)', colors: ['#7ec8e3', '#f4a6c0'] },
     saddleNumber: 10, // 1984 Japan Cup (race-result page)
     career: '1984 Takarazuka Kinen; 1984 Japan Cup, the first Japanese-trained winner, beating Symboli Rudolf and Mr. C.B.',
-    sources: ['https://ja.wikipedia.org/wiki/カツラギエース', 'https://en.wikipedia.org/wiki/Katsuragi_Ace', 'https://www.jbis.or.jp/horse/0000124927/'],
-    uncertain: ['legs.LH', 'legs.RH'],
+    sources: ['https://ja.wikipedia.org/wiki/カツラギエース', 'https://en.wikipedia.org/wiki/Katsuragi_Ace', 'https://www.jbis.or.jp/horse/0000124927/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980101425'],
+    uncertain: [],
   },
   {
     id: 'mr-cb', en: 'Mr. C.B.', jp: 'ミスターシービー', born: 1980, sex: 'male',
     coat: { reg: '黒鹿毛', key: 'kurokage', tone: -0.2, notes: 'Near black.' },
     face: { type: 'none', notes: '' },
-    legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' },
     style: { primary: 'oikomi', why: 'Broke slowly and sat last, up to ~20 lengths back, then swept past the field.' },
     size: { weightKg: [454, 472], typicalKg: 462, withersCm: null, build: 'compact', notes: 'Small and slender (all 15 race weights from keibabook).' },
     gear: { shadowRoll: false, blinkers: false, hood: false, bitLifter: true, bridle: '#f2f0ea', notes: 'White three-strap bit-lifter (ハミ吊り) down the face; white bridle; yellow reins.' },
     silks: { owner: '千明牧場', desc: '緑、黄山形一本輪、白袖 (green, one yellow chevron hoop, white sleeves)', colors: ['#00843d', '#f5c400', '#ffffff'] },
     saddleNumber: 9, // 1983 Kikuka Sho (race-result page)
     career: '1983 Triple Crown (Satsuki Sho, Tokyo Yushun, Kikuka Sho); 1984 Tenno Sho (Autumn).',
-    sources: ['https://ja.wikipedia.org/wiki/ミスターシービー', 'https://www.jbis.or.jp/horse/0000130523/', 'https://www.jra.go.jp/gallery/dendo/horse13/'],
-    uncertain: ['legs.LH (side inferred from photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/ミスターシービー', 'https://www.jbis.or.jp/horse/0000130523/', 'https://www.jra.go.jp/gallery/dendo/horse13/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980107022'],
+    uncertain: ['legs.RH (side read from two right-side photos; low-medium)'],
   },
   {
     id: 'symboli-rudolf', en: 'Symboli Rudolf', jp: 'シンボリルドルフ', born: 1981, sex: 'male',
     coat: { reg: '鹿毛', key: 'kage', tone: 0.2, notes: 'Bright red-brown body, black points.' },
     face: { type: 'star', notes: 'Crescent-shaped star (三日月).' },
-    legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'fetlock', RH: 'none' },
     style: { primary: 'senko', why: 'Stalked the pace and took over in the straight; versatile.' },
     size: { weightKg: [470, 492], typicalKg: 480, withersCm: null, build: 'average', notes: 'Medium-sized, balanced.' },
     gear: { shadowRoll: false, blinkers: false, hood: false, bridle: '#f2f0ea', notes: 'White bridle and noseband (1984).' },
     silks: { owner: 'シンボリ牧場', desc: '緑、白襷、袖赤一本輪 (green, white sash, red hoop on the sleeves)', colors: ['#00843d', '#ffffff', '#d2202f'] },
     saddleNumber: 10, // 1984 Tokyo Yushun (race-result page)
     career: 'Unbeaten 1984 Triple Crown; seven G1 wins including the 1985 Japan Cup and two Arima Kinen.',
-    sources: ['https://ja.wikipedia.org/wiki/シンボリルドルフ', 'https://www.jra.go.jp/gallery/dendo/horse14/'],
-    uncertain: ['legs.LH height'],
+    sources: ['https://ja.wikipedia.org/wiki/シンボリルドルフ', 'https://www.jra.go.jp/gallery/dendo/horse14/', 'https://commons.wikimedia.org/wiki/File:Symboli_rudolf.jpg'],
+    uncertain: [],
   },
   {
     id: 'sirius-symboli', en: 'Sirius Symboli', jp: 'シリウスシンボリ', born: 1982, sex: 'male',
@@ -158,12 +158,12 @@ window.HORSES = [
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' },
     style: { primary: 'sashi', why: 'Corner positions 10-10-8-2 in the 1985 Derby.' },
     size: { weightKg: [498, 526], typicalKg: 510, withersCm: null, build: 'average', notes: '' },
-    gear: { shadowRoll: false, blinkers: false, hood: false, notes: '' },
-    silks: { owner: '和田共弘 (シンボリ牧場)', desc: '緑、白襷 (green, white sash; the red sleeve hoop is unclear in photos)', colors: ['#00843d', '#ffffff'] },
+    gear: { shadowRoll: false, blinkers: false, hood: false, notes: '', bridle: '#6b4c42' },
+    silks: { owner: '和田共弘', desc: '緑、白襷 (green, white sash)', colors: ['#00843d', '#ffffff'] },
     saddleNumber: 16, // 1985 Tokyo Yushun (race-result page)
     career: '1985 Tokyo Yushun (Japanese Derby); then 14 starts in Europe without a win.',
-    sources: ['https://ja.wikipedia.org/wiki/シリウスシンボリ', 'https://en.wikipedia.org/wiki/Sirius_Symboli'],
-    uncertain: ['legs.RH (medium confidence)', 'face.type shape', 'silks.owner (ja vs en Wikipedia)', 'silks'],
+    sources: ['https://ja.wikipedia.org/wiki/シリウスシンボリ', 'https://en.wikipedia.org/wiki/Sirius_Symboli', 'https://www.jbis.or.jp/horse/0000147332/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1982103448'],
+    uncertain: [],
   },
   // ---- Batch 2 (2026-10): #12–19, foaled 1983–85 ----
   {
@@ -173,26 +173,26 @@ window.HORSES = [
     legs: { LF: 'pastern', RF: 'none', LH: 'sock', RH: 'none' },
     style: { primary: 'sashi', secondary: 'senko', why: 'Usually mid-pack early (Oka Sho 8/22, Oaks 15/22 after stumbling), moving into the leading group from the 3rd corner.' },
     size: { weightKg: [450, 466], typicalKg: 456, withersCm: null, build: 'average', notes: 'All 12 race weights known (454 Oka Sho, 456 Oaks, 464 Queen Elizabeth II Cup). Her lad noted a big belly.' },
-    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Nothing visible in the 1986 Queen Elizabeth II Cup photo.' },
+    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Nothing visible in the 1986 Queen Elizabeth II Cup photo.', bridle: '#5a3524' },
     silks: { owner: 'メジロ牧場', desc: '白、緑一本輪、袖緑縦縞 (white, one green hoop, white sleeves with green stripes)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 13, // 1986 Oka Sho (race-result page)
     career: '1986 Oka Sho, Yushun Himba and Queen Elizabeth II Cup: Japan’s first fillies’ Triple Crown. 12 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/メジロラモーヌ', 'https://db.netkeiba.com/horse/result/1983103914/', 'https://www.jra.go.jp/gallery/dendo/horse15/', 'https://ja.wikipedia.org/wiki/メジロ牧場'],
-    uncertain: ['face.type (photo)', 'legs (photos mostly show her left side)', 'gear'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロラモーヌ', 'https://db.netkeiba.com/horse/result/1983103914/', 'https://www.jra.go.jp/gallery/dendo/horse15/', 'https://ja.wikipedia.org/wiki/メジロ牧場', 'https://commons.wikimedia.org/wiki/File:Mejiro_r.jpg'],
+    uncertain: ['gear'],
   },
   {
     id: 'gold-city', en: 'Gold City', jp: 'ゴールドシチー', born: 1984, sex: 'male',
     coat: { reg: '栗毛', key: 'kuri', tone: 0.2, mane: '#e8d9b0', notes: '尾花栗毛 (flaxen chestnut): bright coppery-gold body, pale cream-blond mane and tail from his sire Viceregal.' },
-    face: { type: 'stripe', notes: '"額から鼻筋へ白い流星" — a stripe from the forehead down the nose (四白流星). Width unconfirmed.' },
-    legs: { LF: 'fetlock', RF: 'fetlock', LH: 'fetlock', RH: 'fetlock' },
+    face: { type: 'blaze', notes: '"額から鼻筋へ白い流星" (四白流星): one unbroken band of white from under the forelock down the nose, fairly narrow at eye level, widening below the noseband to cover the front of the muzzle and the nostrils; about a third of the face wide, so a blaze (unhooded 1989 photo; the white nose shows below the hood in the 1987 Derby photo).' },
+    legs: { LF: 'stocking', RF: 'pastern', LH: 'fetlock', RH: 'sock' },
     style: { primary: 'sashi', secondary: 'oikomi', why: 'Mid-pack in most graded races (Kikuka 7/18, JC 9/14), at the back in the Satsuki Sho (17/20) and Derby (14/24); "追い込む".' },
     size: { weightKg: [476, 506], typicalKg: 486, withersCm: null, build: 'average', notes: '486 kg in the Hanshin 3yo S and the Kikuka Sho; 494–506 as an older horse. Called 好馬体, and the most handsome horse of his day.' },
-    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f2c81e', trim: '#f2c81e', ears: '#f2c81e' }, notes: 'Bright yellow メンコ with ear covers (one photo).' },
+    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f0f0ec', trim: '#f0f0ec', ears: '#f0f0ec' }, notes: 'White メンコ with ear covers in the 1986 Hanshin 3yo S; he also raced in light blue, mustard and yellow hoods.', bridle: '#ececec' },
     silks: { owner: '友駿ホースクラブ', desc: '青、赤袖、白三本輪 (blue, red sleeves with three white hoops)', colors: ['#1f4e9e', '#d22630', '#ffffff'] },
     saddleNumber: 2, // 1986 Hanshin Sansai Stakes (race-result page)
     career: '1986 Hanshin Sansai Stakes; 2nd in the 1987 Satsuki Sho and Kikuka Sho. 20 starts, 3 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ゴールドシチー', 'https://en.wikipedia.org/wiki/Gold_City_(horse)', 'https://en.netkeiba.com/db/horse/result/1984105823/', 'https://ja.wikipedia.org/wiki/友駿ホースクラブ'],
-    uncertain: ['coat.reg (JBIS 403; ja.wikipedia + netkeiba)', 'face width', 'legs heights (one small photo)', 'gear'],
+    sources: ['https://ja.wikipedia.org/wiki/ゴールドシチー', 'https://en.wikipedia.org/wiki/Gold_City_(horse)', 'https://en.netkeiba.com/db/horse/result/1984105823/', 'https://ja.wikipedia.org/wiki/友駿ホースクラブ', 'https://www.jbis.or.jp/horse/0000170831/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984105823', 'https://mille37717.livedoor.blog/archives/19778153.html'],
+    uncertain: ['face width', 'legs sides (medium)', 'legs.LH height (one check read pastern)', 'gear.hoodColors.trim (one check saw pale blue-grey edging round the eye cups of the white hood)'],
   },
   {
     id: 'inari-one', en: 'Inari One', jp: 'イナリワン', born: 1984, sex: 'male',
@@ -205,8 +205,8 @@ window.HORSES = [
     silks: { owner: '保手浜弘規', desc: '桃、紫袖、紫鋸歯形 (pink, purple sleeves, purple sawtooth yoke)', colors: ['#f392d6', '#6633bb'] },
     saddleNumber: 15, // 1989 Arima Kinen (race-result page)
     career: 'Oi (NAR) to the JRA: 1988 Tokyo Daishoten, then 1989 Tenno Sho (Spring), Takarazuka Kinen and Arima Kinen; 1989 Horse of the Year.',
-    sources: ['https://ja.wikipedia.org/wiki/イナリワン', 'https://db.netkeiba.com/horse/result/1984106229/', 'https://www.famitsu.com/news/202206/10264361.html', 'https://jra-van.jp/fun/memorial/1984106229.html', 'https://meiba.jp/horses/view/1984106229'],
-    uncertain: ['face.type', 'legs.LH (one magazine line: "左後脚の先のみ白かった")', 'coat.tone', 'gear.blinkers', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/イナリワン', 'https://db.netkeiba.com/horse/result/1984106229/', 'https://www.famitsu.com/news/202206/10264361.html', 'https://jra-van.jp/fun/memorial/1984106229.html', 'https://meiba.jp/horses/view/1984106229', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984106229'],
+    uncertain: ['coat.tone'],
   },
   {
     id: 'tamamo-cross', en: 'Tamamo Cross', jp: 'タマモクロス', born: 1984, sex: 'male',
@@ -215,26 +215,26 @@ window.HORSES = [
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'oikomi', secondary: 'sashi', why: 'Near the back at the first corner (Naruo Kinen 13/13, Kinpai 16/16, JC 12/14, Arima 12/13), then a long sweep round the outside; fastest closing 800 m in 8 of his last 10 races.' },
     size: { weightKg: [440, 456], typicalKg: 448, withersCm: null, build: 'rangy', notes: '448/444/452 kg at his three G1 wins. "脚の長さだけが目立つ華奢で小柄な馬体": small, slight, long-legged.' },
-    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#1f3fae', trim: '#d22630', ears: '#d22630' }, notes: 'Royal-blue メンコ with red trim and red ear covers in his 1988 races.' },
+    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#1f3fae', trim: '#d22630', ears: '#d22630' }, notes: 'Royal-blue メンコ with red trim and red ear covers in his 1988 races.', bridle: '#0a5291' },
     silks: { owner: 'タマモ', desc: '水色、赤二本輪、赤袖 (light blue, two red hoops, red sleeves)', colors: ['#6cc4e8', '#d8232a'] },
     saddleNumber: 9, // 1988 Tenno Sho (Autumn) (race-result page)
     career: '1988 Tenno Sho (Spring), Takarazuka Kinen and Tenno Sho (Autumn) in an 8-race winning streak; 2nd in the 1988 Japan Cup and Arima Kinen. 18 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/タマモクロス', 'https://en.netkeiba.com/db/horse/result/1984101673/', 'https://en.netkeiba.com/library/detail.html?no=275', 'https://ja.wikipedia.org/wiki/タマモ'],
-    uncertain: ['coat.greyness', 'coat.mane / coat.tail (read from photos)', 'face.type (hidden by the hood / grey)', 'legs', 'gear.shadowRoll'],
+    sources: ['https://ja.wikipedia.org/wiki/タマモクロス', 'https://en.netkeiba.com/db/horse/result/1984101673/', 'https://en.netkeiba.com/library/detail.html?no=275', 'https://ja.wikipedia.org/wiki/タマモ', 'https://www.jra.go.jp/gallery/dendo/horse21/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984101673'],
+    uncertain: ['coat.mane / coat.tail (read from photos)', 'face.type (hidden by the hood / grey)', 'legs', 'gear.shadowRoll'],
   },
   {
     id: 'bamboo-memory', en: 'Bamboo Memory', jp: 'バンブーメモリー', born: 1985, sex: 'male',
     coat: { reg: '栗毛', key: 'kuri', tone: 0, notes: 'Medium-deep red chestnut; mane and tail like the body, not flaxen.' },
     face: { type: 'blaze', notes: 'Broad white from the forehead to between the nostrils (stud photo); a writer calls him 四白流星.' },
-    legs: { LF: 'pastern', RF: 'pastern', LH: 'fetlock', RH: 'fetlock' },
+    legs: { LF: 'sock', RF: 'sock', LH: 'sock', RH: 'sock' },
     style: { primary: 'sashi', secondary: 'oikomi', why: 'Usually 8th–11th early, then closed (Swan S 11-8/16, Sprinters 11-10/16); won the 1989 Yasuda Kinen from 15th of 17.' },
     size: { weightKg: [486, 504], typicalKg: 494, withersCm: null, build: 'average', notes: '494 (Yasuda), 496 (Swan S), 498 (Takamatsunomiya), 494 (Sprinters): a "power-packed sprinter".' },
-    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#d4a72c', trim: '#f2f0ea', ears: '#f2f0ea' }, bandages: { fore: '#f2f0ea' }, notes: 'Mustard-yellow メンコ with white ear covers (1989 Yasuda Kinen); white bandages on the fore cannons.' },
+    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#d4a72c', trim: '#f2f0ea', ears: '#f2f0ea' }, bandages: { fore: '#f2f0ea' }, notes: 'Mustard-yellow メンコ with white ear covers (1989 Yasuda Kinen); white bandages on the fore cannons.', bridle: '#e8e8d4' },
     silks: { owner: '竹田辰一', desc: 'Black, two white hoops, white sleeves', colors: ['#111111', '#ffffff'] },
     saddleNumber: 14, // 1989 Yasuda Kinen (race-result page)
     career: '1989 Yasuda Kinen and 1990 Sprinters Stakes (Japanese record); best sprinter 1989–90; beaten a nose by Oguri Cap in the 1989 Mile CS. 39 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/バンブーメモリー', 'https://db.netkeiba.com/horse/result/1985104122/', 'https://jra-van.jp/fun/memorial/1985104122.html', 'https://uma-furusato.com/search_horse/0000179605.html'],
-    uncertain: ['face.type', 'legs heights (two small photos)', 'gear (one photo)', 'silks.desc (read from an image)'],
+    sources: ['https://ja.wikipedia.org/wiki/バンブーメモリー', 'https://db.netkeiba.com/horse/result/1985104122/', 'https://jra-van.jp/fun/memorial/1985104122.html', 'https://uma-furusato.com/search_horse/0000179605.html', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985104122'],
+    uncertain: ['gear (one photo)', 'legs.RF height (one check read stocking)'],
   },
   {
     id: 'mejiro-ardan', en: 'Mejiro Ardan', jp: 'メジロアルダン', born: 1985, sex: 'male',
@@ -247,12 +247,12 @@ window.HORSES = [
     silks: { owner: 'メジロ牧場', desc: '白、緑一本輪、袖緑縦縞 (white, one green hoop, white sleeves with green stripes)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 8, // 1989 Takamatsunomiya Hai (race-result page)
     career: '1989 Takamatsunomiya Hai; 2nd in the 1988 Tokyo Yushun and the 1990 Tenno Sho (Autumn, by a head). 14 starts, 4 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/メジロアルダン', 'https://db.netkeiba.com/horse/1985103406/', 'https://jra-van.jp/fun/memorial/1985103406.html'],
-    uncertain: ['face.type', 'legs (one photo, left side)', 'gear'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロアルダン', 'https://db.netkeiba.com/horse/1985103406/', 'https://jra-van.jp/fun/memorial/1985103406.html', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985103406'],
+    uncertain: [],
   },
   {
     id: 'oguri-cap', en: 'Oguri Cap', jp: 'オグリキャップ', born: 1985, sex: 'male',
-    coat: { reg: '芦毛', key: 'ashige', greyness: 0.35, tone: 0, mane: '#333033', notes: 'Dark iron grey with faint dapples in 1988 (about 0.25), dappled mid grey by the 1990 Arima (about 0.45); lower legs nearly black, face lighter and speckled, mane dark charcoal. Went white only after retiring.' },
+    coat: { reg: '芦毛', key: 'ashige', greyness: 0.3, tone: 0, mane: '#333033', notes: 'Dark iron grey with faint dapples in 1988 (about 0.25), dappled mid grey by the 1990 Arima (about 0.45); lower legs nearly black, face lighter and speckled, mane dark charcoal. Went white only after retiring.' },
     face: { type: 'none', notes: 'No distinct star or stripe under the grey (photos).' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'sashi', secondary: 'senko', why: 'First-corner position ÷ field ≈ 0.49 over 20 JRA graded races: a mid-pack closer in 1988, more prominent in 1989–90; went for home from the 3rd corner.' },
@@ -262,7 +262,7 @@ window.HORSES = [
     saddleNumber: 8, // 1990 Arima Kinen (race-result page)
     career: 'From Kasamatsu to the JRA: Arima Kinen 1988 and 1990, Mile Championship 1989, Yasuda Kinen 1990; Horse of the Year 1990. 32 starts, 22 wins.',
     sources: ['https://ja.wikipedia.org/wiki/オグリキャップ', 'https://en.netkeiba.com/db/horse/result/1985102167/', 'https://www.jra.go.jp/gallery/dendo/horse21/', 'https://ja.wikipedia.org/wiki/佐橋五十雄'],
-    uncertain: ['coat.greyness', 'coat.mane', 'face.type', 'legs'],
+    uncertain: [],
   },
   {
     id: 'sakura-chiyono-o', en: 'Sakura Chiyono O', jp: 'サクラチヨノオー', born: 1985, sex: 'male',
@@ -271,27 +271,27 @@ window.HORSES = [
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'senko', why: '"先行抜け出しの正統派": 2nd at the first corner of the 24-runner Derby; 2-2-2 in the Asahi Hai.' },
     size: { weightKg: [456, 476], typicalKg: 464, withersCm: null, build: 'average', notes: '464 kg winning the Derby: "決して大柄ではないが、筋肉質でスマート", thin-skinned like his sire Maruzensky.' },
-    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f4f2ec', trim: '#f4f2ec', ears: '#f4f2ec' }, notes: 'White メンコ from the 1987 Asahi Hai on; a thick white noseband in the 1988 Derby photo may be a shadow roll.' },
+    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f4f2ec', trim: '#f4f2ec', ears: '#f4f2ec' }, notes: 'White メンコ from the 1987 Asahi Hai on; a thick white noseband in the 1988 Derby photo may be a shadow roll.', bridle: '#eeeee2' },
     silks: { owner: 'さくらコマース', desc: '桃、白一本輪、桃袖 (pink, one white hoop, pink sleeves)', colors: ['#f4a3bf', '#ffffff'] },
     saddleNumber: 5, // 1988 Tokyo Yushun (race-result page)
     career: '1987 Asahi Hai Sansai Stakes, 1988 Yayoi Sho and 1988 Tokyo Yushun (Japanese Derby). 10 starts, 5 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/サクラチヨノオー', 'https://uma-furusato.com/search_horse/0000176226.html', 'https://www.famitsu.com/news/202201/20248388.html', 'https://ja.wikipedia.org/wiki/さくらコマース'],
-    uncertain: ['face.type', 'legs', 'gear.shadowRoll', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/サクラチヨノオー', 'https://uma-furusato.com/search_horse/0000176226.html', 'https://www.famitsu.com/news/202201/20248388.html', 'https://ja.wikipedia.org/wiki/さくらコマース', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985100743'],
+    uncertain: [],
   },
   // ---- Batch 3 (2026-10): #20–27, foaled 1985–87 ----
   {
     id: 'ikuno-dictus', en: 'Ikuno Dictus', jp: 'イクノディクタス', born: 1987, sex: 'female',
     coat: { reg: '栗毛', key: 'kuri', tone: 0.2, notes: 'Bright golden-red chestnut; mane and tail the same colour (not flaxen).' },
-    face: { type: 'stripe', notes: '"細い流星が特徴的な顔": a narrow stripe, apparently reaching a little white between the nostrils.' },
+    face: { type: 'star-stripe-snip', notes: '"細い流星が特徴的な顔": a narrow stripe, apparently reaching a little white between the nostrils.' },
     legs: { LF: 'coronet', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'senko', secondary: 'sashi', why: 'Usually 3rd–7th at the first corner (All Comers 92 5/14, Kokura Kinen 92 4/10, Tenno Sho Autumn 92 3/18), sometimes from midfield or further back.' },
     size: { weightKg: [436, 474], typicalKg: 460, withersCm: null, build: 'average', notes: '456–464 kg at her graded wins; "しなやか" (supple). 51 starts: the "iron lady".' },
-    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f2f0ea', trim: '#f2c81e', ears: '#f2c81e' }, notes: 'White メンコ with yellow trim around the eyes, sometimes yellow ear covers (photos).' },
+    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f2f0ea', trim: '#f2c81e', ears: '#f2c81e' }, notes: 'White メンコ with yellow trim around the eyes, sometimes yellow ear covers (photos).', bridle: '#1c1c1c' },
     silks: { owner: '勝野憲明', desc: '緑、白縦縞、袖赤一本輪 (green with white vertical stripes, red hoop on the sleeves)', colors: ['#1f9e6e', '#ffffff', '#d7262e'] },
     saddleNumber: 1, // 1992 Kokura Kinen (race-result page)
     career: '1991 Keihan Hai; 1992 Kinko Sho, Kokura Kinen and Sankei Sho All Comers; 2nd in the 1993 Yasuda Kinen and Takarazuka Kinen. 51 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/イクノディクタス', 'https://en.netkeiba.com/db/horse/result/1987104784/', 'https://news.netkeiba.com/?pid=column_view&cid=42510', 'https://jra-van.jp/fun/memorial/1987104784.html', 'https://meiba.jp/horses/view/1987104784'],
-    uncertain: ['legs (one low-resolution photo)', 'face (snip?)', 'gear', 'silks (read from an image)'],
+    sources: ['https://ja.wikipedia.org/wiki/イクノディクタス', 'https://en.netkeiba.com/db/horse/result/1987104784/', 'https://news.netkeiba.com/?pid=column_view&cid=42510', 'https://jra-van.jp/fun/memorial/1987104784.html', 'https://meiba.jp/horses/view/1987104784', 'https://uma-furusato.com/search_horse/0000200905.html?gallery'],
+    uncertain: ['gear'],
   },
   {
     id: 'mejiro-mcqueen', en: 'Mejiro McQueen', jp: 'メジロマックイーン', born: 1987, sex: 'male',
@@ -300,12 +300,12 @@ window.HORSES = [
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'senko', why: 'Usually 3rd–5th at the first corner (Tenno Sho Spring 92 4-3-1-1, Takarazuka 93 3-3-2-2); "スタートから先行", "好位を確保".' },
     size: { weightKg: [480, 504], typicalKg: 488, withersCm: null, build: 'tall', notes: '484 (Kikuka), 482 and 490 (Tenno Sho Spring 91/92), 494 (Takarazuka 93). Long-legged frame.' },
-    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Plain bridle in the 1990, 1991 and 1993 photos.' },
-    silks: { owner: 'メジロ商事 (メジロ牧場)', desc: '白、緑一本輪、袖緑縦縞 (white, one green hoop, white sleeves with green stripes)', colors: ['#ffffff', '#3eb370'] },
+    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Plain bridle in the 1990, 1991 and 1993 photos.', bridle: '#1e1e1e' },
+    silks: { owner: 'メジロ商事 (メジロ牧場)', desc: '白、緑一本輪、緑袖 (white, one green hoop, green sleeves)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 15, // 1991 Tenno Sho (Spring) (race-result page)
     career: '1990 Kikuka Sho; Tenno Sho (Spring) 1991 and 1992; 1993 Takarazuka Kinen; first past the post in the 1991 Tenno Sho (Autumn) but placed last. 21 starts, 12 wins.',
     sources: ['https://ja.wikipedia.org/wiki/メジロマックイーン', 'https://en.netkeiba.com/db/horse/result/1987107235/', 'https://www.jra.go.jp/gallery/dendo/horse22/', 'https://www.jra.go.jp/gallery/3minmeiba/horse41/'],
-    uncertain: ['coat.greyness / dapple / mane / tail (photos)', 'face.type', 'legs', 'size.build'],
+    uncertain: ['coat.greyness / dapple / mane / tail (photos)', 'size.build'],
   },
   {
     id: 'daitaku-helios', en: 'Daitaku Helios', jp: 'ダイタクヘリオス', born: 1987, sex: 'male',
@@ -314,12 +314,12 @@ window.HORSES = [
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'nige', secondary: 'senko', why: '1st at the first corner in 10 of 35 starts and 2nd in 8 more (MCS 91 1-1/15, Mainichi Okan 92 1-1-1/11); he pulled hard, set a fast pace and held on.' },
     size: { weightKg: [456, 478], typicalKg: 472, withersCm: null, build: 'average', notes: '472 kg at both Mile Championship wins; "馬格はふつう（やや小柄）".' },
-    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#1f4fa8', trim: '#f2f0ea', ears: '#f2f0ea' }, notes: 'Blue メンコ with white ear covers and white-trimmed eye holes; a crossed (figure-eight) noseband to stop him getting his tongue over the bit.' },
+    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#1f4fa8', trim: '#f2f0ea', ears: '#f2f0ea' }, notes: 'Blue メンコ with white ear covers and white-trimmed eye holes; a crossed (figure-eight) noseband to stop him getting his tongue over the bit.', bridle: '#1a1a1a' },
     silks: { owner: '中村雅一', desc: '青、黄一文字 (blue, one yellow band across the chest, blue sleeves)', colors: ['#1f4fa8', '#f2d21b'] },
     saddleNumber: 18, // 1992 Mile Championship (race-result page)
     career: 'Mile Championship 1991 and 1992; 1992 Mainichi Okan, 1991 Takamatsunomiya Hai, Milers Cup 1991 and 1992. 35 starts, 10 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ダイタクヘリオス', 'https://db.netkeiba.com/horse/result/1987102798/', 'https://en.netkeiba.com/db/horse/1987102798/', 'https://upload.wikimedia.org/wikipedia/commons/d/d4/Daitaku_Helios.jpg', 'https://www.famitsu.com/news/202301/20290035.html'],
-    uncertain: ['face.type', 'legs (no photo shows the lower legs clearly)', 'gear.blinkers (eye pieces?)', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ダイタクヘリオス', 'https://db.netkeiba.com/horse/result/1987102798/', 'https://en.netkeiba.com/db/horse/1987102798/', 'https://upload.wikimedia.org/wikipedia/commons/d/d4/Daitaku_Helios.jpg', 'https://www.famitsu.com/news/202301/20290035.html', 'https://jra-van.jp/fun/memorial/1987102798.html'],
+    uncertain: ['face.type', 'silks.colors', 'silks.desc (the JRA-VAN silks image draws the yellow band across the sleeves too)'],
   },
   {
     id: 'daiichi-ruby', en: 'Daiichi Ruby', jp: 'ダイイチルビー', born: 1987, sex: 'female',
@@ -328,12 +328,12 @@ window.HORSES = [
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'sashi', secondary: 'oikomi', why: 'About halfway down the field early in graded races; won both G1s from the rear after slow starts (Yasuda Kinen 13-13/16, Sprinters S 12-11/16).' },
     size: { weightKg: [454, 476], typicalKg: 464, withersCm: null, build: 'average', notes: '468 kg (Yasuda Kinen), 460 (Sprinters S). Congenital asymmetry: her right fore hoof was small and almost round.' },
-    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Plain bridle in the 1991 Yasuda Kinen photo.' },
+    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Bare-headed in the May 1991 Yasuda Kinen (her signature race). From October 1991 she raced in a white メンコ with red eye rims and red ear covers (netkeiba photos of the 1991 Swan S with the jockey up, and the 1992 Keio Hai SC and Yasuda Kinen paddocks).', bridle: '#1e1c1e' },
     silks: { owner: '辻本春雄', desc: '黄、赤一本輪、紫袖 (yellow, one red hoop, purple sleeves)', colors: ['#f5d800', '#d42a2a', '#6a3d9a'] },
     saddleNumber: 4, // 1991 Yasuda Kinen (race-result page)
     career: '1991 Yasuda Kinen and Sprinters Stakes; best older filly 1991. 18 starts, 6 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ダイイチルビー', 'https://en.netkeiba.com/db/horse/1987100260/', 'https://jra-van.jp/fun/memorial/img/horses/l_1987100260.jpg'],
-    uncertain: ['face.type', 'legs', 'gear (one photo)', 'silks (from a silks image; owner kanji 春雄/晴雄)'],
+    sources: ['https://ja.wikipedia.org/wiki/ダイイチルビー', 'https://en.netkeiba.com/db/horse/1987100260/', 'https://jra-van.jp/fun/memorial/img/horses/l_1987100260.jpg', 'https://www.jbis.or.jp/horse/0000196381/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1987100260'],
+    uncertain: ['face.type', 'gear (one photo)'],
   },
   {
     id: 'mejiro-palmer', en: 'Mejiro Palmer', jp: 'メジロパーマー', born: 1987, sex: 'male',
@@ -342,12 +342,12 @@ window.HORSES = [
     legs: { LF: 'coronet', RF: 'none', LH: 'pastern', RH: 'none' },
     style: { primary: 'nige', why: 'Led at the first corner in 17 of 19 graded races, 1990–94 (Takarazuka 92 1/13, Arima 92 1/16, JC 93 1/16): big-lead 大逃げ, head carried high.' },
     size: { weightKg: [438, 482], typicalKg: 472, withersCm: null, build: 'average', notes: '470 kg (Takarazuka 92), 474 (Arima 92); "馬格は標準サイズ", said to have had the thickest cannon bone of his crop.' },
-    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Plain bridle in the race photo; a white メンコ with a green band and ear covers in a paddock shot.' },
+    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Plain bridle in the race photo; a white メンコ with a green band and ear covers in a paddock shot.', bridle: '#1e1c1a' },
     silks: { owner: 'メジロ牧場', desc: '白、緑一本輪、袖緑縦縞 (white, one green hoop, white sleeves with green stripes)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 3, // 1992 Arima Kinen (race-result page)
     career: '1992 Takarazuka Kinen and Arima Kinen (both from the front), 1993 Hanshin Daishoten. 38 starts, 9 wins (including a jump race).',
-    sources: ['https://ja.wikipedia.org/wiki/メジロパーマー', 'https://en.netkeiba.com/db/horse/result/1987105372/', 'https://jra-van.jp/fun/memorial/1987105372.html', 'https://www.famitsu.com/news/202205/20261943.html', 'https://en.wikipedia.org/wiki/Mejiro_Palmer'],
-    uncertain: ['face.type (photos)', 'legs (LH white confirmed in text; heights and RH are judgement calls)', 'gear.hood'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロパーマー', 'https://en.netkeiba.com/db/horse/result/1987105372/', 'https://jra-van.jp/fun/memorial/1987105372.html', 'https://www.famitsu.com/news/202205/20261943.html', 'https://en.wikipedia.org/wiki/Mejiro_Palmer', 'https://uma-furusato.com/search_horse/0000201493.html?gallery'],
+    uncertain: ['gear.hood', 'legs.RH (one small old photo)'],
   },
   {
     id: 'yaeno-muteki', en: 'Yaeno Muteki', jp: 'ヤエノムテキ', born: 1985, sex: 'male',
@@ -356,12 +356,12 @@ window.HORSES = [
     legs: { LF: 'sock', RF: 'sock', LH: 'sock', RH: 'sock' },
     style: { primary: 'senko', secondary: 'sashi', why: '1988 Satsuki Sho: 4th on the rail (好位); in 1990 mid-pack then closing (Tenno Sho Autumn 8-6-6/18, Takarazuka 6-6-6-5/10).' },
     size: { weightKg: [486, 508], typicalKg: 496, withersCm: null, build: 'heavy', notes: '496 kg at both G1 wins; big as a foal, "筋骨隆々" (heavily muscled).' },
-    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Plain bridle in the 1988 and 1990 race photos.' },
+    gear: { shadowRoll: false, blinkers: false, hood: false, notes: 'Plain bridle in the 1988 and 1990 race photos.', bridle: '#6a4436' },
     silks: { owner: '富士 (冠名 ヤエノ)', desc: '白、赤一本輪、黄袖青一本輪 (white, one red hoop, yellow sleeves with a blue hoop)', colors: ['#ffffff', '#e60012', '#ffe100', '#1f5fc8'] },
     saddleNumber: 7, // 1990 Tenno Sho (Autumn) (race-result page)
     career: '1988 Satsuki Sho; 1990 Tenno Sho (Autumn) in record time, beating Mejiro Ardan by a head. 23 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ヤエノムテキ', 'https://en.netkeiba.com/db/horse/1985104215/', 'https://jra-van.jp/fun/memorial/1985104215.html', 'https://umafiles.com/1981-1985/yaeno-muteki.html', 'https://uma-furusato.com/search_horse/0000179698.html'],
-    uncertain: ['face.type (one continuous marking)', 'legs heights (photos; hinds look a little higher)', 'gear', 'silks.colors (from a silks image)'],
+    sources: ['https://ja.wikipedia.org/wiki/ヤエノムテキ', 'https://en.netkeiba.com/db/horse/1985104215/', 'https://jra-van.jp/fun/memorial/1985104215.html', 'https://umafiles.com/1981-1985/yaeno-muteki.html', 'https://uma-furusato.com/search_horse/0000179698.html', 'https://uma-furusato.com/search_horse/0000179698.html?gallery'],
+    uncertain: ['gear'],
   },
   {
     id: 'ines-fujin', en: 'Ines Fujin', jp: 'アイネスフウジン', born: 1987, sex: 'male',
@@ -370,17 +370,17 @@ window.HORSES = [
     legs: { LF: 'coronet', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'nige', why: 'Led all the way in the 1990 Derby (1-1-1-1 of 22) in record time; Yayoi Sho 1-1-1-1, Kyodo Tsushin Hai 1-1-1.' },
     size: { weightKg: [504, 518], typicalKg: 514, withersCm: null, build: 'heavy', notes: 'Big, with strong hindquarters (トモ充実) but a weak forehand (前駆が貧しく).' },
-    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f4a7c9', trim: '#1a9c3c', ears: '#1a9c3c' }, notes: 'Always hooded: pink メンコ with green trim and ears, "AF" on the front (1990 Satsuki Sho, Derby); white with red-orange trim at the 1989 Asahi Hai.' },
+    gear: { shadowRoll: false, blinkers: false, hood: true, hoodColors: { main: '#f4a7c9', trim: '#1a9c3c', ears: '#1a9c3c' }, notes: 'Always hooded: pink メンコ with green trim and ears, "AF" on the front (1990 Satsuki Sho, Derby); white with red-orange trim at the 1989 Asahi Hai.', bridle: '#1a1a1a' },
     silks: { owner: '小林正明', desc: '桃、緑十字襷 (pink with green cross-sashes)', colors: ['#f4a7c9', '#1a9c3c'] },
     saddleNumber: 12, // 1990 Tokyo Yushun (race-result page)
     career: '1989 Asahi Hai Sansai Stakes; 1990 Tokyo Yushun (Japanese Derby) in record time; 2nd in the 1990 Satsuki Sho. 8 starts, 4 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/アイネスフウジン', 'https://en.netkeiba.com/db/horse/result/1987100579/', 'https://p.keibabook.co.jp/db/uma/0082280', 'https://www.yushunweb.jp/story/story74/2578/', 'https://www.famitsu.com/news/202205/10260805.html', 'https://en.wikipedia.org/wiki/Ines_Fujin'],
-    uncertain: ['face.type (hidden by the hood)', 'legs (LF coronet from photo angles)', 'gear.blinkers', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/アイネスフウジン', 'https://en.netkeiba.com/db/horse/result/1987100579/', 'https://p.keibabook.co.jp/db/uma/0082280', 'https://www.yushunweb.jp/story/story74/2578/', 'https://www.famitsu.com/news/202205/10260805.html', 'https://en.wikipedia.org/wiki/Ines_Fujin', 'https://uma-furusato.com/search_horse/0000196700.html?gallery'],
+    uncertain: ['face.type (hidden by the hood)', 'legs (LF coronet from photo angles)', 'gear.blinkers'],
   },
   {
     id: 'super-creek', en: 'Super Creek', jp: 'スーパークリーク', born: 1985, sex: 'male',
     coat: { reg: '鹿毛', key: 'kage', tone: 0, notes: 'Rich red-brown bay with black mane and tail; darker in race-day light.' },
-    face: { type: 'star', notes: 'Small star between the eyes (1989 and 1996 photos); possibly a small snip. Known for a notably big head.' },
+    face: { type: 'star-snip', notes: 'Small star between the eyes (1989 and 1996 photos); possibly a small snip. Known for a notably big head.' },
     legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' },
     style: { primary: 'senko', secondary: 'sashi', why: 'From late 1989 2nd–3rd at the first corner (Tenno Sho Autumn 3/14, Arima 89 2/16, Tenno Sho Spring 90 3/16); in 1988 mid-pack then closing (Kikuka Sho 8/18, through on the inside).' },
     size: { weightKg: [498, 524], typicalKg: 520, withersCm: null, build: 'tall', notes: '504 kg (Kikuka Sho 88), 520 (Tenno Sho Autumn 89 and Spring 90), 524 at the 1989 Japan Cup: 大柄, a big, tall frame.' },
@@ -389,8 +389,8 @@ window.HORSES = [
     silks: { owner: '木倉誠', desc: '鼠、青襷、青袖 (grey, blue sash, blue sleeves)', colors: ['#a9adb2', '#1f5fd0'] },
     saddleNumber: 14, // 1989 Tenno Sho (Autumn) (race-result page)
     career: '1988 Kikuka Sho, 1989 Tenno Sho (Autumn), 1990 Tenno Sho (Spring), all under Yutaka Take; 2nd by a nose in the 1989 Arima Kinen. 16 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/スーパークリーク', 'https://en.netkeiba.com/db/horse/result/1985104409/', 'https://jra-van.jp/fun/memorial/1985104409.html', 'https://upload.wikimedia.org/wikipedia/commons/5/53/SuperCreek1996.jpg', 'https://www.yushunweb.jp/story/story68/2557/', 'https://en.wikipedia.org/wiki/Super_Creek'],
-    uncertain: ['face.type (photos)', 'legs (one white hind pastern; which hind is a guess)', 'gear', 'silks.colors (from a silks image)'],
+    sources: ['https://ja.wikipedia.org/wiki/スーパークリーク', 'https://en.netkeiba.com/db/horse/result/1985104409/', 'https://jra-van.jp/fun/memorial/1985104409.html', 'https://upload.wikimedia.org/wikipedia/commons/5/53/SuperCreek1996.jpg', 'https://www.yushunweb.jp/story/story68/2557/', 'https://en.wikipedia.org/wiki/Super_Creek', 'https://uma-furusato.com/search_horse/0000179892.html?gallery', 'https://commons.wikimedia.org/wiki/File:SuperCreek1996.jpg'],
+    uncertain: ['gear'],
   },
   // ---- Batch 4 (2026-10): #28–35, foaled 1987–89 ----
   {
@@ -404,8 +404,8 @@ window.HORSES = [
     silks: { owner: '高田喜嘉', desc: 'Blue, yellow sash, black sleeves with one yellow hoop', colors: ['#1d65fc', '#feed1b', '#2b2b2b'] },
     saddleNumber: 7, // 1991 Swan Stakes (race-result page)
     career: '1991 Swan Stakes in national-record time; 3rd in the 1991 Mile Championship; broke down fatally in the 1991 Sprinters Stakes. 10 starts, 5 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ケイエスミラクル', 'https://en.netkeiba.com/db/horse/result/1988107943/', 'https://dir.netkeiba.com/keibamatome/detail.html?no=2664', 'https://umamusu.wiki/IRL:K.S.Miracle'],
-    uncertain: ['coat.tone', 'face.type (hidden by the hood)', 'legs', 'gear (one race, two photos)', 'silks (from a wiki icon and photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/ケイエスミラクル', 'https://en.netkeiba.com/db/horse/result/1988107943/', 'https://dir.netkeiba.com/keibamatome/detail.html?no=2664', 'https://umamusu.wiki/IRL:K.S.Miracle', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1988107943'],
+    uncertain: ['coat.tone', 'face.type (hidden by the hood)', 'legs', 'gear (one race, two photos)'],
   },
   {
     id: 'mihono-bourbon', en: 'Mihono Bourbon', jp: 'ミホノブルボン', born: 1989, sex: 'male',
@@ -418,8 +418,8 @@ window.HORSES = [
     silks: { owner: 'ミホノインターナショナル', desc: '桃、黄銭形散、桃袖 (pink with scattered yellow coin rings, pink sleeves)', colors: ['#f07fc0', '#f5d300'] },
     saddleNumber: 15, // 1992 Tokyo Yushun (race-result page)
     career: 'Unbeaten through the 1991 Asahi Hai Sansai Stakes, 1992 Satsuki Sho and Tokyo Yushun (Japanese Derby); 2nd to Rice Shower in the 1992 Kikuka Sho. Horse of the Year 1992. 8 starts, 7 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ミホノブルボン', 'https://en.netkeiba.com/db/horse/result/1989103049/', 'https://jra-van.jp/fun/memorial/1989103049.html', 'https://umafiles.com/1989/mihono-bourbon.html', 'https://en.wikipedia.org/wiki/Mihono_Bourbon'],
-    uncertain: ['legs.RH height (registry 右後一白, height from a 300px photo)', 'gear (two photos)', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ミホノブルボン', 'https://en.netkeiba.com/db/horse/result/1989103049/', 'https://jra-van.jp/fun/memorial/1989103049.html', 'https://umafiles.com/1989/mihono-bourbon.html', 'https://en.wikipedia.org/wiki/Mihono_Bourbon', 'https://uma-furusato.com/search_horse/0000220336.html?gallery'],
+    uncertain: ['gear (two photos)'],
   },
   {
     id: 'yamanin-zephyr', en: 'Yamanin Zephyr', jp: 'ヤマニンゼファー', born: 1988, sex: 'male',
@@ -432,13 +432,13 @@ window.HORSES = [
     silks: { owner: '土井宏二 → 土井肇 (Yamanin)', desc: '水色、袖赤三本輪 (light blue, three red hoops on the sleeves)', colors: ['#5ec8e5', '#d7263d'] },
     saddleNumber: 8, // 1993 Tenno Sho (Autumn) (race-result page)
     career: 'Yasuda Kinen 1992 and 1993, Tenno Sho (Autumn) 1993; 2nd in the Sprinters Stakes 1992 and 1993. 20 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ヤマニンゼファー', 'https://en.netkeiba.com/db/horse/result/1988101069/', 'https://ja.wikipedia.org/wiki/土井宏二', 'https://meiba.jp/horses/view/1988101069'],
-    uncertain: ['face.type (photos)', 'legs.RF (one white fore foot; could be LF)', 'gear.bandages (1993 Yasuda only)'],
+    sources: ['https://ja.wikipedia.org/wiki/ヤマニンゼファー', 'https://en.netkeiba.com/db/horse/result/1988101069/', 'https://ja.wikipedia.org/wiki/土井宏二', 'https://meiba.jp/horses/view/1988101069', 'https://uma-furusato.com/search_horse/0000207667.html?gallery'],
+    uncertain: ['gear.bandages (1993 Yasuda only)'],
   },
   {
     id: 'mejiro-ryan', en: 'Mejiro Ryan', jp: 'メジロライアン', born: 1987, sex: 'male',
     coat: { reg: '鹿毛', key: 'kage', tone: 0, notes: 'Mid reddish bay with black lower legs, mane and tail.' },
-    face: { type: 'star', notes: 'Small white patch on the forehead (1991 Takarazuka photo); a thin pale line down the nose may be a narrow stripe or sheen.' },
+    face: { type: 'star-stripe-snip', notes: 'Small white patch on the forehead (1991 Takarazuka photo); a thin pale line down the nose may be a narrow stripe or sheen.' },
     legs: { LF: 'coronet', RF: 'pastern', LH: 'fetlock', RH: 'fetlock' },
     style: { primary: 'sashi', secondary: 'senko', why: 'Usually mid-pack or behind early (Satsuki Sho 17/18, Derby 11/22, Arima 90 9/16), then closed; his one G1 win, the 1991 Takarazuka Kinen, came from the front (4-3-2-1 of 10).' },
     size: { weightKg: [496, 524], typicalKg: 512, withersCm: null, build: 'tall', notes: '512 kg at the 1991 Takarazuka Kinen. "脚長で幅のある立派な馬体": long-legged and broad.' },
@@ -446,8 +446,8 @@ window.HORSES = [
     silks: { owner: 'メジロ牧場', desc: '白、緑一本輪、袖緑縦縞 (white, one green hoop, white sleeves with green stripes)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 1, // 1991 Takarazuka Kinen (race-result page)
     career: '1991 Takarazuka Kinen; 1990 Yayoi Sho and Kyoto Shimbun Hai; 2nd in the 1990 Tokyo Yushun and Arima Kinen. 19 starts, 7 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/メジロライアン', 'https://en.netkeiba.com/db/horse/result/1987105368/', 'https://jra-van.jp/fun/memorial/img/horses/l_1987105368.jpg'],
-    uncertain: ['face.type (star or narrow stripe)', 'legs (one side-on photo; left and right may be swapped)', 'gear (one race photo)'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロライアン', 'https://en.netkeiba.com/db/horse/result/1987105368/', 'https://jra-van.jp/fun/memorial/img/horses/l_1987105368.jpg', 'https://uma-furusato.com/search_horse/0000201489.html?gallery', 'https://commons.wikimedia.org/wiki/File:メジロライアン.jpg'],
+    uncertain: ['legs (one side-on photo; left and right may be swapped)', 'gear (one race photo)', 'legs heights (one check read LF/RF fetlock and both hinds sock)'],
   },
   {
     id: 'nice-nature', en: 'Nice Nature', jp: 'ナイスネイチャ', born: 1988, sex: 'male',
@@ -460,8 +460,8 @@ window.HORSES = [
     silks: { owner: '豊嶌正雄 → 豊嶌泰三', desc: '緑、赤縦縞、赤袖 (green with red vertical stripes, red sleeves)', colors: ['#009944', '#e60012'] },
     saddleNumber: 12, // 1994 Takamatsunomiya Hai (race-result page)
     career: '1991 Kokura Kinen, Kyoto Shimbun Hai and Naruo Kinen; 1994 Takamatsunomiya Hai; 3rd in the Arima Kinen three years running (1991–93). 41 starts, 7 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ナイスネイチャ', 'https://db.netkeiba.com/horse/result/1988104866/', 'https://jra-van.jp/fun/memorial/1988104866.html', 'https://commons.wikimedia.org/wiki/File:Owner_Toyoshima_Masao.svg', 'https://en.wikipedia.org/wiki/Nice_Nature'],
-    uncertain: ['coat.tone', 'face.type', 'legs', 'gear.hood colours (a 1995 paddock photo)'],
+    sources: ['https://ja.wikipedia.org/wiki/ナイスネイチャ', 'https://db.netkeiba.com/horse/result/1988104866/', 'https://jra-van.jp/fun/memorial/1988104866.html', 'https://commons.wikimedia.org/wiki/File:Owner_Toyoshima_Masao.svg', 'https://en.wikipedia.org/wiki/Nice_Nature', 'https://uma-furusato.com/search_horse/0000211464.html?gallery', 'https://commons.wikimedia.org/wiki/File:ナイスネイチャ.jpg'],
+    uncertain: ['coat.tone'],
   },
   {
     id: 'tokai-teio', en: 'Tokai Teio', jp: 'トウカイテイオー', born: 1988, sex: 'male',
@@ -474,8 +474,8 @@ window.HORSES = [
     silks: { owner: '内村正則', desc: '白、青山形一本輪、桃袖 (white, one blue zigzag hoop, pink sleeves)', colors: ['#ffffff', '#1e4fb4', '#f29bc0'] },
     saddleNumber: 4, // 1993 Arima Kinen (race-result page)
     career: '1991 Satsuki Sho and Tokyo Yushun (unbeaten), 1992 Japan Cup, 1993 Arima Kinen after a year off. Horse of the Year 1991. 12 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/トウカイテイオー', 'https://en.netkeiba.com/db/horse/result/1988101025/', 'https://www.jra.go.jp/gallery/dendo/horse23/', 'https://ja.wikipedia.org/wiki/内村正則'],
-    uncertain: ['face shape (photos)', 'legs.RF (weakest call)', 'gear (four race photos)', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/トウカイテイオー', 'https://en.netkeiba.com/db/horse/result/1988101025/', 'https://www.jra.go.jp/gallery/dendo/horse23/', 'https://ja.wikipedia.org/wiki/内村正則', 'https://uma-furusato.com/search_horse/0000207623.html?gallery'],
+    uncertain: ['gear (four race photos)'],
   },
   {
     id: 'matikanetannhauser', en: 'Matikanetannhauser', jp: 'マチカネタンホイザ', born: 1989, sex: 'male',
@@ -488,8 +488,8 @@ window.HORSES = [
     silks: { owner: '細川益男', desc: '赤、青二本輪、青袖赤二本輪 (red, two blue hoops, blue sleeves with two red hoops)', colors: ['#e2342b', '#1f4fb4'] },
     saddleNumber: 2, // 1995 Takamatsunomiya Hai (race-result page)
     career: '1993 Diamond S and Meguro Kinen, 1994 AJCC, 1995 Takamatsunomiya Hai; 3rd in the 1992 Kikuka Sho and 4th in four G1s. 32 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/マチカネタンホイザ', 'https://en.netkeiba.com/db/horse/result/1989103489/', 'https://ja.wikipedia.org/wiki/細川益男', 'https://jra-van.jp/fun/memorial/1989103489.html'],
-    uncertain: ['face.type', 'legs.RH (one 2012 photo; which hind is inferred)', 'gear (one photo)', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/マチカネタンホイザ', 'https://en.netkeiba.com/db/horse/result/1989103489/', 'https://ja.wikipedia.org/wiki/細川益男', 'https://jra-van.jp/fun/memorial/1989103489.html', 'https://uma-furusato.com/search_horse/0000220776.html?gallery'],
+    uncertain: ['face.type', 'gear (one photo)'],
   },
   {
     id: 'twin-turbo', en: 'Twin Turbo', jp: 'ツインターボ', born: 1988, sex: 'male',
@@ -503,22 +503,22 @@ window.HORSES = [
     saddleNumber: 11, // 1993 Sankei Sho All Comers (race-result page)
     career: '1991 Radio Tampa Sho, 1993 Tanabata Sho and Sankei Sho All Comer (by 5 lengths from Rice Shower); led the 1993 Tenno Sho (Autumn) by a distance before fading. 35 starts, 6 wins.',
     sources: ['https://ja.wikipedia.org/wiki/ツインターボ_(競走馬)', 'https://db.netkeiba.com/horse/result/1988106332/', 'https://jra-van.jp/fun/memorial/1988106332.html', 'https://www.nikkansports.com/keiba/news/202109220000435.html', 'https://umato.jp/story/suzukitadashi/5780/'],
-    uncertain: ['face.type (hidden by the hood)', 'legs', 'gear.blinkers (none seen in 1991–93; 1994–96 unchecked)', 'silks.colors'],
+    uncertain: ['face.type (hidden by the hood)', 'legs', 'gear.blinkers (none seen in 1991–93; 1994–96 unchecked)'],
   },
   // ---- Batch 5 (2026-10): #36–43, foaled 1989–90 ----
   {
     id: 'narita-taishin', en: 'Narita Taishin', jp: 'ナリタタイシン', born: 1990, sex: 'male',
     coat: { reg: '鹿毛', key: 'kage', tone: 0, notes: 'Mid reddish bay with black points, mane and tail.' },
     face: { type: 'none', notes: 'No white in the 1993 Satsuki Sho and 1995 paddock photos (a small star under the forelock cannot be ruled out).' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' },
+    legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' },
     style: { primary: 'oikomi', why: 'At or near the back at the first corner: Satsuki Sho 18-17-15-12 of 18 (won), Kikuka Sho 18-18-17-17; won the Meguro Kinen with a wide late run (大外直線一気).' },
     size: { weightKg: [416, 446], typicalKg: 426, withersCm: null, build: 'compact', notes: '426 kg winning the Satsuki Sho: a small horse in the 420s.' },
     gear: { hood: false, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#f2f0ea', notes: 'White bridle and thin white noseband, purple/navy reins (1993 Satsuki Sho); white front bandages in a 1995 paddock photo (race use unknown).' },
     silks: { owner: '山路秀則', desc: '桃、紫山形一文字 (pink, one purple chevron band; the same colours as Narita Brian)', colors: ['#f19ec2', '#5e2a84'] },
     saddleNumber: 14, // 1993 Satsuki Sho (race-result page)
     career: '1992 Radio Tampa Hai Sansai Stakes, 1993 Satsuki Sho, 1994 Meguro Kinen; 3rd in the 1993 Derby, 2nd to Biwa Hayahide in the 1994 Tenno Sho (Spring). 15 starts, 4 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ナリタタイシン', 'https://en.netkeiba.com/db/horse/1990102766/', 'https://ja.wikipedia.org/wiki/山路秀則', 'https://upload.wikimedia.org/wikipedia/commons/6/68/Naritataishin.JPG'],
-    uncertain: ['face.type', 'legs.RH (which hind is unclear)', 'gear (two photos)', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ナリタタイシン', 'https://en.netkeiba.com/db/horse/1990102766/', 'https://ja.wikipedia.org/wiki/山路秀則', 'https://upload.wikimedia.org/wikipedia/commons/6/68/Naritataishin.JPG', 'https://uma-furusato.com/search_horse/0000231261.html?gallery'],
+    uncertain: ['face.type', 'gear (two photos)', 'face.type (one check saw a snip in stud photos)', 'legs.LF (one check saw a white coronet)'],
   },
   {
     id: 'nishino-flower', en: 'Nishino Flower', jp: 'ニシノフラワー', born: 1989, sex: 'female',
@@ -531,8 +531,8 @@ window.HORSES = [
     silks: { owner: '西山正行', desc: '黄、紫三本輪、白袖 (yellow, three purple hoops, white sleeves)', colors: ['#f5d800', '#6b2fa8', '#f2f0ea'] },
     saddleNumber: 9, // 1992 Oka Sho (race-result page)
     career: '1991 Hanshin Sansai Himba Stakes, 1992 Oka Sho and Sprinters Stakes. 16 starts, 7 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ニシノフラワー', 'https://en.netkeiba.com/db/horse/1989107262/', 'https://jra-van.jp/fun/memorial/1989107262.html', 'https://ja.wikipedia.org/wiki/西山正行', 'https://en.wikipedia.org/wiki/Nishino_Flower'],
-    uncertain: ['face.type', 'legs (left-side photos only)', 'gear (two photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/ニシノフラワー', 'https://en.netkeiba.com/db/horse/1989107262/', 'https://jra-van.jp/fun/memorial/1989107262.html', 'https://ja.wikipedia.org/wiki/西山正行', 'https://en.wikipedia.org/wiki/Nishino_Flower', 'https://uma-furusato.com/search_horse/0000224549.html?gallery'],
+    uncertain: ['gear (two photos)'],
   },
   {
     id: 'north-flight', en: 'North Flight', jp: 'ノースフライト', born: 1990, sex: 'female',
@@ -545,8 +545,8 @@ window.HORSES = [
     silks: { owner: '大北牧場', desc: 'えんじ、水色一本輪、えんじ袖 (maroon, one light-blue hoop, maroon sleeves)', colors: ['#a73836', '#00bfff'] },
     saddleNumber: 5, // 1994 Yasuda Kinen (race-result page)
     career: '1994 Yasuda Kinen and Mile Championship; 2nd in the 1993 Queen Elizabeth II Cup. 11 starts, 8 wins (5 from 5 at a mile).',
-    sources: ['https://ja.wikipedia.org/wiki/ノースフライト', 'https://en.netkeiba.com/db/horse/1990100908/', 'https://uma-furusato.com/search_horse/0000229403.html', 'https://commons.wikimedia.org/wiki/File:Owner_Taihoku_Farm.svg', 'https://en.wikipedia.org/wiki/North_Flight'],
-    uncertain: ['face.type', 'legs', 'gear (one race photo)', 'silks.desc (from a silks image)'],
+    sources: ['https://ja.wikipedia.org/wiki/ノースフライト', 'https://en.netkeiba.com/db/horse/1990100908/', 'https://uma-furusato.com/search_horse/0000229403.html', 'https://commons.wikimedia.org/wiki/File:Owner_Taihoku_Farm.svg', 'https://en.wikipedia.org/wiki/North_Flight', 'https://www.jbis.or.jp/horse/0000229403/', 'https://commons.wikimedia.org/wiki/File:North-flight.jpg'],
+    uncertain: ['face.type', 'gear (one race photo)'],
   },
   {
     id: 'sakura-chitose-o', en: 'Sakura Chitose O', jp: 'サクラチトセオー', born: 1990, sex: 'male',
@@ -559,22 +559,22 @@ window.HORSES = [
     silks: { owner: 'さくらコマース', desc: '桃、白一本輪、桃袖 (pink, one white hoop, pink sleeves)', colors: ['#f4a3bf', '#ffffff'] },
     saddleNumber: 1, // 1995 Tenno Sho (Autumn) (race-result page)
     career: '1995 Tenno Sho (Autumn), 1994 Nakayama Kinen, 1995 AJCC; best older male 1995. 21 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/サクラチトセオー', 'https://en.wikipedia.org/wiki/Sakura_Chitose_O', 'https://en.netkeiba.com/db/horse/1990108898/', 'https://commons.wikimedia.org/wiki/File:Sakurachitoseo.JPG'],
-    uncertain: ['coat.reg (netkeiba 黒鹿毛, Wikipedia 鹿毛)', 'face.type', 'legs', 'gear (one paddock photo)'],
+    sources: ['https://ja.wikipedia.org/wiki/サクラチトセオー', 'https://en.wikipedia.org/wiki/Sakura_Chitose_O', 'https://en.netkeiba.com/db/horse/1990108898/', 'https://commons.wikimedia.org/wiki/File:Sakurachitoseo.JPG', 'https://www.jbis.or.jp/horse/0000237393/'],
+    uncertain: ['face.type', 'legs', 'gear (one paddock photo)'],
   },
   {
     id: 'sakura-bakushin-o', en: 'Sakura Bakushin O', jp: 'サクラバクシンオー', born: 1989, sex: 'male',
     coat: { reg: '鹿毛', key: 'kage', tone: -0.1, notes: 'Rich mid-to-dark bay with black points, mane and tail.' },
     face: { type: 'star', notes: 'Small star in the centre of the forehead, a little above the eyes (photos).' },
-    legs: { LF: 'coronet', RF: 'none', LH: 'pastern', RH: 'none' },
+    legs: { LF: 'coronet', RF: 'none', LH: 'none', RH: 'coronet' },
     style: { primary: 'senko', secondary: 'nige', why: 'Led early in 1992 (NZT 1-1, Sprinters S 1-1), then settled just off the pace: Sprinters S 1993 3-3, 1994 4-3, Mile CS 2-2 — "一本調子の逃げ" became "好位で折り合う".' },
-    size: { weightKg: [482, 504], typicalKg: 502, withersCm: null, build: 'heavy', notes: '500 kg (Sprinters S 1993), 504 (1994): a big, powerful sprinter.' },
+    size: { weightKg: [482, 504], typicalKg: 502, withersCm: 162, build: 'heavy', notes: '500 kg (Sprinters S 1993), 504 (1994): a big, powerful sprinter. Measured: 体高 162 cm (Adult stallion measurement listed on the JRHA (日本競走馬協会) \'Stallions in Japan\' stallion profile, retired-sire (功労馬) section. The same figure appears on the 2026 HTML page and in both the 2026 and 2022 PDF sheets. None of them gives a girth or cannon figure).' },
     gear: { hood: false, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#f2f0ea', pompom: '#f2f0ea', notes: 'White bridle with a ring bit and a white poll pompom (1994 Sprinters S); no hood.' },
     silks: { owner: 'さくらコマース', desc: '桃、白一本輪、桃袖 (pink, one white hoop, pink sleeves)', colors: ['#f4a3bf', '#ffffff'] },
     saddleNumber: 8, // 1994 Sprinters Stakes (race-result page)
     career: 'Sprinters Stakes 1993 and 1994 (by 4 lengths), 1994 Swan Stakes; 2nd in the 1994 Mile Championship. 21 starts, 11 wins, all under Futoshi Kojima.',
-    sources: ['https://ja.wikipedia.org/wiki/サクラバクシンオー', 'https://en.netkeiba.com/db/horse/result/1989108341/', 'https://jra-van.jp/fun/memorial/img/horses/l_1989108341.jpg', 'https://commons.wikimedia.org/wiki/File:Bakusin-o.jpg'],
-    uncertain: ['legs (small photos; side read as left)', 'face.notes', 'gear.pompom'],
+    sources: ['https://ja.wikipedia.org/wiki/サクラバクシンオー', 'https://en.netkeiba.com/db/horse/result/1989108341/', 'https://jra-van.jp/fun/memorial/img/horses/l_1989108341.jpg', 'https://commons.wikimedia.org/wiki/File:Bakusin-o.jpg', 'https://uma-furusato.com/search_horse/0000225628.html?gallery', 'https://www.jrha.or.jp/stallion/horse/?name=Sakura_Bakushin_O', 'https://cdn.jrha.or.jp/stallion_2026/pdf/black/Sakura_Bakushin_O.pdf', 'https://cdn.jrha.or.jp/stallion_2022/pdf/black/Sakura_Bakushin_O.pdf'],
+    uncertain: ['face.notes', 'gear.pompom', 'legs.RH (which hind; the photos lean RH)', 'face.type (one check saw a snip as well as the star, in a head-on stud photo)', 'legs.LF height (one check read pastern)'],
   },
   {
     id: 'royce-and-royce', en: 'Royce and Royce', jp: 'ロイスアンドロイス', born: 1990, sex: 'male',
@@ -587,8 +587,8 @@ window.HORSES = [
     silks: { owner: 'テンジン', desc: 'Yellow, blue hoops, red sleeves (黄、青二本輪、赤袖)', colors: ['#f5d300', '#1f4fbf', '#d22630'] },
     saddleNumber: 15, // 1994 Japan Cup (3rd) (race-result page)
     career: 'The "bronze collector": no graded win; 3rd in the 1994 Tenno Sho (Autumn) and Japan Cup, 2nd in the 1993 St Lite Kinen. 28 starts, 3 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ロイスアンドロイス', 'https://en.netkeiba.com/db/horse/1990104491/', 'https://db.netkeiba.com/horse/result/1990104491/'],
-    uncertain: ['face.type (hidden by the hood)', 'legs', 'gear (paddock photos)', 'silks (from a small silks image)'],
+    sources: ['https://ja.wikipedia.org/wiki/ロイスアンドロイス', 'https://en.netkeiba.com/db/horse/1990104491/', 'https://db.netkeiba.com/horse/result/1990104491/', 'https://cdnv2.netkeiba.com/img/db/colours/589800.gif'],
+    uncertain: ['face.type (hidden by the hood)', 'legs', 'gear (paddock photos)'],
   },
   {
     id: 'rice-shower', en: 'Rice Shower', jp: 'ライスシャワー', born: 1989, sex: 'male',
@@ -602,7 +602,7 @@ window.HORSES = [
     saddleNumber: 8, // 1992 Kikuka Sho (race-result page)
     career: '1992 Kikuka Sho (record time, ending Mihono Bourbon’s Triple Crown bid); Tenno Sho (Spring) 1993 (ending Mejiro McQueen’s three-peat) and 1995; fatally injured in the 1995 Takarazuka Kinen. 25 starts, 6 wins.',
     sources: ['https://ja.wikipedia.org/wiki/ライスシャワー', 'https://en.netkeiba.com/db/horse/1989107699/', 'https://db.netkeiba.com/owner/852005/', 'https://jra-van.jp/fun/memorial/1989107699.html', 'https://commons.wikimedia.org/wiki/File:Riceshower.JPG'],
-    uncertain: ['coat.tone', 'face.type', 'legs', 'gear (varied by race; the 1993 set is used)', 'silks.colors (photos vs registry text)'],
+    uncertain: ['coat.tone', 'face.type', 'legs', 'gear (varied by race; the 1993 set is used)'],
   },
   {
     id: 'biwa-hayahide', en: 'Biwa Hayahide', jp: 'ビワハヤヒデ', born: 1990, sex: 'male',
@@ -613,11 +613,11 @@ window.HORSES = [
     size: { weightKg: [470, 488], typicalKg: 476, withersCm: null, build: 'average', notes: '480 kg (Kikuka Sho), 476 (Tenno Sho Spring), 474 (Takarazuka); a big head and a sound, balanced frame.' },
     conf: { head: 1.12 }, // famously big head (「顔がデカイ」)
     gear: { hood: false, hoodColors: { main: '#c8202c', trim: '#f2f0ea', ears: '#f2f0ea' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1f1b19', browband: '#f2f0ea', notes: 'Bare-faced from the 1993 Kobe Shimbun Hai on (all three G1 wins): black bridle, white-beaded browband, red reins. Before that a red メンコ with white eye rings and ear covers (耳覆いのついた赤いメンコ, for noise).' },
-    silks: { owner: 'ビワ', desc: 'Black, a broad pink chevron across the chest, black sleeves (from 1993–94 photos)', colors: ['#1a1a1a', '#f2a7c3'] },
+    silks: { owner: 'ビワ', desc: '黒、桃鋸歯形 (black, a pink yoke with a sawtooth lower edge, black sleeves; read from the 1993–94 race photos and the Commons owner SVG. The current registry silks are white, red diamonds, light-blue sleeves.)', colors: ['#1a1a1a', '#f2a7c3'] },
     saddleNumber: 7, // 1993 Kikuka Sho (race-result page)
     career: '1993 Kikuka Sho (record), 1994 Tenno Sho (Spring) and Takarazuka Kinen (record); 2nd in the 1993 Satsuki Sho, Derby and Arima Kinen. Narita Brian’s half-brother. 16 starts, 10 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ビワハヤヒデ', 'https://en.netkeiba.com/db/horse/1990103355/', 'https://www.jra.go.jp/gallery/3minmeiba/horse4/index.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1990103355.jpg'],
-    uncertain: ['coat greyness / dapple / mane / tail / headLift (photos)', 'face (possible snip)', 'legs (near-side photos; sides inferred)', 'gear.bridle', 'silks (photos; the current registry image differs)'],
+    sources: ['https://ja.wikipedia.org/wiki/ビワハヤヒデ', 'https://en.netkeiba.com/db/horse/1990103355/', 'https://www.jra.go.jp/gallery/3minmeiba/horse4/index.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1990103355.jpg', 'https://jra-van.jp/fun/memorial/1990103355.html', 'https://commons.wikimedia.org/wiki/File:Owner_Biwa_(forner).svg'],
+    uncertain: ['face (possible snip)', 'legs (near-side photos; sides inferred)', 'gear.bridle', 'silks.desc (JRA wording inferred from photos)'],
   },
   // ---- Batch 6 (2026-10): #44–51, foaled 1990–92 ----
   {
@@ -631,13 +631,13 @@ window.HORSES = [
     silks: { owner: '太田美實', desc: '赤、水色一本輪、袖黄縦縞 (red, one light-blue hoop, red sleeves with yellow stripes)', colors: ['#d22630', '#2fa3d6', '#f5c400'] },
     saddleNumber: 10, // 1993 Tokyo Yushun
     career: '1993 Tokyo Yushun (Japanese Derby), Yayoi Sho and Kyoto Shimbun Hai; 3rd in the Kikuka Sho and Japan Cup. One of the "BNW" trio. 14 starts, 6 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ウイニングチケット', 'https://ja.wikipedia.org/wiki/太田美實', 'https://en.netkeiba.com/db/horse/1990102314/', 'https://commons.wikimedia.org/wiki/File:Winning_Ticket_2013.jpg'],
-    uncertain: ['face.type', 'legs', 'gear (one photo)', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ウイニングチケット', 'https://ja.wikipedia.org/wiki/太田美實', 'https://en.netkeiba.com/db/horse/1990102314/', 'https://commons.wikimedia.org/wiki/File:Winning_Ticket_2013.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1990102314.jpg'],
+    uncertain: ['silks.colors'],
   },
   {
     id: 'narita-brian', en: 'Narita Brian', jp: 'ナリタブライアン', born: 1991, sex: 'male',
     coat: { reg: '黒鹿毛', key: 'kurokage', tone: -0.1, notes: 'Almost black in JRA race photos; brown only on the muzzle and flanks.' },
-    face: { type: 'star-snip', notes: '特徴 "星額刺毛鼻梁鼻白": a small star with scattered white hairs and a small white patch just above the nostrils.' },
+    face: { type: 'star-snip', notes: '特徴 "星額刺毛鼻梁鼻白": a small star with scattered white hairs, and separately a narrow white patch on the lower bridge running down between the nostrils (JRA hall-of-fame photo of the 1994 Arima Kinen, head-on); the two are not joined.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'sashi', secondary: 'senko', why: 'Mid-division at the first corner (Satsuki 8/18, Derby 6/18, Kikuka 7/15), up to 2nd–4th by the 4th corner; closer to the pace in the 1994 Arima (4-2-2-1).' },
     size: { weightKg: [448, 486], typicalKg: 470, withersCm: null, build: 'average', notes: 'Satsuki Sho 460, Derby 468, Kikuka Sho 470, Arima 94 476.' },
@@ -646,7 +646,7 @@ window.HORSES = [
     saddleNumber: 4, // 1994 Kikuka Sho (the Triple Crown clincher)
     career: '1994 Triple Crown (Satsuki Sho, Tokyo Yushun, Kikuka Sho) and Arima Kinen; 1993 Asahi Hai Sansai Stakes; Hanshin Daishoten 1995 and 1996. Biwa Hayahide’s half-brother.',
     sources: ['https://ja.wikipedia.org/wiki/ナリタブライアン', 'https://en.netkeiba.com/db/horse/result/1991108889/', 'https://www.jra.go.jp/gallery/dendo/horse24/', 'https://ja.wikipedia.org/wiki/山路秀則'],
-    uncertain: ['face.type (shape)', 'legs.LH / RH', 'gear.bridle', 'silks.colors'],
+    uncertain: ['gear.bridle', 'silks.colors'],
   },
   {
     id: 'sakura-laurel', en: 'Sakura Laurel', jp: 'サクラローレル', born: 1991, sex: 'male',
@@ -660,7 +660,7 @@ window.HORSES = [
     saddleNumber: 6, // 1996 Arima Kinen
     career: '1996 Tenno Sho (Spring, beating Narita Brian) and Arima Kinen; 1996 Nakayama Kinen and All Comers. 22 starts, 9 wins.',
     sources: ['https://ja.wikipedia.org/wiki/サクラローレル', 'https://en.netkeiba.com/db/horse/1991103498/', 'https://jra-van.jp/fun/memorial/img/horses/l_1991103498.jpg', 'https://commons.wikimedia.org/wiki/File:Sakura_Laurel.jpg'],
-    uncertain: ['face.type (photo)', 'legs heights (photos)', 'gear (two photos)'],
+    uncertain: ['gear (two photos)'],
   },
   {
     id: 'hishi-amazon', en: 'Hishi Amazon', jp: 'ヒシアマゾン', born: 1991, sex: 'female',
@@ -673,8 +673,8 @@ window.HORSES = [
     silks: { owner: '阿部雅一郎 (ヒシ)', desc: '白、青二本輪、袖青二本輪 (white, two blue hoops, white sleeves with two blue hoops)', colors: ['#f5f5f2', '#1f40a0'] },
     saddleNumber: 6, // 1994 Queen Elizabeth II Cup
     career: '1993 Hanshin Sansai Himba Stakes, 1994 Queen Elizabeth II Cup (her sixth straight graded win); 2nd in the 1994 Arima Kinen and 1995 Japan Cup. 20 starts, 10 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ヒシアマゾン', 'https://en.netkeiba.com/db/horse/result/1991109852/', 'https://ja.wikipedia.org/wiki/阿部雅一郎', 'https://commons.wikimedia.org/wiki/File:HishiAmazon.JPG'],
-    uncertain: ['face.type', 'legs', 'gear.bridle', 'silks blue shade'],
+    sources: ['https://ja.wikipedia.org/wiki/ヒシアマゾン', 'https://en.netkeiba.com/db/horse/result/1991109852/', 'https://ja.wikipedia.org/wiki/阿部雅一郎', 'https://commons.wikimedia.org/wiki/File:HishiAmazon.JPG', 'https://db.netkeiba.com/horse/1991109852/'],
+    uncertain: ['gear.bridle'],
   },
   {
     id: 'samson-big', en: 'Samson Big', jp: 'サムソンビッグ', born: 1991, sex: 'male',
@@ -696,13 +696,13 @@ window.HORSES = [
     face: { type: 'star', notes: 'A small irregular star, a little off-centre to the right, with a tiny extra fleck (photos).' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' },
     style: { primary: 'senko', why: 'Up with the pace in all four starts (Asahi Hai 5-3-3/10, Yayoi Sho 2-2-2-1/10): "これまで同様先行策から素早く抜け出し".' },
-    size: { weightKg: [472, 508], typicalKg: 492, withersCm: null, build: 'heavy', notes: '492 kg winning the Asahi Hai, 508 in the Yayoi Sho: big for a 2–3yo.' },
+    size: { weightKg: [472, 508], typicalKg: 492, withersCm: 163, build: 'heavy', notes: '492 kg winning the Asahi Hai, 508 in the Yayoi Sho: big for a 2–3yo. Measured: 体高 163 cm (As a stallion: JRHA (Japan Racing Horse Association) \'Stallions in Japan\' directory page, listed under 功労馬 (Stallions of Merit). No measurement date is given. He went to stud in 1995 and died in 2015, so this is an adult at-stud figure, not a foal, yearling or sale measurement. The English page gives 16.0 1/2 hands (1.63 m) and the Japanese page gives 163 cm. English Wikipedia (\'standing 1.63 metres high\') cites this same JRHA page. Neither page gives girth or cannon figures).' },
     gear: { hood: false, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1c1814', browband: '#c9ccd0', notes: 'Black leather bridle, pale/silver browband, loose-ring bit, green reins; no hood (1994 Asahi Hai, 1995 Yayoi Sho photos).' },
     silks: { owner: '齊藤四方司', desc: '緑、黄縦縞、黒袖黄一本輪 (green with yellow stripes, black sleeves with one yellow hoop)', colors: ['#3eb370', '#ffff00', '#000000'] },
     saddleNumber: 1, // 1994 Asahi Hai Sansai Stakes
     career: 'Unbeaten in 4: the 1994 Asahi Hai Sansai Stakes and 1995 Yayoi Sho; retired with a tendon injury before the Satsuki Sho. Sunday Silence’s first G1 winner.',
-    sources: ['https://jra-van.jp/fun/memorial/1992109618.html', 'https://en.netkeiba.com/db/horse/1992109618/', 'https://ja.wikipedia.org/wiki/フジキセキ', 'https://upload.wikimedia.org/wikipedia/commons/1/13/Owner_Saito_Yomoji.svg'],
-    uncertain: ['face (photos)', 'legs.RH (low-res photos)', 'gear.bridle'],
+    sources: ['https://jra-van.jp/fun/memorial/1992109618.html', 'https://en.netkeiba.com/db/horse/1992109618/', 'https://ja.wikipedia.org/wiki/フジキセキ', 'https://upload.wikimedia.org/wikipedia/commons/1/13/Owner_Saito_Yomoji.svg', 'https://db.netkeiba.com/horse/1992109618/', 'https://www.jrha.or.jp/stallion/horse/?name=Fuji_Kiseki', 'https://www.jrha.or.jp/stallion_e/horse/?name=Fuji_Kiseki', 'https://en.wikipedia.org/wiki/Fuji_Kiseki'],
+    uncertain: ['gear.bridle'],
   },
   {
     id: 'yukino-bijin', en: 'Yukino Bijin', jp: 'ユキノビジン', born: 1990, sex: 'female',
@@ -715,8 +715,8 @@ window.HORSES = [
     silks: { owner: '荒井幸勝', desc: 'Yellow and red vertical stripes, blue sleeves (黄・赤縦縞、青袖)', colors: ['#ffff00', '#b01040', '#1544ff'] },
     saddleNumber: 9, // 1993 Yushun Himba (2nd to Vega)
     career: 'From Iwate (NAR) to the JRA: 2nd to Vega in the 1993 Oka Sho and Yushun Himba; won the 1993 Queen Stakes. 10 starts, 6 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ユキノビジン', 'https://en.netkeiba.com/db/horse/1990103565/', 'https://cdnv2.netkeiba.com/img/db/colours/286009.gif', 'https://db.netkeiba.com/show_photo.php?horse_id=1990103565&no=5318&tmp=no'],
-    uncertain: ['face.type (photos)', 'legs (photos)', 'gear hood trim', 'silks.colors (icon)'],
+    sources: ['https://ja.wikipedia.org/wiki/ユキノビジン', 'https://en.netkeiba.com/db/horse/1990103565/', 'https://cdnv2.netkeiba.com/img/db/colours/286009.gif', 'https://db.netkeiba.com/show_photo.php?horse_id=1990103565&no=5318&tmp=no', 'https://db.netkeiba.com/horse/1990103565/'],
+    uncertain: ['silks.colors (icon)'],
   },
   {
     id: 'biko-pegasus', en: 'Biko Pegasus', jp: 'ビコーペガサス', born: 1991, sex: 'male',
@@ -729,8 +729,8 @@ window.HORSES = [
     silks: { owner: 'レジェンド', desc: '紫、白襷、白袖赤一本輪 (purple, white sash, white sleeves with one red hoop)', colors: ['#7d3fbf', '#f2f0ea', '#d42a2a'] },
     saddleNumber: 12, // 1994 Sprinters Stakes (2nd to Sakura Bakushin O)
     career: '1994 Keisei Hai and 1995 Centaur Stakes; 2nd in the Sprinters Stakes 1994 and 1995 — three G1 seconds in all. 27 starts, 4 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ビコーペガサス', 'https://en.netkeiba.com/db/horse/result/1991109886/', 'https://en.netkeiba.com/db/race/199406050610/', 'https://commons.wikimedia.org/wiki/File:Biko-pegasasu.jpg', 'https://en.wikipedia.org/wiki/Biko_Pegasus'],
-    uncertain: ['face.type', 'legs', 'gear.bridle', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ビコーペガサス', 'https://en.netkeiba.com/db/horse/result/1991109886/', 'https://en.netkeiba.com/db/race/199406050610/', 'https://commons.wikimedia.org/wiki/File:Biko-pegasasu.jpg', 'https://en.wikipedia.org/wiki/Biko_Pegasus', 'https://db.netkeiba.com/horse/1991109886/'],
+    uncertain: ['silks.colors'],
   },
   // ---- Batch 7 (2026-10): #52–59, foaled 1992–94 ----
   {
@@ -745,13 +745,13 @@ window.HORSES = [
     saddleNumber: 6, // 1995 Satsuki Sho: 枠3 馬番6 (netkeiba race table; race photo shows No.6)
     career: 'Satsuki Sho (G1) 1995, Mile Championship (G1) 1996; 2nd Tokyo Yushun 1995, Tenno Sho (Autumn) 1995, Yasuda Kinen 1997; 21 starts, 5 wins',
     sources: ['https://ja.wikipedia.org/wiki/ジェニュイン_(競走馬)', 'https://db.netkeiba.com/horse/1992109450/', 'https://db.netkeiba.com/horse/result/1992109450/', 'https://en.netkeiba.com/db/horse/1992109450/', 'https://ja.wikipedia.org/wiki/社台レースホース', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=15536&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=9216&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=1098&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=1097&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=9854&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=9855&tn=no&tmp=no'],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.hood (a lavender menko seen once, paddock only)', 'gear.bridle', 'gear.bitLifter', 'gear.bandages.fore', 'size.build'],
+    uncertain: ['gear.bridle', 'gear.bitLifter', 'gear.bandages.fore', 'size.build'],
   },
   {
     id: 'hishi-akebono', en: 'Hishi Akebono', jp: 'ヒシアケボノ', born: 1992, sex: 'male',
     coat: { reg: '黒鹿毛', key: 'kurokage', greyness: null, tone: 0, mane: null, notes: 'Registered 黒鹿毛 (ja.wikipedia infobox; en.netkeiba "Dark Bay"). Bred in the USA (by Woodman out of Mysteries, by Seattle Slew). In race-day photos he is a deep dark brown with a black mane and tail.' },
     face: { type: 'star', notes: 'From photos only: a small star, slightly off-centre, high on the forehead under the forelock. It shows on the netkeiba stud photo in the green rug and the headshot. No stripe or snip visible.' },
-    legs: { LF: 'none', RF: 'pastern', LH: 'coronet', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' },
     style: { primary: 'senko', secondary: 'nige', why: 'Corner positions from the netkeiba race table: Swan S 95 4-4/14, Mile CS 95 2-2/18, Sprinters S 95 2-3/16 (race page; the horse page gives 7-5), Silk Road S 96 2-1, Takamatsunomiya Hai 96 3-2, Swan S 96 2-2, Mile CS 96 2-3. He led throughout (1-1) in all four of his summer-1995 wins and in the 1996 Yasuda Kinen. ja.wikipedia: "安田記念では…逃げ戦法を取り…3着".' },
     size: { weightKg: [518, 582], typicalKg: 560, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Raced at 518 kg (May 1995) up to 582 kg (1996 Mile CS); 556 kg in the 1995 Swan S and 560 kg in the 1995 Sprinters S. ja.wikipedia: "体重550キログラムを超える大型馬" and "この時の馬体重は560キロで、JRA史上最高馬体重でのGI勝利である". conf comes from photos only (1996 Mile CS paddock photo on Commons, 1996 Chukyo and 1997 Yasuda paddock photos on netkeiba): a long, very thick neck with a heavy crest on a massive frame; the head is big in absolute terms and slightly heavy for the body.' },
     conf: { neck: 1.05, crest: 1.25, head: 1.05 }, // photos: a long, very thick neck with a heavy crest
@@ -759,13 +759,13 @@ window.HORSES = [
     silks: { owner: '阿部雅一郎 (Masaichiro Abe)', desc: 'White with two blue hoops across the body and sleeves; blue cap (cap colour from race photo)', colors: ['#ffffff', '#1f3fbf'] },
     saddleNumber: 8, // 1995 Sprinters Stakes, gate 4 / no. 8 (ja.wikipedia race table, en.netkeiba race page)
     career: '1995 Sprinters Stakes (G1, 560 kg, heaviest JRA G1 winner), 1995 Swan Stakes (G2, record time); 3rd in the 1995 Mile CS, 1996 Takamatsunomiya Hai and 1996 Yasuda Kinen; 30 starts, 6 wins',
-    sources: ['https://ja.wikipedia.org/wiki/ヒシアケボノ', 'https://db.netkeiba.com/horse/result/1992110167/', 'https://en.netkeiba.com/db/horse/result/1992110167/', 'https://en.netkeiba.com/db/race/199506050610/', 'https://commons.wikimedia.org/wiki/File:HishiAkebono-1996-11-17.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=5081&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=12981&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=12196&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=14860&tn=no&tmp=no', 'https://ja.wikipedia.org/wiki/阿部雅一郎', 'https://commons.wikimedia.org/wiki/File:Owner_Abe_Masahide.svg'],
-    uncertain: ['face.type', 'legs.LF', 'legs.LH (a low-confidence read from a small stud photo)', 'legs.RH', 'conf.neck', 'conf.crest', 'conf.head', 'gear.bitLifter', 'silks.desc (cap colour)', 'silks.colors (blue shade)', 'saddleNumber (JRA archive 403; from ja.wikipedia and en.netkeiba)'],
+    sources: ['https://ja.wikipedia.org/wiki/ヒシアケボノ', 'https://db.netkeiba.com/horse/result/1992110167/', 'https://en.netkeiba.com/db/horse/result/1992110167/', 'https://en.netkeiba.com/db/race/199506050610/', 'https://commons.wikimedia.org/wiki/File:HishiAkebono-1996-11-17.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=5081&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=12981&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=12196&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=14860&tn=no&tmp=no', 'https://ja.wikipedia.org/wiki/阿部雅一郎', 'https://commons.wikimedia.org/wiki/File:Owner_Abe_Masahide.svg', 'https://db.netkeiba.com/horse/1992110167/'],
+    uncertain: ['legs.LF', 'legs.RH', 'conf.neck', 'conf.crest', 'conf.head', 'gear.bitLifter', 'silks.colors (blue shade)', 'legs.LH (side read from photos; medium-low)', 'legs.RF (side read from photos; low)'],
   },
   {
     id: 'marvelous-sunday', en: 'Marvelous Sunday', jp: 'マーベラスサンデー', born: 1992, sex: 'male',
     coat: { reg: '栃栗毛', key: 'tochikuri', greyness: null, tone: 0, mane: '#2a1a14', notes: 'ja.wikipedia infobox 栃栗毛, en.wikipedia "Dark Chestnut" (en.netkeiba just says "Chestnut"; JBIS not reachable). In the 1997 Takarazuka photos he is a deep liver chestnut, and his mane and tail are nearly black-brown, much darker than the default reddish tochikuri mane.' },
-    face: { type: 'none', notes: 'Photos (JRA-VAN memorial Takarazuka 1997 race shot, Wikimedia 1997-7-6 winner\'s-circle shot): the forehead is always under the red hood, so a star cannot be seen either way. The visible nose and muzzle are fully chestnut, with no stripe reaching the nose and no snip.' },
+    face: { type: 'star', notes: 'An irregular white star between the eyes, with no stripe or snip (netkeiba photos without the hood, head-on). In races it is under his red menko.' },
     legs: { LF: 'none', RF: 'none', LH: 'sock', RH: 'fetlock' }, // photos: forelegs chestnut to the hoof; near hind white above the fetlock, off hind partly hidden
     style: { primary: 'sashi', secondary: 'senko', why: 'First-corner position / field in graded races: 7/14, 6/14, 3/11, 7/14, 7/17, 4/14, 3/9, 10/16, 10/12, 12/16 (mean about 0.49). In 1996 he raced 3rd-7th (senko-ish). His G1 win, the 1997 Takarazuka, came from 10th of 12. ja.wiki: 「後方で脚を溜め、道中で徐々に先団に進出」.' },
     size: { weightKg: [474, 500], typicalKg: 490, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'netkeiba 馬体重: 474 kg in 1995, then 482-494 kg in 1996 after a long layoff (en.wikipedia: an illness dropped him from 480 to 390 kg). He was 500 kg for the 1997 Osaka Hai and Tenno Sho Spring, 490 kg (-10) for the Takarazuka Kinen and 494 kg for the 1997 Arima. No source describes his neck or head, and the photos look average, so there is no conf entry.' },
@@ -773,8 +773,8 @@ window.HORSES = [
     silks: { owner: '笹原貞生 (Sadao Sasahara)', desc: 'Pink body, purple sleeves (JRA-VAN silks image 764005; en.wiki "Pink and Purple"; matches race photo)', colors: ['#f080d0', '#6428be'] },
     saddleNumber: 8, // 1997 Takarazuka Kinen, 6枠8番 (JRA result, en.netkeiba and the saddle cloth in the photo)
     career: '1997 Takarazuka Kinen (G1); 1996 Kyoto Daishoten (G2), 1997 Sankei Osaka Hai (G2); 1996 Epsom Cup, Sapporo Kinen, Asahi Challenge Cup (G3); 2nd Arima Kinen 1996 & 1997, 3rd Tenno Sho (Spring) 1997; 15 starts, 10 wins; JRA Award Best Older Male 1997',
-    sources: ['https://ja.wikipedia.org/wiki/マーベラスサンデー', 'https://en.wikipedia.org/wiki/Marvelous_Sunday', 'https://en.netkeiba.com/db/horse/1992103687/', 'https://db.netkeiba.com/horse/result/1992103687/', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/takara1997.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1992103687.jpg', 'https://jra-van.jp/fun/memorial/img/silks/764005.gif', 'https://commons.wikimedia.org/wiki/File:MarvelousSunday-1997-7-6.jpg'],
-    uncertain: ['face.type (the hood always covers the forehead)', 'legs.RH', 'legs.LH', 'coat.mane (dark, from photos)', 'gear.hoodColors.trim', 'gear.bridle', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/マーベラスサンデー', 'https://en.wikipedia.org/wiki/Marvelous_Sunday', 'https://en.netkeiba.com/db/horse/1992103687/', 'https://db.netkeiba.com/horse/result/1992103687/', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/takara1997.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1992103687.jpg', 'https://jra-van.jp/fun/memorial/img/silks/764005.gif', 'https://commons.wikimedia.org/wiki/File:MarvelousSunday-1997-7-6.jpg', 'https://db.netkeiba.com/horse/1992103687/'],
+    uncertain: ['gear.hoodColors.trim', 'gear.bridle', 'silks.colors'],
   },
   {
     id: 'mayano-top-gun', en: 'Mayano Top Gun', jp: 'マヤノトップガン', born: 1992, sex: 'male',
@@ -782,13 +782,13 @@ window.HORSES = [
     face: { type: 'blaze', notes: 'Infobox (顔): 流星鼻梁白鼻梁鼻大白上下唇大白. A narrow stripe runs from the forehead down the nasal bridge and widens into large white over the nose and both upper and lower lips. No separate star. Matches the photos (1996 Hanshin Daishoten paddock from the front, 1997 Tenno Sho post-race).' },
     legs: { LF: 'stocking', RF: 'pastern', LH: 'sock', RH: 'none' }, // infobox: 左前長白, 右前一白, 左後細長白
     style: { primary: 'senko', secondary: 'sashi', why: 'Famous as 変幻自在 (could run any style). Usually tracked the leaders: 4-4-2-1/18 in the 1995 Kikuka Sho, 3-3-2-2/13 in the 1996 Takarazuka Kinen, 4-4-3-1/16 in the 1996 Tenno Sho (Spring), 2-2-2-2/14 in the 1996 Arima. He led all the way in the 1995 Arima (1-1-1-1/12). In 1997 he came from behind: 8-8-7-2 in the Hanshin Daishoten and 11-11-12-8/16 in the record-setting Tenno Sho (Spring), sweeping round the outside.' },
-    size: { weightKg: [430, 472], typicalKg: 456, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day weight 430 kg (May 1995) to 472 kg (1996 Arima, +16). In his G1 wins he weighed 454 (Kikuka), 458 (1995 Arima), 454 (Takarazuka) and 458 (1997 Tenno Sho). ja.wikipedia says he carried his neck low (首が低かった), a habit from farm staff often stroking his nose, so it is posture rather than conformation. Photos show a lean, medium-framed horse with a medium head and nothing unusual about the neck, so no conf multipliers.' },
+    size: { weightKg: [430, 472], typicalKg: 456, withersCm: 165, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day weight 430 kg (May 1995) to 472 kg (1996 Arima, +16). In his G1 wins he weighed 454 (Kikuka), 458 (1995 Arima), 454 (Takarazuka) and 458 (1997 Tenno Sho). ja.wikipedia says he carried his neck low (首が低かった), a habit from farm staff often stroking his nose, so it is posture rather than conformation. Photos show a lean, medium-framed horse with a medium head and nothing unusual about the neck, so no conf multipliers. Measured: 体高 165 cm (adult, at stud; JRHA Stallions in Japan 2026, listed as a pensioned sire (功労馬)).' },
     gear: { hood: false, hoodColors: { main: '#8cc6d8', trim: '#f2d21a', ears: '#f2d21a' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#2a2420', pompom: null, bandages: null, notes: 'Wore a メンコ (hood) in the paddock in 1996-97: light sky-blue with yellow eye-hole and edge trim and yellow ear covers with blue stripes (hoodColors records it). He raced bare-headed: no hood, shadow roll or blinkers in the photos of the 1995 Arima finish (JRA-VAN) or the 1997 Tenno Sho finish (Commons). Dark, black-looking bridle with yellow reins. No bandages.' },
     silks: { owner: '田所祐 (Yu Tadokoro)', desc: '黄、緑縦縞、袖緑二本輪: yellow body with green vertical stripes, yellow sleeves with two green hoops', colors: ['#f2d21a', '#1f8a3c'] },
     saddleNumber: 4, // 1997 Tenno Sho (Spring), 2枠4番 (ja.wikipedia and the finish photo)
     career: 'Won the 1995 Kikuka Sho (record), 1995 Arima Kinen, 1996 Takarazuka Kinen and 1997 Tenno Sho (Spring) (Japanese record, 3:14.4). 21 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/マヤノトップガン', 'https://db.netkeiba.com/horse/result/1992102988/', 'https://en.netkeiba.com/db/horse/1992102988/', 'https://ja.wikipedia.org/wiki/第115回天皇賞', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima1995.html', 'https://ja.wikipedia.org/wiki/田所祐', 'https://jra-van.jp/fun/memorial/img/horses/l_1992102988.jpg', 'https://commons.wikimedia.org/wiki/Category:Mayano_Top_Gun'],
-    uncertain: ['face.type (no "stripe + lips" type; blaze is closest)', 'legs.LF', 'legs.LH', 'style.secondary', 'gear.bridle', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/マヤノトップガン', 'https://db.netkeiba.com/horse/result/1992102988/', 'https://en.netkeiba.com/db/horse/1992102988/', 'https://ja.wikipedia.org/wiki/第115回天皇賞', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima1995.html', 'https://ja.wikipedia.org/wiki/田所祐', 'https://jra-van.jp/fun/memorial/img/horses/l_1992102988.jpg', 'https://commons.wikimedia.org/wiki/Category:Mayano_Top_Gun', 'https://commons.wikimedia.org/wiki/File:MayanoTopGun-1996-7-7.jpg', 'https://www.jrha.or.jp/stallion/horse/?name=Mayano_Top_Gun'],
+    uncertain: ['face.type (no "stripe + lips" type; blaze is closest)', 'style.secondary', 'gear.bridle', 'silks.colors'],
   },
   {
     id: 'air-groove', en: 'Air Groove', jp: 'エアグルーヴ', born: 1993, sex: 'female',
@@ -801,8 +801,8 @@ window.HORSES = [
     silks: { owner: 'Lucky Field Co., Ltd. (ラッキーフィールド; earlier 吉原貞敏 / 吉原毎文)', desc: 'Yellow, a single blue hoop, blue sleeves (黄、青一本輪、袖青)', colors: ['#f5e100', '#1f5fd6'] },
     saddleNumber: 12, // 1997 Tenno Sho (Autumn): 6枠12番 (JRA G1 archive; en.netkeiba)
     career: 'Yushun Himba (Oaks) 1996, Tenno Sho (Autumn) 1997 beating colts, JRA Horse of the Year 1997; Sapporo Kinen 1997 and 1998, Sankei Osaka Hai 1998; 2nd Japan Cup 1997. 19 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/エアグルーヴ', 'https://en.wikipedia.org/wiki/Air_Groove', 'https://db.netkeiba.com/horse/result/1993109154/', 'https://en.netkeiba.com/db/horse/1993109154/', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten1997.html', 'https://jra-van.jp/fun/memorial/1993109154.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1993109154.jpg', 'https://jra-van.jp/fun/memorial/img/silks/84800.gif', 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Air_Groove-1998-4-5a.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=1993109154&no=14821&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1993109154&no=8113&tn=no&tmp=no'],
-    uncertain: ['face.type (photo only; blaze vs star-stripe-snip, forehead hidden by hood in paddock shots)', 'legs (wrapped in every photo; no white visible below the wraps)', 'coat.reg (JBIS not checked; ja.wikipedia and en.netkeiba say 鹿毛/Bay)', 'gear.bitLifter', 'gear.bandages.fore in races (seen in paddock; race photo shows only hind clearly)', 'gear hex values (estimated from photos)', 'style.primary (borderline senko/sashi)', 'mane bobbles (yellow and blue): no engine field yet'],
+    sources: ['https://ja.wikipedia.org/wiki/エアグルーヴ', 'https://en.wikipedia.org/wiki/Air_Groove', 'https://db.netkeiba.com/horse/result/1993109154/', 'https://en.netkeiba.com/db/horse/1993109154/', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten1997.html', 'https://jra-van.jp/fun/memorial/1993109154.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1993109154.jpg', 'https://jra-van.jp/fun/memorial/img/silks/84800.gif', 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Air_Groove-1998-4-5a.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=1993109154&no=14821&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1993109154&no=8113&tn=no&tmp=no', 'https://db.netkeiba.com/horse/1993109154/'],
+    uncertain: ['legs (wrapped in every photo; no white visible below the wraps)', 'coat.reg (JBIS not checked; ja.wikipedia and en.netkeiba say 鹿毛/Bay)', 'gear.bitLifter', 'gear hex values (estimated from photos)', 'style.primary (borderline senko/sashi)', 'mane bobbles (yellow and blue): no engine field yet'],
   },
   {
     id: 'bubble-gum-fellow', en: 'Bubble Gum Fellow', jp: 'バブルガムフェロー', born: 1993, sex: 'male',
@@ -816,7 +816,7 @@ window.HORSES = [
     saddleNumber: 4, // 1996 Tenno Sho (Autumn): 2枠4番 (JRA result archive; also netkeiba)
     career: 'Asahi Hai Sansai Stakes (G1, 1995); Spring Stakes (G2, 1996); Tenno Sho (Autumn) (G1, 1996), the first post-war 3yo winner and the first since Happy Might in 1937; Naruo Kinen and Mainichi Okan (G2, 1997); 2nd in the 1997 Takarazuka Kinen and Tenno Sho (Autumn), 3rd in the 1997 Japan Cup. 13 starts, 7 wins.',
     sources: ['https://ja.wikipedia.org/wiki/バブルガムフェロー', 'https://db.netkeiba.com/horse/1993109219/', 'https://db.netkeiba.com/horse/result/1993109219/', 'https://en.netkeiba.com/db/horse/1993109219/', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten1996.html', 'https://ja.wikipedia.org/wiki/社台レースホース', 'https://commons.wikimedia.org/wiki/File:BubbleGumFellow-1997-7-6.jpg', 'https://commons.wikimedia.org/wiki/File:Baburugamu.JPG', 'https://jra-van.jp/fun/memorial/img/horses/l_1993109219.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=1993109219&no=11783&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1993109219&no=1240&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1993109219&no=1239&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1993109219&no=4047&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1993109219&no=11782&tmp=no'],
-    uncertain: ['coat.reg (JBIS not checked; netkeiba and ja.wikipedia agree)', 'face.type (photo)', 'legs (photo, all four look dark)', 'gear.shadowRoll (1996 Tenno Sho: judged from one 800px finish photo; a royal-blue shadow roll is certain only for 1995 to early 1996)', 'gear.bridle (photo)', 'size.build (photo)'],
+    uncertain: ['coat.reg (JBIS not checked; netkeiba and ja.wikipedia agree)', 'gear.shadowRoll (1996 Tenno Sho: judged from one 800px finish photo; a royal-blue shadow roll is certain only for 1995 to early 1996)', 'gear.bridle (photo)', 'size.build (photo)'],
   },
   {
     id: 'shinko-windy', en: 'Shinko Windy', jp: 'シンコウウインディ', born: 1993, sex: 'male',
@@ -829,51 +829,51 @@ window.HORSES = [
     silks: { owner: '安田修 (Osamu Yasuda)', desc: 'Plain black (勝負服の柄は黒); the cap colour follows the JRA bracket colour, blue for bracket 4 in the 1997 February S', colors: ['#1a1a1f'] },
     saddleNumber: 8, // 1997 February Stakes, bracket 4, horse no. 8 (JRA result page, ja.wikipedia, en.netkeiba)
     career: '17 starts, 5 wins. Won the 1996 Unicorn S (G3, placed first after the 1st-place finisher was demoted), the 1997 Heian S (G3, dead heat with Toyo Seattle) and the 1997 February S (G1, by a neck from Stone Stepper on a heavy track, earning the nickname 初代ダート王). Known for biting rivals during races.',
-    sources: ['https://ja.wikipedia.org/wiki/シンコウウインディ', 'https://en.wikipedia.org/wiki/Shinko_Windy', 'https://en.netkeiba.com/db/horse/1993106964/', 'https://db.netkeiba.com/horse/result/1993106964/', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb1997.html', 'https://ja.wikipedia.org/wiki/安田修_(実業家)', 'https://commons.wikimedia.org/wiki/File:Owner_Yasuda_Osamu.svg', 'https://upload.wikimedia.org/wikipedia/en/0/0a/Shinko_Windy_at_Unicorn_Stakes.jpg', 'https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=1206&tn=&tmp=no', 'https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=1205&tn=&tmp=no', 'https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=10939&tn=&tmp=no', 'https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=14066&tn=&tmp=no'],
-    uncertain: ['face.type (photo, retirement-era only)', 'legs (photos: no white seen)', 'gear.hood and hoodColors (a black blinker hood read from one finish photo)', 'gear.hoodColors.ears (looked uncovered, so false: no ear covers)', 'gear.bridle', 'style.secondary', 'size.build', 'size.withersCm'],
+    sources: ['https://ja.wikipedia.org/wiki/シンコウウインディ', 'https://en.wikipedia.org/wiki/Shinko_Windy', 'https://en.netkeiba.com/db/horse/1993106964/', 'https://db.netkeiba.com/horse/result/1993106964/', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb1997.html', 'https://ja.wikipedia.org/wiki/安田修_(実業家)', 'https://commons.wikimedia.org/wiki/File:Owner_Yasuda_Osamu.svg', 'https://upload.wikimedia.org/wikipedia/en/0/0a/Shinko_Windy_at_Unicorn_Stakes.jpg', 'https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=1206&tn=&tmp=no', 'https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=1205&tn=&tmp=no', 'https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=10939&tn=&tmp=no', 'https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=14066&tn=&tmp=no', 'https://db.netkeiba.com/horse/1993106964/'],
+    uncertain: ['legs (photos: no white seen)', 'gear.bridle', 'style.secondary', 'size.build', 'size.withersCm'],
   },
   {
     id: 'matikanefukukitaru', en: 'Matikanefukukitaru', jp: 'マチカネフクキタル', born: 1994, sex: 'male',
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: '#b8692f', notes: 'Rich red chestnut. In the 1997 Kikuka Sho race photo the mane and especially the tail are a shade lighter and more golden than the body, and the forelock is lighter in the 2012 farm photo. Not flaxen.' },
     face: { type: 'star', notes: 'Small elongated, diamond-shaped star high on the forehead, slightly off-centre. No stripe and no snip; the muzzle skin is dark grey. Read from the 2012 Kosuda Bokujo photo (Commons), because he raced in a full-face hood.' },
-    legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' },
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba 通過: Kobe Shimbun Hai 9-9-8-11 of 11 (last at the final corner, then a wide run to win), Kyoto Shimbun Hai 6-6-8-8 of 12 (中団), Kikuka Sho 5-5-6-9 of 18 (sat 4th-5th on the rail, then split the field). Later G1s often 9th-11th early (Arima 10/16, Spring Tenno Sho 11/12), but 3rd early in Kyoto Kinen, Osaka Hai and Sapporo Kinen.' },
     size: { weightKg: [494, 532], typicalKg: 512, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'netkeiba 馬体重: debut 496, low of 494 (Dec 1996), 500 at the Kobe Shimbun Hai, 510 at the Kyoto Shimbun Hai, 512 at the Kikuka Sho, high of 532 at the 1999 Kyoto Kinen. A big, long-bodied colt. No source describes his neck, crest or head as unusual, so conf is omitted. Height and girth are not documented.' },
     gear: { hood: true, hoodColors: { main: '#141414', trim: '#f2f0ea', ears: '#141414' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#c62a3e', pompom: null, bandages: { fore: '#f2f0ea', hind: null }, notes: '1997 Kikuka Sho, paddock and race photos: black full-face メンコ with black ear covers and thin white piping on the edges, a red browband and noseband over dark cheekpieces, no shadow roll or blinkers, and white bandages on both fore cannons (knee to fetlock). Hind legs not bandaged.' },
     silks: { owner: '細川益男 (Masuo Hosokawa)', desc: 'Red body with two blue hoops; blue sleeves with two red hoops (赤、青二本輪、青袖赤二本輪)', colors: ['#d22630', '#1f4fb4'] },
     saddleNumber: 4, // 1997 Kikuka Sho, 2枠4番 (en.netkeiba race 199708050210, ja.wikipedia, and the "4" saddle cloth in the JRA-VAN race photo)
     career: 'Kikuka Sho (G1, 1997), Kobe Shimbun Hai (G2, 1997), Kyoto Shimbun Hai (G2, 1997); 6 wins from 22 starts, 1996-2000',
-    sources: ['https://ja.wikipedia.org/wiki/マチカネフクキタル', 'https://ja.wikipedia.org/wiki/細川益男', 'https://en.netkeiba.com/db/horse/1994100530/', 'https://db.netkeiba.com/horse/result/1994100530/', 'https://en.netkeiba.com/db/race/199708050210/', 'https://commons.wikimedia.org/wiki/File:Matikanefukukitaru-1997-11-2.jpg', 'https://commons.wikimedia.org/wiki/File:マチカネフクキタル.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1994100530.jpg'],
-    uncertain: ['legs.LF / legs.RF (bandaged in every photo)', 'legs.LH (a whitish patch in one blurred race photo)', 'legs.RH', 'coat.mane', 'gear.hoodColors.trim', 'gear.bridle', 'size.build', 'size.withersCm'],
+    sources: ['https://ja.wikipedia.org/wiki/マチカネフクキタル', 'https://ja.wikipedia.org/wiki/細川益男', 'https://en.netkeiba.com/db/horse/1994100530/', 'https://db.netkeiba.com/horse/result/1994100530/', 'https://en.netkeiba.com/db/race/199708050210/', 'https://commons.wikimedia.org/wiki/File:Matikanefukukitaru-1997-11-2.jpg', 'https://commons.wikimedia.org/wiki/File:マチカネフクキタル.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1994100530.jpg', 'https://commons.wikimedia.org/wiki/File:Matikanefukukitaru_19990502P1.jpg'],
+    uncertain: ['legs.LF / legs.RF (bandaged in every photo)', 'coat.mane', 'gear.hoodColors.trim', 'gear.bridle', 'size.build', 'size.withersCm'],
   },
   // ---- Batch 8 (2026-10): #60–67, foaled 1994–95 ----
   {
     id: 'mejiro-bright', en: 'Mejiro Bright', jp: 'メジロブライト', born: 1994, sex: 'male',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: '鹿毛 per ja.wikipedia infobox; en.netkeiba "Bay Horse". Photos from 1998 and 1999 show a rich, fairly dark bay with black legs, mane and tail. No text source gives a tone, so it stays at 0.' },
     face: { type: 'star', notes: 'From a photo only: in the 1998 Tenno Sho (Spring) JRA-VAN photo there seems to be a small white spot on the forehead just below the browband. No text source mentions any face marking.' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' },
     style: { primary: 'oikomi', secondary: 'sashi', why: 'Position at the first corner over field size: 1996-97 races 16/16, 12/13, 13/13, 16/18 (Satsuki Sho), 13/17 (Derby), 12/12, 13/18 (Kikuka Sho); 1998 AJCC 10/11, 1998 Arima 15/16, 1999 Tenno Sho (Autumn) 15/17. As an older stayer he sat mid-pack: Stayers S 8/13, Hanshin Daishoten 7/10, 1998 Tenno Sho (Spring) 6/14. ja.wikipedia repeatedly says 最後方を追走 and 大外から追い上げ.' },
     size: { weightKg: [446, 474], typicalKg: 460, withersCm: null, girthCm: null, cannonCm: null, build: 'rangy', notes: 'ja.wikipedia: 脚が細長く、小型な馬 (small, with long thin legs). He took after his dam, not his big-boned, large sire Mejiro Ryan, and weighed only 49 kg at birth. Race weights 446 kg (1996 debut) to 474 kg (1999 Nikkei Shinshun Hai). He weighed 460 kg in the 1998 Tenno Sho (Spring), 466 in the 1998 Hanshin Daishoten and 460 in the 1997 Stayers S.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: null, notes: 'Bare head in both photos: the 1998 Tenno Sho (Spring) JRA-VAN photo (#5, blue gate-4 cap) and the 1999 Arima Kinen Commons photo (#13, orange gate-7 cap). No hood, blinkers or shadow roll. The bridle is dark leather with silver studs on the browband. Reins were green and white in 1998 and orange-red with a white grip in 1999. The mane was braided with white tape at the 1999 Arima. No bandages are visible.' },
     silks: { owner: 'メジロ牧場 (Mejiro Farm)', desc: '白、緑一本輪、袖緑縦縞: white with one green hoop, and white sleeves with green vertical stripes', colors: ['#ffffff', '#2f9a5e'] },
     saddleNumber: 5, // 1998 Tenno Sho (Spring): gate 4, horse #5 (en.netkeiba + ja.wikipedia; #5 cloth visible in the JRA-VAN photo)
     career: '1998 Tenno Sho (Spring) (G1); G2: 1997 Stayers S, 1998 AJCC, 1998 Hanshin Daishoten, 1999 Nikkei Shinshun Hai; G3: 1996 Radio Tampa Hai Sansai S, 1997 Kyodo News Hai; 2nd 1998 Arima Kinen and 1999 Tenno Sho (Spring); 25 starts, 8 wins',
-    sources: ['https://ja.wikipedia.org/wiki/メジロブライト', 'https://en.netkeiba.com/db/horse/1994108411/', 'https://en.netkeiba.com/db/horse/result/1994108411/', 'https://en.wikipedia.org/wiki/Mejiro_Bright', 'https://ja.wikipedia.org/wiki/メジロ牧場', 'https://upload.wikimedia.org/wikipedia/commons/8/81/Owner_Mejiro_Farm.svg', 'https://upload.wikimedia.org/wikipedia/commons/1/1f/Mejiro_Bright_19991226R1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1994108411.jpg'],
-    uncertain: ['face.type (a small spot in one photo)', 'legs (photos only)', 'coat.tone', 'size.weightKg (the 1998 Takarazuka weight is missing)', 'size.withersCm', 'silks.colors (the green is darker in photos than the SVG)'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロブライト', 'https://en.netkeiba.com/db/horse/1994108411/', 'https://en.netkeiba.com/db/horse/result/1994108411/', 'https://en.wikipedia.org/wiki/Mejiro_Bright', 'https://ja.wikipedia.org/wiki/メジロ牧場', 'https://upload.wikimedia.org/wikipedia/commons/8/81/Owner_Mejiro_Farm.svg', 'https://upload.wikimedia.org/wikipedia/commons/1/1f/Mejiro_Bright_19991226R1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1994108411.jpg', 'https://commons.wikimedia.org/wiki/File:Mejiro_Bright_19991226R1.jpg', 'https://db.netkeiba.com/horse/result/1994108411/'],
+    uncertain: ['coat.tone', 'size.withersCm', 'silks.colors (the green is darker in photos than the SVG)', 'legs.RH (side read from right-side photos only; the other hind may have a small white coronet)'],
   },
   {
     id: 'mejiro-dober', en: 'Mejiro Dober', jp: 'メジロドーベル', born: 1994, sex: 'female',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0.2, mane: null, notes: '鹿毛 per ja.wikipedia, uma-furusato and en.netkeiba ("Bay"); JBIS returned 403 so it was skipped. In photos (1997 Oaks, 2014 stud) she is a bright red bay with a black mane and tail; the tone 0.2 comes from those photos.' },
     face: { type: 'star', notes: 'From a photo: the 2014 front view on uma-furusato shows a small diamond-shaped star between the eyes, with no stripe or snip. One netkeiba stable photo (no=7) shows a horse with a full stripe. It does not match her other photos, so it is probably mislabelled.' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'pastern' },
     style: { primary: 'sashi', secondary: 'senko', why: 'First-corner position ÷ field size in her G1 wins: Hanshin 3sai Himba 5/10, Oaks 12/16, Shuka Sho 9/18, QEII Cup 1998 8/14, QEII Cup 1999 8/18. ja.wikipedia says she sat 後方 in the Oaks and 中団 in the Shuka Sho before closing. She also raced up front at times: led throughout to win the 1997 All Comers, and was 2nd at every corner in the 1998 Takarazuka Kinen.' },
     size: { weightKg: [450, 492], typicalKg: 476, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Weights from en.netkeiba: 450 kg on debut (Jul 1996), 492 kg in the 1998 Arima Kinen. Big wins: 466 kg Hanshin, 472 kg Oaks, 478 kg Shuka Sho, 478 kg QEII Cup 1998, 476 kg QEII Cup 1999. Trainer Okubo called her "本質的にはマイラー" (a miler by build and temperament).' },
-    gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'The 1997 Oaks finish photo (JRA-VAN memorial) shows a bare head: no hood, blinkers or shadow roll. She had a brown leather bridle, ring bit, green rubber-grip reins and a plaited mane. ja.wikipedia says she wore a 覆面 (hood) at the Oaks only until just before the start. In the 21 Nov 1999 retirement-ceremony photo (Commons) she wears white leg wraps with dark stripes on all four legs. No race photo showing her legs was found to confirm bandages in races.' },
+    gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'The 1997 Oaks finish photo (JRA-VAN memorial) shows a bare head: no hood, blinkers or shadow roll. She had a brown leather bridle, ring bit, green rubber-grip reins and a plaited mane. ja.wikipedia says she wore a 覆面 (hood) at the Oaks only until just before the start. White leg wraps with green stripes on all four legs on race days (netkeiba G1 paddock photos with the jockey up) and at her 21 Nov 1999 retirement ceremony.' },
     silks: { owner: 'メジロ商事（株） (Mejiro Shoji)', desc: '白、緑一本輪、緑袖 — white body, one green hoop, green sleeves (cap colour follows the gate)', colors: ['#ffffff', '#2f9a5e'] },
     saddleNumber: 16, // 1997 Yushun Himba (Oaks) (en.netkeiba race page)
     career: '1996 Hanshin 3sai Himba S; 1997 Yushun Himba (Oaks) and Shuka Sho; 1998 and 1999 Queen Elizabeth II Cup (back-to-back), giving 5 G1 wins and JRA divisional champion four years running (1996–99)',
-    sources: ['https://ja.wikipedia.org/wiki/メジロドーベル', 'https://en.wikipedia.org/wiki/Mejiro_Dober', 'https://ja.wikipedia.org/wiki/メジロ牧場', 'https://en.netkeiba.com/db/horse/result/1994108393/', 'https://en.netkeiba.com/db/race/199705030410/', 'https://jra-van.jp/fun/memorial/img/horses/l_1994108393.jpg', 'https://upload.wikimedia.org/wikipedia/commons/9/9f/Mejiro_Dober_19991121R1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/a/a8/Owner_Mejiro_Shouji.svg', 'https://uma-furusato.com/search_horse/0000286632.html', 'https://db.netkeiba.com/show_photo.php?horse_id=1994108393&no=3&tn=no&tmp=no'],
-    uncertain: ['coat.tone', 'legs (no race photo of her lower legs)', 'gear.bandages (retirement ceremony only)', 'gear.bitLifter', 'size.withersCm', 'size.build'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロドーベル', 'https://en.wikipedia.org/wiki/Mejiro_Dober', 'https://ja.wikipedia.org/wiki/メジロ牧場', 'https://en.netkeiba.com/db/horse/result/1994108393/', 'https://en.netkeiba.com/db/race/199705030410/', 'https://jra-van.jp/fun/memorial/img/horses/l_1994108393.jpg', 'https://upload.wikimedia.org/wikipedia/commons/9/9f/Mejiro_Dober_19991121R1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/a/a8/Owner_Mejiro_Shouji.svg', 'https://uma-furusato.com/search_horse/0000286632.html', 'https://db.netkeiba.com/show_photo.php?horse_id=1994108393&no=3&tn=no&tmp=no', 'https://db.netkeiba.com/horse/1994108393/'],
+    uncertain: ['coat.tone', 'gear.bitLifter', 'size.withersCm', 'size.build', 'legs.RH height (low-medium)'],
   },
   {
     id: 'seeking-the-pearl', en: 'Seeking the Pearl', jp: 'シーキングザパール', born: 1994, sex: 'female',
@@ -886,22 +886,22 @@ window.HORSES = [
     silks: { owner: '植中倫子 (Uenaka; owner listed 植中倫子→植中昌子, en.netkeiba lists Masako Uenaka)', desc: 'At the 1997 NHK Mile Cup: red body with light-blue stars and light-blue sleeves. By the 1998 Mile CS the silks were crimson with white stars on both body and sleeves, which looks like the change to 植中昌子. Caps follow the JRA bracket colour (orange for 7-枠 in the NHK Mile).', colors: ['#d8283a', '#3aa6dc'] },
     saddleNumber: 13, // 1997 NHK Mile Cup, 7枠13番 (en.netkeiba race page; visible on the saddle cloth in the JRA-VAN photo)
     career: '1996 Daily Hai Sansai S (G2), 1997 New Zealand Trophy (G2), 1997 NHK Mile Cup (G1), 1998 Prix Maurice de Gheest (G1, Deauville; first Japanese-trained winner of a European/French G1); 8 wins from 21 starts',
-    sources: ['https://ja.wikipedia.org/wiki/シーキングザパール', 'https://en.wikipedia.org/wiki/Seeking_the_Pearl', 'https://en.netkeiba.com/db/horse/1994109364/', 'https://en.netkeiba.com/db/horse/result/1994109364/', 'https://en.netkeiba.com/db/race/199705020811/', 'https://jra-van.jp/fun/memorial/img/horses/l_1994109364.jpg', 'https://commons.wikimedia.org/wiki/File:SeekingThePearl-1998-11-22.jpg'],
-    uncertain: ['coat.tone', 'face.type (no frontal photo)', 'legs', 'size.build', 'style.primary', 'gear.bitLifter', 'gear.bandages (paddock only seen)', 'silks.owner', 'silks.colors (the pattern changed between 1997 and 1998)'],
+    sources: ['https://ja.wikipedia.org/wiki/シーキングザパール', 'https://en.wikipedia.org/wiki/Seeking_the_Pearl', 'https://en.netkeiba.com/db/horse/1994109364/', 'https://en.netkeiba.com/db/horse/result/1994109364/', 'https://en.netkeiba.com/db/race/199705020811/', 'https://jra-van.jp/fun/memorial/img/horses/l_1994109364.jpg', 'https://commons.wikimedia.org/wiki/File:SeekingThePearl-1998-11-22.jpg', 'https://db.netkeiba.com/horse/1994109364/'],
+    uncertain: ['coat.tone', 'legs', 'size.build', 'style.primary', 'gear.bitLifter', 'silks.owner'],
   },
   {
     id: 'silence-suzuka', en: 'Silence Suzuka', jp: 'サイレンススズカ', born: 1994, sex: 'male',
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: '栗毛 per ja.wikipedia and en.netkeiba (Chestnut); JBIS returned 403 so it was not checked. In the 1998 race photos he is a rich, mid-to-deep red chestnut, and his mane and tail are the same colour as his coat.' },
     face: { type: 'stripe', notes: 'From photos only. In both 1998 race photos the hood covers his upper face. White shows down the front of the nose from below the hood to the muzzle, which fits the lower end of a stripe/blaze reaching the nostrils. Some of that white may be the white noseband.' },
-    legs: { LF: 'none', RF: 'none', LH: 'sock', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'sock' },
     style: { primary: 'nige', secondary: null, why: 'He led at every corner in all of his 1998 races: Nakayama Kinen, Kinko Sho and Takarazuka Kinen 1-1-1-1 (13 runners), Mainichi Okan 1-1-1, and 1-1 in the 1998 Tenno Sho before he was pulled up. He also led at 1-1-1 in the 1997 Tenno Sho. ja.wiki says he took the lead from the start and drew away (大逃げ).' },
     size: { weightKg: [428, 452], typicalKg: 446, withersCm: null, girthCm: null, cannonCm: null, build: 'compact', notes: 'Race-day weights: 428 at the 1997 Yayoi Sho, 452 at the 1998 Mainichi Okan, 446 at the Takarazuka Kinen. ja.wiki calls him 華奢で小柄 (slight and small), smaller than a normal foal at birth. By age 5 his shoulders had broadened and his chest had deepened. He was light for a colt.' },
-    gear: { hood: true, hoodColors: { main: '#2f8f5f', trim: '#f2f0ea', ears: '#2f8f5f' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#f2f0ea', pompom: '#f2c200', bandages: { fore: '#f2f0ea', hind: null }, notes: 'Green メンコ with white eye-hole trim and green ear covers, a yellow pompom at the poll, a white bridle and green reins. Seen in photos of the 1998 Mainichi Okan (JRA-VAN) and the 1998 Tenno Sho (Commons). ja.wiki says he first wore the green menko at the 1997 Derby to keep him calm. White fore wraps stop at the fetlock above a dark pastern, so they read as bandages. The left hind is white in both photos (bandage or sock is unclear); the right hind is dark. No photo of the Takarazuka Kinen was checked.' },
+    gear: { hood: true, hoodColors: { main: '#2f8f5f', trim: '#f2f0ea', ears: '#2f8f5f' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#f2f0ea', pompom: '#f2c200', bandages: { fore: '#f2f0ea', hind: null }, notes: 'Green メンコ with white eye-hole trim and green ear covers, a yellow pompom at the poll, a white bridle and green reins. Seen in photos of the 1998 Mainichi Okan (JRA-VAN) and the 1998 Tenno Sho (Commons). ja.wiki says he first wore the green menko at the 1997 Derby to keep him calm. White fore wraps stop at the fetlock above a dark pastern, so they read as bandages. The white hind is his right hind, with an irregular top over a pale hoof (white hair, not a bandage; netkeiba near-front and right-side paddock photos); the left hind is dark. No photo of the Takarazuka Kinen was checked.' },
     silks: { owner: '永井啓弍 (Keiji Nagai)', desc: '緑、黄袖緑一本輪: green body, yellow sleeves with a single green hoop', colors: ['#17a06a', '#f5d000'] },
     saddleNumber: 13, // 1998 Takarazuka Kinen: frame 8, horse 13 (en.netkeiba race page and ja.wiki table)
     career: '1998 Takarazuka Kinen (G1); 1998 Nakayama Kinen, Kinko Sho, Mainichi Okan (G2); 1998 Kokura Daishoten (G3, run at Chukyo); fatally injured while leading the 1998 Tenno Sho (Autumn)',
-    sources: ['https://ja.wikipedia.org/wiki/サイレンススズカ', 'https://en.netkeiba.com/db/horse/1994103997/', 'https://en.netkeiba.com/db/race/199809030811/', 'https://ja.wikipedia.org/wiki/永井啓弍', 'https://jra-van.jp/fun/memorial/img/silks/382004.gif', 'https://jra-van.jp/fun/memorial/img/horses/l_1994103997.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/d0/Silence_Suzuka.jpg'],
-    uncertain: ['face.type (the hood covers the upper face)', 'legs (LH white: a sock or a bandage)', 'gear.bandages', 'gear.bridle', 'gear.hoodColors', 'size.build', 'coat.tone'],
+    sources: ['https://ja.wikipedia.org/wiki/サイレンススズカ', 'https://en.netkeiba.com/db/horse/1994103997/', 'https://en.netkeiba.com/db/race/199809030811/', 'https://ja.wikipedia.org/wiki/永井啓弍', 'https://jra-van.jp/fun/memorial/img/silks/382004.gif', 'https://jra-van.jp/fun/memorial/img/horses/l_1994103997.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/d0/Silence_Suzuka.jpg', 'https://db.netkeiba.com/horse/1994103997/'],
+    uncertain: ['face.type (the hood covers the upper face)', 'gear.bandages', 'gear.bridle', 'gear.hoodColors', 'size.build', 'coat.tone'],
   },
   {
     id: 'stay-gold', en: 'Stay Gold', jp: 'ステイゴールド', born: 1994, sex: 'male',
@@ -909,13 +909,13 @@ window.HORSES = [
     face: { type: 'star-stripe', notes: 'Small star in the middle of the forehead plus a very thin, broken, slightly off-centre stripe partway down the nose (photo: netkeiba stud close-ups). Only the star shows in race photos (2000 Meguro Kinen, JRA-VAN).' },
     legs: { LF: 'pastern', RF: 'coronet', LH: 'none', RH: 'none' },
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba first-corner position is about 45% of the field on median (Meguro Kinen 9/15, 2000 Takarazuka 11/11, 2000 Arima 12/16; HK Vase 6th from the back, then a late run to win by a head). He sometimes raced up with the pace (2001 Nikkei Shinshun Hai 3-3-3-3, 2001 Tenno Sho Autumn 2-4-4, 2000 JC 1-1-1-1).' },
-    size: { weightKg: [408, 436], typicalKg: 430, withersCm: 160, girthCm: null, cannonCm: null, build: 'compact', notes: 'Famously small: 408 kg (1998 Nikkei Sho) to 436 kg (2001 Nikkei Shinshun Hai). ja.wikipedia says 小柄な体躯. Weighed 430 kg in the 2000 Meguro Kinen and the 2001 HK Vase. Withers 15.3 hh (160 cm) comes from en.wikipedia only.' },
+    size: { weightKg: [408, 436], typicalKg: 430, withersCm: 161, girthCm: null, cannonCm: null, build: 'compact', notes: 'Famously small: 408 kg (1998 Nikkei Sho) to 436 kg (2001 Nikkei Shinshun Hai). ja.wikipedia says 小柄な体躯. Weighed 430 kg in the 2000 Meguro Kinen and the 2001 HK Vase. Withers 15.3 hh (160 cm) comes from en.wikipedia only. Measured as an adult at stud: 体高 161 cm (JRHA Stallions in Japan 2026, listed as a pensioned sire (功労馬)); the earlier figure here was 160 cm.' },
     gear: { hood: true, hoodColors: { main: '#1c2752', trim: '#1c2752', ears: '#1c2752' }, blinkers: true, shadowRoll: false, bitLifter: false, bridle: '#f2f0ea', pompom: null, bandages: null, notes: 'Per ja.wikipedia, a left-eye-only blinker was fitted from the 2001 Japan Cup to stop him drifting left, and was presumably kept for the HK Vase, where Take guarded against a left drift (the engine draws both cups). The navy hood with ear covers comes from the 1999 Arima Kinen photo (Commons). He raced bare-headed in the 2000 Meguro Kinen (JRA-VAN). White bridle throughout. Not photo-confirmed for the HK Vase: the hood colour and the blinker itself.' },
     silks: { owner: '社台レースホース (Shadai Race Horse)', desc: '黄、黒縦縞、袖青一本輪: yellow with black vertical stripes, yellow sleeves with one blue hoop', colors: ['#f2c500', '#111111', '#1f4fa0'] },
     saddleNumber: 9, // 2001 Hong Kong Vase (his last race and most famous win; en.netkeiba race 2001G0121605); he wore the "9 STAY GOLD" Vase cloth at his 2002 retirement ceremony
     career: '2001 Hong Kong Vase (G1), 2001 Dubai Sheema Classic (G2, then), 2001 Nikkei Shinshun Hai (G2), 2000 Meguro Kinen (G2). 2nd in the 1998 Tenno Sho (Spring and Autumn), 1998 Takarazuka Kinen and 1999 Tenno Sho (Autumn). 7 wins from 50 starts.',
-    sources: ['https://ja.wikipedia.org/wiki/ステイゴールド_(競走馬)', 'https://en.netkeiba.com/db/horse/result/1994108729/', 'https://en.netkeiba.com/db/race/2001G0121605/', 'https://db.netkeiba.com/horse/1994108729/', 'https://db.netkeiba.com/show_photo.php?horse_id=1994108729&no=14319&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1994108729&no=11996&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1994108729&no=11583&tn=no&tmp=no', 'https://jra-van.jp/fun/memorial/img/horses/l_1994108729.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/d9/Stay_Gold_19991226P1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/e/ec/Staygold.jpg', 'https://ja.wikipedia.org/wiki/社台レースホース', 'https://en.wikipedia.org/wiki/Stay_Gold_(horse)'],
-    uncertain: ['face.type', 'legs (small stud and paddock photos)', 'gear.hood and hoodColors (1999 Arima photo; not confirmed for the HK Vase)', 'gear.blinkers (left eye only; drawn as a pair)', 'gear.bitLifter', 'size.withersCm (en.wikipedia only)'],
+    sources: ['https://ja.wikipedia.org/wiki/ステイゴールド_(競走馬)', 'https://en.netkeiba.com/db/horse/result/1994108729/', 'https://en.netkeiba.com/db/race/2001G0121605/', 'https://db.netkeiba.com/horse/1994108729/', 'https://db.netkeiba.com/show_photo.php?horse_id=1994108729&no=14319&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1994108729&no=11996&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1994108729&no=11583&tn=no&tmp=no', 'https://jra-van.jp/fun/memorial/img/horses/l_1994108729.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/d9/Stay_Gold_19991226P1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/e/ec/Staygold.jpg', 'https://ja.wikipedia.org/wiki/社台レースホース', 'https://en.wikipedia.org/wiki/Stay_Gold_(horse)', 'https://www.jrha.or.jp/stallion/horse/?name=Stay_Gold'],
+    uncertain: ['gear.blinkers (left eye only; drawn as a pair)', 'gear.bitLifter'],
   },
   {
     id: 'taiki-shuttle', en: 'Taiki Shuttle', jp: 'タイキシャトル', born: 1994, sex: 'male',
@@ -928,8 +928,8 @@ window.HORSES = [
     silks: { owner: '大樹ファーム (Taiki Farm)', desc: 'Green body with scattered white stars; green sleeves with white vertical stripes; white breeches (from race photos; JRA G1 caps follow the 枠 colour)', colors: ['#1d6b3a', '#ffffff'] },
     saddleNumber: 2, // 1998 Yasuda Kinen: 枠1 馬番2 (JRA G1 archive; the 1998 Mile CS was 枠6 馬番9)
     career: '13 starts, 11 wins: 1997 Unicorn S, Swan S, Mile Championship, Sprinters S; 1998 Keio Hai Spring Cup, Yasuda Kinen, Prix Jacques le Marois (G1, France), Mile Championship; 1998 JRA Horse of the Year',
-    sources: ['https://ja.wikipedia.org/wiki/タイキシャトル', 'https://en.wikipedia.org/wiki/Taiki_Shuttle', 'https://en.netkeiba.com/db/horse/result/1994109686/', 'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda1998.html', 'https://www.jra.go.jp/datafile/seiseki/g1/mile/result/mile1998.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1994109686.jpg', 'https://upload.wikimedia.org/wikipedia/commons/9/9f/Taiki_Shuttle.jpg', 'https://upload.wikimedia.org/wikipedia/commons/1/1c/TaikiShuttle-1998-11-22.jpg', 'https://upload.wikimedia.org/wikipedia/commons/e/ef/15th-MileChampionship.jpg'],
-    uncertain: ['legs.LH (one white hind to above the fetlock in two race photos; side read from the gait)', 'size.build', 'gear.bridle', 'silks.desc', 'silks.colors', 'coat.mane'],
+    sources: ['https://ja.wikipedia.org/wiki/タイキシャトル', 'https://en.wikipedia.org/wiki/Taiki_Shuttle', 'https://en.netkeiba.com/db/horse/result/1994109686/', 'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda1998.html', 'https://www.jra.go.jp/datafile/seiseki/g1/mile/result/mile1998.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1994109686.jpg', 'https://upload.wikimedia.org/wikipedia/commons/9/9f/Taiki_Shuttle.jpg', 'https://upload.wikimedia.org/wikipedia/commons/1/1c/TaikiShuttle-1998-11-22.jpg', 'https://upload.wikimedia.org/wikipedia/commons/e/ef/15th-MileChampionship.jpg', 'https://commons.wikimedia.org/wiki/File:TaikiShuttle-1998-11-22.jpg'],
+    uncertain: ['size.build', 'gear.bridle', 'silks.desc', 'silks.colors', 'coat.mane'],
   },
   {
     id: 'el-condor-pasa', en: 'El Condor Pasa', jp: 'エルコンドルパサー', born: 1995, sex: 'male',
@@ -942,37 +942,37 @@ window.HORSES = [
     silks: { owner: '渡邊隆 (Takashi Watanabe)', desc: 'Yellow body, one blue hoop, red sleeves. The cap was the frame colour in Japan (green in the Japan Cup) and red with blue in France.', colors: ['#f7d417', '#1f3fae', '#d81e34'] },
     saddleNumber: 11, // 1998 Japan Cup (JRA G1 archive, en.netkeiba race page)
     career: '1998 NHK Mile Cup (G1), 1998 Japan Cup (G1), 1999 Grand Prix de Saint-Cloud (G1), 1999 Prix Foy (G2); 2nd in the 1999 Arc by half a length; 1999 JRA Horse of the Year',
-    sources: ['https://ja.wikipedia.org/wiki/エルコンドルパサー', 'https://en.wikipedia.org/wiki/El_Condor_Pasa_(horse)', 'https://en.netkeiba.com/db/horse/1995108742/', 'https://db.netkeiba.com/horse/result/1995108742/', 'https://en.netkeiba.com/db/race/199805050810/', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc1998.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1995108742.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/1998-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/f/fb/El_Condor_Pasa_19991128I1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/7/7f/Owner_Watanabe_Takashi.svg', 'https://media.gettyimages.com/id/1175328288/photo/hippisme-arc.jpg', 'https://media.gettyimages.com/id/1554480/photo/arc-x.jpg'],
-    uncertain: ['size.withersCm', 'silks.colors (netkeiba and JRA-VAN link a blue-and-white silks image; race photos and Commons show yellow, blue and red)', 'gear.hood (no photo of his 1997-98 races)'],
+    sources: ['https://ja.wikipedia.org/wiki/エルコンドルパサー', 'https://en.wikipedia.org/wiki/El_Condor_Pasa_(horse)', 'https://en.netkeiba.com/db/horse/1995108742/', 'https://db.netkeiba.com/horse/result/1995108742/', 'https://en.netkeiba.com/db/race/199805050810/', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc1998.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1995108742.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/1998-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/f/fb/El_Condor_Pasa_19991128I1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/7/7f/Owner_Watanabe_Takashi.svg', 'https://media.gettyimages.com/id/1175328288/photo/hippisme-arc.jpg', 'https://media.gettyimages.com/id/1554480/photo/arc-x.jpg', 'https://db.netkeiba.com/horse/1995108742/'],
+    uncertain: ['size.withersCm'],
   },
   {
     id: 'grass-wonder', en: 'Grass Wonder', jp: 'グラスワンダー', born: 1995, sex: 'male',
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: 'Registered 栗毛 / Chestnut (ja.wikipedia, en.netkeiba). Photos show a bright red-gold chestnut, with the mane and tail the same shade or a little darker.' },
     face: { type: 'star', notes: 'Small, slightly irregular white star in the middle of the forehead. No stripe or snip. en.wikipedia: "a chestnut horse with a white star"; the size comes from the JRA-VAN 1999 Arima photo.' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'coronet' },
     style: { primary: 'sashi', secondary: 'senko', why: 'Position at the first corner in his G1s: 7th of 15 (1997 Asahi Hai), 8th of 16 (1998 Arima), 6th of 12 (1999 Takarazuka), 11th of 14 (1999 Arima). From there he made a long sweeping move from the 3rd corner (8-8-6-4, 6-6-6-2, 11-10-7-3). ja.wikipedia: "第3コーナーから先団に進出". He sat 2nd in two of his 2yo wins (2-2-2-2, 2-2) and was 4-3-3-3 in the 1998 AR Kyowakoku Cup.' },
-    size: { weightKg: [480, 530], typicalKg: 500, withersCm: 161, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Weighed 480 kg on debut, 486 kg for the Asahi Hai, 498 kg (1998 Arima), 504 kg (1999 Takarazuka) and 512 kg (1999 Arima), with a peak of 530 kg (2000 Nikkei Sho). Withers 15.3½ hh per en.wikipedia (about 161 cm). Trainer Ogata praised his high hocks, well-laid shoulder and very developed hindquarters.' },
+    size: { weightKg: [480, 530], typicalKg: 500, withersCm: 161, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Weighed 480 kg on debut, 486 kg for the Asahi Hai, 498 kg (1998 Arima), 504 kg (1999 Takarazuka) and 512 kg (1999 Arima), with a peak of 530 kg (2000 Nikkei Sho). Withers 15.3½ hh per en.wikipedia (about 161 cm). Trainer Ogata praised his high hocks, well-laid shoulder and very developed hindquarters. The JRHA Stallions in Japan 2026 gives the same 体高 161 cm.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#e8862a', pompom: null, bandages: { fore: '#f2f0ea', hind: null }, notes: 'At the 1999 Arima Kinen (JRA-VAN memorial photo and the Commons paddock photo): no hood, no shadow roll or blinkers, a plain noseband, an orange bridle and reins with yellow edging, white bandages on both forelegs and bare hind legs. Gear in his other races was not checked.' },
     silks: { owner: '半沢（有） (Hanzawa Co., Ltd.)', desc: 'White, red sash, blue sleeves with a red hoop', colors: ['#f2f0ea', '#d22630', '#2a5bd7'] },
     saddleNumber: 7, // 1999 Arima Kinen (JRA G1 archive)
     career: '1997 Asahi Hai Sansai Stakes; 1998 Arima Kinen; 1999 Takarazuka Kinen; 1999 Arima Kinen (beat Special Week by a nose); also 1999 Mainichi Okan, 1999 Keio Hai Spring Cup and 1997 Keio Hai Sansai Stakes. 15 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/グラスワンダー', 'https://en.netkeiba.com/db/horse/1995108676/', 'https://db.netkeiba.com/horse/result/1995108676/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima1999.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1995108676.jpg', 'https://upload.wikimedia.org/wikipedia/commons/8/86/Grass_Wonder_19991226.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=1995108676&no=1&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1995108676&no=4&tn=no&tmp=no', 'https://rcdnv2.netkeiba.com/img/db/colours/541800.gif', 'https://en.wikipedia.org/wiki/Grass_Wonder'],
-    uncertain: ['legs.LH / legs.RH (grass hides the hind coronets; maybe a small white spot)', 'gear.bridle', 'gear (1999 Arima photos only)', 'size.build', 'silks.desc (the red sleeve hoop from a 40 px image)'],
+    sources: ['https://ja.wikipedia.org/wiki/グラスワンダー', 'https://en.netkeiba.com/db/horse/1995108676/', 'https://db.netkeiba.com/horse/result/1995108676/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima1999.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1995108676.jpg', 'https://upload.wikimedia.org/wikipedia/commons/8/86/Grass_Wonder_19991226.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=1995108676&no=1&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1995108676&no=4&tn=no&tmp=no', 'https://rcdnv2.netkeiba.com/img/db/colours/541800.gif', 'https://en.wikipedia.org/wiki/Grass_Wonder', 'https://db.netkeiba.com/horse/1995108676/', 'https://www.jrha.or.jp/stallion/horse/?name=Grass_Wonder'],
+    uncertain: ['gear.bridle', 'gear (1999 Arima photos only)', 'size.build', 'silks.desc (the red sleeve hoop from a 40 px image)'],
   },
   // ---- Batch 9 (2026-10): #68–75, foaled 1995–96 ----
   {
     id: 'king-halo', en: 'King Halo', jp: 'キングヘイロー', born: 1995, sex: 'male',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: 'Bay (ja.wikipedia, en.netkeiba). Photos show a red-brown bay with a black mane and tail.' },
     face: { type: 'none', notes: 'Not stated in any text source. In the 2000 photos (hooded) the muzzle below the hood is plain bay, so a blaze or snip is unlikely. The forehead is hidden by the hood, so a star cannot be ruled out. The 1997 debut photo shows him in profile only.' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'fetlock', RH: 'fetlock' },
     style: { primary: 'sashi', secondary: 'senko', why: 'Across his 25 graded starts his median first-corner position was about 0.31 of the field. He raced up with the pace as a classic colt: 4th of 18 into the first corner of the Satsuki Sho and in front for the whole 1998 Derby. As a sprinter-miler (late 1999 to 2000) he raced mid-pack or further back: 7-10 of 17 in the Takamatsunomiya Kinen, 15-15 of 16 in the Sprinters S. ja.wikipedia says he won his G1 by running down the leaders from the widest draw (大外から…差し切って).' },
-    size: { weightKg: [470, 494], typicalKg: 490, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: '470 kg at his 1997 debut, the 1998 Derby and the 1999 Takarazuka Kinen. Up to 494 kg from late 1999. 490 kg (-4) when he won the 2000 Takamatsunomiya Kinen (en.netkeiba, JRA result).' },
+    size: { weightKg: [470, 494], typicalKg: 490, withersCm: 165, girthCm: null, cannonCm: null, build: 'average', notes: '470 kg at his 1997 debut, the 1998 Derby and the 1999 Takarazuka Kinen. Up to 494 kg from late 1999. 490 kg (-4) when he won the 2000 Takamatsunomiya Kinen (en.netkeiba, JRA result). Measured: 体高 165 cm (As an adult stallion, from the JRHA (日本競走馬協会) \'Stallions in Japan\' catalogue, where he is listed as a pensioned stallion (繋養場所：功労馬). The 2026 and 2020 pedigree PDFs give the same height. No measurement date is given, and there are no girth or cannon figures).' },
     gear: { hood: true, hoodColors: { main: '#22a99a', trim: '#22a99a', ears: '#22a99a' }, blinkers: false, shadowRoll: '#1f9a6a', bitLifter: false, bridle: '#f2f0ea', pompom: null, bandages: null, notes: '2000 Takamatsunomiya Kinen (JRA-VAN and JRA photos): a teal or emerald-green menko with white polka dots on the crown and ear covers, matching the owner silks, plus a green sheepskin shadow roll. At his 1997 debut (Commons photo) he had no hood, a white shadow roll and a white noseband and bridle. The small 2000 winner-circle photo shows white on one hind lower leg that could not be settled as a marking or a bandage. The debut photo shows dark hind pasterns.' },
     silks: { owner: '浅川吉男 (Yoshio Asakawa; Kyowa Farm founder)', desc: '緑、青袖、白玉霰: green body and blue sleeves, both with white spots', colors: ['#12a33f', '#1a5fd0', '#ffffff'] },
     saddleNumber: 13, // 2000 Takamatsunomiya Kinen, 7枠13番 (JRA G1 archive + en.netkeiba)
     career: 'G1 win: 2000 Takamatsunomiya Kinen. Other wins: 1997 Tokyo Sports Hai Sansai S. (G3), 1999 Tokyo Shimbun Hai (G3) and Nakayama Kinen (G2). Placed 2nd in the 1998 Satsuki Sho and the 1999 Mile Championship. Record: 27 starts, 6 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/キングヘイロー', 'https://en.wikipedia.org/wiki/King_Halo', 'https://en.netkeiba.com/db/horse/result/1995104427/', 'https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2000.html', 'https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/photo/2000-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/photo/2000-2.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1995104427.jpg', 'https://jra-van.jp/fun/memorial/img/silks/520005.gif', 'https://upload.wikimedia.org/wikipedia/commons/d/dc/King_Halo_2_19971005.JPG', 'https://ja.wikipedia.org/wiki/協和牧場'],
-    uncertain: ['face.type (the hood hides the forehead)', 'legs (one hind lower leg white in a small photo: marking or bandage)', 'gear.hoodColors (white polka dots not drawn)', 'gear.bridle', 'gear.bitLifter', 'size.build'],
+    sources: ['https://ja.wikipedia.org/wiki/キングヘイロー', 'https://en.wikipedia.org/wiki/King_Halo', 'https://en.netkeiba.com/db/horse/result/1995104427/', 'https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2000.html', 'https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/photo/2000-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/photo/2000-2.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1995104427.jpg', 'https://jra-van.jp/fun/memorial/img/silks/520005.gif', 'https://upload.wikimedia.org/wikipedia/commons/d/dc/King_Halo_2_19971005.JPG', 'https://ja.wikipedia.org/wiki/協和牧場', 'https://uma-furusato.com/search_horse/0000294840.html?gallery', 'https://www.jbis.or.jp/horse/0000294840/', 'https://www.jrha.or.jp/stallion/horse/?name=King_Halo', 'https://cdn.jrha.or.jp/stallion_2026/pdf/kettou/King_Halo.pdf', 'https://cdn.jrha.or.jp/stallion_2020/pdf/kettou/King_Halo.pdf'],
+    uncertain: ['gear.hoodColors (white polka dots not drawn)', 'gear.bridle', 'gear.bitLifter', 'size.build', 'legs.LH height (pastern or fetlock; checkers split 2-2, the white sits a little lower than on the RH)'],
   },
   {
     id: 'phalaenopsis', en: 'Phalaenopsis', jp: 'ファレノプシス', born: 1995, sex: 'female',
@@ -985,8 +985,8 @@ window.HORSES = [
     silks: { owner: 'ノースヒルズマネジメント (North Hills Management)', desc: 'Light blue (deep sky blue) body with red cross-sashes (十字襷) and red sleeves', colors: ['#00bfff', '#e60033'] },
     saddleNumber: 9, // 1998 Oka Sho: bracket 5, horse no. 9 (en.netkeiba race page; the saddle cloth reads 9 in the JRA-VAN photo)
     career: '1998 Oka Sho (G1), 1998 Shuka Sho (G1), 2000 Queen Elizabeth II Cup (G1, final race); 1998 Rose S (G2); JRA Best 3yo Filly 1998 and Best Older Filly/Mare 2000; 16 starts, 7 wins',
-    sources: ['https://db.sp.netkeiba.com/horse/1995105092/', 'https://db.netkeiba.com/horse/result/1995105092/', 'https://en.netkeiba.com/db/horse/1995105092/', 'https://en.netkeiba.com/db/race/199809020611/', 'https://ja.wikipedia.org/wiki/ファレノプシス_(競走馬)', 'https://en.wikipedia.org/wiki/Phalaenopsis_(horse)', 'https://jra-van.jp/fun/memorial/img/horses/l_1995105092.jpg', 'https://upload.wikimedia.org/wikipedia/commons/c/c1/Phalaenopsis_%28Thoroughbred%29.jpg', 'https://upload.wikimedia.org/wikipedia/commons/7/72/Phalaenopsis-1997-11-30.jpg', 'https://upload.wikimedia.org/wikipedia/commons/f/f8/Owner_North_Hills.svg'],
-    uncertain: ['coat.reg (netkeiba 黒鹿毛, ja.wikipedia 鹿毛)', 'face.type (the browband hides the forehead)', 'legs', 'gear.bitLifter', 'gear.browband (red-and-white, drawn red)', 'silks.desc', 'size.typicalKg'],
+    sources: ['https://db.sp.netkeiba.com/horse/1995105092/', 'https://db.netkeiba.com/horse/result/1995105092/', 'https://en.netkeiba.com/db/horse/1995105092/', 'https://en.netkeiba.com/db/race/199809020611/', 'https://ja.wikipedia.org/wiki/ファレノプシス_(競走馬)', 'https://en.wikipedia.org/wiki/Phalaenopsis_(horse)', 'https://jra-van.jp/fun/memorial/img/horses/l_1995105092.jpg', 'https://upload.wikimedia.org/wikipedia/commons/c/c1/Phalaenopsis_%28Thoroughbred%29.jpg', 'https://upload.wikimedia.org/wikipedia/commons/7/72/Phalaenopsis-1997-11-30.jpg', 'https://upload.wikimedia.org/wikipedia/commons/f/f8/Owner_North_Hills.svg', 'https://www.jbis.or.jp/horse/0000295505/', 'https://uma-furusato.com/search_horse/0000295505.html?gallery'],
+    uncertain: ['gear.bitLifter', 'gear.browband (red-and-white, drawn red)', 'silks.desc', 'size.typicalKg'],
   },
   {
     id: 'seiun-sky', en: 'Seiun Sky', jp: 'セイウンスカイ', born: 1995, sex: 'male',
@@ -1000,26 +1000,26 @@ window.HORSES = [
     saddleNumber: 4, // 1998 Kikuka Sho, 2枠4番 of 17 (en.netkeiba race page); he was 2枠3番 in the 1998 Satsuki Sho
     career: '1998 Satsuki Sho (G1), 1998 Kikuka Sho (G1, wire-to-wire, record 3:03.2), 1998 Kyoto Daishoten (G2), 1999 Nikkei Sho (G2), 1999 Sapporo Kinen (G2); 13 starts, 7 wins',
     sources: ['https://ja.wikipedia.org/wiki/セイウンスカイ', 'https://en.netkeiba.com/db/horse/1995107393/', 'https://db.netkeiba.com/horse/result/1995107393/', 'https://en.netkeiba.com/db/race/199808060211/', 'https://upload.wikimedia.org/wikipedia/commons/3/37/SeiunSky-1998-11-8.jpg', 'https://upload.wikimedia.org/wikipedia/commons/4/44/59th-kikka-shou.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1995107393.jpg', 'https://jra-van.jp/fun/memorial/img/silks/85800.gif', 'https://ja.wikipedia.org/wiki/西山牧場', 'https://ja.wikipedia.org/wiki/西山正行'],
-    uncertain: ['coat.greyness (photos)', 'face.type (no white can be told apart on the grey coat)', 'legs', 'silks.colors (the hoops look teal in photos; sources say blue or purple)', 'silks.owner', 'gear.bridle', 'size.withersCm'],
+    uncertain: ['face.type (no white can be told apart on the grey coat)', 'legs', 'silks.colors (the hoops look teal in photos; sources say blue or purple)', 'silks.owner', 'gear.bridle', 'size.withersCm'],
   },
   {
     id: 'special-week', en: 'Special Week', jp: 'スペシャルウィーク', born: 1995, sex: 'male',
     coat: { reg: '黒鹿毛', key: 'kurokage', greyness: null, tone: 0, mane: null, notes: '黒鹿毛 on ja.wikipedia; netkeiba says "Dark Bay"; en.wikipedia says "brown". Race photos show a dark brown body with black points. JBIS was not checked (403).' },
-    face: { type: 'star-stripe', notes: 'Photos (1998 Derby JRA-VAN and JRA images, 1999 JC JRA image): white from the forehead running as a narrow stripe down the nasal bone toward the nostrils. en.wikipedia calls it "a white blaze". No Japanese text source found.' },
+    face: { type: 'star-stripe-snip', notes: 'Stud close-up (uma-furusato): a broad irregular star running into a stripe that narrows under the noseband and ends as a white snip between the nostrils. en.wikipedia calls it "a white blaze".' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' },
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba 通過: Satsuki 15-15-13-8/18, Derby 10-10-10-8/18, Kikuka 10-10-9-8/17, 1999 Tenno Sho Autumn 14-14-12/17, 1999 JC 9-10-9-6/14, Arima 14-14-11-5/14. In spring 1999 he raced prominently: AJCC 4-4-3-3/11, Hanshin Daishoten 3-2-2-1/9, Tenno Sho Spring 3-3-3-2/12, Takarazuka 4-4-3-1/12. ja.wiki on the 1999 Tenno Sho Autumn: 「道中は後方につけて、直線に入ると末脚を披露し」.' },
-    size: { weightKg: [464, 486], typicalKg: 468, withersCm: 167, girthCm: null, cannonCm: null, build: 'average', notes: 'Weights from en.netkeiba: 464 at his debut (1997) and the 1999 Arima; 486 at the 1999 Kyoto Daishoten. He weighed 468 in both the 1998 Derby and the 1999 JC, and 470 (-16) in the 1999 Tenno Sho Autumn (ja.wiki says the stable "体を絞った"). The 167 cm withers height comes from en.wikipedia only ("16.1¾ hands").' },
+    size: { weightKg: [464, 486], typicalKg: 468, withersCm: 167, girthCm: null, cannonCm: null, build: 'average', notes: 'Weights from en.netkeiba: 464 at his debut (1997) and the 1999 Arima; 486 at the 1999 Kyoto Daishoten. He weighed 468 in both the 1998 Derby and the 1999 JC, and 470 (-16) in the 1999 Tenno Sho Autumn (ja.wiki says the stable "体を絞った"). The 167 cm withers height comes from en.wikipedia only ("16.1¾ hands"). The JRHA Stallions in Japan 2026 gives the same 体高 167 cm.' },
     gear: { hood: false, hoodColors: { main: '#884898', trim: '#884898', ears: '#884898' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#2a2a3a', browband: '#f2f0ea', pompom: null, bandages: null, notes: 'Bare head (no メンコ) in the 1998 Derby (JRA-VAN and JRA photos) and the 1999 Japan Cup (JRA photo). Dark navy/near-black bridle with a white-and-purple browband (Derby photo). He wore a purple hood with purple ear covers (trim colour not readable) in the 1999 Tenno Sho Autumn (Commons photo); hoodColors records it.' },
     silks: { owner: '臼田浩義 (Hiroyoshi Usuda)', desc: '紫、白鋸歯形: purple body and sleeves, with a white yoke over the shoulders whose lower edge is a sawtooth/zigzag that carries across the upper sleeves (JRA-VAN silks image, Derby photo)', colors: ['#884898', '#ffffff'] },
     saddleNumber: 5, // 1998 Tokyo Yushun (Japanese Derby), 枠3 馬番5 of 18 (en.netkeiba race page + JRA G1 archive); he was No.13 in the 1999 Japan Cup
     career: '1998 Tokyo Yushun (Japanese Derby); 1999 Tenno Sho (Spring), Tenno Sho (Autumn), Japan Cup; 10 wins from 17 starts',
-    sources: ['https://en.netkeiba.com/db/horse/1995103211/', 'https://en.netkeiba.com/db/horse/result/1995103211/', 'https://en.netkeiba.com/db/race/199805030609/', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby1998.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/1998-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/1999-1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1995103211.jpg', 'https://jra-van.jp/fun/memorial/img/silks/430006.gif', 'https://ja.wikipedia.org/wiki/スペシャルウィーク', 'https://ja.wikipedia.org/wiki/臼田浩義', 'https://en.wikipedia.org/wiki/Special_Week', 'https://upload.wikimedia.org/wikipedia/commons/b/bf/Special_Week_19991031.jpg', 'https://upload.wikimedia.org/wikipedia/commons/3/36/Owner_Usuda_Hiroyoshi.svg'],
-    uncertain: ['face.type (small race photos)', 'legs (one hind pastern white; the side is a guess)', 'size.withersCm (en.wikipedia only)', 'gear.bridle'],
+    sources: ['https://en.netkeiba.com/db/horse/1995103211/', 'https://en.netkeiba.com/db/horse/result/1995103211/', 'https://en.netkeiba.com/db/race/199805030609/', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby1998.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/1998-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/1999-1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1995103211.jpg', 'https://jra-van.jp/fun/memorial/img/silks/430006.gif', 'https://ja.wikipedia.org/wiki/スペシャルウィーク', 'https://ja.wikipedia.org/wiki/臼田浩義', 'https://en.wikipedia.org/wiki/Special_Week', 'https://upload.wikimedia.org/wikipedia/commons/b/bf/Special_Week_19991031.jpg', 'https://upload.wikimedia.org/wikipedia/commons/3/36/Owner_Usuda_Hiroyoshi.svg', 'https://uma-furusato.com/search_horse/0000293624.html?gallery', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1995103211', 'https://www.jrha.or.jp/stallion/horse/?name=Special_Week'],
+    uncertain: ['gear.bridle'],
   },
   {
     id: 'tsurumaru-tsuyoshi', en: 'Tsurumaru Tsuyoshi', jp: 'ツルマルツヨシ', born: 1995, sex: 'male', // entire while racing; gelded in 2001 to become a Kyoto lead pony
     coat: { reg: '黒鹿毛', key: 'kurokage', greyness: null, tone: 0, mane: null, notes: '黒鹿毛 per ja.wikipedia and meiba.jp (JBIS 403). Looks almost black in the 1999 Kyoto Daishoten photo, with a dark brown flank and muzzle in the BTC standing photo.' },
-    face: { type: 'none', notes: 'photo: no white visible in the 1999 Kyoto Daishoten finish photo (JRA), the BTC side-on standing photo, or the 2006/2007 Kyoto lead-pony photos. No text source mentions markings; no clear frontal view, so a tiny star cannot be ruled out. The netkeiba show_photo images for this id show a chestnut (a different horse) and were discarded.' },
+    face: { type: 'star', notes: 'A small, crisp white star just under the forelock (uma-furusato head close-up); no stripe or snip. Not visible side-on in race photos.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // photo: all four dark to the hoof in the 1999 race photo and the BTC photo; the white lower legs in 2006-07 lead-pony photos are white leg boots
     style: { primary: 'sashi', secondary: 'senko', why: 'Graded-race first-corner positions: Kitakyushu Kinen 9/14, Asahi CC 5/12 (won from 8th at the final corner), Kyoto Daishoten 99 3/10 (won from 4th), Tenno Sho Autumn 10/17, Arima 99 7/14, Kyoto Daishoten 00 5/12, Arima 00 8/16. Mostly mid-pack and closing; sat up handy in small fields.' },
     size: { weightKg: [494, 514], typicalKg: 498, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Raced at 498 kg in both graded wins (1999 Asahi CC and Kyoto Daishoten). Min 494 (1999 Mikawa Tokubetsu); max 514 at his May 1998 debut (read from the garbled JP netkeiba table). Mostly about 500 kg; ja.wikipedia notes 体質の弱さ, which kept his starts sparse.' },
@@ -1027,8 +1027,8 @@ window.HORSES = [
     silks: { owner: '鶴田任男 (Takao Tsuruta)', desc: '紫、黄山形二本輪、桃袖: purple body with two yellow chevron hoops, pink sleeves (confirmed in the 1999 Kyoto Daishoten photo)', colors: ['#8a5cc0', '#f2c418', '#ec6aa8'] },
     saddleNumber: 4, // 1999 Kyoto Daishoten (G2), frame 4, horse no. 4 (en.netkeiba race 199908040211; "4" visible on the saddle cloth in the JRA finish photo)
     career: '1999 Asahi Challenge Cup (G3) and 1999 Kyoto Daishoten (G2, beating Mejiro Bright and T.M. Opera O); 4th in the 1999 Arima Kinen; 11 starts, 5 wins; Kyoto Racecourse lead pony 2002-07',
-    sources: ['https://ja.wikipedia.org/wiki/ツルマルツヨシ', 'https://en.netkeiba.com/db/horse/1995108246/', 'https://db.netkeiba.com/horse/result/1995108246/', 'https://en.netkeiba.com/db/race/199908040211/', 'https://ja.wikipedia.org/wiki/鶴田任男', 'https://www.meiba.jp/horses/view/1995108246/', 'https://www.meiba.jp/img/horse/123/95108246_01_01.jpg', 'https://www.meiba.jp/img/horse/124/95108246_01_02.jpg', 'https://commons.wikimedia.org/wiki/File:Tsurumaru-Tsuyoshi_DSCN2874-2_20061112.JPG', 'https://ameblo.jp/save244/entry-12321423740.html', 'https://en.wikipedia.org/wiki/Tsurumaru_Tsuyoshi'],
-    uncertain: ['face.type (no frontal view)', 'size.build', 'gear.bridle', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ツルマルツヨシ', 'https://en.netkeiba.com/db/horse/1995108246/', 'https://db.netkeiba.com/horse/result/1995108246/', 'https://en.netkeiba.com/db/race/199908040211/', 'https://ja.wikipedia.org/wiki/鶴田任男', 'https://www.meiba.jp/horses/view/1995108246/', 'https://www.meiba.jp/img/horse/123/95108246_01_01.jpg', 'https://www.meiba.jp/img/horse/124/95108246_01_02.jpg', 'https://commons.wikimedia.org/wiki/File:Tsurumaru-Tsuyoshi_DSCN2874-2_20061112.JPG', 'https://ameblo.jp/save244/entry-12321423740.html', 'https://en.wikipedia.org/wiki/Tsurumaru_Tsuyoshi', 'https://uma-furusato.com/search_horse/0000298659.html?gallery'],
+    uncertain: ['size.build', 'gear.bridle', 'silks.colors'],
   },
   {
     id: 'admire-vega', en: 'Admire Vega', jp: 'アドマイヤベガ', born: 1996, sex: 'male',
@@ -1041,7 +1041,7 @@ window.HORSES = [
     silks: { owner: '近藤利一 (Riichi Kondo)', desc: '水色、白袖、青鋸歯形: light-blue body with a royal-blue yoke whose lower edge is sawtoothed, and white sleeves', colors: ['#8cd2f5', '#1a5ad6', '#ffffff'] },
     saddleNumber: 2, // 1999 Tokyo Yushun (Japanese Derby) (JRA G1 archive)
     career: '1999 Tokyo Yushun (Japanese Derby, G1); 1999 Kyoto Shimbun Hai (G2); 1998 Radio Tampa Hai Sansai S (G3); 8 starts, 4 wins, all ridden by Yutaka Take',
-    sources: ['https://en.netkeiba.com/db/horse/1996107396/', 'https://ja.wikipedia.org/wiki/アドマイヤベガ', 'https://ja.wikipedia.org/wiki/近藤利一', 'https://jra-van.jp/fun/memorial/1996107396.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1996107396.jpg', 'https://jra-van.jp/fun/memorial/img/silks/398002.gif', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby1999.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/1999-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/de/Admirevega.jpg'],
+    sources: ['https://en.netkeiba.com/db/horse/1996107396/', 'https://ja.wikipedia.org/wiki/アドマイヤベガ', 'https://ja.wikipedia.org/wiki/近藤利一', 'https://jra-van.jp/fun/memorial/1996107396.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1996107396.jpg', 'https://jra-van.jp/fun/memorial/img/silks/398002.gif', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby1999.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/1999-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/de/Admirevega.jpg', 'https://uma-furusato.com/search_horse/0000309184.html?gallery'],
     uncertain: ['coat.reg', 'coat.tone', 'legs (one hind white to the fetlock in a single gallop photo; the side is a best guess, the forelegs unknown)', 'gear.bandages and gear.pompom (retirement ceremony only, left off)', 'gear.bridle', 'style.primary', 'size.build'],
   },
   {
@@ -1055,8 +1055,8 @@ window.HORSES = [
     silks: { owner: '(有)信田牧場 → 横山貴男 → (株)エムエイオフィス / 安西美穂子 (racing-era owners per ja.wikipedia)', desc: 'No owner silks were ever used: Kochi raced in jockey silks (騎手服) until it brought in owner silks in 2018. Colours are what her riders wear in race photos with helmets 5, 6 and 8: yellow and royal-blue diamonds with white/yellow sleeves, probably her regular jockey\'s 騎手服. What Take wore on 2004-03-22 is not confirmed.', colors: ['#f2c41a', '#2f55b8', '#f2f0ea'] },
     saddleNumber: 5, // YSダービージョッキー特別, Kochi 10R, 22 Mar 2004, ridden by Yutaka Take: gate 5, 10th of 11 (en.netkeiba race 200454032210)
     career: '113 starts, 0 wins (5 seconds, 7 thirds) at Kochi 1998–2004; national fame for her losing streak; ridden by Yutaka Take on 22 Mar 2004 (10th of 11) before a crowd of 13,000',
-    sources: ['https://ja.wikipedia.org/wiki/ハルウララ', 'https://en.wikipedia.org/wiki/Haru_Urara', 'https://en.netkeiba.com/db/horse/result/1996106177/', 'https://en.netkeiba.com/db/race/200454032210/', 'https://www.abc.net.au/news/2004-03-23/plucky-japanese-horse-preserves-losing-streak/156410', 'https://horsenetwork.com/2020/03/haru-urara-japans-lovable-loser/', 'https://upload.wikimedia.org/wikipedia/commons/2/2f/Haru_Urara_20210518_2.jpg', 'https://ja.wikipedia.org/wiki/勝負服_(競馬)'],
-    uncertain: ['face.type (always under the hood)', 'legs', 'style.primary (2004 corner data only)', 'gear.hoodColors (the printed pattern is drawn plain)', 'gear.bridle', 'gear.bandages', 'silks.owner', 'silks.colors (jockey silks, not an owner\'s)'],
+    sources: ['https://ja.wikipedia.org/wiki/ハルウララ', 'https://en.wikipedia.org/wiki/Haru_Urara', 'https://en.netkeiba.com/db/horse/result/1996106177/', 'https://en.netkeiba.com/db/race/200454032210/', 'https://www.abc.net.au/news/2004-03-23/plucky-japanese-horse-preserves-losing-streak/156410', 'https://horsenetwork.com/2020/03/haru-urara-japans-lovable-loser/', 'https://upload.wikimedia.org/wikipedia/commons/2/2f/Haru_Urara_20210518_2.jpg', 'https://ja.wikipedia.org/wiki/勝負服_(競馬)', 'https://commons.wikimedia.org/wiki/File:Haru_Urara_20210518_1.JPG'],
+    uncertain: ['style.primary (2004 corner data only)', 'gear.hoodColors (the printed pattern is drawn plain)', 'gear.bridle', 'gear.bandages', 'silks.owner', 'silks.colors (jockey silks, not an owner\'s)'],
   },
   {
     id: 'meisho-doto', en: 'Meisho Doto', jp: 'メイショウドトウ', born: 1996, sex: 'male',
@@ -1069,23 +1069,23 @@ window.HORSES = [
     silks: { owner: '松本好雄 (Yoshio Matsumoto)', desc: '青、桃襷、桃袖: blue body, pink sash, pink sleeves', colors: ['#1e4fc8', '#e8509a'] },
     saddleNumber: 3, // 2001 Takarazuka Kinen: gate 3, horse no. 3 (en.netkeiba race 200109030411)
     career: '2001 Takarazuka Kinen (G1, beat T.M. Opera O by 1¼ lengths); 2000 Sankei Sho All Comers and 2001 Nikkei Sho (G2); 2nd in 2000 Tenno Sho (Autumn), 2000 Japan Cup, 2000 Arima Kinen and 2001 Tenno Sho (Spring); 3rd in 2001 Tenno Sho (Autumn)',
-    sources: ['https://ja.wikipedia.org/wiki/メイショウドトウ', 'https://en.netkeiba.com/db/horse/1996110113/', 'https://en.netkeiba.com/db/horse/result/1996110113/', 'https://en.netkeiba.com/db/race/200109030411/', 'https://jra-van.jp/fun/memorial/img/horses/l_1996110113.jpg', 'https://jra-van.jp/fun/memorial/img/silks/523005.gif', 'https://ja.wikipedia.org/wiki/松本好雄', 'https://upload.wikimedia.org/wikipedia/commons/e/e3/TM_Opera_O_123rd_Tennosho.jpg', 'https://upload.wikimedia.org/wikipedia/commons/1/14/Meisho_Doto_20020113.jpg', 'https://upload.wikimedia.org/wikipedia/commons/0/0a/2002-1-13-ope-doto.jpg', 'https://rha.or.jp/f/meisho_doto.html'],
-    uncertain: ['face.type', 'legs (the forelegs are bandaged in race photos; fore whites from recent foster-farm photos)', 'size.build', 'gear.bitLifter', 'gear.bandages', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/メイショウドトウ', 'https://en.netkeiba.com/db/horse/1996110113/', 'https://en.netkeiba.com/db/horse/result/1996110113/', 'https://en.netkeiba.com/db/race/200109030411/', 'https://jra-van.jp/fun/memorial/img/horses/l_1996110113.jpg', 'https://jra-van.jp/fun/memorial/img/silks/523005.gif', 'https://ja.wikipedia.org/wiki/松本好雄', 'https://upload.wikimedia.org/wikipedia/commons/e/e3/TM_Opera_O_123rd_Tennosho.jpg', 'https://upload.wikimedia.org/wikipedia/commons/1/14/Meisho_Doto_20020113.jpg', 'https://upload.wikimedia.org/wikipedia/commons/0/0a/2002-1-13-ope-doto.jpg', 'https://rha.or.jp/f/meisho_doto.html', 'https://uma-furusato.com/search_horse/0000310442.html?gallery'],
+    uncertain: ['face.type', 'size.build', 'gear.bitLifter', 'gear.bandages', 'silks.colors'],
   },
   // ---- Batch 10 (2026-10): #76–83, foaled 1996–98 ----
   {
     id: 'narita-top-road', en: 'Narita Top Road', jp: 'ナリタトップロード', born: 1996, sex: 'male',
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: '栗毛 per ja.wikipedia infobox and JRA-VAN (en.netkeiba: "Chestnut"). Race photos show a mid-to-deep red chestnut, glossy and redder in the 1999 Kikuka Sho sun. Mane and tail are much the same shade as the body.' },
     face: { type: 'star-stripe', notes: 'From photos only (1999 Kikuka Sho finish on JRA-VAN, 1999 Arima Kinen on Commons). White on the forehead runs into a narrow stripe down the nasal bone toward the nose. In the Arima photo it seems to reach the nose, but it is unclear there whether the muzzle itself is white.' },
-    legs: { LF: 'pastern', RF: 'pastern', LH: 'none', RH: 'none' },
+    legs: { LF: 'pastern', RF: 'coronet', LH: 'none', RH: 'none' },
     style: { primary: 'senko', secondary: 'sashi', why: 'First-corner place / field (en.netkeiba): Kikuka Sho 4/15 (4-5-5-4), 1999 Arima 2/14, 2002 Kyoto Kinen 2/9, 2002 Hanshin Daishoten 3/9, 2002 Tenno Sho (Spring) 5/11, 2002 Kyoto Daishoten 5/8. ja.wikipedia on the Kikuka Sho: 道中4番手を先行し…4コーナーで先頭に立つ. Earlier he often ran from mid-pack: Yayoi Sho 7/15 (7-8-7-2), Derby 11/18, 2001 Kyoto Kinen 12/14, 2001 Japan Cup 12/15.' },
     size: { weightKg: [478, 506], typicalKg: 486, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'en.netkeiba weights: 478 kg (1999 Yayoi Sho) to 506 kg (2002 Arima Kinen). He was 486 kg in the 1999 Kikuka Sho and 498-500 kg for his 2002 wins, so he got heavier with age. No body measurements found.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: null, notes: 'Bare head in both race photos (1999 Kikuka Sho finish, JRA-VAN; 1999 Arima Kinen, Commons): no hood, no blinkers, no shadow roll. Dark leather bridle with white rubber rein grips.' },
     silks: { owner: '山路秀則 (Hidenori Yamaji)', desc: '桃、紫山形一文字: a pink body and pink sleeves with one purple zigzag (chevron) band across the chest and both sleeves', colors: ['#f4a3d8', '#5b2fb5'] },
     saddleNumber: 1, // 1999 Kikuka Sho, 1枠1番 (ja.wikipedia, en.netkeiba, saddle cloth "1" in the Commons and JRA-VAN finish photos)
     career: '1999 Kikuka Sho (G1); 1999 Kisaragi Sho and Yayoi Sho; 2001 and 2002 Hanshin Daishoten; 2002 Kyoto Kinen and Kyoto Daishoten. 30 starts, 8 wins, mostly ridden by Kunihiko Watanabe',
-    sources: ['https://ja.wikipedia.org/wiki/ナリタトップロード', 'https://en.wikipedia.org/wiki/Narita_Top_Road', 'https://en.netkeiba.com/db/horse/1996102442/', 'https://en.netkeiba.com/db/horse/result/1996102442/', 'https://ja.wikipedia.org/wiki/山路秀則', 'https://jra-van.jp/fun/memorial/1996102442.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1996102442.jpg', 'https://jra-van.jp/fun/memorial/img/silks/90002.gif', 'https://upload.wikimedia.org/wikipedia/commons/7/74/Narita_Top_Road_19991226R1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/a/a2/1999-11-7-60th-kikkasyou.jpg'],
-    uncertain: ['face.type (photos only; unclear whether the stripe reaches the muzzle)', 'legs (photos only: low white just above the hooves on both forelegs; a pale band on one hind in one photo is left off)', 'size.build', 'gear.bridle', 'silks.colors (hex read from the JRA-VAN silks gif and race photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/ナリタトップロード', 'https://en.wikipedia.org/wiki/Narita_Top_Road', 'https://en.netkeiba.com/db/horse/1996102442/', 'https://en.netkeiba.com/db/horse/result/1996102442/', 'https://ja.wikipedia.org/wiki/山路秀則', 'https://jra-van.jp/fun/memorial/1996102442.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1996102442.jpg', 'https://jra-van.jp/fun/memorial/img/silks/90002.gif', 'https://upload.wikimedia.org/wikipedia/commons/7/74/Narita_Top_Road_19991226R1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/a/a2/1999-11-7-60th-kikkasyou.jpg', 'https://uma-furusato.com/search_horse/0000304230.html?gallery'],
+    uncertain: ['size.build', 'gear.bridle', 'silks.colors (hex read from the JRA-VAN silks gif and race photos)'],
   },
   {
     id: 'tm-opera-o', en: 'T.M. Opera O', jp: 'テイエムオペラオー', born: 1996, sex: 'male',
@@ -1098,22 +1098,22 @@ window.HORSES = [
     silks: { owner: '竹園正繼 (Masatsugu Takezono)', desc: '桃、緑一本輪、袖黄縦縞: pink body with a single green hoop, pink sleeves with yellow vertical stripes', colors: ['#f290bf', '#2fae6a', '#f5c81a'] },
     saddleNumber: 7, // 2000 Arima Kinen (closing out his 8-for-8 2000 season): bracket 4, horse no. 7 (en.netkeiba race 200006060809; saddle cloth 7 in the JRA-VAN photo); he was no. 8 in the 2000 Japan Cup
     career: '1999 Satsuki Sho; in 2000 he won the Tenno Sho (Spring), Takarazuka Kinen, Tenno Sho (Autumn), Japan Cup and Arima Kinen, going 8 for 8 that year; 2001 Tenno Sho (Spring). Seven G1 wins, 14 wins from 26 starts, JRA Hall of Fame 2004.',
-    sources: ['https://ja.wikipedia.org/wiki/テイエムオペラオー', 'https://en.wikipedia.org/wiki/T._M._Opera_O', 'https://en.netkeiba.com/db/horse/result/1996100292/', 'https://en.netkeiba.com/db/race/200006060809/', 'https://jra-van.jp/fun/memorial/img/horses/l_1996100292.jpg', 'https://jra-van.jp/fun/memorial/img/silks/356002.gif', 'https://www.jra.go.jp/gallery/dendo/horse27/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2000-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/8/80/TM_Opera_O.jpg', 'https://upload.wikimedia.org/wikipedia/commons/e/e3/TM_Opera_O_123rd_Tennosho.jpg', 'https://upload.wikimedia.org/wikipedia/commons/a/a2/1999-11-7-60th-kikkasyou.jpg', 'https://upload.wikimedia.org/wikipedia/commons/6/6f/Owner_takezono_masatsugu.svg', 'https://ja.wikipedia.org/wiki/竹園正繼'],
-    uncertain: ['face.type (the star\'s exact size and shape)', 'legs.RF (read from the JRA portrait and one three-quarter photo; could be LF)', 'coat.tone (one quote, which the photos only partly bear out)', 'style.primary (on the senko/sashi boundary)', 'size.build', 'gear.bridle', 'gear.browband', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/テイエムオペラオー', 'https://en.wikipedia.org/wiki/T._M._Opera_O', 'https://en.netkeiba.com/db/horse/result/1996100292/', 'https://en.netkeiba.com/db/race/200006060809/', 'https://jra-van.jp/fun/memorial/img/horses/l_1996100292.jpg', 'https://jra-van.jp/fun/memorial/img/silks/356002.gif', 'https://www.jra.go.jp/gallery/dendo/horse27/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2000-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/8/80/TM_Opera_O.jpg', 'https://upload.wikimedia.org/wikipedia/commons/e/e3/TM_Opera_O_123rd_Tennosho.jpg', 'https://upload.wikimedia.org/wikipedia/commons/a/a2/1999-11-7-60th-kikkasyou.jpg', 'https://upload.wikimedia.org/wikipedia/commons/6/6f/Owner_takezono_masatsugu.svg', 'https://ja.wikipedia.org/wiki/竹園正繼', 'https://uma-furusato.com/search_horse/0000302080.html?gallery'],
+    uncertain: ['face.type (the star\'s exact size and shape)', 'coat.tone (one quote, which the photos only partly bear out)', 'style.primary (on the senko/sashi boundary)', 'size.build', 'gear.bridle', 'gear.browband', 'silks.colors'],
   },
   {
     id: 'agnes-digital', en: 'Agnes Digital', jp: 'アグネスデジタル', born: 1997, sex: 'male', // US-bred (Catesby W. Clay & Peter J. Callahan)
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: 'Registered 栗毛 (ja.wikipedia, netkeiba). Photos show a bright, red chestnut; the mane matches the coat and the tail is a shade darker.' },
     face: { type: 'star', notes: 'Photo (Commons, 2000 Mile CS winner\'s circle, and the finish-line shot): a small, irregular star high on the forehead, slightly longer than wide. No stripe or snip visible.' },
-    legs: { LF: 'sock', RF: 'none', LH: 'fetlock', RH: 'sock' },
+    legs: { LF: 'none', RF: 'sock', LH: 'sock', RH: 'fetlock' },
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba 通過: Tenno Sho (Autumn) 2001 9-10-7 of 13, February S 2002 6-6 of 16, Yasuda Kinen 2003 9-8 of 18; Mile CS 2000 came from 15-15 of 18. On dirt he raced near the front: Nambu Hai 2001 2-1 of 9, Nippon TV Hai 2001 3-3-3-1 of 8. ja.wiki: about 10th, then a late run, in the 2001 Tenno Sho.' },
     size: { weightKg: [438, 472], typicalKg: 452, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'netkeiba 馬体重: 444 (Mile CS 2000), 452 (Tenno Sho 2001 and February S 2002), 468 (Yasuda 2003); lowest 438 (Sep 2000), highest 472 (Kakitsubata Kinen 2003). ja.wiki: as a yearling he was the smallest and slimmest of the candidate horses. He filled out later; paddock photos show a lean horse with long legs.' },
     gear: { hood: false, hoodColors: { main: '#f2f0ea', trim: '#5a2a2a', ears: '#f2f0ea' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#c0262d', pompom: null, bandages: null, notes: 'All four G1 race photos (Mile CS 2000, Tenno Sho 2001, February S 2002, Yasuda 2003) show no hood, blinkers or shadow roll. He wears a red bridle with yellow rubber-grip reins at the bit. The white hood with white ear covers and dark maroon eye-hole trim (hoodColors) is from the 2001 Yasuda Kinen paddock only (Commons photo).' },
     silks: { owner: '渡辺孝男 (Takao Watanabe, "Agnes")', desc: '黄、赤袖、水色二本輪: yellow with red sleeves and two light-blue hoops. The hoops run across the body and the sleeves, so the sleeves look red with light-blue bands. ja.wiki says the colours come from the three primary colours of light.', colors: ['#f6d40e', '#c8193c', '#33b5e5'] },
     saddleNumber: 10, // 2001 Tenno Sho (Autumn), gate 7 / No. 10 of 13, beat T.M. Opera O (en.netkeiba race 200105040811, JRA G1 photo)
     career: 'Mile Championship 2000, Mile Championship Nambu Hai 2001, Tenno Sho (Autumn) 2001, Hong Kong Cup 2001, February Stakes 2002, Yasuda Kinen 2003; G1 winner on turf and dirt',
-    sources: ['https://ja.wikipedia.org/wiki/アグネスデジタル', 'https://ja.wikipedia.org/wiki/渡辺孝男_(馬主)', 'https://db.netkeiba.com/horse/result/1997110025/', 'https://en.netkeiba.com/db/horse/1997110025/', 'https://en.netkeiba.com/db/race/200105040811/', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2001-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2001-2.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1997110025.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/mile/result/photo/2000-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2002-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/photo/2003-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/c/c3/Agnes_Digital_20010603P1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/7/73/AgnesDigital-2000-11-19.jpg', 'https://upload.wikimedia.org/wikipedia/commons/5/54/17th-MileChampionship.jpg'],
-    uncertain: ['face.type (photos)', 'legs.LH / legs.RH (one fetlock-high, one sock; which is which read from one paddock stride)', 'size.build', 'gear.bridle', 'gear.hoodColors (paddock only)', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/アグネスデジタル', 'https://ja.wikipedia.org/wiki/渡辺孝男_(馬主)', 'https://db.netkeiba.com/horse/result/1997110025/', 'https://en.netkeiba.com/db/horse/1997110025/', 'https://en.netkeiba.com/db/race/200105040811/', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2001-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2001-2.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1997110025.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/mile/result/photo/2000-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2002-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/photo/2003-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/c/c3/Agnes_Digital_20010603P1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/7/73/AgnesDigital-2000-11-19.jpg', 'https://upload.wikimedia.org/wikipedia/commons/5/54/17th-MileChampionship.jpg', 'https://uma-furusato.com/search_horse/0000321138.html?gallery'],
+    uncertain: ['face.type (photos)', 'size.build', 'gear.bridle', 'gear.hoodColors (paddock only)', 'silks.colors', 'legs.LH / legs.RH heights (medium)'],
   },
   {
     id: 'air-shakur', en: 'Air Shakur', jp: 'エアシャカール', born: 1997, sex: 'male', // stood at stud 2001-03; died 2003 after breaking a hind leg in a paddock accident
@@ -1149,13 +1149,13 @@ window.HORSES = [
     face: { type: 'none', notes: 'From photos: the retirement-ceremony 3/4 front view (2001-09-30) and the Radio Tampa Hai front view show a plain chestnut face below the forelock, with no stripe, blaze or snip. A tiny star hidden under the forelock cannot be ruled out.' },
     legs: { LF: 'none', RF: 'none', LH: 'fetlock', RH: 'fetlock' },
     style: { primary: 'senko', secondary: 'sashi', why: 'Corner positions (en.netkeiba): debut 7-7-4-2/10, Radio Tampa Hai 7-7-7-2/12 (ja.wiki: moved early from the 3rd turn and drew level for the lead at the 4th), Yayoi Sho 3-3-3-3/8, Satsuki Sho 5-5-4-3/18 (ja.wiki: 好位4、5番手から).' },
-    size: { weightKg: [492, 500], typicalKg: 492, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: '500 kg in both 2000 races and 492 kg at the Yayoi Sho and the Satsuki Sho (en.netkeiba). That is above the Japanese average, and photos show a deep, well-muscled colt. No source gives his height, girth or cannon measurements.' },
+    size: { weightKg: [492, 500], typicalKg: 492, withersCm: 165, girthCm: null, cannonCm: null, build: 'average', notes: '500 kg in both 2000 races and 492 kg at the Yayoi Sho and the Satsuki Sho (en.netkeiba). That is above the Japanese average, and photos show a deep, well-muscled colt. No source gives his height, girth or cannon measurements. Measured: 体高 165 cm (Adult stallion figure from the JRHA \'Stallions in Japan\' directory, where he is listed as a 功労馬 (Stallion of Merit). He stood at stud 2002-2009 and died in 2009. The page gives no measurement date. No girth or cannon figure is given).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#2e9e50', browband: '#9ccc3a', noseband: '#9ccc3a', pompom: null, bandages: null, notes: 'Raced bare-headed: no hood, blinkers or shadow roll in the 2001 Satsuki Sho photos (JRA G1 archive, JRA-VAN) or the 2000 Radio Tampa Hai photo. Green bridle with a lime/yellow-green browband and noseband, and green reins with a pale rubber grip. The black hind wraps at the retirement ceremony were not race gear.' },
     silks: { owner: '渡辺孝男 (Takao Watanabe)', desc: '黄、赤袖、水色二本輪: yellow body with two light-blue hoops and red sleeves. The hoops show as vertical bands when the jockey is crouched. The blue cap in the 2001 Satsuki Sho photos is the 4枠 gate colour, not part of the silks.', colors: ['#f5d10a', '#5cc6dc', '#d22630'] },
     saddleNumber: 7, // 2001 Satsuki Sho (JRA G1 archive; the cloth reads 7 in the race photo)
     career: 'Unbeaten 4 from 4: 2000 Radio Tampa Hai Sansai Stakes (G3, record 2:00.8), 2001 Yayoi Sho (G2, by 5 lengths on heavy going), 2001 Satsuki Sho (G1). Retired after a left-fore tendon injury before the Derby (the "phantom Triple Crown winner"). Leading sire in 2008.',
-    sources: ['https://ja.wikipedia.org/wiki/アグネスタキオン', 'https://en.netkeiba.com/db/horse/1998101516/', 'https://db.netkeiba.com/horse/1998101516/', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2001.html', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2001-1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1998101516.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/d0/Agnes_tachyon.jpg', 'https://upload.wikimedia.org/wikipedia/commons/a/a4/AgnesTachyon-2001-9-30r.jpg', 'https://upload.wikimedia.org/wikipedia/commons/2/22/Agnes_Tachyon_20081005P2.jpg', 'https://ja.wikipedia.org/wiki/渡辺孝男_(実業家)', 'https://en.wikipedia.org/wiki/Agnes_Tachyon'],
-    uncertain: ['face.type (a tiny star could hide under the forelock)', 'legs.LH / legs.RH (white is clear; the height is estimated)', 'size.build', 'gear.bridle', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/アグネスタキオン', 'https://en.netkeiba.com/db/horse/1998101516/', 'https://db.netkeiba.com/horse/1998101516/', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2001.html', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2001-1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1998101516.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/d0/Agnes_tachyon.jpg', 'https://upload.wikimedia.org/wikipedia/commons/a/a4/AgnesTachyon-2001-9-30r.jpg', 'https://upload.wikimedia.org/wikipedia/commons/2/22/Agnes_Tachyon_20081005P2.jpg', 'https://ja.wikipedia.org/wiki/渡辺孝男_(実業家)', 'https://en.wikipedia.org/wiki/Agnes_Tachyon', 'https://uma-furusato.com/search_horse/0000324933.html?gallery', 'http://www.jrha.or.jp/stallion/horse/?name=Agnes_Tachyon', 'http://www.jrha.or.jp/stallion_e/horse/?name=Agnes_Tachyon'],
+    uncertain: ['face.type (a tiny star could hide under the forelock)', 'size.build', 'gear.bridle', 'silks.colors'],
   },
   {
     id: 'believe', en: 'Believe', jp: 'ビリーヴ', born: 1998, sex: 'female',
@@ -1175,15 +1175,15 @@ window.HORSES = [
     id: 'calstone-light-o', en: 'Calstone Light O', jp: 'カルストンライトオ', born: 1998, sex: 'male',
     coat: { reg: '黒鹿毛', key: 'kurokage', greyness: null, tone: -0.2, mane: null, notes: '黒鹿毛 per ja.wikipedia and netkeiba ("Dark Bay"). He looks almost black in both photos, so tone is nudged darker from the photos.' },
     face: { type: 'blaze', notes: 'From photos: a broad white blaze runs from under the hood at eye level down the nose to the muzzle, covering the front of the nose and the upper lip, with pink skin at the nostrils. The hood covers the forehead in every photo, so it is not known whether a star joins it.' },
-    legs: { LF: 'fetlock', RF: 'pastern', LH: 'none', RH: 'none' },
+    legs: { LF: 'fetlock', RF: 'pastern', LH: 'coronet', RH: 'stocking' },
     style: { primary: 'nige', secondary: null, why: 'Led at every bend: passing order 1-1 in the 2004 Sprinters S, 2005 Sprinters S, 2005 Takamatsunomiya Kinen, Hankyu Hai, Hakodate Sprint S and CBC Sho, and 1 in the 2004 Ibis SD. ja.wiki says "果敢にハナを切って" and calls the 2004 Ibis SD a 逃げ切り.' },
     size: { weightKg: [480, 516], typicalKg: 498, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: '498 kg in the 2004 Sprinters S, 496 kg in the 2002 Ibis SD and 500 kg in the 2004 Ibis SD. He weighed 480 kg at his lightest (2001 Fukushima Minyu Cup) and 516 kg at his heaviest (2004 Hong Kong Sprint). A solid sprinter of about 500 kg; no measurements found.' },
     gear: { hood: true, hoodColors: { main: '#f0c419', trim: '#e0a810', ears: '#f0c419' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1a1a', pompom: '#e8d83a', bandages: null, notes: 'Yellow hood with yellow ear covers and a yellow pompom on the poll, black bridle, yellow rubber reins, and the mane plaited with a yellow-and-black cord. No blinkers, shadow roll or bandages visible. Seen in the 2004 Sprinters S photo (JRA-VAN, saddle cloth 5) and a 2005 paddock photo (Commons, saddle cloth 16).' },
     silks: { owner: '清水貞光 (Sadamitsu Shimizu)', desc: 'White body with a red sawtooth yoke (赤鋸歯形) and sleeves hooped red and blue (袖赤青段). Taken from the JRA-VAN silks image 918005.gif and photos.', colors: ['#f4f4f2', '#c41e3a', '#3546b0'] },
     saddleNumber: 5, // 2004 Sprinters Stakes, frame 3, horse 5 (en.netkeiba race 200406040811)
     career: 'Sprinters Stakes (G1) 2004, won by 4 lengths on heavy ground; Ibis Summer Dash (G3) 2002 (53.7 s, a Japan record for the straight 1000 m) and 2004',
-    sources: ['https://ja.wikipedia.org/wiki/カルストンライトオ', 'https://en.netkeiba.com/db/horse/1998103333/', 'https://en.netkeiba.com/db/race/200406040811/', 'https://jra-van.jp/fun/memorial/1998103333.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1998103333.jpg', 'https://jra-van.jp/fun/memorial/img/silks/918005.gif', 'https://upload.wikimedia.org/wikipedia/commons/1/11/2005-3-5-Calstone_Light_O.JPG'],
-    uncertain: ['coat.tone', 'face.type (the hood covers the forehead)', 'legs (one paddock photo; the hinds were hidden; left and right fore judged from which crosses in front)', 'size.build', 'gear.hoodColors.trim', 'silks.desc'],
+    sources: ['https://ja.wikipedia.org/wiki/カルストンライトオ', 'https://en.netkeiba.com/db/horse/1998103333/', 'https://en.netkeiba.com/db/race/200406040811/', 'https://jra-van.jp/fun/memorial/1998103333.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1998103333.jpg', 'https://jra-van.jp/fun/memorial/img/silks/918005.gif', 'https://upload.wikimedia.org/wikipedia/commons/1/11/2005-3-5-Calstone_Light_O.JPG', 'https://uma-furusato.com/search_horse/0000326684.html?gallery'],
+    uncertain: ['coat.tone', 'size.build', 'gear.hoodColors.trim', 'silks.desc', 'legs.RH height (the first check read sock; three later checks read stocking)'],
   },
   // ---- Batch 11 (2026-10): #84–91, foaled 1998–99 ----
   {
@@ -1197,8 +1197,8 @@ window.HORSES = [
     silks: { owner: '山元哲二 (Tetsuji Yamamoto, ダンツ)', desc: 'Pink body with green checks (元禄), black sleeves. ja.wikipedia renders it as 「桃、緑元緑、黒袖」, almost certainly a typo for 緑元禄. Both photos show a pink-and-green check body with black sleeves.', colors: ['#e88ccc', '#2f9a52', '#151515'] },
     saddleNumber: 3, // 2002 Takarazuka Kinen (en.netkeiba race 200209030411)
     career: 'Takarazuka Kinen (G1) 2002; Arlington Cup (G3) 2001; Niigata Daishoten (G3) 2003; 2nd in Satsuki Sho and Tokyo Yushun 2001 and Yasuda Kinen 2002. 26 starts, 6 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ダンツフレーム', 'https://en.netkeiba.com/db/horse/result/1998103058/', 'https://en.netkeiba.com/db/race/200209030411/', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2002-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/c/c7/DantsuFlame-2003-5-4.jpg', 'https://ja.wikipedia.org/wiki/山元哲二'],
-    uncertain: ['face.type (the hood covers the forehead)', 'legs.LH / legs.RH (both hinds white; which is which judged from the gait)', 'gear.hoodColors.trim', 'gear.bridle', 'size.build', 'silks.desc'],
+    sources: ['https://ja.wikipedia.org/wiki/ダンツフレーム', 'https://en.netkeiba.com/db/horse/result/1998103058/', 'https://en.netkeiba.com/db/race/200209030411/', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2002-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/c/c7/DantsuFlame-2003-5-4.jpg', 'https://ja.wikipedia.org/wiki/山元哲二', 'https://commons.wikimedia.org/wiki/File:DantsuFlame-2003-5-4.jpg', 'https://uma-furi.com/wp-content/uploads/2023/06/FH020021.jpg'],
+    uncertain: ['face.type (the hood covers the forehead)', 'gear.hoodColors.trim', 'gear.bridle', 'size.build', 'silks.desc', 'legs.LH / legs.RH (both hinds white, one to the fetlock and one to mid-cannon; four checks split 2-2 on which is which, so the data keeps LH fetlock, RH sock)'],
   },
   {
     id: 'jungle-pocket', en: 'Jungle Pocket', jp: 'ジャングルポケット', born: 1998, sex: 'male', // foaled 1998-05-07
@@ -1206,13 +1206,13 @@ window.HORSES = [
     face: { type: 'star-stripe', notes: 'The JRA-VAN 2001 Japan Cup photo shows a white star on the forehead running into a narrow stripe down to the nose. en.wikipedia calls it a "narrow white blaze".' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'sashi', secondary: null, why: 'Graded-race first-corner positions were mid-pack to rear: Derby 11/18, JC 10/15, Satsuki 14/18, Tenno Sho 7/11, Daishoten 5/9, Arima 8/14, JC 2002 16/16. ja.wiki says he ran mid-pack in the Derby and closed on the outside (中団を進み…外から…追い込んできた); en.wiki says he was "restrained towards the rear" in the JC.' },
-    size: { weightKg: [456, 478], typicalKg: 470, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: '470 kg in both the Derby and the 2001 JC. 456 at debut, 478 at peak in 2002. en.wikipedia gives "16 hands" (~163 cm), likely a generic figure, so it is not used.' },
+    size: { weightKg: [456, 478], typicalKg: 470, withersCm: 162, girthCm: null, cannonCm: null, build: 'average', notes: '470 kg in both the Derby and the 2001 JC. 456 at debut, 478 at peak in 2002. en.wikipedia gives "16 hands" (~163 cm), likely a generic figure, so it is not used. Measured: 体高 162 cm (adult, at stud; JRHA Stallions in Japan 2022 sheet).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', browband: '#f5d000', noseband: '#f5d000', pompom: null, bandages: null, notes: 'Photos of the 2001 Derby (Commons, JRA archive) and 2001 JC (JRA-VAN): bare head, no hood, blinkers or shadow roll. Dark leather bridle with a yellow browband and a yellow-wrapped noseband, green/yellow reins. No bandages in the Derby photo.' },
     silks: { owner: '齊藤四方司 (Yomoji Saito)', desc: '緑、黄縦縞、黒袖黄一本輪: green with yellow vertical stripes, black sleeves with one yellow hoop (worn in all 2001 wins). From the 2002 Japan Cup he ran as Katsumi Yoshida\'s horse in 黄、赤縦縞、黒袖.', colors: ['#1a8a3a', '#f5d000', '#111111'] },
     saddleNumber: 18, // 2001 Tokyo Yushun (Japanese Derby), 枠8 馬番18 (JRA G1 archive); he was 6 in the 2001 Japan Cup
     career: '2001 Tokyo Yushun (Japanese Derby), 2001 Japan Cup. Also 2000 Sapporo Sansai Stakes and 2001 Kyodo News Hai; 5 wins from 13 starts',
-    sources: ['https://ja.wikipedia.org/wiki/ジャングルポケット_(競走馬)', 'https://en.netkeiba.com/db/horse/1998101786/', 'https://db.netkeiba.com/horse/result/1998101786/', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2001.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2001-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2001-2.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2001-2.jpg', 'https://upload.wikimedia.org/wikipedia/commons/5/56/Jungle_Pocket.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1998101786.jpg', 'https://ja.wikipedia.org/wiki/齊藤四方司', 'https://en.wikipedia.org/wiki/Jungle_Pocket'],
-    uncertain: ['face.type', 'legs (one side photo; a small hind coronet cannot be ruled out)', 'gear.bitLifter', 'gear.bandages'],
+    sources: ['https://ja.wikipedia.org/wiki/ジャングルポケット_(競走馬)', 'https://en.netkeiba.com/db/horse/1998101786/', 'https://db.netkeiba.com/horse/result/1998101786/', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2001.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2001-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2001-2.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2001-2.jpg', 'https://upload.wikimedia.org/wikipedia/commons/5/56/Jungle_Pocket.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1998101786.jpg', 'https://ja.wikipedia.org/wiki/齊藤四方司', 'https://en.wikipedia.org/wiki/Jungle_Pocket', 'https://commons.wikimedia.org/wiki/File:Jungle_Pocket.jpg', 'https://cdn.jrha.or.jp/stallion_2022/pdf/black/Jungle_Pocket.pdf'],
+    uncertain: ['face.type', 'gear.bitLifter', 'gear.bandages'],
   },
   {
     id: 'manhattan-cafe', en: 'Manhattan Cafe', jp: 'マンハッタンカフェ', born: 1998, sex: 'male',
@@ -1220,41 +1220,41 @@ window.HORSES = [
     face: { type: 'star-stripe-snip', notes: 'From photos: a star high on the forehead (slightly off-centre) runs into a narrow stripe down the nose to about the noseband, with a pink-skinned snip between the nostrils (netkeiba stud close-up, framed stall portrait, 2001 Arima Kinen paddock shots). en.wiki calls it a "narrow white blaze".' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'sashi', secondary: null, why: 'Graded-stakes first-corner positions: 6/8 Yayoi Sho, 6/16 St Lite Kinen, 10/15 Kikuka Sho, 7/13 Arima Kinen (11th at the 3rd corner), 5/8 Nikkei Sho, 5/11 Tenno Sho (Spring). He settled mid-pack and won with fast finishes (last 3F 34.0 / 33.9 / 34.1). ja.wiki praises how well he settled during a race ("タメが利く").' },
-    size: { weightKg: [456, 510], typicalKg: 504, withersCm: 170, girthCm: null, cannonCm: null, build: 'tall', notes: 'Raced at 494 kg (Kikuka Sho), 504 (Arima Kinen) and 504 (Tenno Sho Spring). He came back +46 kg (502) after a summer break in Aug 2001. ja.wiki blames his weight losses on poor tolerance of travel and says his hooves were thin and flat "like saucers". withersCm is en.wiki\'s 16.3 hh.' },
+    size: { weightKg: [456, 510], typicalKg: 504, withersCm: 170, girthCm: null, cannonCm: null, build: 'tall', notes: 'Raced at 494 kg (Kikuka Sho), 504 (Arima Kinen) and 504 (Tenno Sho Spring). He came back +46 kg (502) after a summer break in Aug 2001. ja.wiki blames his weight losses on poor tolerance of travel and says his hooves were thin and flat "like saucers". withersCm is en.wiki\'s 16.3 hh. The JRHA Stallions in Japan 2026 gives the same 体高 170 cm.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1a1a', browband: '#e3c02a', noseband: '#e3c02a', pompom: '#f2c81e', bandages: { fore: '#f2c81e', hind: '#f2c81e' }, notes: 'No menko: ears bare in every race and paddock photo. The race bridle has a yellow browband, yellow noseband and yellow reins, with black cheekpieces. A yellow poll pompom shows in the 2001 Arima Kinen paddock and winner\'s-circle photos. He raced in yellow leg bandages on all four legs (Kikuka Sho 2001, Arima Kinen 2001, Tenno Sho Spring 2002); up close they are yellow with black stripes. Race photos also show a yellow tuft at the tail root.' },
     silks: { owner: '西川清 (Kiyoshi Nishikawa, Park24 founder; prefix カフェ)', desc: '黄、黒襷、黒袖: yellow body, black diagonal sash, black sleeves. Designed by trainer 小島太\'s wife to Nishikawa\'s brief of "yellow and black with an open design".', colors: ['#f5c518', '#111111'] },
     saddleNumber: 4, // 2001 Arima Kinen (bracket 4, horse #4; JRA G1 archive); also #4 in the 2002 Tenno Sho (Spring); #2 in the 2001 Kikuka Sho
     career: 'Kikuka Sho 2001, Arima Kinen 2001, Tenno Sho (Spring) 2002; 13th in the 2002 Arc (tendon injury); leading sire in Japan 2009',
-    sources: ['https://ja.wikipedia.org/wiki/マンハッタンカフェ', 'https://en.wikipedia.org/wiki/Manhattan_Cafe', 'https://en.netkeiba.com/db/horse/1998101554/', 'https://db.netkeiba.com/horse/result/1998101554/', 'https://en.netkeiba.com/db/race/200208030411/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2001.html', 'https://ja.wikipedia.org/wiki/小島太', 'https://ja.wikipedia.org/wiki/西川清', 'https://upload.wikimedia.org/wikipedia/commons/9/98/Manhattan_Cafe_20020428.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1998101554.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2001-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2001-1.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=1998101554&no=11590&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1998101554&no=5197&tmp=no'],
-    uncertain: ['legs (bandaged in every race; stud photos dark; maybe a speck of white at a hind coronet)', 'size.withersCm (en.wikipedia only)', 'size.build', 'gear.pompom (paddock and winner\'s circle only)', 'gear.bridle', 'gear.bandages (the black stripes are not drawn)'],
+    sources: ['https://ja.wikipedia.org/wiki/マンハッタンカフェ', 'https://en.wikipedia.org/wiki/Manhattan_Cafe', 'https://en.netkeiba.com/db/horse/1998101554/', 'https://db.netkeiba.com/horse/result/1998101554/', 'https://en.netkeiba.com/db/race/200208030411/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2001.html', 'https://ja.wikipedia.org/wiki/小島太', 'https://ja.wikipedia.org/wiki/西川清', 'https://upload.wikimedia.org/wikipedia/commons/9/98/Manhattan_Cafe_20020428.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1998101554.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2001-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2001-1.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=1998101554&no=11590&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1998101554&no=5197&tmp=no', 'https://www.jrha.or.jp/stallion/horse/?name=Manhattan_Cafe'],
+    uncertain: ['legs (bandaged in every race; stud photos dark; maybe a speck of white at a hind coronet)', 'size.build', 'gear.pompom (paddock and winner\'s circle only)', 'gear.bridle', 'gear.bandages (the black stripes are not drawn)'],
   },
   {
     id: 'durandal', en: 'Durandal', jp: 'デュランダル', born: 1999, sex: 'male',
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: '栗毛 per ja.wikipedia and netkeiba (JBIS skipped, 403). In photos he is a rich medium-to-deep red chestnut, with the mane a little darker than the body and the tail about the same as the body.' },
-    face: { type: 'blaze', notes: 'From a photo: in the 2004 Mile CS paddock shot (Commons) there is white down the front of the face from below the hood to the nose, with pink skin at the nostrils. The hood hides the forehead, so the star and the exact width are unseen. Read as a blaze running down to the nose.' },
-    legs: { LF: 'sock', RF: 'none', LH: 'none', RH: 'sock' },
+    face: { type: 'star-stripe-snip', notes: 'Unhooded stud photos (uma-furusato, netkeiba): a wider star between the eyes narrows to a thin stripe down the nasal bone and reaches the muzzle, with pink skin between the nostrils. It stays well under the width of the nasal bone, so a stripe, not a blaze. Legs: white on the RF and the LH only (diagonal), the LH clearly higher; the front views settle the sides (white fore on the viewer’s left, white hind on the viewer’s right).' },
+    legs: { LF: 'none', RF: 'fetlock', LH: 'sock', RH: 'none' },
     style: { primary: 'oikomi', secondary: null, why: 'Corner positions in his G1s: 15-14 of 15 (2003 Sprinters S), 16-15 of 18 (2003 Mile CS), 17-17 of 18 (2004 Takamatsunomiya Kinen), 13-13 of 16 (2004 Mile CS), 15-14 of 16 (2005 Sprinters S). ja.wiki calls him a 追込馬 who comes round the very outside of the field (馬群の大外を回って追い込む).' },
     size: { weightKg: [446, 461], typicalKg: 452, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: '446 kg at the 2003 Sprinters S, 452 kg at both Mile CS wins, 461 kg at the 2004 Hong Kong Mile. Light for a male; looks lean and leggy in the 2004 paddock photo.' },
     gear: { hood: true, hoodColors: { main: '#f2c418', trim: '#1a1a1a', ears: '#d9344a', pattern: 'stripes', accent: '#1a1a1a' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: null, notes: 'In both Mile CS wins (2003 JRA archive photos; 2004 JRA-VAN and Commons photos) he wore a yellow hood with black vertical stripes matching the Yoshida silks, black-ringed eye holes and red ear covers. No shadow roll, pompom or bandages seen. He had red rubber-grip reins.' },
-    silks: { owner: '吉田照哉 (Teruya Yoshida)', desc: 'Yellow body with black vertical stripes and red sleeves (黄、黒縦縞、袖赤)', colors: ['#f5c800', '#111111', '#d0202e'] },
+    silks: { owner: '吉田照哉 (Teruya Yoshida)', desc: '黄、黒縦縞、赤袖 (yellow, black vertical stripes, red sleeves; ja.wikipedia 吉田照哉)', colors: ['#f5c800', '#111111', '#d0202e'] },
     saddleNumber: 8, // 2003 Sprinters Stakes (en.netkeiba race 200306050811 and the ja.wiki table); he was 11 in the 2003 Mile CS and 7 in the 2004 Mile CS
     career: 'Sprinters Stakes 2003; Mile Championship 2003 and 2004; JRA Best Sprinter or Miler 2003 and 2004; 2nd in the 2004 Takamatsunomiya Kinen and the 2004 and 2005 Sprinters Stakes; 8 wins from 18 starts',
-    sources: ['https://ja.wikipedia.org/wiki/デュランダル_(競走馬)', 'https://en.wikipedia.org/wiki/Durandal_(horse)', 'https://en.netkeiba.com/db/horse/1999106756/', 'https://en.netkeiba.com/db/race/200306050811/', 'https://rcdnv2.netkeiba.com/img/db/colours/758005.gif', 'https://upload.wikimedia.org/wikipedia/commons/f/f7/Durandal-2004-11-21.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1999106756.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/mile/result/photo/2003-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/mile/result/photo/2003-2.jpg'],
-    uncertain: ['face.type (the hood hides the forehead)', 'legs (two photos; the sides could be mirrored)', 'gear.hoodColors (the stripes are drawn poll to nose; their number and width are by eye)', 'gear.bridle', 'size.build', 'coat.tone'],
+    sources: ['https://ja.wikipedia.org/wiki/デュランダル_(競走馬)', 'https://en.wikipedia.org/wiki/Durandal_(horse)', 'https://en.netkeiba.com/db/horse/1999106756/', 'https://en.netkeiba.com/db/race/200306050811/', 'https://rcdnv2.netkeiba.com/img/db/colours/758005.gif', 'https://upload.wikimedia.org/wikipedia/commons/f/f7/Durandal-2004-11-21.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1999106756.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/mile/result/photo/2003-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/mile/result/photo/2003-2.jpg', 'https://commons.wikimedia.org/wiki/File:Durandal-2004-11-21.jpg', 'https://uma-furusato.com/search_horse/0000619835.html?gallery', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1999106756'],
+    uncertain: ['gear.hoodColors (the stripes are drawn poll to nose; their number and width are by eye)', 'gear.bridle', 'size.build', 'coat.tone', 'legs.RF height (pastern or fetlock; checkers split)', 'legs.LH height (fetlock or sock; checkers split)'],
   },
   {
     id: 'fine-motion', en: 'Fine Motion', jp: 'ファインモーション', born: 1999, sex: 'female', // Irish-bred
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: 'Irish-bred (IRE) bay (鹿毛 on ja.wikipedia and uma-furusato, "Bay" on en.netkeiba). Photos show a bright mid bay with black mane, tail and lower legs; the quarters look red-brown in sunlight.' },
     face: { type: 'star-snip', notes: 'From the 2004 Yasuda Kinen paddock photo: a medium, slightly irregular white star in the middle of the forehead, and a white patch on the lower nose that runs from just below the noseband down between the nostrils. The 2002 QE II Cup photo shows the same.' },
-    legs: { LF: 'pastern', RF: 'pastern', LH: 'none', RH: 'pastern' },
+    legs: { LF: 'pastern', RF: 'pastern', LH: 'fetlock', RH: 'none' },
     style: { primary: 'senko', secondary: 'sashi', why: 'Position at the first corner in her 2002 wins: Rose S 3rd of 16, Shuka Sho 5th of 18 (5-5-6-2), QE II Cup 2nd of 13 (2-3-3-2). JRA-VAN says "好位から速い上がりで勝負". In 2003-04 she was often held mid-pack or further back (Hanshin Himba S 7th of 16, Mile CS 9th of 18, Sapporo Kinen 11th of 11). She led in her debut, the 2002 Arima Kinen and the 2003 Mainichi Okan.' },
     size: { weightKg: [476, 496], typicalKg: 488, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Weighed 476-496 kg over 15 starts and 488 kg in both 2002 G1 wins, which is big for a filly. ja.wikipedia quotes a reporter calling her body "素晴らしく整って" (beautifully balanced) with an imposing presence. No body measurements found.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#f2f0ea', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'Race photos from the 2002 Shuka Sho (JRA G1 archive) and the 2002 QE II Cup (JRA-VAN and JRA archive) show no hood, no blinkers and no shadow roll. She wore a white bridle with red trim and red-and-white reins. In the QE II Cup photo she clearly has white bandages on all four legs, with a dark band of tape at the top. The striped leg wraps in the paddock photos are paddock wraps, not race gear.' },
     silks: { owner: '伏木田達男 (Tatsuo Fushikida, Fushikida Farm, Urakawa)', desc: 'White body with one green hoop across the chest that continues around red sleeves (roughly 白、緑一本輪、赤袖)', colors: ['#f6f6f2', '#0f9d58', '#e0262b'] },
     saddleNumber: 12, // 2002 Shuka Sho (gate 6, 18 runners; en.netkeiba race 200208040411); also 12 in the 2002 QE II Cup
     career: '2002 Shuka Sho (G1) and Queen Elizabeth II Cup (G1), the first horse to win an open-age G1 unbeaten (6 for 6); 2002 Rose S (G2), 2003 Hanshin Himba S (G2), 2004 Sapporo Kinen (G2); 2003 Mile CS 2nd; JRA Best Three-Year-Old Filly 2002; 15 starts, 8 wins',
-    sources: ['https://ja.wikipedia.org/wiki/ファインモーション', 'https://en.wikipedia.org/wiki/Fine_Motion', 'https://en.netkeiba.com/db/horse/1999110187/', 'https://db.netkeiba.com/horse/result/1999110187/', 'https://en.netkeiba.com/db/race/200208040411/', 'https://uma-furusato.com/search_horse/0000704208.html', 'https://jra-van.jp/fun/memorial/1999110187.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1999110187.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2002-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/photo/2002-2.jpg', 'https://upload.wikimedia.org/wikipedia/commons/e/e6/Finemotion.jpg', 'https://upload.wikimedia.org/wikipedia/commons/2/24/FineMotion.JPG', 'https://rcdnv2.netkeiba.com/img/db/colours/800003.gif'],
-    uncertain: ['face.type (photos)', 'legs (one paddock photo, wraps over the cannons; sides a best guess)', 'size.build', 'silks.desc (from the netkeiba silks graphic and photos)', 'gear.bandages'],
+    sources: ['https://ja.wikipedia.org/wiki/ファインモーション', 'https://en.wikipedia.org/wiki/Fine_Motion', 'https://en.netkeiba.com/db/horse/1999110187/', 'https://db.netkeiba.com/horse/result/1999110187/', 'https://en.netkeiba.com/db/race/200208040411/', 'https://uma-furusato.com/search_horse/0000704208.html', 'https://jra-van.jp/fun/memorial/1999110187.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1999110187.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2002-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/photo/2002-2.jpg', 'https://upload.wikimedia.org/wikipedia/commons/e/e6/Finemotion.jpg', 'https://upload.wikimedia.org/wikipedia/commons/2/24/FineMotion.JPG', 'https://rcdnv2.netkeiba.com/img/db/colours/800003.gif', 'https://uma-furusato.com/search_horse/0000704208.html?gallery'],
+    uncertain: ['face.type (photos)', 'size.build', 'silks.desc (from the netkeiba silks graphic and photos)', 'gear.bandages', 'face.type (one check saw a stripe joining the star and the snip)', 'legs.LF / legs.RF heights (one check read fetlock, not pastern)'],
   },
   {
     id: 'hishi-miracle', en: 'Hishi Miracle', jp: 'ヒシミラクル', born: 1999, sex: 'male',
@@ -1267,8 +1267,8 @@ window.HORSES = [
     silks: { owner: '阿部雅一郎 (Masaichiro Abe)', desc: 'White with two blue hoops (白、青二本輪): the family colours of the ヒシ horses, used by three generations of the Abe family (ja.wiki 阿部雅英). Matches the race photo.', colors: ['#f2f0ea', '#2347a0'] },
     saddleNumber: 11, // 2003 Tenno Sho (Spring), 6枠11番 (en.netkeiba race 200308030411); Kikuka Sho 2002 was 1枠2番 and Takarazuka Kinen 2003 5枠10番
     career: 'Kikuka Sho (G1) 2002, Tenno Sho (Spring) (G1) 2003, Takarazuka Kinen (G1) 2003; 28 starts, 6 wins',
-    sources: ['https://ja.wikipedia.org/wiki/ヒシミラクル', 'https://en.netkeiba.com/db/horse/result/1999104693/', 'https://en.netkeiba.com/db/race/200308030411/', 'https://ja.wikipedia.org/wiki/阿部雅英', 'https://jra-van.jp/fun/memorial/img/horses/l_1999104693.jpg', 'https://upload.wikimedia.org/wikipedia/commons/9/92/Hishi_Miracle_20041031P1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/6/66/Hishi_Miracle_20041031P2.jpg'],
-    uncertain: ['coat.greyness (photos)', 'face.type (under the hood)', 'legs.LH (a white hind pastern, placed as LH from near-side paddock photos)', 'size.withersCm'],
+    sources: ['https://ja.wikipedia.org/wiki/ヒシミラクル', 'https://en.netkeiba.com/db/horse/result/1999104693/', 'https://en.netkeiba.com/db/race/200308030411/', 'https://ja.wikipedia.org/wiki/阿部雅英', 'https://jra-van.jp/fun/memorial/img/horses/l_1999104693.jpg', 'https://upload.wikimedia.org/wikipedia/commons/9/92/Hishi_Miracle_20041031P1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/6/66/Hishi_Miracle_20041031P2.jpg', 'https://commons.wikimedia.org/wiki/File:Hishi_Miracle_20041031P1.jpg'],
+    uncertain: ['face.type (under the hood)', 'legs.LH (a white hind pastern, placed as LH from near-side paddock photos)', 'size.withersCm'],
   },
   {
     id: 'no-reason', en: 'No Reason', jp: 'ノーリーズン', born: 1999, sex: 'male',
@@ -1281,8 +1281,8 @@ window.HORSES = [
     silks: { owner: '前田晋二 (Shinji Maeda)', desc: '水色、赤十字襷、赤袖水色三本輪: light blue body with red cross-sashes, red sleeves with three light blue hoops. This matches the Satsuki Sho photo.', colors: ['#6ec6ea', '#d22630'] },
     saddleNumber: 2, // 2002 Satsuki Sho, 枠1 馬番2 (en.netkeiba race 200206020811 and JRA G1 archive)
     career: '2002 Satsuki Sho (G1) at 15th favourite, in a race-record 1:58.5. 2nd in the 2002 Kobe Shimbun Hai (G2). Stumbled leaving the gate and unseated Yutaka Take in the 2002 Kikuka Sho. 12 starts, 3 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ノーリーズン', 'https://en.netkeiba.com/db/horse/1999104198/', 'https://db.netkeiba.com/horse/result/1999104198/', 'https://en.netkeiba.com/db/race/200206020811/', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2002.html', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2002-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/4/4a/2004-9-11-NoReason.JPG', 'https://ja.wikipedia.org/wiki/前田晋二'],
-    uncertain: ['coat.tone', 'face.type (a tiny fleck could be a star)', 'legs (two photos only)', 'gear.bridle', 'gear.noseband (blue and white, drawn blue)', 'size.build'],
+    sources: ['https://ja.wikipedia.org/wiki/ノーリーズン', 'https://en.netkeiba.com/db/horse/1999104198/', 'https://db.netkeiba.com/horse/result/1999104198/', 'https://en.netkeiba.com/db/race/200206020811/', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2002.html', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2002-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/4/4a/2004-9-11-NoReason.JPG', 'https://ja.wikipedia.org/wiki/前田晋二', 'https://uma-furusato.com/search_horse/0000616476.html?gallery'],
+    uncertain: ['coat.tone', 'legs (two photos only)', 'gear.bridle', 'gear.noseband (blue and white, drawn blue)', 'size.build'],
   },
   {
     id: 'symboli-kris-s', en: 'Symboli Kris S', jp: 'シンボリクリスエス', born: 1999, sex: 'male', // US-bred (breeder Takahiro Wada), foaled 1999-01-21
@@ -1290,13 +1290,13 @@ window.HORSES = [
     face: { type: 'none', notes: 'Infobox 特徴 lists only whorls (珠目正、頸中) and no 白斑. Head-on photo (2002 Arima) and 3/4 paddock photo (2003 Takarazuka) show a solid dark face.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // no white in the registry 特徴 or in the photos
     style: { primary: 'sashi', secondary: null, why: 'Graded-stakes first-corner positions 5-9th, at 0.28-0.56 of the field (Derby 8/18, 2002 Tenno Sho 6/18, 2002 Arima 6/14, 2003 Tenno Sho 8/18, 2003 Arima 6/12, which went 6-6-5-2), then a late run. en.wikipedia: waited mid-pack, then a powerful finishing burst.' },
-    size: { weightKg: [520, 540], typicalKg: 534, withersCm: null, girthCm: null, cannonCm: null, build: 'tall', notes: 'Weighed 528-538 kg in his 4 G1 wins and 520-540 kg over his career (netkeiba). As a yearling he was "脚の長い、ひょろっとした馬"; at the races, big and imposing.' },
+    size: { weightKg: [520, 540], typicalKg: 534, withersCm: 167, girthCm: null, cannonCm: null, build: 'tall', notes: 'Weighed 528-538 kg in his 4 G1 wins and 520-540 kg over his career (netkeiba). As a yearling he was "脚の長い、ひょろっとした馬"; at the races, big and imposing. Measured: 体高 167 cm (Adult stallion figure from the JRHA \'Stallions in Japan\' directory, where he is listed as a 功労馬 (Stallion of Merit). He entered stud in 2004 and died in 2020. The page gives no measurement date. No girth or cannon figure is given).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: null, notes: 'Bare head in the 2002 and 2003 Arima Kinen finish photos and in the 2003 Takarazuka paddock: no hood, blinkers or shadow roll. The bridle and reins look dark (black, maybe dark-green tint), so the default brown is kept. No leg bandages.' },
     silks: { owner: 'シンボリ牧場 (Symboli Farm / Symboli Stud)', desc: '緑、白襷、袖赤一本輪: green body, white cross-sash, green sleeves with one red hoop', colors: ['#3eb370', '#ffffff', '#e60033'] },
     saddleNumber: 12, // 2003 Arima Kinen (his last race, won by 9 lengths in record 2:30.5): 枠8 馬番12 (JRA G1 archive, netkeiba; "12" on the cloth in the JRA-VAN photo)
     career: '2002 Tenno Sho (Autumn) and Arima Kinen (first 3yo to win both); 2003 Tenno Sho (Autumn, record 1:58.0) and Arima Kinen (9 lengths, record 2:30.5); 2nd 2002 Tokyo Yushun; 15 starts, 8-2-4',
-    sources: ['https://ja.wikipedia.org/wiki/シンボリクリスエス', 'https://en.wikipedia.org/wiki/Symboli_Kris_S', 'https://db.netkeiba.com/horse/result/1999110099/', 'https://en.netkeiba.com/db/horse/1999110099/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2003-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2002-1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1999110099.jpg', 'https://upload.wikimedia.org/wikipedia/commons/3/37/2003-6-29-SymboliKrisS.jpg', 'https://commons.wikimedia.org/wiki/File:Owner_Symboli_Farm.svg'],
-    uncertain: ['coat.tone', 'gear.bridle', 'gear.bitLifter', 'size.withersCm'],
+    sources: ['https://ja.wikipedia.org/wiki/シンボリクリスエス', 'https://en.wikipedia.org/wiki/Symboli_Kris_S', 'https://db.netkeiba.com/horse/result/1999110099/', 'https://en.netkeiba.com/db/horse/1999110099/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2003-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2002-1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1999110099.jpg', 'https://upload.wikimedia.org/wikipedia/commons/3/37/2003-6-29-SymboliKrisS.jpg', 'https://commons.wikimedia.org/wiki/File:Owner_Symboli_Farm.svg', 'https://uma-furusato.com/search_horse/0000700008.html?gallery', 'http://www.jrha.or.jp/stallion/horse/?name=Symboli_Kris_S', 'http://www.jrha.or.jp/stallion_e/horse/?name=Symboli_Kris_S'],
+    uncertain: ['gear.bridle', 'gear.bitLifter'],
   },
   // ---- Batch 12 (2026-10): #92–99, foaled 1999–2002 ----
   {
@@ -1316,16 +1316,16 @@ window.HORSES = [
   {
     id: 'admire-groove', en: 'Admire Groove', jp: 'アドマイヤグルーヴ', born: 2000, sex: 'female', // foaled 2000-04-30, died 2012-10-15
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: -0.2, mane: null, notes: 'Registered 鹿毛 (ja.wikipedia, en.netkeiba "Bay Mare"). Photos show a dark bay: near-black neck and shoulders, red-brown flank and quarters, black points.' },
-    face: { type: 'stripe', notes: 'From photos only. The hood covers her forehead in every photo. A narrow white stripe runs down the nasal bone from below the hood to the nostrils (JRA-VAN 2003 EQII photo, Commons 2004 Tenno Sho paddock photo). There may be a star under the hood.' },
-    legs: { LF: 'none', RF: 'none', LH: 'sock', RH: 'sock' },
+    face: { type: 'star-stripe-snip', notes: 'From photos only. The hood covers her forehead in every photo. A narrow white stripe runs down the nasal bone from below the hood to the nostrils (JRA-VAN 2003 EQII photo, Commons 2004 Tenno Sho paddock photo). There may be a star under the hood.' },
+    legs: { LF: 'none', RF: 'coronet', LH: 'fetlock', RH: 'fetlock' },
     style: { primary: 'sashi', secondary: null, why: 'Mid-pack, then closes. EQII 2003 was 9-9-10-10 of 15 and EQII 2004 was 9-9-9-7 of 18; Shuka Sho 11/18, Tenno Sho Autumn 2004 9/17, Oka Sho 16/18 back to 12 (3rd). Only her first three races (maiden, Erica, Wakaba) were run near the front, 2nd-3rd.' },
     size: { weightKg: [448, 486], typicalKg: 463, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Lightest 448 kg (2003 Oka Sho), heaviest 486 kg (2005 Osaka Hai). 462 kg at the 2003 EQII and 464 kg at the 2004 EQII (en.netkeiba).' },
     gear: { hood: true, hoodColors: { main: '#1f5fbf', trim: '#2a9ae0', ears: '#1f5fbf' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: { fore: '#f2f0ea', hind: null }, notes: 'Royal-blue menko with blue ear covers and a lighter sky-blue lower band and eye-hole trim. The cheek carries the owner\'s yellow "RK" monogram (ja.wikipedia 近藤利一: his horses often wear an RK-embroidered menko; not drawn). Worn at the 2003 EQII (JRA-VAN and JRA G1 archive photos) and in the 2004 Tenno Sho (Autumn) paddock (Commons). The forelegs wear white bandages with blue stripes. The reins look blue.' },
     silks: { owner: '近藤利一 (Riichi Kondo)', desc: '水色、白袖、青鋸歯形 (ja.wikipedia: 「勝負服の柄は水色、白袖、青鋸歯形模様」): light-blue body with a blue sawtooth, white sleeves. Matches the 2003 EQII photo.', colors: ['#55c8ec', '#f2f0ea', '#1f3fa0'] },
     saddleNumber: 7, // 2003 Queen Elizabeth II Cup (4枠7番, 15 runners, won by a nose over Still in Love); 12 in her 2004 repeat
     career: 'Queen Elizabeth II Commemorative Cup (G1) 2003 and 2004. Also won the Rose S. (G2) 2003, Mermaid S. (G3) 2004 and Hanshin Himba S. (G2) 2005. 3rd in the 2003 Oka Sho, 2nd in the 2003 Shuka Sho. JRA Best Older Filly/Mare 2004. 8 wins from 21 starts, almost all with Yutaka Take. Dam of Duramente.',
-    sources: ['https://ja.wikipedia.org/wiki/アドマイヤグルーヴ', 'https://en.netkeiba.com/db/horse/2000107542/', 'https://en.netkeiba.com/db/horse/result/2000107542/', 'https://en.netkeiba.com/db/race/200308050411/', 'https://en.netkeiba.com/db/race/200408050411/', 'https://ja.wikipedia.org/wiki/近藤利一', 'https://jra-van.jp/fun/memorial/img/horses/l_2000107542.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/photo/2003-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/3/36/Admire_Grove_20041031P1.jpg'],
-    uncertain: ['coat.tone', 'face.type (the hood hides the forehead)', 'legs (forelegs always bandaged; the hind whites may be bandages)', 'gear.hoodColors', 'gear.bridle', 'silks.desc (Wikipedia\'s order)'],
+    sources: ['https://ja.wikipedia.org/wiki/アドマイヤグルーヴ', 'https://en.netkeiba.com/db/horse/2000107542/', 'https://en.netkeiba.com/db/horse/result/2000107542/', 'https://en.netkeiba.com/db/race/200308050411/', 'https://en.netkeiba.com/db/race/200408050411/', 'https://ja.wikipedia.org/wiki/近藤利一', 'https://jra-van.jp/fun/memorial/img/horses/l_2000107542.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/photo/2003-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/3/36/Admire_Grove_20041031P1.jpg', 'https://uma-furusato.com/archives/011/202103/7b186ef3a78fcfd76f8deba63c2cb41a9122a08311eae52b0bd5657350527fca.jpg', 'https://uma-furusato.com/archives/011/202103/e9ca9460f157d97b1dc2fafa66ac12b685320b42f88cb8bb887aa0758f5bde33.jpg'],
+    uncertain: ['coat.tone', 'gear.hoodColors', 'gear.bridle', 'silks.desc (Wikipedia\'s order)', 'legs.RF (a white coronet over a pale hoof in two photos; low-medium)', 'legs.LH / legs.RH heights (verifiers read both as fetlock; one read RH as pastern)'],
   },
   {
     id: 'neo-universe', en: 'Neo Universe', jp: 'ネオユニヴァース', born: 2000, sex: 'male',
@@ -1333,13 +1333,13 @@ window.HORSES = [
     face: { type: 'star', notes: 'Photo only: a small star (小星) high on the forehead in a stud-era head shot (uma-furusato). No other white shows on the face or muzzle. The hood covered his face when he raced.' },
     legs: { LF: 'none', RF: 'none', LH: 'fetlock', RH: 'fetlock' }, // photo: 2003 Takarazuka Kinen paddock (Commons); both forelegs dark, both hinds white to about the fetlock
     style: { primary: 'sashi', secondary: null, why: 'netkeiba first-corner position: Spring S 8/16, Satsuki 9/18, Derby 13/18, Takarazuka 15/17, Kikuka 12/18, JC 12/18, Tenno Sho (Spring) 13/18, Kobe SH 5/13, Osaka Hai 5/11. ja.wiki: Satsuki, burst through a gap from the pack at the last corner; Derby, came up on the inside from the 3rd corner.' },
-    size: { weightKg: [482, 500], typicalKg: 486, withersCm: null, girthCm: null, cannonCm: null, build: 'rangy', notes: 'Race weights 482 (Kisaragi Sho) to 500 kg (2004 Tenno Sho Spring). Satsuki Sho 488, Derby 486. ja.wiki: as a foal "脚長でひょろりとした"; later "細身ながら骨格があり" (lean but well-boned). Deeply angled hocks and a slightly weak-looking loin, "サンデーサイレンスそっくり".' },
+    size: { weightKg: [482, 500], typicalKg: 486, withersCm: 168, girthCm: null, cannonCm: null, build: 'rangy', notes: 'Race weights 482 (Kisaragi Sho) to 500 kg (2004 Tenno Sho Spring). Satsuki Sho 488, Derby 486. ja.wiki: as a foal "脚長でひょろりとした"; later "細身ながら骨格があり" (lean but well-boned). Deeply angled hocks and a slightly weak-looking loin, "サンデーサイレンスそっくり". Measured: 体高 168 cm (Adult, at stud: JRHA (Japan Racing Horse Association) \'Stallions in Japan\' stallion profile for ネオユニヴァース. The page gives no measurement date. English Wikipedia\'s \'standing 16.2 hands high\' (about 167.6 cm) cites the JRHA \'Stallions in Japan 2012\' page. No girth or cannon figure was found).' },
     gear: { hood: true, hoodColors: { main: '#f2c81e', trim: '#1a1a1a', ears: '#f2c81e' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1c1a18', pompom: null, bandages: null, notes: 'Yellow メンコ with yellow ear covers and a dark ring round each eye hole; black bridle and noseband. Seen in the 2003 Satsuki Sho and Derby race photos (JRA archive, JRA-VAN) and the 2003 Takarazuka Kinen paddock (Commons). No blinkers, no shadow roll, no bandages.' },
     silks: { owner: '社台レースホース (Shadai Race Horse Co., Ltd.)', desc: '黄、黒縦縞、袖青一本輪 (yellow body with black vertical stripes; yellow sleeves with one blue hoop)', colors: ['#f5d000', '#111111', '#1f4fa8'] },
     saddleNumber: 13, // 2003 Tokyo Yushun (Japanese Derby), gate 7 (JRA G1 archive + en.netkeiba); he was No. 3 in the 2003 Satsuki Sho
     career: '2003 Satsuki Sho (G1) and Tokyo Yushun / Japanese Derby (G1); also 2003 Kisaragi Sho (G3), Spring S (G2), 2004 Sankei Osaka Hai (G2); JRA Best 3yo Colt 2003; 13 starts, 7 wins',
-    sources: ['https://ja.wikipedia.org/wiki/ネオユニヴァース', 'https://en.netkeiba.com/db/horse/2000101426/', 'https://en.netkeiba.com/db/race/200306040811/', 'https://en.netkeiba.com/db/race/200305020410/', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2003-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2003-2.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2000101426.jpg', 'https://upload.wikimedia.org/wikipedia/commons/6/6b/2003-6-29-NeoUniverse.jpg', 'https://ja.wikipedia.org/wiki/社台レースホース', 'https://uma-furusato.com/search_horse/0000701577.html'],
-    uncertain: ['face.type (one stud photo)', 'legs.LH / legs.RH (one paddock photo; heights approximate)', 'gear.hoodColors.trim', 'gear.bridle', 'size.build'],
+    sources: ['https://ja.wikipedia.org/wiki/ネオユニヴァース', 'https://en.netkeiba.com/db/horse/2000101426/', 'https://en.netkeiba.com/db/race/200306040811/', 'https://en.netkeiba.com/db/race/200305020410/', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2003-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2003-2.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2000101426.jpg', 'https://upload.wikimedia.org/wikipedia/commons/6/6b/2003-6-29-NeoUniverse.jpg', 'https://ja.wikipedia.org/wiki/社台レースホース', 'https://uma-furusato.com/search_horse/0000701577.html', 'https://db.netkeiba.com/photo/list.html?id=2000101426', 'https://www.jrha.or.jp/stallion/horse/?name=Neo_Universe', 'https://en.wikipedia.org/wiki/Neo_Universe'],
+    uncertain: ['gear.hoodColors.trim', 'gear.bridle', 'size.build'],
   },
   {
     id: 'still-in-love', en: 'Still in Love', jp: 'スティルインラブ', born: 2000, sex: 'female',
@@ -1352,8 +1352,8 @@ window.HORSES = [
     silks: { owner: '(有)ノースヒルズマネジメント (North Hills Management)', desc: '水色、赤十字襷、赤袖 (light blue, red cross-belts, red sleeves)', colors: ['#7ec8e3', '#d22630'] },
     saddleNumber: 17, // 2003 Shuka Sho, 枠8 馬番17 (JRA G1 archive, en.netkeiba); she was No.9 in the Oka Sho and No.3 in the Oaks
     career: '2003 Oka Sho, Yushun Himba (Oaks) and Shuka Sho: the fillies\' Triple Tiara, the second after Mejiro Ramonu (1986). 2003 JRA Award for Best 3yo Filly; 2nd in the 2003 QEII Cup. 16 starts, 5 wins, all under Hideaki Miyuki.',
-    sources: ['https://ja.wikipedia.org/wiki/スティルインラブ', 'https://en.netkeiba.com/db/horse/2000106022/', 'https://db.netkeiba.com/horse/result/2000106022/', 'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/ouka2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/oaks2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2003-1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2000106022.jpg', 'https://commons.wikimedia.org/wiki/File:2003-4-13-StillinLove.JPG', 'https://ja.wikipedia.org/wiki/ノースヒルズ'],
-    uncertain: ['coat.tone', 'coat.mane (photos)', 'face.type (one photo)', 'legs', 'size.build', 'gear.bridle', 'silks.owner (the ノースヒルズ article does not name the management company)'],
+    sources: ['https://ja.wikipedia.org/wiki/スティルインラブ', 'https://en.netkeiba.com/db/horse/2000106022/', 'https://db.netkeiba.com/horse/result/2000106022/', 'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/ouka2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/oaks2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2003.html', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2003-1.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2000106022.jpg', 'https://commons.wikimedia.org/wiki/File:2003-4-13-StillinLove.JPG', 'https://ja.wikipedia.org/wiki/ノースヒルズ', 'https://db.netkeiba.com/photo/list.html?id=2000106022'],
+    uncertain: ['coat.tone', 'legs', 'size.build', 'gear.bridle', 'silks.owner (the ノースヒルズ article does not name the management company)'],
   },
   {
     id: 'zenno-rob-roy', en: 'Zenno Rob Roy', jp: 'ゼンノロブロイ', born: 2000, sex: 'male',
@@ -1361,32 +1361,32 @@ window.HORSES = [
     face: { type: 'none', notes: 'The registry lists no white on the face. Photos agree: a plain dark face in the 2004 Nikkei Sho paddock (right side), the 2004 Tenno Sho (Autumn) paddock (left side) and the 2004 Arima Kinen finish (JRA-VAN).' },
     legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' }, // registry: 左後一白
     style: { primary: 'senko', secondary: 'sashi', why: 'First-corner position ÷ field size has a median of about 0.37 over 16 graded starts. Up front: Derby 2/18, Nikkei Sho 3/14, Kyoto Daishoten 3/10, 2004 Arima 2/15. But he won the 2004 Tenno Sho (Autumn) from 11/17 and the Japan Cup from 7/16. ja.wiki uses both 好位を追走 and 中団を追走.' },
-    size: { weightKg: [488, 520], typicalKg: 502, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'en.netkeiba race weights: 488 (2003 Aoba Sho) to 520 (2005 Arima). The 2004 sweep: 498 Tenno Sho (Autumn), 502 Japan Cup, 508 Arima Kinen. Around 500 kg, a big frame. No body measurements are published.' },
+    size: { weightKg: [488, 520], typicalKg: 502, withersCm: 167, girthCm: null, cannonCm: null, build: 'average', notes: 'en.netkeiba race weights: 488 (2003 Aoba Sho) to 520 (2005 Arima). The 2004 sweep: 498 Tenno Sho (Autumn), 502 Japan Cup, 508 Arima Kinen. Around 500 kg, a big frame. No body measurements are published. Measured: 体高 167 cm (adult, at stud; JRHA Stallions in Japan 2022 sheet).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1c1a18', browband: '#1f5a3c', noseband: '#1f5a3c', pompom: null, bandages: null, notes: 'No menko, blinkers, shadow roll or bandages in the 2004 Nikkei Sho and Tenno Sho (Autumn) paddock photos or the 2004 Arima Kinen finish photo. Black leather bridle; the browband and noseband are covered in dark green; loose-ring snaffle.' },
     silks: { owner: '大迫忍 (2004; later 大迫久美子)', desc: '黄、袖緑一本輪、緑鋸歯形 (yellow body with a green sawtooth over the upper body; yellow sleeves with one green hoop)', colors: ['#f2d21b', '#1e8a3c'] },
     saddleNumber: 1, // 2004 Arima Kinen (枠1 馬番1), which completed the autumn sweep in a record 2:29.5; Tenno Sho (Autumn) 2004 = 13, Japan Cup 2004 = 9
     career: '2004 Tenno Sho (Autumn), Japan Cup and Arima Kinen (the autumn older-horse triple), 2004 JRA Horse of the Year; 2003 Aoba Sho and Kobe Shimbun Hai; 2nd in the 2003 Tokyo Yushun and the 2005 Juddmonte International',
-    sources: ['https://ja.wikipedia.org/wiki/ゼンノロブロイ', 'https://ja.wikipedia.org/wiki/大迫忍', 'https://en.netkeiba.com/db/horse/2000101517/', 'https://en.netkeiba.com/db/horse/result/2000101517/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2004.html', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten2004.html', 'https://jra-van.jp/fun/memorial/img/horses/l_2000101517.jpg', 'https://upload.wikimedia.org/wikipedia/commons/5/58/Zenno_rob_roy20040327.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/d9/Zenno_Rob_Roy_20041031.jpg'],
-    uncertain: ['legs.LH (registry 左後一白; the height from photos)', 'size.build', 'gear.bridle', 'silks.colors', 'style (en.netkeiba has the 2003 Derby at 2-2-2-2; ja.wiki says 中団の後方)'],
+    sources: ['https://ja.wikipedia.org/wiki/ゼンノロブロイ', 'https://ja.wikipedia.org/wiki/大迫忍', 'https://en.netkeiba.com/db/horse/2000101517/', 'https://en.netkeiba.com/db/horse/result/2000101517/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2004.html', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten2004.html', 'https://jra-van.jp/fun/memorial/img/horses/l_2000101517.jpg', 'https://upload.wikimedia.org/wikipedia/commons/5/58/Zenno_rob_roy20040327.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/d9/Zenno_Rob_Roy_20041031.jpg', 'https://db.netkeiba.com/photo/list.html?id=2000101517', 'https://cdn.jrha.or.jp/stallion_2022/pdf/black/Zenno_Rob_Roy.pdf'],
+    uncertain: ['size.build', 'gear.bridle', 'silks.colors', 'style (en.netkeiba has the 2003 Derby at 2-2-2-2; ja.wiki says 中団の後方)'],
   },
   {
     id: 'sweep-tosho', en: 'Sweep Tosho', jp: 'スイープトウショウ', born: 2001, sex: 'female',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: 'ja.wikipedia infobox 鹿毛; en.netkeiba "Bay Mare". Photos: rich medium-dark bay with black points, black mane and tail. JBIS skipped (403).' },
-    face: { type: 'blaze', notes: 'From photos: white starts as a star on the forehead and runs as a fairly narrow, unbroken band down the nose to just above the nostrils (JRA-VAN memorial win photo). It could also be read as a long star-stripe (流星鼻梁白). Not stated in any Japanese text. ja.wikipedia says she had 三白眼 (eye whites showing) like her damsire Dancing Brave.' },
-    legs: { LF: 'none', RF: 'none', LH: 'fetlock', RH: 'none' },
+    face: { type: 'star-stripe', notes: 'From photos: white starts as a star on the forehead and runs as a fairly narrow, unbroken band down the nose to just above the nostrils (JRA-VAN memorial win photo). It could also be read as a long star-stripe (流星鼻梁白). Not stated in any Japanese text. ja.wikipedia says she had 三白眼 (eye whites showing) like her damsire Dancing Brave.' },
+    legs: { LF: 'fetlock', RF: 'fetlock', LH: 'fetlock', RH: 'none' },
     style: { primary: 'sashi', secondary: 'oikomi', why: 'As a 2- and 3-year-old she was often at the back at the first corner (Hanshin JF 14/18, Tulip 14/15, Oka 17/18, Shuka Sho 17/18, Eliza 2004 16/18). From 2005 she mostly sat mid-pack (Takarazuka 8/15 then 6th at the 4th corner, Eliza 2005 10/18, Tenno Sho 11/18). ja.wikipedia: 「出遅れて後方待機」「中団後方を追走」「後方から大外に持ち出して追い上げ」.' },
     size: { weightKg: [446, 480], typicalKg: 460, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'en.netkeiba weights: 446 (2004 Tulip Sho and Oaks) up to 480 (late 2007). 450 at the 2004 Shuka Sho, 460 at the 2005 Takarazuka Kinen, 464 at the 2005 Elizabeth Cup.' },
     gear: { hood: false, hoodColors: { main: '#f4d23a', trim: '#b31e3a', ears: '#b31e3a' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#f2f0ea', pompom: null, bandages: null, notes: 'Her big-race photos (JRA-VAN memorial finish shot; JRA 2004 Shuka Sho photo) show a bare head and bare ears, a white bridle and noseband, navy reins and no blinkers or shadow roll. In the paddock (Commons photo, 2005 Mainichi Okan) she wore a menko in the silks pattern (yellow with red 元禄 checks, red ear covers and trim; hoodColors records it) and white fore bandages; both appear to have come off before the race.' },
     silks: { owner: 'トウショウ産業株式会社 (Tosho Sangyo)', desc: '黄、赤元禄、紫袖 — yellow body with large red (crimson) diamond checks and purple sleeves. The Japanese wording is pieced together from the photos plus the JRA pattern term 元禄 for this check; no fetched page states it.', colors: ['#f4d23a', '#b31e3a', '#7d3c98'] },
     saddleNumber: 11, // 2005 Takarazuka Kinen: 6枠11番 (en.netkeiba race table, ja.wikipedia, JRA G1 archive)
     career: '2004 Shuka Sho; 2005 Takarazuka Kinen; 2005 Queen Elizabeth II Cup (2005 JRA Best Older Filly/Mare); plus 2006 Kyoto Daishoten (G2). 24 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/スイープトウショウ', 'https://en.netkeiba.com/db/horse/result/2001104313/', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/takara2005.html', 'https://jra-van.jp/fun/memorial/img/horses/l_2001104313.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2004-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2005-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/3/34/Sweep_Tosho20051009.jpg', 'https://en.wikipedia.org/wiki/Sweep_Tosho'],
-    uncertain: ['face.type (blaze or long star-stripe)', 'legs (LH from one paddock photo)', 'silks.desc (the JRA wording is reconstructed)', 'silks.colors', 'gear.bridle', 'size.withersCm'],
+    sources: ['https://ja.wikipedia.org/wiki/スイープトウショウ', 'https://en.netkeiba.com/db/horse/result/2001104313/', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/takara2005.html', 'https://jra-van.jp/fun/memorial/img/horses/l_2001104313.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2004-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2005-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/3/34/Sweep_Tosho20051009.jpg', 'https://en.wikipedia.org/wiki/Sweep_Tosho', 'https://db.netkeiba.com/photo/list.html?id=2001104313'],
+    uncertain: ['silks.desc (the JRA wording is reconstructed)', 'silks.colors', 'gear.bridle', 'size.withersCm', 'face.type (one checker saw the stripe end in a snip between the nostrils)'],
   },
   {
     id: 'air-messiah', en: 'Air Messiah', jp: 'エアメサイア', born: 2002, sex: 'female',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: -0.3, mane: null, notes: 'Registered 鹿毛 (ja.wikipedia infobox, en.netkeiba "Bay"). In the 2005 photos she looks like a dark bay with black points, so tone is nudged darker from the photos only.' },
-    face: { type: 'none', notes: 'Not stated in any text. In every photo found (2005 Shuka Sho finish, 2005 Oaks, 2005 Elizabeth paddock) the yellow hood covers her forehead, and the visible lower face and muzzle look dark with no white. A star under the hood cannot be ruled out.' },
+    face: { type: 'star-stripe', notes: 'Not stated in any text. In every photo found (2005 Shuka Sho finish, 2005 Oaks, 2005 Elizabeth paddock) the yellow hood covers her forehead, and the visible lower face and muzzle look dark with no white. A star under the hood cannot be ruled out.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'sashi', secondary: 'senko', why: 'Usually mid-pack or further back, then closed: Oka Sho 12th of 18 at the corner, Oaks 9th of 18, Shuka Sho 12-12-12-9 of 18, Elizabeth Cup 14th of 18, Victoria Mile 11th of 18. En Wikipedia on the Shuka Sho: "chased the middle of the pack, then took the lead early in the straight". She raced up front at times (Elfin S 3-3 of 12, Nakayama Kinen 2-2-3-3 of 12).' },
     size: { weightKg: [458, 476], typicalKg: 468, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: '458 kg (2005 Elfin S, Fillies Revue) to 476 kg (2006 Victoria Mile). 468 at the Shuka Sho win, 462 at the Rose S win.' },
@@ -1394,28 +1394,28 @@ window.HORSES = [
     silks: { owner: '(株)ラッキーフィールド (吉原毎文)', desc: '黄、青一本輪、青袖', colors: ['#f2d01e', '#1f4fb0'] },
     saddleNumber: 10, // 2005 Shuka Sho: 枠5, 馬番10 (JRA G1 archive + en.netkeiba; the saddle cloth reads 10 in the JRA finish photo)
     career: '2005 Shuka Sho (G1), 2005 Rose Stakes (G2); 2nd 2005 Yushun Himba (Oaks) and 2006 Victoria Mile; 12 starts, 4 wins',
-    sources: ['https://ja.wikipedia.org/wiki/エアメサイア', 'https://ja.wikipedia.org/wiki/吉原毎文', 'https://en.netkeiba.com/db/horse/2002100516/', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2005.html', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2005-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2005-2.jpg', 'https://upload.wikimedia.org/wikipedia/commons/c/c7/%E3%82%A8%E3%82%A2%E3%83%A1%E3%82%B5%E3%82%A4%E3%82%A2.JPG', 'https://en.wikipedia.org/wiki/Air_Messiah'],
-    uncertain: ['coat.tone', 'face.type (the hood hides the forehead)', 'legs (small photos)', 'gear.hoodColors (the blue brow band; the bars round the eye holes come with the band pattern and are not seen in photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/エアメサイア', 'https://ja.wikipedia.org/wiki/吉原毎文', 'https://en.netkeiba.com/db/horse/2002100516/', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2005.html', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2005-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2005-2.jpg', 'https://upload.wikimedia.org/wikipedia/commons/c/c7/%E3%82%A8%E3%82%A2%E3%83%A1%E3%82%B5%E3%82%A4%E3%82%A2.JPG', 'https://en.wikipedia.org/wiki/Air_Messiah', 'https://uma-furusato.com/archives/011/202103/948c1d486f16d37aeefd2e9c9cb70b92b29503c4d83e444c1fb78d0c1460fb1a.jpg'],
+    uncertain: ['coat.tone', 'gear.hoodColors (the blue brow band; the bars round the eye holes come with the band pattern and are not seen in photos)'],
   },
   {
     id: 'cesario', en: 'Cesario', jp: 'シーザリオ', born: 2002, sex: 'female',
     coat: { reg: '青毛', key: 'ao', greyness: null, tone: 0, mane: null, notes: '青毛 per ja.wikipedia infobox; en.netkeiba "Black". Photos (paddock 2005-04-10, Oaks 2005) show a jet-black coat with no visible tan on the muzzle or flanks.' },
     face: { type: 'star', notes: 'Small, irregular white star on the forehead at about eye level (JRA-VAN Oaks close-up and Commons paddock photo). No stripe or snip visible; the muzzle is dark.' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'fetlock', RH: 'pastern' },
     style: { primary: 'senko', secondary: 'oikomi', why: 'Usually sat near the front: debut 4-4-4, Kanchiku Sho 3-3-3-3, Flower Cup G3 3-2-3-2, American Oaks tracked 3rd and went at the 3rd turn. Oka Sho 6-11-10/18 after trouble at the 1st corner (fastest closing 3F, beaten a head). Her signature Oaks win came from far back: 15-16-13-12 of 18, fastest final 3F of 33.3.' },
     size: { weightKg: [454, 464], typicalKg: 460, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'JRA race-day weights: 464, 458, 456, 454, 460 (Oaks, +6). No weight was recorded for the American Oaks.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1a1a', browband: '#2a5ab8', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'Oaks 2005 photos (JRA-VAN close-up, JRA archive finish shots): bare head, black race bridle with a blue beaded browband, white leg bandages with two green stripes on all four legs (the same wraps are worn in the 2005-04-10 paddock photo). ja.wikipedia says a メンコ she did not normally use was prepared for the American Oaks trip; whether she wore it is unconfirmed.' },
     silks: { owner: '（有）キャロットファーム (Carrot Farm)', desc: '緑、白二本輪、白袖赤一本輪 (green, two white hoops, white sleeves with one red hoop)', colors: ['#1e9a50', '#f2f0ea', '#d22630'] },
     saddleNumber: 4, // 2005 Yushun Himba: 枠2 馬番4 (JRA G1 archive + en.netkeiba race page; "4" on the saddle cloth in the photos)
     career: '2005 Yushun Himba / Japanese Oaks (G1), 2005 American Oaks (G1, the first US G1 won by a Japan-trained horse), 2005 Flower Cup (G3); 2nd 2005 Oka Sho; 5 wins from 6 starts; dam of G1 winners Epiphaneia, Leontes and Saturnalia',
-    sources: ['https://ja.wikipedia.org/wiki/シーザリオ', 'https://en.netkeiba.com/db/horse/2002100844/', 'https://en.netkeiba.com/db/race/200505030211/', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/oaks2005.html', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2005-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2005-2.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2002100844.jpg', 'https://upload.wikimedia.org/wikipedia/commons/f/f5/Cesario-2005-4-10.jpg', 'https://ja.wikipedia.org/wiki/キャロットファーム', 'https://rcdnv2.netkeiba.com/img/db/colours/486800.gif'],
-    uncertain: ['legs (bandaged in every photo)', 'face.notes', 'gear.bridle', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/シーザリオ', 'https://en.netkeiba.com/db/horse/2002100844/', 'https://en.netkeiba.com/db/race/200505030211/', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/oaks2005.html', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2005-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2005-2.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2002100844.jpg', 'https://upload.wikimedia.org/wikipedia/commons/f/f5/Cesario-2005-4-10.jpg', 'https://ja.wikipedia.org/wiki/キャロットファーム', 'https://rcdnv2.netkeiba.com/img/db/colours/486800.gif', 'https://uma-furusato.com/archives/011/202103/92c6ca0c2dd0e378e750d6ee431d6824987b408563e87901804dfa6c45d4fa60.jpg'],
+    uncertain: ['face.notes', 'gear.bridle', 'silks.colors', 'legs.LH / legs.RH (both hinds white; which is taller is not settled)'],
   },
   // ---- Batch 13 (2026-10): #100–107, foaled 2002–04 ----
   {
     id: 'daring-heart', en: 'Daring Heart', jp: 'デアリングハート', born: 2002, sex: 'female',
     coat: { reg: '栃栗毛', key: 'tochikuri', greyness: null, tone: 0, mane: '#2a1a14', notes: 'ja.wikipedia infobox says 栃栗毛. en.netkeiba just says "Chestnut", and the Commons category is "Liver chestnut". In the photos (2005 to 2008) she is a deep red-brown liver chestnut that looks almost black in shade or backlight. Her mane and tail are nearly black-brown, much darker than the default reddish tochikuri mane.' },
-    face: { type: 'stripe', notes: 'From photos only: a black hood covered her forehead in every photo found. Front three-quarter shots (NHK Mile 2005, Victoria Mile 2006, TCK Jo-o Hai 2008) show a thin white line down the front of the nose below the hood. The side-on 2008 paddock shot shows no white on the muzzle. A star under the hood cannot be ruled out, and the line could also be hood or noseband trim.' },
+    face: { type: 'star-stripe', notes: 'From photos only: a black hood covered her forehead in every photo found. Front three-quarter shots (NHK Mile 2005, Victoria Mile 2006, TCK Jo-o Hai 2008) show a thin white line down the front of the nose below the hood. The side-on 2008 paddock shot shows no white on the muzzle. A star under the hood cannot be ruled out, and the line could also be hood or noseband trim.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'senko', secondary: null, why: 'netkeiba 通過 (corner positions): 3-2-2/16 in Fuchu Himba S 2006 and 4-4-4/16 in 2007, 6-5-4-1/14 when winning the Queen S 2006, 6-4/18 in NHK Mile 2005, 2-2-3/18 in Epsom C 2007, 3-3-3-3/13 in QE2 Cup 2007, 2-2/16 in February S 2008. She sat in the front third to just behind the leaders.' },
     size: { weightKg: [408, 436], typicalKg: 424, withersCm: null, girthCm: null, cannonCm: null, build: 'compact', notes: 'Light filly. en.netkeiba race-day weights run from 408 kg (Swan S 2005) to 436 kg (Queen S 2007). She weighed 424 kg for the Queen S 2006 and Fuchu Himba S 2006, and 428 kg for the Fuchu Himba S 2007. No body measurements are published.' },
@@ -1423,29 +1423,13 @@ window.HORSES = [
     silks: { owner: '社台レースホース (Shadai Race Horse Co. Ltd.)', desc: '黄、黒縦縞、袖青一本輪', colors: ['#f5d000', '#111111', '#1f4fbf'] },
     saddleNumber: 8, // 馬番 8 in the 2007 Fuchu Himba Stakes (G3), the second of her back-to-back wins in the race (she was #3 in 2006)
     career: 'Never won a G1. Graded wins: Queen Stakes (G3) 2006, Fuchu Himba Stakes (G3) 2006 and 2007. Placed 3rd in the Oka Sho 2005, 2nd in the NHK Mile Cup 2005 and 3rd in the Victoria Mile 2007. 26 starts, 4 wins. Granddam of Triple Tiara winner Daring Tact (through Daring Bird).',
-    sources: [
-      'https://ja.wikipedia.org/wiki/デアリングハート',
-      'https://en.netkeiba.com/db/horse/2002100600/',
-      'https://en.netkeiba.com/db/horse/result/2002100600/',
-      'https://en.netkeiba.com/db/race/200705040511/',
-      'https://en.netkeiba.com/db/race/200605040411/',
-      'https://en.netkeiba.com/db/race/200601010209/',
-      'https://en.netkeiba.com/db/race/200505020611/',
-      'https://ja.wikipedia.org/wiki/社台レースホース',
-      'https://cdnv2.netkeiba.com/img/db/colours/415800.gif',
-      'https://commons.wikimedia.org/wiki/File:Daring-Heart_20080224tokyo11race_paddock.jpg',
-      'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=221&tmp=no',
-      'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=222&tmp=no',
-      'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=226&tmp=no',
-      'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=227&tmp=no',
-      'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=3155&tmp=no',
-    ],
-    uncertain: ['face.type', 'face.notes', 'legs.RF', 'legs.RH', 'gear.hoodColors.trim', 'gear.blinkers', 'size.build'],
+    sources: ['https://ja.wikipedia.org/wiki/デアリングハート', 'https://en.netkeiba.com/db/horse/2002100600/', 'https://en.netkeiba.com/db/horse/result/2002100600/', 'https://en.netkeiba.com/db/race/200705040511/', 'https://en.netkeiba.com/db/race/200605040411/', 'https://en.netkeiba.com/db/race/200601010209/', 'https://en.netkeiba.com/db/race/200505020611/', 'https://ja.wikipedia.org/wiki/社台レースホース', 'https://cdnv2.netkeiba.com/img/db/colours/415800.gif', 'https://commons.wikimedia.org/wiki/File:Daring-Heart_20080224tokyo11race_paddock.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=221&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=222&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=226&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=227&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=2002100600&no=3155&tmp=no', 'https://uma-furusato.com/archives/011/202103/3d17584491411c8140854a2eba7a1caf618aeb0e28b66affc6faf547560ad5d3.jpg'],
+    uncertain: ['gear.hoodColors.trim', 'gear.blinkers', 'size.build'],
   },
   {
     id: 'rhein-kraft', en: 'Rhein Kraft', jp: 'ラインクラフト', born: 2002, sex: 'female',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: 'Bay per en.netkeiba ("Bay") and ja.wikipedia (鹿毛); JBIS skipped (403). Photos: rich mid-to-dark bay, black mane, tail and lower legs; looks darker in the race photos than in the paddock shots.' },
-    face: { type: 'none', notes: 'photo: the lower face and muzzle are plain bay with no snip (2005 Oka Sho paddock close-up). The left profile in the race photo (JRA-VAN memorial) shows no white. The forehead is hidden by the paddock hood, so a small star cannot be ruled out.' },
+    face: { type: 'star-stripe', notes: 'photo: the lower face and muzzle are plain bay with no snip (2005 Oka Sho paddock close-up). The left profile in the race photo (JRA-VAN memorial) shows no white. The forehead is hidden by the paddock hood, so a small star cannot be ruled out.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'fetlock' }, // photo: one white hind, coronet up to just over the fetlock, pale hoof; Commons 2005-04-10 paddock shots (left side, it is the far leg coming from behind the near stifle) + JRA Oka Sho photo 3 (right side, near hind white). All other legs dark with dark hooves.
     style: { primary: 'senko', secondary: 'sashi', why: 'Corners: Oka Sho 3-4-4/18, NHK Mile 4-4/18, Rose S 2-2-2-1/15, Shuka Sho 5-5-4-2/18, Takamatsunomiya 5-5/18, Hanshin Himba 3-3/12, Fantasy S 3-3/13; mid-pack in JF 6-7-7, Fillies Revue 9-9, Mile CS 9-8, Victoria Mile 8-7. Wikipedia: "好位5番手追走から直線先頭に立ち" (Oka Sho), "4番手追走" (NHK Mile).' },
     size: { weightKg: [452, 470], typicalKg: 454, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'en.netkeiba: 454 at debut, 452 at Fantasy S/JF, 454 at both the 2005 Oka Sho (-6) and NHK Mile (±0); filled out to 464-470 at 3yo autumn and 4yo (peak 470 at the 2006 Takamatsunomiya Kinen).' },
@@ -1453,22 +1437,8 @@ window.HORSES = [
     silks: { owner: '大澤繁昌', desc: '桃、緑星散、袖緑二本輪', colors: ['#e8559a', '#1e8a46'] },
     saddleNumber: 17, // 2005 Oka Sho (8枠17番, en.netkeiba + JRA G1 archive + photos); in the 2005 NHK Mile Cup she was 6枠12番
     career: 'Oka Sho (G1) 2005, NHK Mile Cup (G1) 2005 (変則二冠); Fillies\' Revue (G2) 2005, Hanshin Himba S (G2) 2006; 2nd Shuka Sho 2005, 2nd Takamatsunomiya Kinen 2006; 13 starts 6 wins; died Aug 2006 of acute heart failure',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ラインクラフト',
-      'https://ja.wikipedia.org/wiki/大澤繁昌',
-      'https://en.netkeiba.com/db/horse/2002100959/',
-      'https://en.netkeiba.com/db/race/200509020611/',
-      'https://en.netkeiba.com/db/race/200505020611/',
-      'https://en.netkeiba.com/db/race/200408050211/',
-      'https://en.netkeiba.com/db/race/200409050211/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/ouka2005.html',
-      'https://jra-van.jp/fun/memorial/img/horses/l_2002100959.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/photo/2005-2.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/photo/2005-3.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/c/cc/RheinKraft-2005-4-10.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/9/93/Rhein_Kraft_65th_Oka_sho.jpg',
-    ],
-    uncertain: ['face.type', 'legs.RH', 'coat.tone', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bandages', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ラインクラフト', 'https://ja.wikipedia.org/wiki/大澤繁昌', 'https://en.netkeiba.com/db/horse/2002100959/', 'https://en.netkeiba.com/db/race/200509020611/', 'https://en.netkeiba.com/db/race/200505020611/', 'https://en.netkeiba.com/db/race/200408050211/', 'https://en.netkeiba.com/db/race/200409050211/', 'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/ouka2005.html', 'https://jra-van.jp/fun/memorial/img/horses/l_2002100959.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/photo/2005-2.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/photo/2005-3.jpg', 'https://upload.wikimedia.org/wikipedia/commons/c/cc/RheinKraft-2005-4-10.jpg', 'https://upload.wikimedia.org/wikipedia/commons/9/93/Rhein_Kraft_65th_Oka_sho.jpg', 'https://db.netkeiba.com/photo/list.html?id=2002100959', 'https://commons.wikimedia.org/wiki/File:RheinKraft-2005-4-10.jpg'],
+    uncertain: ['coat.tone', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bandages', 'silks.colors'],
   },
   {
     id: 'fusaichi-pandora', en: 'Fusaichi Pandora', jp: 'フサイチパンドラ', born: 2003, sex: 'female',
@@ -1481,18 +1451,8 @@ window.HORSES = [
     silks: { owner: '関口房朗 (Fusao Sekiguchi)', desc: '赤、袖黄一本輪、黄鋸歯形', colors: ['#d22630', '#f5d000'] },
     saddleNumber: 15, // 8枠15番, 2006 エリザベス女王杯
     career: '2006 Queen Elizabeth II Cup (G1, promoted from 2nd after Kawakami Princess was demoted); 2007 Sapporo Kinen (G2); 2nd 2006 Yushun Himba (Oaks) and 2007 QEII Cup',
-    sources: [
-      'https://ja.wikipedia.org/wiki/フサイチパンドラ',
-      'https://en.netkeiba.com/db/horse/result/2003103043/',
-      'https://en.netkeiba.com/db/race/200608060411/',
-      'https://ja.wikipedia.org/wiki/関口房朗',
-      'https://ja.wikipedia.org/wiki/勝負服_(競馬)',
-      'https://commons.wikimedia.org/wiki/File:Fusaichi_Pandora_20071125P1.jpg',
-      'https://db.netkeiba.com/show_photo.php?horse_id=2003103043&no=1498&tn=yes&tmp=no',
-      'https://db.netkeiba.com/show_photo.php?horse_id=2003103043&no=1502&tn=yes&tmp=no',
-      'https://en.wikipedia.org/wiki/Fusaichi_Pandora',
-    ],
-    uncertain: ['face.type', 'legs.RF', 'legs.RH', 'gear.pompom', 'gear.shadowRoll', 'size.build'],
+    sources: ['https://ja.wikipedia.org/wiki/フサイチパンドラ', 'https://en.netkeiba.com/db/horse/result/2003103043/', 'https://en.netkeiba.com/db/race/200608060411/', 'https://ja.wikipedia.org/wiki/関口房朗', 'https://ja.wikipedia.org/wiki/勝負服_(競馬)', 'https://commons.wikimedia.org/wiki/File:Fusaichi_Pandora_20071125P1.jpg', 'https://db.netkeiba.com/show_photo.php?horse_id=2003103043&no=1498&tn=yes&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=2003103043&no=1502&tn=yes&tmp=no', 'https://en.wikipedia.org/wiki/Fusaichi_Pandora', 'https://db.netkeiba.com/photo/list.html?id=2003103043'],
+    uncertain: ['legs.RF', 'legs.RH', 'gear.pompom', 'gear.shadowRoll', 'size.build'],
   },
   {
     id: 'kawakami-princess', en: 'Kawakami Princess', jp: 'カワカミプリンセス', born: 2003, sex: 'female',
@@ -1505,75 +1465,36 @@ window.HORSES = [
     silks: { owner: '三石川上牧場 (Mitsuishi Kawakami Bokujo)', desc: '桃、緑菱山形、袖緑二本輪', colors: ['#e85fae', '#2f8f62'] },
     saddleNumber: 9,
     career: 'Yushun Himba (Japanese Oaks) 2006 and Shuka Sho 2006, unbeaten in her first five starts (fillies\' double crown); first past the post in the 2006 Queen Elizabeth II Cup but demoted to 12th; 17 starts, 5 wins',
-    sources: [
-      'https://ja.wikipedia.org/wiki/カワカミプリンセス',
-      'https://ja.wikipedia.org/wiki/三石川上牧場',
-      'https://en.netkeiba.com/db/horse/2003107045/',
-      'https://db.netkeiba.com/horse/result/2003107045/',
-      'https://en.netkeiba.com/db/race/200605030211/',
-      'https://en.netkeiba.com/db/race/200608050411/',
-      'https://en.netkeiba.com/db/race/200608060411/',
-      'https://jra-van.jp/fun/memorial/img/horses/l_2003107045.jpg',
-      'https://jra-van.jp/fun/memorial/img/silks/691800.gif',
-      'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2006-3.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/9/96/Kawakami_Princess_20070624P1.jpg',
-      'https://en.wikipedia.org/wiki/Kawakami_Princess',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.bitLifter', 'gear.hoodColors.trim', 'size.build'],
+    sources: ['https://ja.wikipedia.org/wiki/カワカミプリンセス', 'https://ja.wikipedia.org/wiki/三石川上牧場', 'https://en.netkeiba.com/db/horse/2003107045/', 'https://db.netkeiba.com/horse/result/2003107045/', 'https://en.netkeiba.com/db/race/200605030211/', 'https://en.netkeiba.com/db/race/200608050411/', 'https://en.netkeiba.com/db/race/200608060411/', 'https://jra-van.jp/fun/memorial/img/horses/l_2003107045.jpg', 'https://jra-van.jp/fun/memorial/img/silks/691800.gif', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2006-3.jpg', 'https://upload.wikimedia.org/wikipedia/commons/9/96/Kawakami_Princess_20070624P1.jpg', 'https://en.wikipedia.org/wiki/Kawakami_Princess', 'https://db.netkeiba.com/photo/list.html?id=2003107045'],
+    uncertain: ['gear.bitLifter', 'gear.hoodColors.trim', 'size.build'],
   },
   {
     id: 'aston-machan', en: 'Aston Machan', jp: 'アストンマーチャン', born: 2004, sex: 'female',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: 'Bay per ja/en Wikipedia and en.netkeiba. In the JRA-VAN photo of her 2007 Sprinters win she is a bright reddish bay with a black mane and tail and black lower legs.' },
-    face: { type: 'star-stripe', notes: 'From the photo only (JRA-VAN memorial, 2007 Sprinters): a white star on the forehead runs into a narrow stripe down the face that widens slightly above the nostrils. It may reach between the nostrils (a snip), but the photo does not show that clearly.' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
+    face: { type: 'star-stripe-snip', notes: 'From the photo only (JRA-VAN memorial, 2007 Sprinters): a white star on the forehead runs into a narrow stripe down the face that widens slightly above the nostrils. It may reach between the nostrils (a snip), but the photo does not show that clearly.' },
+    legs: { LF: 'none', RF: 'none', LH: 'fetlock', RH: 'fetlock' },
     style: { primary: 'senko', secondary: 'nige', why: 'Graded-stakes first-corner positions (en.netkeiba) were 2/14, 5/14, 3/18, 3/16, 2/18 and 3/16 through the 2007 Kitakyushu Kinen, then 1-1 in the 2007 Sprinters, 2007 Swan S and 2008 Silk Road S. ja.wikipedia describes the Sprinters as a 逃げ from the inside rail with a 3-length lead.' },
     size: { weightKg: [460, 486], typicalKg: 486, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day weights 460-486 kg. ja/en Wikipedia say her trainer added about 10 kg before the 2007 Sprinters, where she weighed 486 (+10).' },
-    gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1a1a', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'Sprinters 2007 photo: no hood, blinkers or shadow roll; black bridle with a white browband trimmed in red. 2007 Oka Sho photos (Commons; one in the paddock, one on the course with the jockey up) show white leg bandages with a red top stripe; the hind pair is clear, the fore only in the paddock photo. Legs are not visible in the Sprinters photo.' },
+    gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1a1a', pompom: null, bandages: null, notes: 'Sprinters 2007 photo: no hood, blinkers or shadow roll; black bridle with a white browband trimmed in red. 2007 Oka Sho photos (Commons; one in the paddock, one on the course with the jockey up) show white leg bandages with a red top stripe; the hind pair is clear, the fore only in the paddock photo. Legs are not visible in the Sprinters photo.' },
     silks: { owner: '戸佐眞弓 (Mayumi Tosa)', desc: '白、海老襷、海老袖', colors: ['#ffffff', '#a73836'] },
     saddleNumber: 7, // 2007 Sprinters Stakes: gate 4, horse no. 7 (en.netkeiba; "7" saddle cloth and blue gate-4 cap in the JRA-VAN photo)
     career: '2007 Sprinters Stakes (G1, wire-to-wire on heavy ground, only the second 3yo filly to win it); 2006 Kokura Nisai S (G3), 2006 Fantasy S (G3), 2007 Fillies\' Revue (G2); 2nd 2006 Hanshin JF; died April 2008',
-    sources: [
-      'https://ja.wikipedia.org/wiki/アストンマーチャン',
-      'https://en.wikipedia.org/wiki/Aston_Machan',
-      'https://en.netkeiba.com/db/horse/2004103323/',
-      'https://db.netkeiba.com/horse/2004103323/',
-      'https://ja.wikipedia.org/wiki/戸佐眞弓',
-      'https://commons.wikimedia.org/wiki/File:Owner_Tosa_Mayumi.svg',
-      'https://ja.wikipedia.org/wiki/勝負服_(競馬)',
-      'https://jra-van.jp/fun/memorial/img/horses/l_2004103323.jpg',
-      'https://commons.wikimedia.org/wiki/File:Aston-machan.jpg',
-      'https://commons.wikimedia.org/wiki/File:Aston_Machan_in_Ohkasho_DSCN3626_20070408.JPG',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.bandages.fore', 'size.withersCm', 'size.girthCm', 'size.cannonCm'],
+    sources: ['https://ja.wikipedia.org/wiki/アストンマーチャン', 'https://en.wikipedia.org/wiki/Aston_Machan', 'https://en.netkeiba.com/db/horse/2004103323/', 'https://db.netkeiba.com/horse/2004103323/', 'https://ja.wikipedia.org/wiki/戸佐眞弓', 'https://commons.wikimedia.org/wiki/File:Owner_Tosa_Mayumi.svg', 'https://ja.wikipedia.org/wiki/勝負服_(競馬)', 'https://jra-van.jp/fun/memorial/img/horses/l_2004103323.jpg', 'https://commons.wikimedia.org/wiki/File:Aston-machan.jpg', 'https://commons.wikimedia.org/wiki/File:Aston_Machan_in_Ohkasho_DSCN3626_20070408.JPG', 'https://db.netkeiba.com/photo/list.html?id=2004103323'],
+    uncertain: ['gear.bandages.fore', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'legs.RF (a pale striped hoof in bandaged photos; a white coronet is possible)'],
   },
   {
     id: 'daiwa-scarlet', en: 'Daiwa Scarlet', jp: 'ダイワスカーレット', born: 2004, sex: 'female',
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: 'Bright red chestnut in photos; mane and tail about the same shade as the body, the tail a little darker. 栗毛 per ja/en Wikipedia and en.netkeiba.' },
     face: { type: 'star-stripe', notes: 'From photos: in the 2007 Oka Sho winner photo (no hood) there is a large white star running into a stripe that narrows down the face. In hooded 2008 photos the narrow stripe shows below the hood and ends above the nostrils. No text source.' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
+    legs: { LF: 'none', RF: 'none', LH: 'sock', RH: 'sock' },
     style: { primary: 'nige', secondary: 'senko', why: 'Position at the first corner/early call (netkeiba 通過): Tulip 1/16, Rose 1/14, Shuka 1/18, Eliza 1/13, Osaka Hai 1/11, Tenno Sho (Autumn) 1/17, Arima 2008 1/14 (1-1-1-1). Sat 2nd-3rd in Shinzan Kinen 3/10, Oka 3/18 and Arima 2007 2/15. ja Wikipedia calls her a front-runner who led out of natural early speed, not a classic all-out 逃げ type.' },
     size: { weightKg: [484, 498], typicalKg: 486, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day weights from netkeiba, 12 starts: 494, 488, 490, 488, 486, 490, 484, 484, 486, 498, 498, 494. G1 wins: Oka 486, Shuka 484, Eliza 484, Arima 2008 494.' },
     gear: { hood: true, hoodColors: { main: '#2f5fd8', trim: '#4fa6ee', ears: '#3a8fe6' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1a1a', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'Royal-blue mesh menko with blue ear covers and light-blue piping round the eye holes. She wore it from the autumn of 2007 (Shuka Sho, Queen Elizabeth Cup, both Arima Kinens, 2008 Tenno Sho photos); there was no hood at the 2007 Oka Sho. White leg bandages with two navy stripes on all four legs in every race photo. Black bridle, plain noseband.' },
     silks: { owner: '大城敬三 (ダイワ)', desc: '青、白一本輪、白袖', colors: ['#2440c8', '#ffffff'] },
     saddleNumber: 13, // 2008 有馬記念, 8枠13番 (en.netkeiba race 200806050810, ja Wikipedia, JRA-VAN photo saddle cloth)
     career: 'Oka Sho 2007, Shuka Sho 2007, Queen Elizabeth II Cup 2007, Arima Kinen 2008 (led all the way; first filly or mare to win it in 37 years). 12 starts: 8 wins, 4 seconds, never out of the top two.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ダイワスカーレット',
-      'https://en.wikipedia.org/wiki/Daiwa_Scarlet',
-      'https://ja.wikipedia.org/wiki/大城敬三',
-      'https://commons.wikimedia.org/wiki/File:Owner_Ohshiro_Keizo.svg',
-      'https://en.netkeiba.com/db/horse/2004103198/',
-      'https://db.netkeiba.com/horse/result/2004103198/',
-      'https://en.netkeiba.com/db/race/200806050810/',
-      'https://jra-van.jp/fun/memorial/img/horses/l_2004103198.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2008-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/photo/2007-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2007-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/photo/2007-1.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/f/ff/Daiwa-Scarlet_20081102tokyo11race.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/e/eb/Horseracing_arima-kinen_2007.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.typicalKg', 'gear.hoodColors', 'gear.bitLifter', 'coat.tone'],
+    sources: ['https://ja.wikipedia.org/wiki/ダイワスカーレット', 'https://en.wikipedia.org/wiki/Daiwa_Scarlet', 'https://ja.wikipedia.org/wiki/大城敬三', 'https://commons.wikimedia.org/wiki/File:Owner_Ohshiro_Keizo.svg', 'https://en.netkeiba.com/db/horse/2004103198/', 'https://db.netkeiba.com/horse/result/2004103198/', 'https://en.netkeiba.com/db/race/200806050810/', 'https://jra-van.jp/fun/memorial/img/horses/l_2004103198.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2008-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/photo/2007-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2007-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/photo/2007-1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/f/ff/Daiwa-Scarlet_20081102tokyo11race.jpg', 'https://upload.wikimedia.org/wikipedia/commons/e/eb/Horseracing_arima-kinen_2007.jpg', 'https://uma-furusato.com/archives/011/202103/8544c22a73e118c2c77a238ce627b0840fde361286638fcc42ca727a2bb04b0b.jpg', 'https://db.netkeiba.com/photo/list.html?id=2004103198'],
+    uncertain: ['size.build', 'size.typicalKg', 'gear.hoodColors', 'gear.bitLifter', 'coat.tone', 'legs.RH height (two checkers read sock, one fetlock)'],
   },
   {
     id: 'dream-journey', en: 'Dream Journey', jp: 'ドリームジャーニー', born: 2004, sex: 'male',
@@ -1586,16 +1507,8 @@ window.HORSES = [
     silks: { owner: 'サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#111111', '#d22630', '#f5c800'] },
     saddleNumber: 9, // 馬番 9 in BOTH signature wins: 2009 Takarazuka Kinen (枠6) and 2009 Arima Kinen (枠5). Seen on the saddle cloth in both photos and in Wikipedia/netkeiba.
     career: '2006 Asahi Hai Futurity Stakes, 2009 Takarazuka Kinen, 2009 Arima Kinen. Best 2yo colt 2006, best older male 2009. 9 wins from 31 starts.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ドリームジャーニー',
-      'https://en.netkeiba.com/db/horse/2004102753/',
-      'https://db.netkeiba.com/horse/result/2004102753/',
-      'https://ja.wikipedia.org/wiki/サンデーレーシング',
-      'https://jra-van.jp/fun/memorial/img/horses/l_2004102753.jpg',
-      'https://commons.wikimedia.org/wiki/File:The_50th_Takarazuka_Kinen_20090628.jpg',
-      'https://commons.wikimedia.org/wiki/File:Dream_Journey_20070527P1.jpg',
-    ],
-    uncertain: ['face.type', 'face.notes', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'size.weightKg'],
+    sources: ['https://ja.wikipedia.org/wiki/ドリームジャーニー', 'https://en.netkeiba.com/db/horse/2004102753/', 'https://db.netkeiba.com/horse/result/2004102753/', 'https://ja.wikipedia.org/wiki/サンデーレーシング', 'https://jra-van.jp/fun/memorial/img/horses/l_2004102753.jpg', 'https://commons.wikimedia.org/wiki/File:The_50th_Takarazuka_Kinen_20090628.jpg', 'https://commons.wikimedia.org/wiki/File:Dream_Journey_20070527P1.jpg', 'https://db.netkeiba.com/photo/list.html?id=2004102753'],
+    uncertain: ['size.withersCm', 'size.girthCm', 'size.cannonCm', 'size.weightKg'],
   },
   {
     id: 'furioso', en: 'Furioso', jp: 'フリオーソ', born: 2004, sex: 'male', // 牡, Brian's Time x ファーザ, trained by 川島正行 (Funabashi)
@@ -1603,23 +1516,13 @@ window.HORSES = [
     face: { type: 'none', notes: 'photo: plain chestnut face, no star, stripe or snip in the netkeiba stud close-ups (show_photo no=4124, 3627, 2799). Muzzle below the race hood is also plain in the Commons 2007 and 2008 photos.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'nige', secondary: 'senko', why: 'Led at the 1st corner in 12 of about 34 graded starts (1-1-1-1 in the 2008 Teio Sho, 2011 Kawasaki Kinen and 2009-10 Diolite Kinen) and was 2nd-4th in most others (3-2-2-2 in the 2010 Teio Sho). ja.wiki: 「好スタートからハナを切ると、終始先頭を譲らず」 and 「2番手追走から直線で早め先頭」.' },
-    size: { weightKg: [488, 511], typicalKg: 507, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'en.netkeiba 馬体重: 488 kg at his 2006 debut, then 491-511 kg. 507 kg in the 2008 Teio Sho and 2011 Kawasaki Kinen, 505 kg in the 2010 Teio Sho. No measurements were found.' },
+    size: { weightKg: [488, 511], typicalKg: 507, withersCm: 167, girthCm: null, cannonCm: null, build: 'heavy', notes: 'en.netkeiba 馬体重: 488 kg at his 2006 debut, then 491-511 kg. 507 kg in the 2008 Teio Sho and 2011 Kawasaki Kinen, 505 kg in the 2010 Teio Sho. No measurements were found. Measured: 体高 167 cm (adult, at stud; JRHA Stallions in Japan 2024 sheet).' },
     gear: { hood: true, hoodColors: { main: '#2a428f', trim: '#f2f0ea', ears: '#2a428f', pattern: 'checks', accent: '#f2f0ea' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'Hood: blue-and-white checkerboard (市松) menko with blue ear covers and white eye-hole rims, matching the stable lad\'s checked jacket (2007 Tokyo Daishoten paddock, 2008 JBC Classic). Later hoods were light blue/white with white ears (2010 Nippon TV Hai) and purple/white check (2012). Reins had blue rein covers. Raced bandaged on all four legs: white with blue stripes (2007), blue with white stripes (2008 JBC), plain white (2010), purple (2012). No shadow roll was visible.' },
     silks: { owner: '戸崎圭太 (NAR jockey silks / 騎手服 worn on Furioso; owner ダーレー・ジャパン・ファーム)', desc: '青、赤星散', colors: ['#2b4cc0', '#d0202e'] },
     saddleNumber: 1, // 2008 帝王賞 (JpnI, Ohi, 25 Jun 2008): 1枠1番 of 13 runners, won wire-to-wire 1-1-1-1, 507 kg (en.netkeiba race 200844062511). He was #4 in both the 2010 Teio Sho and the 2011 Kawasaki Kinen; he was 2nd in the 2010 Kawasaki Kinen
     career: 'JpnI wins: 全日本2歳優駿 2006, ジャパンダートダービー 2007, 帝王賞 2008 & 2010, 川崎記念 2011, かしわ記念 2011. 39 starts, 11 wins; NAR earnings record ¥845,446,000.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/フリオーソ_(2004年生の競走馬)',
-      'https://en.netkeiba.com/db/horse/result/2004106867/',
-      'https://en.netkeiba.com/db/race/200844062511/',
-      'https://ja.wikipedia.org/wiki/戸崎圭太',
-      'https://ja.wikipedia.org/wiki/ダーレー・ジャパン',
-      'https://commons.wikimedia.org/wiki/File:Furioso-2008-11-3.jpg',
-      'https://commons.wikimedia.org/wiki/File:Furioso_20071229P1.jpg',
-      'https://commons.wikimedia.org/wiki/File:Furioso_20100923R1.jpg',
-      'https://db.netkeiba.com/photo/list.html?id=2004106867',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.hoodColors', 'gear.blinkers', 'gear.bridle', 'gear.bandages', 'size.build', 'silks.desc'],
+    sources: ['https://ja.wikipedia.org/wiki/フリオーソ_(2004年生の競走馬)', 'https://en.netkeiba.com/db/horse/result/2004106867/', 'https://en.netkeiba.com/db/race/200844062511/', 'https://ja.wikipedia.org/wiki/戸崎圭太', 'https://ja.wikipedia.org/wiki/ダーレー・ジャパン', 'https://commons.wikimedia.org/wiki/File:Furioso-2008-11-3.jpg', 'https://commons.wikimedia.org/wiki/File:Furioso_20071229P1.jpg', 'https://commons.wikimedia.org/wiki/File:Furioso_20100923R1.jpg', 'https://db.netkeiba.com/photo/list.html?id=2004106867', 'https://cdn.jrha.or.jp/stallion_2024/pdf/black/Furioso.pdf'],
+    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.hoodColors', 'gear.blinkers', 'gear.bridle', 'gear.bandages', 'size.build'],
   },
   // ---- Batch 14 (2026-10): #108–115, foaled 2004–06 ----
   {
@@ -1633,105 +1536,50 @@ window.HORSES = [
     silks: { owner: '谷水雄三 (Yuzo Tanimizu, タニノ)', desc: '黄、水色襷', colors: ['#f5d90f', '#3cb4e6'] },
     saddleNumber: 3, // 2007 東京優駿 (Japanese Derby): 2枠3番 (ja.wikipedia; "3" on the saddle cloth in the JRA-VAN, JRA gallery and Commons Derby photos)
     career: 'G1 wins: Hanshin Juvenile Fillies 2006, Tokyo Yushun (Japanese Derby) 2007, Yasuda Kinen 2008, Tenno Sho (Autumn) 2008, Victoria Mile 2009, Yasuda Kinen 2009, Japan Cup 2009. 26 starts, 10 wins. JRA Hall of Fame (顕彰馬) 2011.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ウオッカ_(競走馬)',
-      'https://ja.wikipedia.org/wiki/谷水雄三',
-      'https://commons.wikimedia.org/wiki/File:Owner_Tanimizu_Yuzo.svg',
-      'https://en.netkeiba.com/db/horse/result/2004104258/',
-      'https://db.netkeiba.com/horse/result/2004104258/',
-      'https://www.jra.go.jp/gallery/dendo/horse29/',
-      'https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_1.jpg',
-      'https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_2.jpg',
-      'https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_3.jpg',
-      'https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_8.jpg',
-      'https://jra-van.jp/fun/memorial/img/horses/l_2004104258.jpg',
-      'https://commons.wikimedia.org/wiki/File:Vodka(horse)_20070527R1.jpg',
-      'https://commons.wikimedia.org/wiki/File:Vodka(horse)_20070527R3.jpg',
-      'https://commons.wikimedia.org/wiki/File:Vodka(horse)_20070608a.jpg',
-      'https://commons.wikimedia.org/wiki/File:The_4th_Victoria_Mile_20090517.jpg',
-      'https://commons.wikimedia.org/wiki/File:Vodka_DSCN2884_20061112.JPG',
-    ],
-    uncertain: ['coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.primary', 'size.weightKg', 'size.typicalKg', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ウオッカ_(競走馬)', 'https://ja.wikipedia.org/wiki/谷水雄三', 'https://commons.wikimedia.org/wiki/File:Owner_Tanimizu_Yuzo.svg', 'https://en.netkeiba.com/db/horse/result/2004104258/', 'https://db.netkeiba.com/horse/result/2004104258/', 'https://www.jra.go.jp/gallery/dendo/horse29/', 'https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_1.jpg', 'https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_2.jpg', 'https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_3.jpg', 'https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_8.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2004104258.jpg', 'https://commons.wikimedia.org/wiki/File:Vodka(horse)_20070527R1.jpg', 'https://commons.wikimedia.org/wiki/File:Vodka(horse)_20070527R3.jpg', 'https://commons.wikimedia.org/wiki/File:Vodka(horse)_20070608a.jpg', 'https://commons.wikimedia.org/wiki/File:The_4th_Victoria_Mile_20090517.jpg', 'https://commons.wikimedia.org/wiki/File:Vodka_DSCN2884_20061112.JPG', 'https://db.netkeiba.com/photo/list.html?id=2004104258'],
+    uncertain: ['coat.tone', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.primary', 'size.weightKg', 'size.typicalKg', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'silks.colors'],
   },
   {
     id: 'casino-drive', en: 'Casino Drive', jp: 'カジノドライヴ', born: 2005, sex: 'male', // 牡, Mineshaft x Better Than Honour, foaled in Kentucky (bred by Shell Bloodstock), trained by 藤沢和雄 (Miho). Died 5 Aug 2019
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: 'ja.wikipedia infobox 栗毛 and en.netkeiba "Chestnut" (JBIS not fetched). Photo (2008 Japan Cup Dirt paddock, Commons): bright copper-red chestnut. Mane and tail are about the same shade as the body, and the tail ends are a little lighter.' },
     face: { type: 'blaze', notes: 'photo only (Commons, 2008 JCD paddock, left profile): white runs from the forehead down the front of the face to the muzzle between the nostrils. The width cannot be seen side-on, so it may be a star-stripe-snip instead. JRA 2009 February S photos also show a white line down the face. No text source.' },
-    legs: { LF: 'sock', RF: 'none', LH: 'none', RH: 'sock' }, // photo: a white sock to about mid-cannon on one fore and just above the fetlock on one hind; LF and RH (a diagonal pair) from the stride and depth cues
+    legs: { LF: 'sock', RF: 'none', LH: 'none', RH: 'fetlock' }, // photo: a white sock to about mid-cannon on one fore and just above the fetlock on one hind; LF and RH (a diagonal pair) from the stride and depth cues
     style: { primary: 'senko', secondary: 'nige', why: 'en.netkeiba 通過: debut 1-1-1-1 of 13, 2008 JCD 5-4-3-4 of 15, Alexandrite S 2-2-2-2 of 11, 2009 February S 2-2 of 16, Nigawa S 2-2-2-2 of 14, Akhalteke S 4-2 of 16, Tsubasa Sho 5-5 of 16. ja.wiki: JCD 「道中好位を進み」, February S 「手ごたえ良く先頭へ躍り出る」. Peter Pan running position not found.' },
     size: { weightKg: [508, 536], typicalKg: 520, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from en.netkeiba (Japan only; US/UAE races have no weights): debut 522, 2008 JCD 530, Alexandrite S 508 (-22), 2009 February S 518, 2011: 532, 536, 534. There is no weight for his signature US win, so typicalKg is about the middle of his Japanese runs. The paddock photo shows a big, long-bodied colt. No measurements found.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: '#1c1a19', bitLifter: false, bridle: '#1a1714', pompom: null, bandages: null, notes: '2008 Japan Cup Dirt paddock photo (Commons): no menko, ears bare, black bridle, and a thick black sheepskin noseband (shadow roll) across the nose. No blinkers, legs unbandaged. The JRA 2009 February S finish photos are too small to confirm gear in the race. The ja.wiki citation "虎模様のメンコ" is a netkeiba article about trainer 藤沢和雄 and does not tie a tiger hood to this horse.' },
     silks: { owner: '山本英俊', desc: '水色、袖白一本輪', colors: ['#7cc7ea', '#ffffff'] },
     saddleNumber: 1, // 2008 Peter Pan Stakes (G2, Belmont Park, 10 May 2008): 馬番 1 of 9, won by 5¾ lengths under K. Desormeaux (ja.wikipedia race table; Equibase not checked). In Japan: 6枠11番 in the 2008 JCD (6th), 7枠14番 in the 2009 February S (2nd)
     career: 'Peter Pan Stakes (G2, Belmont Park) 2008 by 5¾ lengths, the first US graded dirt stakes win by a Japan-trained horse. Scratched from the 2008 Belmont Stakes on race morning (stone bruise, left hind). 2nd in the 2009 February Stakes. 11 starts, 4 wins (Japan 7-2, USA 3-2, UAE 1-0).',
-    sources: [
-      'https://ja.wikipedia.org/wiki/カジノドライヴ',
-      'https://en.wikipedia.org/wiki/Casino_Drive',
-      'https://en.netkeiba.com/db/horse/2005110112/',
-      'https://en.netkeiba.com/db/horse/result/2005110112/',
-      'https://ja.wikipedia.org/wiki/山本英俊',
-      'https://commons.wikimedia.org/wiki/File:Casino_Drive.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2009-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2009-2.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.shadowRoll', 'gear.bandages', 'gear.bridle', 'size.typicalKg', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'saddleNumber', 'silks.colors', 'style.why'],
+    sources: ['https://ja.wikipedia.org/wiki/カジノドライヴ', 'https://en.wikipedia.org/wiki/Casino_Drive', 'https://en.netkeiba.com/db/horse/2005110112/', 'https://en.netkeiba.com/db/horse/result/2005110112/', 'https://ja.wikipedia.org/wiki/山本英俊', 'https://commons.wikimedia.org/wiki/File:Casino_Drive.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2009-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2009-2.jpg', 'https://db.netkeiba.com/photo/list.html?id=2005110112', 'https://static01.nyt.com/images/blogs/therail/CASINODRIVE533.JPG'],
+    uncertain: ['gear.bandages', 'gear.bridle', 'size.typicalKg', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'silks.colors', 'style.why'],
   },
   {
     id: 'espoir-city', en: 'Espoir City', jp: 'エスポワールシチー', born: 2005, sex: 'male', // 牡, Gold Allure x エミネントシチー, trained by 安達昭夫 (Ritto), bred by 幾千世牧場
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: '栗毛 per ja.wikipedia and en.netkeiba ("chestnut"). JBIS was not fetched. Photos: medium red chestnut. He looks darker and liver-toned when sweated up (2011 Miyako S photo). Forelock and mane are a shade darker than the body. The tail is red at the dock and darker toward the end.' },
-    face: { type: 'star-stripe', notes: 'From photos only: a white star high on the forehead runs into a narrow, unbroken stripe down the nasal bone to about nostril level (2013 JBC Sprint post-race front view, 2009 JCD winner photo, and below the hood in the 2013 JCD paddock photo). It may end in a tiny snip. No text source.' },
+    face: { type: 'star-stripe-snip', notes: 'From photos only: a white star high on the forehead runs into a narrow, unbroken stripe down the nasal bone to about nostril level (2013 JBC Sprint post-race front view, 2009 JCD winner photo, and below the hood in the 2013 JCD paddock photo). It may end in a tiny snip. No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'senko', secondary: 'nige', why: 'en.netkeiba 通過: led at the first call in the 2009 JCD (1-1-1-1, 16 runners) and all three Nambu Hai wins (1-1). He was 2nd-3rd in most other graded races: 2010 Feb S 2-2/15, 2010 Kashiwa 3-3-3-3/14, 2012 Kashiwa 2-2-2-1/13, 2013 JBC Sprint 3-3-3-1/12, 2011 Miyako 2-2-2-2. ja.wiki calls him a front-runner (逃げ), but the trainer says he is "not merely a 逃げ馬".' },
-    size: { weightKg: [464, 511], typicalKg: 500, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day weights from en.netkeiba, 40 starts. He was 464-490 kg as a 3yo on turf (lightest 464 in Jun 2008), then 478-511 kg on dirt. Big wins: 2009 JCD 502, 2010 Feb S 498, Kashiwa 2009/2010/2012 486/496/495, Nambu Hai 2009/2012/2013 500/497/500, 2013 JBC Sprint 506. No measurements were found.' },
+    size: { weightKg: [464, 511], typicalKg: 500, withersCm: 167, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day weights from en.netkeiba, 40 starts. He was 464-490 kg as a 3yo on turf (lightest 464 in Jun 2008), then 478-511 kg on dirt. Big wins: 2009 JCD 502, 2010 Feb S 498, Kashiwa 2009/2010/2012 486/496/495, Nambu Hai 2009/2012/2013 500/497/500, 2013 JBC Sprint 506. No measurements were found. Measured: 体高 167 cm (adult, at stud; JRHA Stallions in Japan 2026, standing at 優駿スタリオンステーション).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1a1a', pompom: null, bandages: null, notes: 'Raced bare-faced: no hood in the 2009 Kashiwa Kinen race photo, the 2009 JCD and 2011 Miyako S winner-circle photos, or the 2013 JBC Sprint race and post-race photos. No blinkers, shadow roll or leg bandages were visible. Black bridle and plain cavesson; the browband looks brass-coloured in 2013. In the paddock (2009 Kashiwa, 2013 JCD) he wore a solid black menko with black ear covers, removed before racing.' },
     silks: { owner: '友駿ホースクラブ (Yushun Horse Club)', desc: '青、赤袖、白三本輪', colors: ['#2440c8', '#d7192f', '#ffffff'] }, // the three white hoops run across the body and the sleeves (the notation lists the sleeves first)
     saddleNumber: 1, // 2009 ジャパンカップダート (Hanshin, 6 Dec 2009): 1枠1番, won wire-to-wire 1-1-1-1 (en.netkeiba; saddle cloth "1" in the Commons winner photo). He was #4 (2枠4番) in the 2010 February Stakes.
     career: 'Japan Cup Dirt 2009 (first 4yo winner), February Stakes 2010; JpnI Kashiwa Kinen 2009/2010/2012, Mile Championship Nambu Hai 2009/2012/2013, JBC Sprint 2013. 40 starts, 17 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/エスポワールシチー',
-      'https://en.wikipedia.org/wiki/Espoir_City',
-      'https://en.netkeiba.com/db/horse/result/2005102837/',
-      'https://ja.wikipedia.org/wiki/友駿ホースクラブ',
-      'https://commons.wikimedia.org/wiki/File:Owner_Yushun_Horse_Club_002.svg',
-      'https://commons.wikimedia.org/wiki/File:Espoir-City-091206.jpg',
-      'https://commons.wikimedia.org/wiki/File:Espoir_City_20090505P1.jpg',
-      'https://commons.wikimedia.org/wiki/File:The_21st_Kashiwa_Kinen_20090505.jpg',
-      'https://commons.wikimedia.org/wiki/File:Espoir-City20111106.jpg',
-      'https://commons.wikimedia.org/wiki/File:Espoir-City_IMG_1801-2_20131201.JPG',
-      'https://commons.wikimedia.org/wiki/File:Espoir-city_JBC-Classic_2013(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Espoir-city_JBC-Classic_2013(IMG2).jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2010-1.jpg',
-    ],
-    uncertain: ['coat.reg', 'face.type', 'face.notes', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.primary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hood', 'gear.bitLifter', 'gear.bridle', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/エスポワールシチー', 'https://en.wikipedia.org/wiki/Espoir_City', 'https://en.netkeiba.com/db/horse/result/2005102837/', 'https://ja.wikipedia.org/wiki/友駿ホースクラブ', 'https://commons.wikimedia.org/wiki/File:Owner_Yushun_Horse_Club_002.svg', 'https://commons.wikimedia.org/wiki/File:Espoir-City-091206.jpg', 'https://commons.wikimedia.org/wiki/File:Espoir_City_20090505P1.jpg', 'https://commons.wikimedia.org/wiki/File:The_21st_Kashiwa_Kinen_20090505.jpg', 'https://commons.wikimedia.org/wiki/File:Espoir-City20111106.jpg', 'https://commons.wikimedia.org/wiki/File:Espoir-City_IMG_1801-2_20131201.JPG', 'https://commons.wikimedia.org/wiki/File:Espoir-city_JBC-Classic_2013(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Espoir-city_JBC-Classic_2013(IMG2).jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2010-1.jpg', 'https://db.netkeiba.com/photo/list.html?id=2005102837', 'https://db.netkeiba.com/horse/result/2005102837/', 'https://www.jrha.or.jp/stallion/horse/?name=Espoir_City'],
+    uncertain: ['coat.reg', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.hood', 'gear.bitLifter', 'gear.bridle', 'silks.colors'],
   },
   {
     id: 'smart-falcon', en: 'Smart Falcon', jp: 'スマートファルコン', born: 2005, sex: 'male', // 牡, born 4 Apr 2005, Gold Allure x ケイシュウハーブ, bred by 岡田スタッド, trained by 畠山吉宏 then 小崎憲 (Ritto)
     coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: 'ja.wikipedia infobox says 栗毛; en.netkeiba and en.wikipedia say "Chestnut" (JBIS not fetched). Photos: bright red-gold chestnut. Mane and tail are about the same red as the body (2008 Satsuki Sho paddock, 2008 JBC Sprint paddock).' },
-    face: { type: 'star', notes: 'photo: a small, slightly long white star high on the forehead under the browband in the 2008 JBC Sprint warm-up photo (Commons DSCN5551). No other white shows on the side views. No text source.' },
+    face: { type: 'star-stripe-snip', notes: 'photo: a small, slightly long white star high on the forehead under the browband in the 2008 JBC Sprint warm-up photo (Commons DSCN5551). No other white shows on the side views. No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'nige', secondary: 'senko', why: 'netkeiba 通過 shows 1-1-1-1 in the 2010 and 2011 Tokyo Daishoten, the 2011 Teio Sho, the 2011 JBC Classic, the 2012 Kawasaki Kinen, the 2011 Diolite Kinen and others. He sat 2nd-4th in the 2010 Teio Sho (2-3-3-3), the 2009 Mercury Cup (3-3-3-3) and the 2010 Nippon TV Hai (4-4-3-3). He was held up only in early JRA turf races. ja.wiki: 「スタートから積極的にハナを奪い…逃げ切り勝ち」, 「好発したフリオーソからハナを奪うと」.' },
-    size: { weightKg: [476, 513], typicalKg: 506, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from en.netkeiba: lightest 476 kg (2008 Satsuki Sho, turf), 484-508 kg in 2008-09, then 499-513 kg. Weights in the big wins: 2010 Tokyo Daishoten 502, 2011 Teio Sho 507, 2011 JBC Classic 510, 2011 Tokyo Daishoten 513 (his heaviest), 2012 Kawasaki Kinen 506. No height or girth measurements were found.' },
+    size: { weightKg: [476, 513], typicalKg: 506, withersCm: 164, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from en.netkeiba: lightest 476 kg (2008 Satsuki Sho, turf), 484-508 kg in 2008-09, then 499-513 kg. Weights in the big wins: 2010 Tokyo Daishoten 502, 2011 Teio Sho 507, 2011 JBC Classic 510, 2011 Tokyo Daishoten 513 (his heaviest), 2012 Kawasaki Kinen 506. No height or girth measurements were found. Measured: 体高 164 cm (At stud: current LEX STUD (Rex Stud, レックススタッド) stallion profile, checked 2026-11-30. The page gives no date for the measurement, so this is his height as an adult stallion, not a figure from his racing years. No girth or cannon is listed). The JRHA Stallions in Japan 2024 sheet gives 165 cm.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#d4202a', pompom: null, bandages: { fore: '#e03a4a', hind: '#e03a4a' }, notes: 'Dirt career (photos of the 2008 JBC Sprint paddock and warm-up, the 2009 Mercury Cup and the 2010 Tokyo Daishoten finish): no hood, red bridle with red reins and lead, red/coral bandages on all four legs, and a red-and-white girth. No blinkers or shadow roll visible. As a 3yo on turf (2008 Satsuki Sho paddock) he wore a dark navy/black menko with ear covers.' },
     silks: { owner: '大川徹 (Toru Okawa)', desc: '桃、黒元禄', colors: ['#ec5a9e', '#141414'] }, // the notation is read from the netkeiba colours image (pink, a lattice of black diamonds); the sleeves may carry a black hoop
     saddleNumber: 13, // 2010 東京大賞典 (Ohi, 29 Dec 2010): 8枠13番, won wire-to-wire 1-1-1-1 in a Japanese record 2:00.4, 502 kg (en.netkeiba race 201044122910). The 13 is on the saddle cloth in the Commons finish photo. He was 12 in the 2011 Tokyo Daishoten.
     career: 'JpnI/GI wins: JBC Classic 2010 & 2011, Tokyo Daishoten 2010 (Japanese record 2:00.4) & 2011, Teio Sho 2011, Kawasaki Kinen 2012. 34 starts: 23 wins, 4 seconds, 1 third. Ran 10th in the 2012 Dubai World Cup.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/スマートファルコン',
-      'https://en.wikipedia.org/wiki/Smart_Falcon',
-      'https://en.netkeiba.com/db/horse/2005100097/',
-      'https://en.netkeiba.com/db/horse/result/2005100097/',
-      'https://en.netkeiba.com/db/race/201044122910/',
-      'https://en.netkeiba.com/db/race/201144122910/',
-      'https://db.netkeiba.com/horse/2005100097/',
-      'https://cdnv2.netkeiba.com/img/db/colours/007803.gif',
-      'https://commons.wikimedia.org/wiki/File:The_56th_Tokyo_Daishoten_20101229.jpg',
-      'https://commons.wikimedia.org/wiki/File:Smart_Falcon.jpg',
-      'https://commons.wikimedia.org/wiki/File:Smart_Falcon_JBC_Sonoda_DSCN5551_20081103.JPG',
-      'https://commons.wikimedia.org/wiki/File:Smart_Falcon_20080420P1.jpg',
-      'https://commons.wikimedia.org/wiki/File:The_13th_Mercury_Cup_20090720.jpg',
-      'https://commons.wikimedia.org/wiki/File:Example_of_Horse_Racing_Colours_of_Japan_21.svg',
-    ],
-    uncertain: ['face.type', 'face.notes', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'silks.desc', 'silks.colors', 'size.build', 'size.typicalKg', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bandages', 'gear.bitLifter'],
+    sources: ['https://ja.wikipedia.org/wiki/スマートファルコン', 'https://en.wikipedia.org/wiki/Smart_Falcon', 'https://en.netkeiba.com/db/horse/2005100097/', 'https://en.netkeiba.com/db/horse/result/2005100097/', 'https://en.netkeiba.com/db/race/201044122910/', 'https://en.netkeiba.com/db/race/201144122910/', 'https://db.netkeiba.com/horse/2005100097/', 'https://cdnv2.netkeiba.com/img/db/colours/007803.gif', 'https://commons.wikimedia.org/wiki/File:The_56th_Tokyo_Daishoten_20101229.jpg', 'https://commons.wikimedia.org/wiki/File:Smart_Falcon.jpg', 'https://commons.wikimedia.org/wiki/File:Smart_Falcon_JBC_Sonoda_DSCN5551_20081103.JPG', 'https://commons.wikimedia.org/wiki/File:Smart_Falcon_20080420P1.jpg', 'https://commons.wikimedia.org/wiki/File:The_13th_Mercury_Cup_20090720.jpg', 'https://commons.wikimedia.org/wiki/File:Example_of_Horse_Racing_Colours_of_Japan_21.svg', 'https://db.netkeiba.com/photo/list.html?id=2005100097', 'https://stud.lex-inc.com/stallions/405/', 'https://cdn.jrha.or.jp/stallion_2024/pdf/black/Smart_Falcon.pdf'],
+    uncertain: ['silks.colors', 'size.build', 'size.typicalKg', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bandages', 'gear.bitLifter', 'face.type (the stripe is faint and broken; one checker read star-snip)'],
   },
   {
     id: 'buena-vista', en: 'Buena Vista', jp: 'ブエナビスタ', born: 2006, sex: 'female', // 牝, Special Week x ビワハイジ, trained by 松田博資 (Ritto), bred by ノーザンファーム
@@ -1744,22 +1592,8 @@ window.HORSES = [
     silks: { owner: 'サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#111111', '#d22630', '#f5c800'] },
     saddleNumber: 2, // 2011 ジャパンカップ, 1枠2番 of 16 (en.netkeiba race 201105050810; "2" is on the saddle cloth in Commons Buena-Vista-horse20111127.jpg)
     career: 'Hanshin Juvenile Fillies 2008, Oka Sho 2009, Yushun Himba (Oaks) 2009, Victoria Mile 2010, Tenno Sho (Autumn) 2010, Japan Cup 2011. 23 starts, 9 wins (2 starts in Dubai). Career earnings ¥1,478,869,700, the most by any mare when she retired.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ブエナビスタ_(競走馬)',
-      'https://en.netkeiba.com/db/horse/result/2006103319/',
-      'https://en.netkeiba.com/db/race/201105050810/',
-      'https://ja.wikipedia.org/wiki/サンデーレーシング',
-      'https://commons.wikimedia.org/wiki/Category:Buena_Vista_(horse)',
-      'https://upload.wikimedia.org/wikipedia/commons/4/4a/Buena-Vista-horse20111127.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/6/66/Buena-Vista-horse20100220.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/8/88/Buena_Vista_(horse).jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/3/3c/Buena_Vista_horse.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/1/14/The_69th_Oka_Sho_20090412.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/b/bd/The_70th_Yushun_Himba_20090524R1.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/d/da/34th_Queen_Elizabeth_II_Cup.jpg',
-      'https://upload.wikimedia.org/wikipedia/commons/4/4c/Buena-Vista-horse20111225.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.bridle', 'gear.bandages', 'gear.shadowRoll', 'size.typicalKg', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'size.weightKg'],
+    sources: ['https://ja.wikipedia.org/wiki/ブエナビスタ_(競走馬)', 'https://en.netkeiba.com/db/horse/result/2006103319/', 'https://en.netkeiba.com/db/race/201105050810/', 'https://ja.wikipedia.org/wiki/サンデーレーシング', 'https://commons.wikimedia.org/wiki/Category:Buena_Vista_(horse)', 'https://upload.wikimedia.org/wikipedia/commons/4/4a/Buena-Vista-horse20111127.jpg', 'https://upload.wikimedia.org/wikipedia/commons/6/66/Buena-Vista-horse20100220.jpg', 'https://upload.wikimedia.org/wikipedia/commons/8/88/Buena_Vista_(horse).jpg', 'https://upload.wikimedia.org/wikipedia/commons/3/3c/Buena_Vista_horse.jpg', 'https://upload.wikimedia.org/wikipedia/commons/1/14/The_69th_Oka_Sho_20090412.jpg', 'https://upload.wikimedia.org/wikipedia/commons/b/bd/The_70th_Yushun_Himba_20090524R1.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/da/34th_Queen_Elizabeth_II_Cup.jpg', 'https://upload.wikimedia.org/wikipedia/commons/4/4c/Buena-Vista-horse20111225.jpg', 'https://db.netkeiba.com/photo/list.html?id=2006103319'],
+    uncertain: ['face.type', 'legs.LH', 'gear.bridle', 'gear.bandages', 'gear.shadowRoll', 'size.typicalKg', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'size.weightKg'],
   },
   {
     id: 'nakayama-festa', en: 'Nakayama Festa', jp: 'ナカヤマフェスタ', born: 2006, sex: 'male', // 牡, Stay Gold line, bred by 新井牧場, trained by 二ノ宮敬宇 (Miho)
@@ -1772,20 +1606,13 @@ window.HORSES = [
     silks: { owner: '和泉信一 (ナカヤマ); owned by his daughter 和泉信子 until she died in late 2009', desc: '赤、白二本輪、青袖', colors: ['#d22630', '#ffffff', '#2450c0'] },
     saddleNumber: 17, // 2010 宝塚記念 (G1, Hanshin, 27 Jun 2010): 8枠17番 of 17, 8th favourite, won (ja.wikipedia, en.netkeiba, "17" on the saddle cloth in the Commons and JRA-VAN photos)
     career: 'Takarazuka Kinen 2010 (G1, 8th favourite, beat Buena Vista). Also won the St Lite Kinen 2009 (G2) and the Tokyo Sports Hai Nisai S 2008 (G3). 2nd in the 2010 Prix de l\'Arc de Triomphe, beaten a head by Workforce, and 2nd in the 2010 Prix Foy. JRA Award, best older male horse 2010. 15 starts, 5 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ナカヤマフェスタ',
-      'https://en.netkeiba.com/db/horse/result/2006102424/',
-      'https://db.netkeiba.com/horse/result/2006102424/',
-      'https://ja.wikipedia.org/wiki/和泉信一',
-      'https://jra-van.jp/fun/memorial/img/horses/l_2006102424.jpg',
-      'https://commons.wikimedia.org/wiki/File:Nakayama-Festa20100627(1).jpg',
-    ],
-    uncertain: ['face.type', 'face.notes', 'coat.tone', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'style.secondary', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ナカヤマフェスタ', 'https://en.netkeiba.com/db/horse/result/2006102424/', 'https://db.netkeiba.com/horse/result/2006102424/', 'https://ja.wikipedia.org/wiki/和泉信一', 'https://jra-van.jp/fun/memorial/img/horses/l_2006102424.jpg', 'https://commons.wikimedia.org/wiki/File:Nakayama-Festa20100627(1).jpg', 'https://db.netkeiba.com/photo/list.html?id=2006102424'],
+    uncertain: ['coat.tone', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'style.secondary', 'silks.colors'],
   },
   {
     id: 'red-desire', en: 'Red Desire', jp: 'レッドディザイア', born: 2006, sex: 'female', // 牝, マンハッタンカフェ x グレイトサンライズ, bred by 社台ファーム, trained by 松永幹夫 (Ritto)
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: 'Registered 鹿毛 (ja.wikipedia infobox; en.wikipedia and en.netkeiba "Bay"; JBIS returned 403). Photos: an ordinary mid bay with a reddish-brown body, black mane and tail, and black lower legs (JRA-VAN 2009 Shuka Sho photo).' },
-    face: { type: 'none', notes: 'photo: in the JRA-VAN 2009 Shuka Sho photo (near side, three-quarter view) the face is plain dark brown with no star, stripe or snip showing. The forehead is only partly visible, so a small star cannot be ruled out. She raced without a hood. No text source.' },
+    face: { type: 'star', notes: 'photo: in the JRA-VAN 2009 Shuka Sho photo (near side, three-quarter view) the face is plain dark brown with no star, stripe or snip showing. The forehead is only partly visible, so a small star cannot be ruled out. She raced without a hood. No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'sashi', secondary: 'oikomi', why: 'netkeiba 通過, first call / field: Oka Sho 12/18, Oaks 9/17, Rose S 11/18, Shuka Sho 8/18 (8-8-5-5), Japan Cup 9/18, Victoria Mile 9/18, Arima 2010 15/15, Sapporo Kinen 2011 11/13. ja.wiki: Oaks「中団でレースを進め」, JC「中団に控え、直線で一気に先団を飲み込み」, Oka「後方待機から直線抜け出す」, Al Maktoum R3「後方追走から…大外から強襲」.' },
     size: { weightKg: [476, 494], typicalKg: 480, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'netkeiba race-day 馬体重 (JRA starts only): 476 (debut), 476 (Elfin S), 478 (Oka), 484 (Oaks), 494 (Rose S), 480 (Shuka Sho win, -14), 478 (JC), 476 (VM), 478 (Arima 2010), 484 (Sapporo Kinen 2011). ja.wiki table range is 476-494. Weights for the Dubai and US starts are not listed. No measurements were found.' },
@@ -1793,20 +1620,8 @@ window.HORSES = [
     silks: { owner: '東京ホースレーシング (Tokyo Horse Racing, "Red" club horses)', desc: '赤、白星散、袖白一本輪', colors: ['#d22630', '#ffffff'] },
     saddleNumber: 5, // 2009 秋華賞 (Kyoto, 18 Oct 2009): 3枠5番, won by a nose from Buena Vista under 四位洋文. Confirmed by the JRA result page, en.netkeiba and the "5 レッドディザイア" saddle cloth in the JRA-VAN photo
     career: 'Shuka Sho 2009 (beat Buena Vista by a nose), Al Maktoum Challenge Round 3 (G2, Meydan) 2010. 2nd in the 2009 Oka Sho and Yushun Himba, 3rd in the 2009 Japan Cup. 14 starts, 4 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/レッドディザイア',
-      'https://en.wikipedia.org/wiki/Red_Desire',
-      'https://en.netkeiba.com/db/horse/result/2006102929/',
-      'https://db.netkeiba.com/horse/result/2006102929/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2009.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2009-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2009-3.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2009-4.jpg',
-      'https://jra-van.jp/fun/memorial/img/horses/l_2006102929.jpg',
-      'https://ja.wikipedia.org/wiki/東京ホースレーシング',
-      'https://commons.wikimedia.org/wiki/File:Owner_Tokyo_Racing.svg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.bridle', 'gear.bandages', 'gear.bitLifter', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm'],
+    sources: ['https://ja.wikipedia.org/wiki/レッドディザイア', 'https://en.wikipedia.org/wiki/Red_Desire', 'https://en.netkeiba.com/db/horse/result/2006102929/', 'https://db.netkeiba.com/horse/result/2006102929/', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2009.html', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2009-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2009-3.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2009-4.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2006102929.jpg', 'https://ja.wikipedia.org/wiki/東京ホースレーシング', 'https://commons.wikimedia.org/wiki/File:Owner_Tokyo_Racing.svg', 'https://db.netkeiba.com/photo/list.html?id=2006102929'],
+    uncertain: ['legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.bridle', 'gear.bandages', 'gear.bitLifter', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm'],
   },
   {
     id: 'tosen-jordan', en: 'Tosen Jordan', jp: 'トーセンジョーダン', born: 2006, sex: 'male', // 牡, born 4 Feb 2006, Jungle Pocket x エヴリウィスパー, bred by Northern Farm, trained by 池江泰寿 (Ritto)
@@ -1814,26 +1629,13 @@ window.HORSES = [
     face: { type: 'star-stripe', notes: 'photo only: the 2014 Naruo Kinen paddock photo shows a white star high on the forehead running into a narrow stripe down the face toward the nostrils. In the 2011 Tenno Sho winner photo the star is plain and the noseband hides the lower face. White also shows down the front of the face in the 2010 Copa Republica Argentina finish. No text source.' },
     legs: { LF: 'fetlock', RF: 'fetlock', LH: 'none', RH: 'pastern' }, // photo: both fores white to about the fetlock; one hind pastern, put on the right by perspective
     style: { primary: 'senko', secondary: 'sashi', why: 'netkeiba 通過, first call / field size: Hopeful 2/13, Kyodo News Hai 2/15, Arima 2010 1/15 (1-1-1-1), AJCC 5/11, Sapporo Kinen 3/13, JC 2011 2/16, Arima 2011 3/13, Osaka Hai 2012 1/12, JC 2012 2/17, JC 2013 2/17. He sat further back in the AR Kyowakoku 7/18, Tenno Sho (Autumn) 2011 11/18 (the win, 11-10-11), Tenno Sho (Spring) 2012 7/18 and Takarazuka 2011 13/16. ja.wiki: JC「2番手追走」, 春天「好位でレースを進め」, AJCC「中団待機から徐々に進出」, 秋天「後方待機から直線で先頭」.' },
-    size: { weightKg: [470, 496], typicalKg: 478, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba (db and en pages agree): lightest 470 kg (2008 Hopeful S), heaviest 496 kg (2010 Goryokaku S). He weighed 492 kg at his debut (derived from the 480(-12) at his maiden win). Weights at his wins: 478 kg in the 2011 Tenno Sho (Autumn) (-8), 484 kg in the AJCC, 486 kg in the Sapporo Kinen, 480 kg in the AR Kyowakoku Hai. He mostly raced at 476-490 kg. No measurements were found.' },
+    size: { weightKg: [470, 496], typicalKg: 478, withersCm: 165, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba (db and en pages agree): lightest 470 kg (2008 Hopeful S), heaviest 496 kg (2010 Goryokaku S). He weighed 492 kg at his debut (derived from the 480(-12) at his maiden win). Weights at his wins: 478 kg in the 2011 Tenno Sho (Autumn) (-8), 484 kg in the AJCC, 486 kg in the Sapporo Kinen, 480 kg in the AR Kyowakoku Hai. He mostly raced at 476-490 kg. No measurements were found. Measured: 体高 165 cm (adult, at stud; JRHA Stallions in Japan 2019 sheet).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#2a201a', pompom: null, bandages: null, notes: 'Bare face in every photo: no menko, blinkers or shadow roll in the 2010 Copa Republica Argentina finish, the 2011 Tenno Sho (Autumn) race and winner photos, the 2012 Japan Cup paddock or the 2014 Naruo Kinen paddock. Dark brown/black bridle with a plain cavesson. Bare legs, no bandages visible (the white on his legs is markings).' },
     silks: { owner: '島川隆哉 (トーセン)', desc: '緑、青菱山形、青袖', colors: ['#1e9a4b', '#2448c8'] },
     saddleNumber: 12, // 2011 天皇賞(秋), 6枠12番 of 18 (ja.wikipedia 競走成績; en.netkeiba race 201105040911; "12" on the saddle cloth in the Commons finish photo Tosen-Jordan20111030(2).jpg)
     career: 'Tenno Sho (Autumn) 2011 at 7th favourite, in 1:56.1, a Japanese record for 2000m on turf. Also won the AJCC 2011, Sapporo Kinen 2011 and Copa Republica Argentina 2010. 2nd in the Japan Cup 2011 and Tenno Sho (Spring) 2012. 30 starts, 9 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/トーセンジョーダン',
-      'https://db.netkeiba.com/horse/result/2006103169/',
-      'https://en.netkeiba.com/db/horse/result/2006103169/',
-      'https://en.netkeiba.com/db/race/201105040911/',
-      'https://ja.wikipedia.org/wiki/島川隆哉',
-      'https://commons.wikimedia.org/wiki/Category:Tosen_Jordan',
-      'https://commons.wikimedia.org/wiki/File:Tosen-Jordan20111030(1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Tosen-Jordan20111030(2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Tosen-Jordan20091114.jpg',
-      'https://commons.wikimedia.org/wiki/File:Tosen_Jordan_20121125a.jpg',
-      'https://commons.wikimedia.org/wiki/File:Tosen_Jordan_IMG_9770_20140607.JPG',
-      'https://commons.wikimedia.org/wiki/File:The_Copa_Republica_Argentina_20101107.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/トーセンジョーダン', 'https://db.netkeiba.com/horse/result/2006103169/', 'https://en.netkeiba.com/db/horse/result/2006103169/', 'https://en.netkeiba.com/db/race/201105040911/', 'https://ja.wikipedia.org/wiki/島川隆哉', 'https://commons.wikimedia.org/wiki/Category:Tosen_Jordan', 'https://commons.wikimedia.org/wiki/File:Tosen-Jordan20111030(1).jpg', 'https://commons.wikimedia.org/wiki/File:Tosen-Jordan20111030(2).jpg', 'https://commons.wikimedia.org/wiki/File:Tosen-Jordan20091114.jpg', 'https://commons.wikimedia.org/wiki/File:Tosen_Jordan_20121125a.jpg', 'https://commons.wikimedia.org/wiki/File:Tosen_Jordan_IMG_9770_20140607.JPG', 'https://commons.wikimedia.org/wiki/File:The_Copa_Republica_Argentina_20101107.jpg', 'https://db.netkeiba.com/photo/list.html?id=2006103169', 'https://cdn.jrha.or.jp/stallion_2019/pdf/black/Tosen_Jordan.pdf'],
+    uncertain: ['face.type', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'silks.colors'],
   },
   // ---- Batch 15 (2026-10): #116–123, foaled 2006–08 ----
   {
@@ -1842,48 +1644,27 @@ window.HORSES = [
     face: { type: 'star-stripe', notes: 'Photo only: in the three-quarter view of the 2010 Aldebaran S ceremony photo (Transcend-horse.jpg) there is a clear white star on the forehead. From it a narrow stripe runs down the nasal bone, broken where the noseband crosses, and ends just above the nostrils. A thin white line also shows down the front of the face in the 2010 Japan Cup Dirt finish photo. No text source.' },
     legs: { LF: 'none', RF: 'pastern', LH: 'none', RH: 'none' }, // photo: one fore white from the coronet to about mid-pastern, with a pale hoof, on the near leg in three off-side photos, so read as RF. Hinds dark.
     style: { primary: 'nige', secondary: 'senko', why: 'netkeiba 通過, first call / field: Leopard S 2/14 (2-2-2-2), Miyako S 1/16 (1-1-1-1), JCD 2010 1/16 (1-1-1-1), Feb S 2011 1/16 (1-1), Nambu Hai 2011 2/15, JBC Classic 2011 2/12, JCD 2011 1/16 (1-1-1-1), Tokai S 1/15, Nittele Hai 1/14. He sat further back in the Aldebaran 3/16, Antares 3/15, Feb S 2012 4/16 and JCD 2012 3/16. ja.wiki: JCD 2010「ハナに立ち」, Feb S「スタートから逃げると…逃げきって」, JCD 2011「大外枠から先手を奪うと…逃げ切り勝ち」, Nambu Hai「道中2番手から」.' },
-    size: { weightKg: [506, 522], typicalKg: 516, withersCm: null, girthCm: null, cannonCm: null, build: 'tall', notes: 'netkeiba race-day 馬体重 (JRA and NAR starts; none given for Dubai): 508 at debut, lightest 506 (2009 Elm S, Musashino S), heaviest 522 (2012 JCD). At his G1 wins: 512 (JCD 2010), 514 (Feb S 2011), 518 (Nambu Hai 2011), 520 (JCD 2011). A big horse that looks long-legged and upright in the 2010 Aldebaran S photo. No measurements found.' },
+    size: { weightKg: [506, 522], typicalKg: 516, withersCm: 168, girthCm: null, cannonCm: null, build: 'tall', notes: 'netkeiba race-day 馬体重 (JRA and NAR starts; none given for Dubai): 508 at debut, lightest 506 (2009 Elm S, Musashino S), heaviest 522 (2012 JCD). At his G1 wins: 512 (JCD 2010), 514 (Feb S 2011), 518 (Nambu Hai 2011), 520 (JCD 2011). A big horse that looks long-legged and upright in the 2010 Aldebaran S photo. No measurements found. Measured: 体高 168 cm (adult, at stud; JRHA Stallions in Japan 2019 sheet).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1e1b19', pompom: null, bandages: null, notes: '2010 Japan Cup Dirt finish photo (Commons, The_11th_Japan_Cup_Dirt_20101205R1.jpg): bare head with no menko, ears bare, no blinkers and no sheepskin shadow roll. Black bridle. The white line down his face is the marking. Ceremony photos (2010 Aldebaran S, 2010 Miyako S, 2011 Nambu Hai, 2011 JCD) also show no hood and a black bridle with a plain cavesson. In the race photo his legs are hidden against the flower bed, so bandages are not settled.' },
     silks: { owner: '前田幸治 (ノースヒルズ)', desc: '水色、赤十字襷、赤袖水色一本輪', colors: ['#2ec4f6', '#dc2a40'] }, // the current 水色 version; ja.wiki says the owner once used 「青、赤十字襷、赤袖青一本輪」, but the 2010 JCD photo shows light blue
     saddleNumber: 16, // 2011 ジャパンカップダート (Hanshin, 4 Dec 2011): 8枠16番 of 16, led all the way (1-1-1-1), the first horse to win the race twice. netkeiba and the ja.wikipedia 競走成績 table agree. (2010 JCD was 2枠3番; 2011 February S was 6枠12番.)
     career: 'Japan Cup Dirt 2010 and 2011 (the first horse to win it twice), February Stakes 2011, Mile Championship Nambu Hai 2011 (JpnI, run at Tokyo). Also won the Miyako S 2010 and Leopard S 2009. 2nd to Victoire Pisa in the 2011 Dubai World Cup and 2nd in the 2011 JBC Classic. JRA Best Dirt Horse 2011. 24 starts, 10 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0000989072/',
-      'https://db.netkeiba.com/horse/result/2006104736/',
-      'https://en.netkeiba.com/db/horse/result/2006104736/',
-      'https://ja.wikipedia.org/wiki/トランセンド_(競走馬)',
-      'https://ja.wikipedia.org/wiki/前田幸治',
-      'https://commons.wikimedia.org/wiki/File:Owner_North_Hills_Maeda_Kouji.svg',
-      'https://commons.wikimedia.org/wiki/File:Transcend-horse.jpg',
-      'https://commons.wikimedia.org/wiki/File:Transcend-horse20101107.jpg',
-      'https://commons.wikimedia.org/wiki/File:The_11th_Japan_Cup_Dirt_20101205R1.jpg',
-      'https://commons.wikimedia.org/wiki/File:Transcend-2011nambuhai-tokyorc-002.jpg',
-      'https://commons.wikimedia.org/wiki/File:Transcend-horse20111204.jpg',
-    ],
-    uncertain: ['face.type', 'face.notes', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bandages', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0000989072/', 'https://db.netkeiba.com/horse/result/2006104736/', 'https://en.netkeiba.com/db/horse/result/2006104736/', 'https://ja.wikipedia.org/wiki/トランセンド_(競走馬)', 'https://ja.wikipedia.org/wiki/前田幸治', 'https://commons.wikimedia.org/wiki/File:Owner_North_Hills_Maeda_Kouji.svg', 'https://commons.wikimedia.org/wiki/File:Transcend-horse.jpg', 'https://commons.wikimedia.org/wiki/File:Transcend-horse20101107.jpg', 'https://commons.wikimedia.org/wiki/File:The_11th_Japan_Cup_Dirt_20101205R1.jpg', 'https://commons.wikimedia.org/wiki/File:Transcend-2011nambuhai-tokyorc-002.jpg', 'https://commons.wikimedia.org/wiki/File:Transcend-horse20111204.jpg', 'https://cdn.jrha.or.jp/stallion_2019/pdf/black/Transcend.pdf'],
+    uncertain: ['size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bandages', 'gear.bitLifter'],
   },
   {
     id: 'wonder-acute', en: 'Wonder Acute', jp: 'ワンダーアキュート', born: 2006, sex: 'male', // 牡, born 14 Mar 2006, カリズマティック x ワンダーヘリテージ (Pleasant Tap), bred by フクダファーム (三石), trained by 佐藤正雄 (Ritto)
-    coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: 'Registered 鹿毛 on JBIS (0000990619) and in the ja.wikipedia infobox. en.netkeiba gives "Bay Horse" and en.wikipedia "Bay". No source describes the shade.' },
-    face: { type: 'none', notes: 'No text source mentions a star, stripe or snip, and no photo could be read for the face.' },
+    coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: -0.5, mane: null, notes: 'Registered 鹿毛 on JBIS (0000990619) and in the ja.wikipedia infobox. en.netkeiba gives "Bay Horse" and en.wikipedia "Bay". No source describes the shade.' },
+    face: { type: 'star-stripe-snip', notes: 'Stud photos (uma-furusato, January 2016): a star, a narrow stripe the whole way down the nose, and a pink snip between the nostrils. The same white shows below the hood in the JBIS race photos.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' },
     style: { primary: 'senko', secondary: 'sashi', why: 'netkeiba 通過, first call / field: Sirius 2009 4/16, Musashino 2009 1/16, Tokai 2011 3/14, TD 2011 3/12, JBC 2012 (win) 3/13 (3-3-5-3), Kawasaki Kinen 2013 2/11, Teio Sho 2013 1/12, NTV Hai 2013 (win) 3/12, JBC 2013 3/12, TD 2013 2/9, Kashiwa 2014 3/8, Teio Sho 2014 (win) 3/11, Kashiwa 2015 (win) 6/10, TD 2015 3/14. He sat further back in the big JRA dirt fields: JCD 2011 11/16 (stumbled at the start), Feb S 2013 10/16, JCD 2013 10/16, Champions Cup 2014 14/16. ja.wiki: JBC 2012「3頭の外を回ったのち、直線で見事に追い込み」/「外に持ち出してズドンといけた」, Teio Sho 2014「差しきり2馬身差」, Teio Sho 2013「逃げて3着」.' },
     size: { weightKg: [480, 524], typicalKg: 508, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from netkeiba (db and en pages agree): lightest 480 kg (2009 Aoba Sho, his only turf start), heaviest 524 kg (2015 February S). Debut 496 kg. From 2010 on he raced mostly at 502-522 kg. Weights at his G1 wins: 501 kg (-21) in the JBC Classic 2012, 513 kg in the Teio Sho 2014, 508 kg in the Kashiwa Kinen 2015. No measurements were found.' },
-    gear: { hood: true, hoodColors: { main: '#f2f0ea', trim: '#f2f0ea', ears: '#f2f0ea', pattern: 'stripes', accent: '#1f4fb4' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: null, notes: 'The only gear source is the en.wikipedia alt text for the 2009 Sirius S winner photo (File:Wonder-Acute.jpg): "a white hood with blue-red stripes". The red stripe is not represented here. It is not known whether he wore the hood in his G1 wins, or whether the ears were covered. No source mentions blinkers, a shadow roll or a bit lifter, and the photos could not be checked.' },
+    gear: { hood: true, hoodColors: { main: '#f2f0ea', trim: '#f2f0ea', ears: false, pattern: 'stripes', accent: '#1f4fb4' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: { fore: '#f09199', hind: null }, notes: 'In his signature race (2012 JBC Classic, No. 9) he wore a white hood with blue and red vertical stripes (the red stripe is not drawn), open eye holes (no blinkers), bare dark ears, and pink wraps with yellow and red stripes on the forelegs only (netkeiba race photos). The wraps varied between races: none in the 2014 Teio Sho, all four legs in other JBIS race photos.' },
     silks: { owner: '山本信行 (Nobuyuki Yamamoto, "ワンダー")', desc: '桃、白菱山形', colors: ['#f09199', '#ffffff'] }, // read from the Commons silks SVG (pink, a row of white diamonds across body and sleeves); not an official JRA string
     saddleNumber: 9, // 2012 JBCクラシック (Kawasaki, 5 Nov 2012): 6枠9番 of 13, 5th favourite, won under 和田竜二 (en.netkeiba race 201245110511). Other G1 wins: 2014 帝王賞 8枠10番, 2015 かしわ記念 7枠7番 (netkeiba horse table only)
     career: 'JBC Classic 2012, Teio Sho 2014 (by 2 lengths over Copano Rickey) and Kashiwa Kinen 2015, at 9 the first nine-year-old to win a Japanese G1/JpnI. Also won the Sirius S and Musashino S 2009, Tokai S 2011 and Nippon TV Hai 2013. 2nd in the JCD 2011, 2012 and 2013 and in the Tokyo Daishoten 2011 and 2013. 48 starts, 13 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0000990619/',
-      'https://ja.wikipedia.org/wiki/ワンダーアキュート',
-      'https://en.wikipedia.org/wiki/Wonder_Acute',
-      'https://db.netkeiba.com/horse/result/2006106794/',
-      'https://en.netkeiba.com/db/horse/result/2006106794/',
-      'https://en.netkeiba.com/db/race/201245110511/',
-      'https://commons.wikimedia.org/wiki/File:Owner_Yamamoto_Nobuyuki.svg',
-      'https://commons.wikimedia.org/wiki/File:Wonder-Acute.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hood', 'gear.hoodColors', 'gear.blinkers', 'gear.shadowRoll', 'gear.bitLifter', 'gear.bridle', 'silks.desc', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0000990619/', 'https://ja.wikipedia.org/wiki/ワンダーアキュート', 'https://en.wikipedia.org/wiki/Wonder_Acute', 'https://db.netkeiba.com/horse/result/2006106794/', 'https://en.netkeiba.com/db/horse/result/2006106794/', 'https://en.netkeiba.com/db/race/201245110511/', 'https://commons.wikimedia.org/wiki/File:Owner_Yamamoto_Nobuyuki.svg', 'https://commons.wikimedia.org/wiki/File:Wonder-Acute.jpg', 'https://uma-furusato.com/search_horse/0000990619.html?gallery'],
+    uncertain: ['size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.shadowRoll', 'gear.bitLifter', 'gear.bridle', 'legs.RH (one check saw a white pastern in a stud photo)', 'gear.hoodColors.ears (bare in the 2012 JBC Classic; white ear covers in other photos)'],
   },
   {
     id: 'curren-chan', en: 'Curren Chan', jp: 'カレンチャン', born: 2007, sex: 'female', // 牝, born 31 Mar 2007, クロフネ x スプリングチケット, bred by 社台ファーム, owner 鈴木隆司, trained by 安田隆行 (Ritto)
@@ -1892,23 +1673,12 @@ window.HORSES = [
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // photo: dark grey/black legs with dark hooves in the 2011 Hanshin Himba winner and 2011 Sprinters paddock photos. One hind coronet looks slightly paler in the paddock photo, which is unclear
     style: { primary: 'senko', secondary: 'sashi', why: 'netkeiba 通過, first call / field: Hanshin Himba S 2011 5/18 (5-4), Hakodate SS 5/12, Keeneland C 2/16, Sprinters 2011 6/15 (6-6, the win), Ocean S 2012 4/16, Takamatsunomiya 2012 2/18 (2-2, the win), Centaur S 2012 2/16, Sprinters 2012 5/16. ja.wiki: Keeneland「道中2・3番手につけると直線で早めに先頭」, Takamatsunomiya「直線好位から抜け出して」, Hanshin Himba「好位集団に付け」, Hakodate「中団から…外に持ち出されると末脚を伸ばし」. For Sprinters 2011 ja.wiki is quoted as 「やや後方待機から…上がり33.8秒」 and she ran the second-fastest closing 3F of the field, though the corner calls are 6-6 of 15.' },
     size: { weightKg: [466, 504], typicalKg: 484, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'netkeiba race-day 馬体重 (db and en pages): lightest 466 kg (2010 Fillies\' Revue), heaviest 504 kg (+22, 2012 Centaur S). She weighed 474 kg at her debut. In her G1 wins she weighed 486 kg (2011 Sprinters S, ±0) and 482 kg (2012 Takamatsunomiya Kinen, ±0). She ran at 492 kg in the 2012 Sprinters S and 479 kg in the 2011 HK Sprint. Her 2012 HK Sprint weight is not listed. No measurements were found.' },
-    gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#f2f0ea', pompom: null, bandages: null, notes: 'White bridle (white browband, cheekpieces and plain white noseband) in the 2011 Sprinters S race and paddock photos, the 2011 Hanshin Himba winner photo, and the 2012 Takamatsunomiya Kinen race and winner photos. Her ears are bare, with no blinkers, shadow roll or bandages, and her legs are bare in the races. Exception: in the 2011 Hanshin Himba S winner photo she wears a black menko with a gold winged emblem on the forehead. In the G1 photos her head shows no hood, so hood=false is the G1 look.' },
+    gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#f2f0ea', pompom: null, bandages: null, notes: 'White bridle (white browband, cheekpieces and plain white noseband), bare head and bare legs in the 2011 Sprinters S race and paddock photos (her signature race). In the 2012 Takamatsunomiya Kinen she raced in a black menko with black ear covers and a gold winged emblem (JBIS photo with the 高松宮記念 sign; Commons Curren-Chan20120325(1).jpg at full size), as in the 2011 Hanshin Himba S winner photo. No blinkers or shadow roll.' },
     silks: { owner: '鈴木隆司 (「カレン」)', desc: '黒、白縦縞、袖赤一本輪', colors: ['#111111', '#ffffff', '#d22630'] },
     saddleNumber: 10, // 2011 スプリンターズステークス (Nakayama, 2 Oct 2011): 5枠10番 under 池添謙一 (db/en.netkeiba). "10 CURREN CHAN" is on the saddle cloth in the Commons finish photo. She was also 5枠10番 in the 2012 高松宮記念
     career: 'Sprinters Stakes 2011 and Takamatsunomiya Kinen 2012 (both G1, 1200m). Also won the Hanshin Himba S (G2) 2011, Hakodate Sprint S (G3) 2011 and Keeneland Cup (G3) 2011. 2nd in the 2012 Sprinters S. 18 starts, 9 wins, including two Hong Kong Sprint runs (5th and 7th).',
-    sources: [
-      'https://ja.wikipedia.org/wiki/カレンチャン',
-      'https://db.netkeiba.com/horse/result/2007102807/',
-      'https://en.netkeiba.com/db/horse/result/2007102807/',
-      'https://ja.wikipedia.org/wiki/鈴木隆司',
-      'https://commons.wikimedia.org/wiki/Category:Curren_Chan',
-      'https://commons.wikimedia.org/wiki/File:Curren-Chan20111002(1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Curren-Chan20111002(2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Curren-Chan20120325(1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Curren-Chan20120325(2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Curren-Chan20110409.jpg',
-    ],
-    uncertain: ['coat.greyness', 'coat.tail (silvery grey read from photos)', 'face.type', 'face.notes', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hood', 'gear.shadowRoll', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/カレンチャン', 'https://db.netkeiba.com/horse/result/2007102807/', 'https://en.netkeiba.com/db/horse/result/2007102807/', 'https://ja.wikipedia.org/wiki/鈴木隆司', 'https://commons.wikimedia.org/wiki/Category:Curren_Chan', 'https://commons.wikimedia.org/wiki/File:Curren-Chan20111002(1).jpg', 'https://commons.wikimedia.org/wiki/File:Curren-Chan20111002(2).jpg', 'https://commons.wikimedia.org/wiki/File:Curren-Chan20120325(1).jpg', 'https://commons.wikimedia.org/wiki/File:Curren-Chan20120325(2).jpg', 'https://commons.wikimedia.org/wiki/File:Curren-Chan20110409.jpg', 'https://www.jbis.or.jp/horse/0001044299/'],
+    uncertain: ['face.type', 'face.notes', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.shadowRoll', 'gear.bitLifter', 'silks.colors'],
   },
   {
     id: 'eishin-flash', en: 'Eishin Flash', jp: 'エイシンフラッシュ', born: 2007, sex: 'male', // 牡, born 27 Mar 2007, キングズベスト x ムーンレディ, bred by 社台ファーム, trained by 藤原英昭 (Ritto)
@@ -1916,26 +1686,13 @@ window.HORSES = [
     face: { type: 'none', notes: 'photo only: no white is visible on the head in the 2010 Satsuki Sho paddock profile, the near-side three-quarter view at the 2010 Derby finish, or the 2012 Tenno Sho and Japan Cup photos. No face-on photo was checked, so a small star cannot be ruled out. ja.wiki mentions only 「端正な顔立ち」. No text source names a marking.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // photo: both hind legs are dark to the hoof; both fores are bandaged, with dark pasterns showing below
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba 通過, first call / field size: Derby 10/17 (10-9-9-11, won with a 32.7 final 3F), Satsuki 11/18, Tenno Sho (Autumn) 2012 11/18 (the win, 11-12-12), Tenno Sho (Spring) 2011 9/18, Takarazuka 2011 9/16 and 2012 8/16, JC 2011 9/16 and 2012 8/17, Arima 2010 9/15 and 2012 7/16, Osaka Hai 2011 11/15 and 2013 8/14. Nearer the front in the Keisei Hai 3/13, JC 2010 2/18, Tenno Sho (Autumn) 2011 3/18, Arima 2011 5/13, Mainichi Okan 2013 4/11, and he led throughout (1-1-1-1) in JC 2013. ja.wiki: Derby「中団やや後方を追走し、直線で猛烈に加速」, 2012 Tenno Sho「残り300m辺りから内ラチ沿いを鋭く伸び」.' },
-    size: { weightKg: [484, 496], typicalKg: 486, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'netkeiba race-day 馬体重, JRA starts only: 496 at his debut (heaviest), 484 in the 2013 Mainichi Okan (lightest). 486 in both the 2010 Derby (-2, also on the JRA result page) and the 2012 Tenno Sho (Autumn) (-8). He mostly raced at 486-494. Weights for the Dubai and Hong Kong starts are not listed. No measurements were found.' },
+    size: { weightKg: [484, 496], typicalKg: 486, withersCm: 164, girthCm: null, cannonCm: null, build: 'average', notes: 'netkeiba race-day 馬体重, JRA starts only: 496 at his debut (heaviest), 484 in the 2013 Mainichi Okan (lightest). 486 in both the 2010 Derby (-2, also on the JRA result page) and the 2012 Tenno Sho (Autumn) (-8). He mostly raced at 486-494. Weights for the Dubai and Hong Kong starts are not listed. No measurements were found. Measured: 体高 164 cm (At stud: JRHA \'Stallions in Japan\' catalogue pages for 2019 and 2024, when he stood at Lex Stud. Both give 164cm. Height only; no girth or cannon figure).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1f1a17', pompom: null, bandages: { fore: '#f2f0ea', hind: null }, notes: 'Photos: white bandages on both forelegs, from below the knee to the fetlock, in the 2010 Satsuki Sho paddock, the 2012 Tenno Sho (Autumn) and the 2012 Japan Cup paddock. The fore bandages also show in the 2010 Derby finish. Hind legs bare. Black leather bridle with a cavesson noseband. No blinkers or shadow roll. His ears look bare in the 2010 Derby and 2012 Tenno Sho photos. In the 2012 Japan Cup paddock he may wear a black face covering that is hard to tell apart from his black coat.' },
     silks: { owner: '平井豊光 (エイシン / 栄進堂), from Mar 2013 平井克彦', desc: '赤、黒縦縞、黒袖', colors: ['#d22630', '#111111'] },
     saddleNumber: 1, // 2010 東京優駿 (Tokyo, 30 May 2010): 1枠1番 of 17, ridden by 内田博幸. Confirmed by the JRA result page, db.netkeiba and the "1 エイシンフラッシュ" saddle cloth in the JRA finish photo
     career: 'Tokyo Yushun (Japanese Derby) 2010 at 7th favourite, with a record 32.7 s final 3F. Tenno Sho (Autumn) 2012 under Mirco Demuro, who knelt on the turf afterwards. Also won the Keisei Hai 2010 (G3) and Mainichi Okan 2013 (G2). 2nd in the 2011 Tenno Sho (Spring) and 2011 Arima Kinen. 27 starts, 6 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/エイシンフラッシュ',
-      'https://en.wikipedia.org/wiki/Eishin_Flash',
-      'https://db.netkeiba.com/horse/result/2007102951/',
-      'https://en.netkeiba.com/db/horse/result/2007102951/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2010.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2010-2.jpg',
-      'https://ja.wikipedia.org/wiki/平井豊光',
-      'https://commons.wikimedia.org/wiki/Category:Eishin_Flash',
-      'https://commons.wikimedia.org/wiki/File:Eishin-Flash20100418.jpg',
-      'https://commons.wikimedia.org/wiki/File:Eishin_Flash.jpg',
-      'https://commons.wikimedia.org/wiki/File:2012_Tennō_Shō_(Autumn)_002.jpg',
-      'https://commons.wikimedia.org/wiki/File:Eishin_Flash_20121125a.jpg',
-    ],
-    uncertain: ['face.type', 'face.notes', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'coat.tone', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hood', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/エイシンフラッシュ', 'https://en.wikipedia.org/wiki/Eishin_Flash', 'https://db.netkeiba.com/horse/result/2007102951/', 'https://en.netkeiba.com/db/horse/result/2007102951/', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2010.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2010-2.jpg', 'https://ja.wikipedia.org/wiki/平井豊光', 'https://commons.wikimedia.org/wiki/Category:Eishin_Flash', 'https://commons.wikimedia.org/wiki/File:Eishin-Flash20100418.jpg', 'https://commons.wikimedia.org/wiki/File:Eishin_Flash.jpg', 'https://commons.wikimedia.org/wiki/File:2012_Tennō_Shō_(Autumn)_002.jpg', 'https://commons.wikimedia.org/wiki/File:Eishin_Flash_20121125a.jpg', 'https://www.jbis.or.jp/horse/0001052586/', 'https://cdn.jrha.or.jp/stallion_2019/pdf/black/Eishin_Flash.pdf', 'https://cdn.jrha.or.jp/stallion_2024/pdf/black/Eishin_Flash.pdf'],
+    uncertain: ['coat.tone', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'silks.colors'],
   },
   {
     id: 'rose-kingdom', en: 'Rose Kingdom', jp: 'ローズキングダム', born: 2007, sex: 'male', // 牡, born 10 May 2007, King Kamehameha x ローズバド, bred by ノーザンファーム, trained by 橋口弘次郎 (per ja.wikipedia)
@@ -1948,19 +1705,8 @@ window.HORSES = [
     silks: { owner: 'サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#111111', '#d22630', '#f5c800'] },
     saddleNumber: 6, // 2010 ジャパンカップ (Tokyo, 28 Nov 2010): 3枠6番 of 18. Crossed the line 2nd and was placed 1st after Buena Vista was demoted for interference. Per ja.wikipedia and db.netkeiba; "6" on the cloth in Commons Rose-Kingdom20101128.jpg
     career: 'Asahi Hai Futurity Stakes 2009 (GI, No. 8, 446 kg) and Japan Cup 2010 (GI, placed 1st after Buena Vista was demoted). Also won the Kobe Shimbun Hai 2010 (GII) and Kyoto Daishoten 2011 (GII). 2nd in the 2010 Tokyo Yushun and Kikka Sho. 25 starts, 6 wins (en.netkeiba 25-6-2-3).',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ローズキングダム',
-      'https://db.netkeiba.com/horse/result/2007103404/',
-      'https://en.netkeiba.com/db/horse/result/2007103404/',
-      'https://commons.wikimedia.org/wiki/Category:Rose_Kingdom',
-      'https://commons.wikimedia.org/wiki/File:Rose-Kingdom20101128.jpg',
-      'https://commons.wikimedia.org/wiki/File:Rose-Kingdom20111009.jpg',
-      'https://commons.wikimedia.org/wiki/File:Rose-Kingdom20111009(2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Rose-Kingdom20100418.jpg',
-      'https://commons.wikimedia.org/wiki/File:Rose_Kingdom.jpg',
-      'https://commons.wikimedia.org/wiki/File:Rose_Kingdom_20121125a.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.hood', 'gear.bridle', 'gear.shadowRoll', 'gear.bandages', 'gear.bitLifter', 'silks.desc', 'silks.colors', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm'],
+    sources: ['https://ja.wikipedia.org/wiki/ローズキングダム', 'https://db.netkeiba.com/horse/result/2007103404/', 'https://en.netkeiba.com/db/horse/result/2007103404/', 'https://commons.wikimedia.org/wiki/Category:Rose_Kingdom', 'https://commons.wikimedia.org/wiki/File:Rose-Kingdom20101128.jpg', 'https://commons.wikimedia.org/wiki/File:Rose-Kingdom20111009.jpg', 'https://commons.wikimedia.org/wiki/File:Rose-Kingdom20111009(2).jpg', 'https://commons.wikimedia.org/wiki/File:Rose-Kingdom20100418.jpg', 'https://commons.wikimedia.org/wiki/File:Rose_Kingdom.jpg', 'https://commons.wikimedia.org/wiki/File:Rose_Kingdom_20121125a.jpg', 'https://www.jbis.or.jp/horse/0001045066/'],
+    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'gear.bridle', 'gear.shadowRoll', 'gear.bandages', 'gear.bitLifter', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm'],
   },
   {
     id: 'rulership', en: 'Rulership', jp: 'ルーラーシップ', born: 2007, sex: 'male', // 牡, born 15 May 2007, King Kamehameha x Air Groove, bred by Northern Farm, trained by 角居勝彦 (Ritto), owned by Sunday Racing
@@ -1968,24 +1714,13 @@ window.HORSES = [
     face: { type: 'star-stripe', notes: 'photo only: in the 2012 Nikkei Sho post-parade photo (front view, small) a white star high on the forehead runs into a narrow stripe down the face toward the nose. The other Commons photos are side views and show no white on the near side of the face. No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // photo: all four legs bandaged in every photo; the pasterns and coronets showing below the bandages look dark
     style: { primary: 'sashi', secondary: 'oikomi', why: 'netkeiba 通過, first call / field size: Wakagoma S 4/10, Mainichi Hai 7/11, Principal S 9/18, Derby 7/17, Naruo Kinen 4/12, Arima 2010 6/15, Nikkei Shinshun Hai 4/13, Kinko Sho 16/16 (16-15-6-4), Takarazuka 2011 14/16, Arima 2011 11/13, AJCC 8/11, Nikkei Sho 8/14, Takarazuka 2012 6/16, Tenno Sho (Autumn) 2012 16/18, JC 2012 13/17, Arima 2012 13/16. QEII Cup (HKJC) 3-3-3-1-1 of 13. ja.wiki notes his 出遅れ癖 (habit of slow starts): Kinko Sho「大きく出遅れるも徐々にポジションを上げ」, AJCC「後方待機から…捲るように」, QEII「内目の3番手で控え」, Arima 2012「10馬身近い歴史的な大出遅れ…大外から追い込んだ」.' },
-    size: { weightKg: [484, 514], typicalKg: 498, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 (ja.wikipedia table and en.netkeiba agree): lightest 484 kg (2010 Derby), heaviest 514 kg (2012 Tenno Sho (Autumn), +18). 498 kg at the 2012 QEII Cup (HKJC declared weight 1100 lb, about 499 kg). 496 kg at the Nikkei Shinshun Hai and Kinko Sho, 504 kg at the AJCC. From 2011 on he raced at about 496-514 kg. No measurements found. build is chosen from these weights only.' },
+    size: { weightKg: [484, 514], typicalKg: 498, withersCm: 167, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 (ja.wikipedia table and en.netkeiba agree): lightest 484 kg (2010 Derby), heaviest 514 kg (2012 Tenno Sho (Autumn), +18). 498 kg at the 2012 QEII Cup (HKJC declared weight 1100 lb, about 499 kg). 496 kg at the Nikkei Shinshun Hai and Kinko Sho, 504 kg at the AJCC. From 2011 on he raced at about 496-514 kg. No measurements found. build is chosen from these weights only. Measured: 体高 167 cm (At stud: the Shadai Stallion Station profile (to stud 2013) gives 167.0cm, and JRHA \'Stallions in Japan 2026\' gives 167cm. Height only).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1e1a18', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'From the Commons photos of the 2011 Nikkei Shinshun Hai (winner photo), 2011 Kinko Sho (race), 2012 Nikkei Sho (post parade) and 2012 Japan Cup (paddock): bare face and ears, no menko, blinkers or shadow roll, and a black bridle. White bandages with two thin green bands on all four legs, from below the knee/hock to the fetlock, in every photo. The QEII Cup itself was not seen in a photo.' },
     silks: { owner: 'サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#141414', '#d22630', '#f5c400'] },
     saddleNumber: 4, // 2012 Audemars Piguet QEII Cup (Sha Tin, 29 Apr 2012, Race 8): Horse No. 4, draw 8, U. Rispoli, won by 3¾ lengths from Thumbs Up (HKJC result page; ja.wikipedia 枠8 馬番4)
     career: 'Queen Elizabeth II Cup (G1, Sha Tin) 2012. Also won the AJCC 2012, Kinko Sho 2011, Nikkei Shinshun Hai 2011 and Naruo Kinen 2010. 2nd in the Takarazuka Kinen 2012; 3rd in the Tenno Sho (Autumn), Japan Cup and Arima Kinen 2012. 20 starts, 8 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ルーラーシップ',
-      'https://en.netkeiba.com/db/horse/result/2007103143/',
-      'https://db.netkeiba.com/horse/result/2007103143/',
-      'https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2012/04/29&Racecourse=ST&RaceNo=8',
-      'https://ja.wikipedia.org/wiki/サンデーレーシング',
-      'https://commons.wikimedia.org/wiki/Category:Rulership',
-      'https://commons.wikimedia.org/wiki/File:Rulership20110116.jpg',
-      'https://commons.wikimedia.org/wiki/File:Rulership20110528(1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Rulership20120324.jpg',
-      'https://commons.wikimedia.org/wiki/File:Rulership_20121125a.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ルーラーシップ', 'https://en.netkeiba.com/db/horse/result/2007103143/', 'https://db.netkeiba.com/horse/result/2007103143/', 'https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2012/04/29&Racecourse=ST&RaceNo=8', 'https://ja.wikipedia.org/wiki/サンデーレーシング', 'https://commons.wikimedia.org/wiki/Category:Rulership', 'https://commons.wikimedia.org/wiki/File:Rulership20110116.jpg', 'https://commons.wikimedia.org/wiki/File:Rulership20110528(1).jpg', 'https://commons.wikimedia.org/wiki/File:Rulership20120324.jpg', 'https://commons.wikimedia.org/wiki/File:Rulership_20121125a.jpg', 'https://www.jbis.or.jp/horse/0001042049/', 'https://shadai-ss.com/stallion/rulership/', 'https://www.jrha.or.jp/stallion/horse/?name=Rulership'],
+    uncertain: ['size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'silks.colors'],
   },
   {
     id: 'victoire-pisa', en: 'Victoire Pisa', jp: 'ヴィクトワールピサ', born: 2007, sex: 'male', // 牡, born 31 Mar 2007 (JBIS), Neo Universe x Whitewater Affair (Machiavellian), bred by 社台ファーム (Chitose), trained by 角居勝彦 (Ritto)
@@ -1993,33 +1728,13 @@ window.HORSES = [
     face: { type: 'none', notes: 'photo: plain dark face with no star, stripe or snip in the 2009 debut paddock photo (head-on), the 2009 Radio NIKKEI Hai presentation photo and the 2010 Satsuki Sho presentation photo. The bare face is also plain in the JRA Arima 2010 race photos. No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' }, // photo: one hind is white from the bandage bottom (fetlock) to the coronet over a pale, unpigmented hoof; the other three pasterns and hooves are black. LH by perspective (far hind in the off-side 2010 Satsuki paddock photo); anything above the fetlock is hidden by bandages
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba 通過, first call / field: Radio NIKKEI Hai 10/15, Yayoi 6/13, Satsuki 14/18 (14-13-7-8), Nakayama Kinen 10/12, JC 2011 16/16, but further forward in the Derby 5/17, JC 2010 2/18, Arima 2010 4/15 (4-4-2-2), Arima 2011 2/13. ja.wiki: Satsuki「後方の内に控え」, Arima 2010「4、5番手追走から早めに先頭へ」, DWC「最後方からの競馬…向正面で一気に進出し…2番手」. 特徴: 「デビュー当初は差す競馬をしていたが、有馬記念、ドバイワールドカップでは直線で早めに先頭に立ちそのまま押し切る」.' },
-    size: { weightKg: [502, 520], typicalKg: 512, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from the ja.wikipedia 競走成績 table (JRA starts): 514 (debut), 516, 510, 518 (Radio NIKKEI Hai), 510 (Yayoi), 506 (Satsuki win), 502 (Derby), 510 (JC 2010), 512 (Arima 2010 win, +2, also on the JRA result page), 512 (Nakayama Kinen), 508 (JC 2011), 520 (Arima 2011). Not weighed in France or Dubai. ja.wiki 特徴 quotes 週刊競馬ブック: 「大型で跳びの大きい走法だが、上手く流れに乗る器用さがある」. No measurements were found.' },
+    size: { weightKg: [502, 520], typicalKg: 512, withersCm: 172, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from the ja.wikipedia 競走成績 table (JRA starts): 514 (debut), 516, 510, 518 (Radio NIKKEI Hai), 510 (Yayoi), 506 (Satsuki win), 502 (Derby), 510 (JC 2010), 512 (Arima 2010 win, +2, also on the JRA result page), 512 (Nakayama Kinen), 508 (JC 2011), 520 (Arima 2011). Not weighed in France or Dubai. ja.wiki 特徴 quotes 週刊競馬ブック: 「大型で跳びの大きい走法だが、上手く流れに乗る器用さがある」. The JRHA Stallions in Japan 2022 sheet gives the same 体高 172 cm.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'He raced bare-headed: the JRA 2010 Satsuki Sho and 2010 Arima Kinen race photos show no menko, blinkers or shadow roll, with the ears bare. In the paddock he wore a black menko with black ear covers (2010 Satsuki paddock, 2010 JC paddock with Guyon up, 2012 retirement ceremony). Black leather bridle, with a silver studded browband in the presentation photos. White leg bandages on all four legs, each with two teal-green stripes (about #2a9d84) at the top, in every photo from his 2009 debut to his 2012 retirement, races included. Gear in the Dubai World Cup was not checked (no free photo).' },
     silks: { owner: '市川義美 (Yoshimi Ichikawa; JBIS lists him as owner, the ja.wiki infobox lists 市川義美・吉田照哉)', desc: '白、青縦縞、赤袖青一本輪', colors: ['#ffffff', '#1f3fc8', '#e60033'] },
     saddleNumber: 1, // 2010 有馬記念 (Nakayama, 26 Dec 2010): 1枠1番 of 15, won a photo finish (0.0 s) from Buena Vista under M. Demuro. Confirmed by the JRA result page, netkeiba, ja.wiki and the "1" saddle cloth in the JRA race photos. Chosen over the 2011 Dubai World Cup, where netkeiba and ja.wiki give 馬番 6 but no source shows whether that was his saddle-cloth number or his stall
     career: 'Satsuki Sho 2010, Arima Kinen 2010, Dubai World Cup 2011 (the first Japanese-trained winner, two weeks after the Tohoku earthquake). Also won the Yayoi Sho 2010, Nakayama Kinen 2011 and Radio NIKKEI Hai Nisai S 2009. 3rd in the Tokyo Yushun 2010 and Japan Cup 2010, 7th in the 2010 Arc. JRA champion 3yo colt 2010 and champion older male 2011. 15 starts, 8 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001046333/',
-      'https://ja.wikipedia.org/wiki/ヴィクトワールピサ',
-      'https://db.netkeiba.com/horse/result/2007102923/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2010.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2010-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2010-3.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2010-4.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2010-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2010-2.jpg',
-      'https://ja.wikipedia.org/wiki/市川義美',
-      'https://commons.wikimedia.org/wiki/File:Owner_Ichikawa_Yoshimi.svg',
-      'https://commons.wikimedia.org/wiki/File:Victoire_pisa.jpg',
-      'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20091226.jpg',
-      'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20100418(1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20100418(2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20101128.jpg',
-      'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20120115.jpg',
-      'https://en.wikipedia.org/wiki/Victoire_Pisa',
-      'https://en.wikipedia.org/wiki/2011_Dubai_World_Cup',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001046333/', 'https://ja.wikipedia.org/wiki/ヴィクトワールピサ', 'https://db.netkeiba.com/horse/result/2007102923/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2010.html', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2010-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2010-3.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2010-4.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2010-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2010-2.jpg', 'https://ja.wikipedia.org/wiki/市川義美', 'https://commons.wikimedia.org/wiki/File:Owner_Ichikawa_Yoshimi.svg', 'https://commons.wikimedia.org/wiki/File:Victoire_pisa.jpg', 'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20091226.jpg', 'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20100418(1).jpg', 'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20100418(2).jpg', 'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20101128.jpg', 'https://commons.wikimedia.org/wiki/File:Victoire-Pisa20120115.jpg', 'https://en.wikipedia.org/wiki/Victoire_Pisa', 'https://en.wikipedia.org/wiki/2011_Dubai_World_Cup', 'https://uma-furusato.com/search_horse/0001046333.html?gallery', 'https://cdn.jrha.or.jp/stallion_2022/pdf/black/Victoire_Pisa.pdf'],
+    uncertain: ['size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary'],
   },
   {
     id: 'orfevre', en: 'Orfevre', jp: 'オルフェーヴル', born: 2008, sex: 'male', // 牡, born 14 May 2008, Stay Gold x オリエンタルアート (by Mejiro McQueen), bred by 社台コーポレーション白老ファーム, trained by 池江泰寿 (Ritto)
@@ -2027,25 +1742,13 @@ window.HORSES = [
     face: { type: 'blaze', notes: 'en.wikipedia: "Orfevre is a chestnut horse with a white blaze". photo: in JRA 2011 Kikuka Sho photo 4 (front three-quarter view), a white band of fairly even width runs from the forehead down to the nose. In the 2012 JC and 2013 Osaka Hai paddock photos the white continues below the hood onto the muzzle.' },
     legs: { LF: 'none', RF: 'none', LH: 'sock', RH: 'none' }, // photo: one white hind, coronet to just above the fetlock, in both near-side paddock photos (JC 2012, Osaka Hai 2013). Its hoof sits lower in the frame, so it is put on the left (near) hind
     style: { primary: 'sashi', secondary: 'oikomi', why: 'en.netkeiba bend positions, first call / field: Spring S 11/18, Satsuki Sho 12/18, Derby 14/18, Kobe Shimbun Hai 5/11, Kikuka Sho 10/18 (10-10-6-3), Arima 2011 11/13, Tenno Sho (Spring) 2012 16/18, Takarazuka 2012 11/16, JC 2012 12/17, Osaka Hai 2013 10/14, Arima 2013 13/16 (13-13-12-2, a long move round the outside). The one exception is the Hanshin Daishoten 2012 at 1/12, where he raced too keenly and ran wide mid-race. ja.wiki: Satsuki「道中中団やや後方で折り合い良く待機」, Derby「中団やや後ろ」, Kikuka「中団好位をキープ」, Arima 2011「最後方付近の内ラチ沿い」→「大外を捲」, Takarazuka「後方5番手付近に待機」, JC「後方5番手の外側」, Arima 2013「後方4番手」.' },
-    size: { weightKg: [440, 466], typicalKg: 460, withersCm: null, girthCm: null, cannonCm: null, build: 'compact', notes: 'Race-day 馬体重 from en.netkeiba (JRA starts only; the four French starts list no weight): 448 at his debut, 440 (-4) in the Satsuki Sho (his lightest), 444 (+4) in the Derby, 466 (+6) in the Kikuka Sho (his heaviest, matched in Arima 2013), 462 in Arima 2011, 456 in Takarazuka 2012, 458 in JC 2012, 464 in Osaka Hai 2013, 466 (0) in Arima 2013. The JRA Kikuka 2011 result page also gives 466. No measurements were found. build is inferred from the light race weights for a colt.' },
+    size: { weightKg: [440, 466], typicalKg: 460, withersCm: 163, girthCm: null, cannonCm: null, build: 'compact', notes: 'Race-day 馬体重 from en.netkeiba (JRA starts only; the four French starts list no weight): 448 at his debut, 440 (-4) in the Satsuki Sho (his lightest), 444 (+4) in the Derby, 466 (+6) in the Kikuka Sho (his heaviest, matched in Arima 2013), 462 in Arima 2011, 456 in Takarazuka 2012, 458 in JC 2012, 464 in Osaka Hai 2013, 466 (0) in Arima 2013. The JRA Kikuka 2011 result page also gives 466. No measurements were found. build is inferred from the light race weights for a colt. Measured: 体高 163 cm (At stud: the Shadai Stallion Station profile (to stud 2014) gives 163.0cm, and JRHA \'Stallions in Japan 2026\' gives 163cm. Height only).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: null, notes: 'Race: in the four JRA photos of the 2011 Kikuka Sho he raced bare-headed, with no menko, blinkers or shadow roll, a dark bridle and no visible bandages. Paddock only: a dark hood with ear covers and brown-ringed eye cups. It was black at the 2013 Osaka Hai and dark navy at the 2012 JC. ja.wiki notes「メンコ（覆面）をしていたとか」among the suggested reasons for his Tenno Sho (Spring) 2012 defeat, so he may have raced hooded there. His 2012-13 race photos were not checked.' },
     silks: { owner: 'サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#111111', '#d22630', '#f5c800'] },
     saddleNumber: 14, // 2011 菊花賞 (Kyoto, 23 Oct 2011, Triple Crown clincher): 7枠14番, confirmed by the JRA result page, en.netkeiba and the "14 オルフェーヴル" saddle cloth in the JRA photos. Other options: Derby 2011 = 5, Arima 2013 = 6
     career: 'Japanese Triple Crown 2011 (Satsuki Sho, Tokyo Yushun, Kikuka Sho), Arima Kinen 2011 and 2013 (by 8 lengths in his farewell), Takarazuka Kinen 2012, Prix Foy 2012 and 2013. 2nd in the Prix de l\'Arc de Triomphe 2012 and 2013 and the Japan Cup 2012. 21 starts: 12 wins, 6 seconds, 1 third.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/オルフェーヴル',
-      'https://en.wikipedia.org/wiki/Orfevre',
-      'https://en.netkeiba.com/db/horse/result/2008102636/',
-      'https://db.netkeiba.com/horse/result/2008102636/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2011.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-2.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-3.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-4.jpg',
-      'https://commons.wikimedia.org/wiki/File:Orfevre_20121125a.jpg',
-      'https://commons.wikimedia.org/wiki/File:Orfevre_in_Osaka_hai_2013_(1)_IMG_1963_20130331.JPG',
-    ],
-    uncertain: ['legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'coat.tone', 'coat.mane', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hood', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.desc', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/オルフェーヴル', 'https://en.wikipedia.org/wiki/Orfevre', 'https://en.netkeiba.com/db/horse/result/2008102636/', 'https://db.netkeiba.com/horse/result/2008102636/', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2011.html', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-2.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-3.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-4.jpg', 'https://commons.wikimedia.org/wiki/File:Orfevre_20121125a.jpg', 'https://commons.wikimedia.org/wiki/File:Orfevre_in_Osaka_hai_2013_(1)_IMG_1963_20130331.JPG', 'https://www.jbis.or.jp/horse/0001090360/', 'https://shadai-ss.com/stallion/orfevre/', 'https://www.jrha.or.jp/stallion/horse/?name=Orfevre'],
+    uncertain: ['coat.tone', 'coat.mane', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.hood', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.desc', 'silks.colors'],
   },
   // ---- Batch 16 (2026-10): #124–131, foaled 2008–10 ----
   {
@@ -2059,22 +1762,8 @@ window.HORSES = [
     silks: { owner: '（株）ウイン (Win Co., Ltd., the Win Racing Club; JBIS 馬主)', desc: '赤、黒縦縞、白袖赤一本輪', colors: ['#e60033', '#1a1a1a', '#ffffff'] },
     saddleNumber: 4, // NO G1 WIN, so this is from his first graded win: 2011 青葉賞 (GII, Tokyo, 30 Apr 2011), from 16th at the first call, the Derby trial before his 2nd to Orfevre: 2枠4番 of 18 (netkeiba race page). Alternative: 2014 日経賞 (GII) = 6枠10番
     career: 'No G1 win. Won the Aoba Sho (GII) 2011 and Nikkei Sho (GII) 2014. 2nd in four G1s: the Tokyo Yushun 2011, Kikuka Sho 2011 and Arima Kinen 2013 (all behind Orfevre), and the Tenno Sho (Spring) 2014 (by a nose to Fenomeno). 3rd in the Tenno Sho (Spring) 2012, the one race where he finished ahead of Orfevre. Two bouts of tendon injury (2012, 2014), retired after the 2015 Tenno Sho (Spring). 23 starts, 4 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001088803/',
-      'https://ja.wikipedia.org/wiki/ウインバリアシオン',
-      'https://db.netkeiba.com/horse/result/2008103206/',
-      'https://db.netkeiba.com/race/201105020311/',
-      'https://db.netkeiba.com/race/201406030111/',
-      'https://ja.wikipedia.org/wiki/ウイン',
-      'https://commons.wikimedia.org/wiki/File:Owner_Win.svg',
-      'https://commons.wikimedia.org/wiki/File:Win-Variation20120212.jpg',
-      'https://commons.wikimedia.org/wiki/File:Win_Variation_Nikkei_Sho_2014(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Win_Variation_Nikkei_Sho_2014(IMG2).jpg',
-      'https://keibalab.jp/column/interview/549/',
-      'https://keibalab.jp/column/interview/1037/',
-      'https://uma-furusato.com/search_horse/0001088803.html?gallery',
-    ],
-    uncertain: ['face.type', 'legs.RH', 'legs.LH', 'coat.tone', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001088803/', 'https://ja.wikipedia.org/wiki/ウインバリアシオン', 'https://db.netkeiba.com/horse/result/2008103206/', 'https://db.netkeiba.com/race/201105020311/', 'https://db.netkeiba.com/race/201406030111/', 'https://ja.wikipedia.org/wiki/ウイン', 'https://commons.wikimedia.org/wiki/File:Owner_Win.svg', 'https://commons.wikimedia.org/wiki/File:Win-Variation20120212.jpg', 'https://commons.wikimedia.org/wiki/File:Win_Variation_Nikkei_Sho_2014(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Win_Variation_Nikkei_Sho_2014(IMG2).jpg', 'https://keibalab.jp/column/interview/549/', 'https://keibalab.jp/column/interview/1037/', 'https://uma-furusato.com/search_horse/0001088803.html?gallery'],
+    uncertain: ['face.type', 'coat.tone', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
   },
   {
     id: 'fenomeno', en: 'Fenomeno', jp: 'フェノーメノ', born: 2009, sex: 'male', // 牡 (JBIS), born 20 Apr 2009, Stay Gold x ディラローシェ (by Danehill), bred by 追分ファーム (Biratori), trained by 戸田博文 (Miho). ja.wiki: gelded only after he was retired from stud, becoming a lead horse at 追分ファーム in 2022
@@ -2082,28 +1771,13 @@ window.HORSES = [
     face: { type: 'none', notes: 'photo: plain dark face with no star, stripe or snip in the near-frontal Nikkei Sho 2013 paddock photo and the head-on Tenno Sho (Spring) 2013 post-race photo, and none visible in JRA Tenno Sho 2013 photo 4 or 2014 photo 4. No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'coronet' }, // photo: one hind has an irregular white band at the coronet (deepest at the heel) over a pale hoof; put on the right (off) hind from the off-side Nikkei Sho 2013 paddock photo. The fore pasterns are dark below the bandages
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba 通過, first call / field: Aoba Sho 9/17, Derby 7/18, St Lite 6/17 (6-4-3-1), Tenno Sho (Autumn) 2012 4/18, JC 2012 4/17, Nikkei Sho 2013 4/14, Tenno Sho (Spring) 2013 7/18 (7-7-3-2), Takarazuka 2013 5/11, Nikkei Sho 2014 3/15, Tenno Sho (Spring) 2014 8/18 (8-8-7-5). Further back once he declined: Tenno Sho (Autumn) 2014 13/18, JC 2014 10/18, Nikkei Sho 2015 12/12. JRA 2013 report:「先行勢を見る７番手あたりで脚をためながら…最終コーナーでジワリと先頭に並びかけ」, and the St Lite was「早め先頭からの完勝」. JRA 2014:「中団で機をうかがっていた…馬群の内」. ja.wiki: Tenno 2013「道中7番手で中団につけ、3コーナーから徐々に位置取りを前に詰め」.' },
-    size: { weightKg: [488, 502], typicalKg: 496, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba (matches the ja.wiki table): 502 at his debut and again in Arima 2014 (his heaviest); 488 (-8) in the Nikkei Sho 2014 (his lightest); 490 in the Derby; 496 (+2) in Tenno Sho (Spring) 2013; 498 (+10) in Tenno Sho (Spring) 2014. Both Tenno Sho weights are confirmed by the JRA result pages. No measurements were found.' },
+    size: { weightKg: [488, 502], typicalKg: 496, withersCm: 166, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba (matches the ja.wiki table): 502 at his debut and again in Arima 2014 (his heaviest); 488 (-8) in the Nikkei Sho 2014 (his lightest); 490 in the Derby; 496 (+2) in Tenno Sho (Spring) 2013; 498 (+10) in Tenno Sho (Spring) 2014. Both Tenno Sho weights are confirmed by the JRA result pages. No measurements were found. Measured: 体高 166 cm (At stud: JRHA \'Stallions in Japan\' catalogue pages for 2019 and 2022, when he stood at Lex Stud. Both give 166cm. Height only).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', pompom: null, bandages: { fore: '#f2f0ea', hind: null }, notes: 'Race: in the JRA Tenno Sho (Spring) 2013 and 2014 photos (4 each) and the Commons Nikkei Sho 2013 race photo he raced bare-headed, with no menko, blinkers or shadow roll and the ears bare. Black leather bridle with a gold or brass rope browband (Tenno Sho 2013 post-race, Nikkei Sho 2013 paddock). White fore bandages, each with two navy stripes (about #364981) at the top, in every photo from the 2012 Derby paddock to Tenno Sho 2014, races included. The hind legs were bare.' },
     silks: { owner: '（有）サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#111111', '#d22630', '#f5c800'] },
     saddleNumber: 6, // 2013 天皇賞（春） (Kyoto, 28 Apr 2013, his first G1): 3枠6番 of 18. Confirmed by the JRA result page, netkeiba, ja.wiki and the "6 フェノーメノ" saddle cloth in the JRA photos. Alternative: 2014 天皇賞（春） = 4枠7番
     career: 'Tenno Sho (Spring) 2013 and 2014 (the third horse to win it twice in a row, after Mejiro McQueen and T.M. Opera O). Also won the Aoba Sho 2012, St Lite Kinen 2012 and Nikkei Sho 2013 (all G2). 2nd in the Tokyo Yushun 2012 (by a nose to Deep Brillante) and the Tenno Sho (Autumn) 2012. 18 starts, 7 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001110458/',
-      'https://ja.wikipedia.org/wiki/フェノーメノ',
-      'https://db.netkeiba.com/horse/result/2009106599/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/haruten2013.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/photo/2013-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/photo/2013-4.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/haruten2014.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/photo/2014-4.jpg',
-      'https://ja.wikipedia.org/wiki/サンデーレーシング',
-      'https://commons.wikimedia.org/wiki/File:Fenomeno_Tenno_Sho(Spring)_2013(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Nikkeisho_2013.jpg',
-      'https://commons.wikimedia.org/wiki/File:Fenomeno_2013.jpg',
-      'https://commons.wikimedia.org/wiki/File:Fenomeno_2012_Japanese_Derby.jpg',
-      'https://commons.wikimedia.org/wiki/File:Fenomeno_Tenno_Sho(Spring)_2014(IMG2).jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'coat.tone', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'style.secondary', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001110458/', 'https://ja.wikipedia.org/wiki/フェノーメノ', 'https://db.netkeiba.com/horse/result/2009106599/', 'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/haruten2013.html', 'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/photo/2013-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/photo/2013-4.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/haruten2014.html', 'https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/photo/2014-4.jpg', 'https://ja.wikipedia.org/wiki/サンデーレーシング', 'https://commons.wikimedia.org/wiki/File:Fenomeno_Tenno_Sho(Spring)_2013(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:Nikkeisho_2013.jpg', 'https://commons.wikimedia.org/wiki/File:Fenomeno_2013.jpg', 'https://commons.wikimedia.org/wiki/File:Fenomeno_2012_Japanese_Derby.jpg', 'https://commons.wikimedia.org/wiki/File:Fenomeno_Tenno_Sho(Spring)_2014(IMG2).jpg', 'https://uma-furusato.com/search_horse/0001110458.html?gallery', 'https://cdn.jrha.or.jp/stallion_2019/pdf/black/Fenomeno.pdf', 'https://cdn.jrha.or.jp/stallion_2022/pdf/black/Fenomeno.pdf'],
+    uncertain: ['coat.tone', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'style.secondary'],
   },
   {
     id: 'gentildonna', en: 'Gentildonna', jp: 'ジェンティルドンナ', born: 2009, sex: 'female', // 牝, born 20 Feb 2009 (JBIS), Deep Impact x Donna Blini (Bertolini), bred by ノーザンファーム (Abira), trained by 石坂正 (Ritto). The ja.wiki infobox gives her death as 25 Nov 2025
@@ -2116,23 +1790,8 @@ window.HORSES = [
     silks: { owner: '(有)サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#111111', '#d22630', '#f5c800'] },
     saddleNumber: 14, // 2012 秋華賞 (Kyoto, 14 Oct 2012, Fillies' Triple Crown clincher, won by a nose from Verxina): 7枠14番, confirmed by the JRA result page, netkeiba, ja.wiki and the "14 ジェンティルドンナ" saddle cloth in the JRA and Commons photos. She also wore 14 in the 2012 Oaks. Alternatives: JC 2012 = 15, JC 2013 = 7, Arima 2014 = 4
     career: 'Fillies\' Triple Crown 2012 (Oka Sho, Yushun Himba by 5 lengths in a race-record 2:23.6, Shuka Sho), Japan Cup 2012 (beating Orfevre) and 2013 (the first horse to win it twice), Dubai Sheema Classic 2014, Arima Kinen 2014 (her final start). Also won the Shinzan Kinen and Rose S in 2012. JRA Horse of the Year 2012 and 2014. 19 starts, 10 wins. Elected to the JRA Hall of Fame (顕彰馬) in 2016.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001110862/',
-      'https://ja.wikipedia.org/wiki/ジェンティルドンナ',
-      'https://db.netkeiba.com/horse/result/2009106253/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2012.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2012-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2012-3.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2012-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2012-2.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2013-1.jpg',
-      'https://ja.wikipedia.org/wiki/サンデーレーシング',
-      'https://commons.wikimedia.org/wiki/File:Gentildonna20120108.jpg',
-      'https://commons.wikimedia.org/wiki/File:17th_Shuka-sho_20121017.JPG',
-      'https://commons.wikimedia.org/wiki/File:Gentildonna_Arima_Kinen_2014(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Gentildonna_Retirement_Celemony.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors.trim', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001110862/', 'https://ja.wikipedia.org/wiki/ジェンティルドンナ', 'https://db.netkeiba.com/horse/result/2009106253/', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2012.html', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2012-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2012-3.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2012-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2012-2.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2013-1.jpg', 'https://ja.wikipedia.org/wiki/サンデーレーシング', 'https://commons.wikimedia.org/wiki/File:Gentildonna20120108.jpg', 'https://commons.wikimedia.org/wiki/File:17th_Shuka-sho_20121017.JPG', 'https://commons.wikimedia.org/wiki/File:Gentildonna_Arima_Kinen_2014(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Gentildonna_Retirement_Celemony.jpg'],
+    uncertain: ['legs.LF', 'legs.RF', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors.trim', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
   },
   {
     id: 'gold-ship', en: 'Gold Ship', jp: 'ゴールドシップ', born: 2009, sex: 'male', // 牡, born 6 Mar 2009 (JBIS), ステイゴールド x ポイントフラッグ (by メジロマックイーン), bred by 出口牧場 (Hidaka, 門別産), owner 小林英一 / 合同会社小林英一ホールディングス, trained by 須貝尚介 (Ritto)
@@ -2140,55 +1799,27 @@ window.HORSES = [
     face: { type: 'snip', notes: 'photo only: in the 2012 Arima Kinen winner photo (face-on) there is a patch of pink skin on the muzzle between the nostrils, running onto the lower nasal bone; pink skin on a grey shows white hair underneath, so this is a snip. The rest of his face had already gone nearly white, so a star or stripe above it cannot be seen either way. No text source names a marking.' },
     legs: { LF: 'none', RF: 'none', LH: 'coronet', RH: 'sock' }, // photo: RH white from the coronet to about mid-cannon over a pale hoof (2012 Kikuka off side, 2014 Hanshin Daishoten near side); LH a thin white coronet band over a striped hoof (2013 and 2014 Takarazuka); the fores dark grey to dark hooves
     style: { primary: 'oikomi', secondary: 'senko', why: 'netkeiba 通過, first call / field: Sapporo 2yo S 13/13, Radio NIKKEI Hai 14/16, Satsuki 18/18 (18-18-17-6, the win), Derby 13/18, Kobe Shimbun Hai 12/15, Kikuka 17/18 (17-17-4-2, the win), Arima 2012 16/16 (16-15-14-10, the win), Tenno Sho (Spring) 2013 14/18, JC 2013 16/17, Arima 2013 12/16, Tenno Sho (Spring) 2014 18/18, Arima 2014 11/16, Tenno Sho (Spring) 2015 14/17 (14-14-3-4, the win), Takarazuka 2015 16/16. Further forward in the Kyodo Tsushin Hai 4/11, Kyoto Daishoten 3/13, Hanshin Daishoten 2014 2/9, and both Takarazuka wins, 2013 4/11 and 2014 4/12. ja.wiki 特徴: 「ダッシュが利かない…先行策が難しく後方からのレースが多かった」; Iuzaki: 「3コーナーからロングスパート」. A long-run makuri closer from the back.' },
-    size: { weightKg: [496, 516], typicalKg: 504, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'db.netkeiba race-day 馬体重: 502 at his debut, lightest 496 (2011 Cosmos Sho), heaviest 516 (2015 AJCC, +6). Weights in his G1 wins: Satsuki 498, Kikuka 500, Arima 2012 506, Takarazuka 2013 500, Takarazuka 2014 504 (-2), Tenno Sho (Spring) 2015 510. ja.wiki: his dam was a 500 kg+ 大型馬, and he 「想定に反して大きく産まれた」; 身体面: 「後肢の繋ぎが顕著に緩く」, slow to accelerate, with 「大きなストライド」. No measurements were found.' },
+    size: { weightKg: [496, 516], typicalKg: 504, withersCm: 167, girthCm: null, cannonCm: null, build: 'heavy', notes: 'db.netkeiba race-day 馬体重: 502 at his debut, lightest 496 (2011 Cosmos Sho), heaviest 516 (2015 AJCC, +6). Weights in his G1 wins: Satsuki 498, Kikuka 500, Arima 2012 506, Takarazuka 2013 500, Takarazuka 2014 504 (-2), Tenno Sho (Spring) 2015 510. ja.wiki: his dam was a 500 kg+ 大型馬, and he 「想定に反して大きく産まれた」; 身体面: 「後肢の繋ぎが顕著に緩く」, slow to accelerate, with 「大きなストライド」. No measurements were found. Measured: 体高 167 cm (At stud at Big Red Farm: JRHA \'Stallions in Japan 2026\' profile. Height only).' },
     gear: { hood: true, hoodColors: { main: '#1c1e24', trim: '#1c1e24', ears: '#1c1e24' }, blinkers: true, blinkerColor: '#1c1e24', shadowRoll: '#1a1a1a', bitLifter: false, bridle: '#1a1a1a', pompom: null, bandages: null, tailRibbon: '#d22630', notes: 'His 2014 to mid-2015 look, matching the signature race. ja.wiki: blinkers first at the 2013 Arima Kinen, and at the 2014 Takarazuka 「ブリンカーに加えシャドーロールも着用」; both came off for the 2015 JC (「2013年の有馬記念以来となる…素顔」). Photos (2014 Takarazuka race and paddock, 2014 Arc paddock, 2015 Tenno Sho race): a near-black blinker hood with black ear covers, pale grey-lined blinker cups and "Gold Ship" in gold script on the side, and a thick black sheepskin shadow roll. Before Dec 2013 he raced bare-faced (the Satsuki, Kikuka, Arima 2012 and Takarazuka 2013 wins). Unbandaged legs. A red ribbon (kicker warning) is tied in the top of his tail in the 2013-2014 photos.' },
     silks: { owner: '小林英一 (JBIS: 合同会社小林英一ホールディングス)', desc: '赤、白袖赤一本輪', colors: ['#d8301e', '#ffffff'] },
     saddleNumber: 11, // 2014 宝塚記念 (Hanshin, 29 Jun 2014): 8枠11番 of 12 under 横山典弘, won by 3 lengths, the first horse to win the race twice (db.netkeiba, ja.wiki table; "11 ゴールドシップ" on the saddle cloth in both Commons 20140629 photos). Other G1 wins: Satsuki 2012 = 14, Kikuka 2012 = 1, Arima 2012 = 13, Takarazuka 2013 = 10, Tenno Sho (Spring) 2015 = 1
     career: 'Satsuki Sho 2012, Kikuka Sho 2012, Arima Kinen 2012, Takarazuka Kinen 2013 and 2014 (the first repeat winner), Tenno Sho (Spring) 2015. Also won the Hanshin Daishoten 2013-2015 (three in a row), Kobe Shimbun Hai 2012 and Kyodo Tsushin Hai 2012. 14th in the 2014 Arc. JRA champion 3yo colt 2012. 28 starts, 13 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001104811/',
-      'https://db.netkeiba.com/horse/result/2009102739/',
-      'https://ja.wikipedia.org/wiki/ゴールドシップ',
-      'https://ja.wikipedia.org/wiki/小林英一_(実業家)',
-      'https://commons.wikimedia.org/wiki/Category:Gold_Ship',
-      'https://commons.wikimedia.org/wiki/File:Gold_Ship_(01)_IMG_0992_20140629.JPG',
-      'https://commons.wikimedia.org/wiki/File:Gold_Ship_(02)_IMG_1065-2_20140629.JPG',
-      'https://commons.wikimedia.org/wiki/File:Gold_Ship_Takarazuka_kinen_2013.jpg',
-      'https://commons.wikimedia.org/wiki/File:Gold_Ship_Tenno_Sho(Spring)_2015.jpg',
-      'https://commons.wikimedia.org/wiki/File:Gold_Ship_IMG_6824_20140323.JPG',
-      'https://commons.wikimedia.org/wiki/File:Goldship_20141005.JPG',
-      'https://commons.wikimedia.org/wiki/File:Goldship_20121021.jpg',
-      'https://commons.wikimedia.org/wiki/File:ゴールドシップ.JPG',
-    ],
-    uncertain: ['coat.greyness', 'coat.mane', 'coat.tail', 'face.type', 'face.notes', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.shadowRoll (colour)', 'gear.bridle', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001104811/', 'https://db.netkeiba.com/horse/result/2009102739/', 'https://ja.wikipedia.org/wiki/ゴールドシップ', 'https://ja.wikipedia.org/wiki/小林英一_(実業家)', 'https://commons.wikimedia.org/wiki/Category:Gold_Ship', 'https://commons.wikimedia.org/wiki/File:Gold_Ship_(01)_IMG_0992_20140629.JPG', 'https://commons.wikimedia.org/wiki/File:Gold_Ship_(02)_IMG_1065-2_20140629.JPG', 'https://commons.wikimedia.org/wiki/File:Gold_Ship_Takarazuka_kinen_2013.jpg', 'https://commons.wikimedia.org/wiki/File:Gold_Ship_Tenno_Sho(Spring)_2015.jpg', 'https://commons.wikimedia.org/wiki/File:Gold_Ship_IMG_6824_20140323.JPG', 'https://commons.wikimedia.org/wiki/File:Goldship_20141005.JPG', 'https://commons.wikimedia.org/wiki/File:Goldship_20121021.jpg', 'https://commons.wikimedia.org/wiki/File:ゴールドシップ.JPG', 'https://www.jrha.or.jp/stallion/horse/?name=Gold_Ship'],
+    uncertain: ['coat.mane', 'coat.tail', 'face.notes', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.shadowRoll (colour)', 'gear.bridle', 'gear.bitLifter', 'silks.colors'],
   },
   {
     id: 'hokko-tarumae', en: 'Hokko Tarumae', jp: 'ホッコータルマエ', born: 2009, sex: 'male', // 牡, born 26 May 2009 (JBIS), King Kamehameha x マダムチェロキー (Cherokee Run), bred by 市川フアーム (荻伏, Urakawa), trained by 西浦勝一 (Ritto). Bought for 15.75m yen at the 2010 Hokkaido Selection Sale
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: 'Registered 鹿毛 (JBIS; the ja.wikipedia infobox cites JBIS). Photos: in sun (2013 Nagoya Daishoten race photo) the body is a red-brown bay with black lower legs. In most paddock photos (2013 JCD, 2014 Champions Cup, 2015 Kawasaki Kinen) he looks very dark, almost black-brown. Black mane and tail. tone is left at 0 because no text source says he was dark.' },
-    face: { type: 'stripe', notes: 'photo only: in the close-up 2013 Funabashi (Kashiwa Kinen day) paddock photo, a narrow white stripe runs down the nose from below the hood edge. It widens over the front of the muzzle and ends between the nostrils. The same white shows below the hood in the 2014 Tokyo Daishoten and 2015 Kawasaki Kinen photos. The forehead is always under the menko, so a star cannot be confirmed or ruled out. No text source.' },
-    legs: { LF: 'pastern', RF: 'none', LH: 'pastern', RH: 'pastern' }, // photo: always bandaged. LF is white from the bandage bottom to the coronet over a pale hoof; RF has a black pastern and a dark hoof; both hinds show a white band between the ankle boots and pale hooves
+    face: { type: 'star-stripe-snip', notes: 'Stud photos (uma-furusato, December 2022): a distinct star on the forehead and, separately, a narrow stripe from mid-nose that widens over the front of the muzzle and ends between the nostrils. In races the star is under the menko.' },
+    legs: { LF: 'fetlock', RF: 'none', LH: 'fetlock', RH: 'fetlock' }, // photo: always bandaged. LF is white from the bandage bottom to the coronet over a pale hoof; RF has a black pastern and a dark hoof; both hinds show a white band between the ankle boots and pale hooves
     style: { primary: 'senko', secondary: null, why: 'db.netkeiba 通過, first call / field: Leopard S 4/15, Miyako S 2/16, JCD 2012 2/16, Saga Kinen 2/12, Nagoya Daishoten 3/12, Antares S 5/16, Kashiwa Kinen 4/11, Teio Sho 2013 5/12, Nambu Hai 2013 2/13, JBC 2013 1/12 (1-1-1-1, his only race in front), JCD 2013 2/16, Tokyo Daishoten 2013 4/9, Kawasaki 2014 2/11, February S 5/16, Champions Cup 2014 2/16 (2-2-2-2), Tokyo Daishoten 2014 2/16, Kawasaki 2015 5/12, Teio Sho 2015 4/12, Kawasaki 2016 4/13, JBC 2016 2/14. ja.wiki: かしわ記念「好位追走から力強く抜け出し」, Champions Cup「道中2番手から逃げるクリノスターオーをかわして先頭に立つとそのまま押し切り」.' },
-    size: { weightKg: [478, 510], typicalKg: 506, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from db.netkeiba (the three Dubai starts were not weighed): 490 at his 2012 debut, a low of 478 (Apr 2012), 496 in the 2012 Leopard S, 489 in the 2013 Kashiwa Kinen, then 499-510 from mid-2013 on. Big wins: 501 (Teio Sho 2013), 508 (JBC 2013), 506 (Kawasaki 2014), 508 (Champions Cup 2014), 501 (Tokyo Daishoten 2014), 507 (Kawasaki 2015 and 2016), 502 (Teio Sho 2015). His heaviest was 510 in the 2015 Champions Cup. No measurements were found.' },
+    size: { weightKg: [478, 510], typicalKg: 506, withersCm: 167, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from db.netkeiba (the three Dubai starts were not weighed): 490 at his 2012 debut, a low of 478 (Apr 2012), 496 in the 2012 Leopard S, 489 in the 2013 Kashiwa Kinen, then 499-510 from mid-2013 on. Big wins: 501 (Teio Sho 2013), 508 (JBC 2013), 506 (Kawasaki 2014), 508 (Champions Cup 2014), 501 (Tokyo Daishoten 2014), 507 (Kawasaki 2015 and 2016), 502 (Teio Sho 2015). His heaviest was 510 in the 2015 Champions Cup. No measurements were found. Measured: 体高 167 cm (At stud at Yushun Stallion Station: JRHA \'Stallions in Japan 2026\' profile. Height only).' },
     gear: { hood: true, hoodColors: { main: '#f5862e', trim: '#f5862e', ears: false, pattern: 'band', accent: '#1a9cb8' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', reins: '#f2f0ea', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'His trademark menko is fluorescent orange mesh with turquoise stripes (a band over the brow and bars above and below each eye hole); the eye holes and edges are bound in orange. In paddock and post-parade photos it has teal ear covers (about #2a9d9a); in the race photos of the 2013 Nagoya Daishoten and the 2014 Champions Cup finish the same hood has bare dark ears, so ears: false for the signature race. Black bridle and noseband with a ring snaffle, white reins in the 2014 Champions Cup. No shadow roll, blinkers or cheek pieces. White bandages on all four legs, with grey-black ankle boots on the hinds, in every photo.' },
     silks: { owner: '矢部道晃 (Michiaki Yabe; inherited the silks and horse from his father 矢部幸一, who died 27 Nov 2013; from 2016 the owner was 北幸商事(株), using the same silks)', desc: '白、黒山形一本輪、袖赤二本輪', colors: ['#ffffff', '#111111', '#e0282c'] },
     saddleNumber: 8, // 2014 チャンピオンズカップ (Chukyo, 7 Dec 2014): 4枠8番 of 16, his only JRA GI win, beating Namura Victor (db.netkeiba; the JRA result page returned 403). Alternative: 2016 Kawasaki Kinen (record 10th GI/JpnI) = 12
     career: 'Champions Cup 2014 (GI). Also won the Kashiwa Kinen 2013, Teio Sho 2013 and 2015, JBC Classic 2013, Tokyo Daishoten 2013 and 2014, and Kawasaki Kinen 2014, 2015 and 2016 (JpnI/GI), the first horse in Japan to win 10 GI/JpnI races. Also won the Leopard S 2012 and Antares S 2013. 2nd in the February S 2014. JRA Best Dirt Horse 2014. 39 starts (3 in Dubai), 17 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001107477/',
-      'https://www.jbis.or.jp/horse/0001107477/record/',
-      'https://db.netkeiba.com/horse/result/2009100921/',
-      'https://ja.wikipedia.org/wiki/ホッコータルマエ',
-      'https://ja.wikipedia.org/wiki/矢部幸一',
-      'https://commons.wikimedia.org/wiki/Category:Hokko_Tarumae',
-      'https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_Champions_Cup_2014(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_Champions_Cup_2014(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Tokyo_Daishoten_20141229_Hokko_Tarumae.JPG',
-      'https://commons.wikimedia.org/wiki/File:Hokko-Tarumae_IMG_1804-2_20131201.JPG',
-      'https://commons.wikimedia.org/wiki/File:5th_Funabashi_1st_Day;_2013_(12).jpg',
-      'https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_Nagoya_Daishoten_2013(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_2015_Kawasaki_Kinen.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001107477/', 'https://www.jbis.or.jp/horse/0001107477/record/', 'https://db.netkeiba.com/horse/result/2009100921/', 'https://ja.wikipedia.org/wiki/ホッコータルマエ', 'https://ja.wikipedia.org/wiki/矢部幸一', 'https://commons.wikimedia.org/wiki/Category:Hokko_Tarumae', 'https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_Champions_Cup_2014(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_Champions_Cup_2014(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:Tokyo_Daishoten_20141229_Hokko_Tarumae.JPG', 'https://commons.wikimedia.org/wiki/File:Hokko-Tarumae_IMG_1804-2_20131201.JPG', 'https://commons.wikimedia.org/wiki/File:5th_Funabashi_1st_Day;_2013_(12).jpg', 'https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_Nagoya_Daishoten_2013(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_2015_Kawasaki_Kinen.jpg', 'https://uma-furusato.com/search_horse/0001107477.html?gallery', 'https://www.jrha.or.jp/stallion/horse/?name=Hokko_Tarumae'],
+    uncertain: ['size.build', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'silks.colors'],
   },
   {
     id: 'verxina', en: 'Verxina', jp: 'ヴィルシーナ', born: 2009, sex: 'female', // 牝, born 5 Mar 2009 (JBIS), Deep Impact x ハルーワスウィート (Machiavellian), bred at ノーザンファーム (Abira), trained by 友道康夫 (Ritto)
@@ -2224,27 +1855,13 @@ window.HORSES = [
     face: { type: 'star', notes: 'photo: a small, irregular white star high on the forehead between the eyes, with a faint thin trail a short way down, in the 2015 February S presentation photos (head-on and three-quarter), the 2014 Tokyo Daishoten paddock photo and JRA 2014 February S photo 4. No stripe reaches the nose and there is no snip. No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' }, // photo: one hind is white from the coronet to about the fetlock, over a pale hoof; LH from the near-side and head-on 2015 February S photos
     style: { primary: 'senko', secondary: 'nige', why: 'netkeiba 通過, first call / field in G1/JpnI races: Feb S 2014 2/16 (2-2), Kashiwa 2014 5/8 (slow start), Teio 2014 2/11, JBC 2014 1/16 (1-1-1-1), Tokyo Daishoten 2014 1/16, Feb S 2015 2/16 (2-2), JBC 2015 1/16, CC 2015 2/16 (2-1-1-1), Tokyo Daishoten 2015 1/14, Kashiwa 2016 2/12, Teio 2016 3/12, Nambu 2016 3/13 (3-1), Tokyo Daishoten 2016 1/14, Nambu 2017 3/16, CC 2017 1/15, Tokyo Daishoten 2017 1/16 (1-1-1-1). ja.wiki: Feb S 2014「2番手を追走し、最後の直線で先頭に立つ」, Tokyo Daishoten 2017「好スタートからハナを奪って道中マイペースの逃げ」.' },
-    size: { weightKg: [520, 547], typicalKg: 533, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from netkeiba: 520 at his debut (the lightest), 530 (+4) in the 2014 February S, 536 (-2) in the 2015 February S, 535 at JBC 2014, 524 at JBC 2015, 547 (+15) in the 2016 Teio Sho (the heaviest), 539 (-7) in the 2017 Tokyo Daishoten. He raced at 532-546 from 2016 on. No measurements were found.' },
+    size: { weightKg: [520, 547], typicalKg: 533, withersCm: 169, girthCm: 195, cannonCm: 21, build: 'heavy', notes: 'Race-day 馬体重 from netkeiba: 520 at his debut (the lightest), 530 (+4) in the 2014 February S, 536 (-2) in the 2015 February S, 535 at JBC 2014, 524 at JBC 2015, 547 (+15) in the 2016 Teio Sho (the heaviest), 539 (-7) in the 2017 Tokyo Daishoten. He raced at 532-546 from 2016 on. No measurements were found. Measured: 体高 169 cm, 胸囲 195 cm, 管囲 21 cm (At stud: Breeders\' Stallion Station profile (2026 fee year). JRHA \'Stallions in Japan 2026\' also gives 体高 169cm. The measurements carry no date, but he is a retired adult stallion).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', reins: '#2a4fb8', pompom: null, bandages: null, notes: 'Signature race (2014 February S, JRA photos 1-4) and the 2015 February S race photo: he raced bare-headed, with no menko, blinkers or shadow roll, a black leather bridle, blue reins and no leg bandages. Later in his career he raced hooded: in the 2016 Tokyo Daishoten he wore a black menko with black ear covers and yellow "Copano Rickey" lettering, possibly with blinker cups (not confirmed), and the same hood plus blue bandages at his January 2018 retirement ceremony.' },
     silks: { owner: '小林祥晃 (Dr.コパ / Dr. Copa; JBIS and ja.wiki list him as owner)', desc: '黄、赤一本輪、黄袖', colors: ['#f5c800', '#d22630'] },
     saddleNumber: 13, // 2014 フェブラリーS (Tokyo, 23 Feb 2014, his first GI, won as the 16th and least-fancied of 16 at 272.1-1): 7枠13番, confirmed by netkeiba, the ja.wiki table and the "13 コパノリッキー" saddle cloth in the JRA photos. His record 11th GI/JpnI, the 2017 Tokyo Daishoten, was also 馬番 13
     career: 'February Stakes 2014 (as the least-fancied runner) and 2015 (the first back-to-back winner), Kashiwa Kinen 2014, 2016 and 2017, JBC Classic 2014 and 2015, Teio Sho 2016, Mile Championship Nambu Hai 2016 and 2017, Tokyo Daishoten 2017 (won from the front in his farewell). Those 11 GI/JpnI wins were the most by any Japanese-trained horse. Also won the Tokai S 2015 and Hyogo Championship 2013. JRA Best Dirt Horse 2015. 33 starts, 16 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001123166/',
-      'https://ja.wikipedia.org/wiki/コパノリッキー',
-      'https://db.netkeiba.com/horse/result/2010106548/',
-      'https://ja.wikipedia.org/wiki/Dr.コパ',
-      'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb2014.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2014-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2014-4.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb2015.html',
-      'https://commons.wikimedia.org/wiki/File:Copano-Rickey_February-Stakes_2015(IMG3).jpg',
-      'https://commons.wikimedia.org/wiki/File:Copano_Rickey_February_Stakes_2015(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Tokyo_Daishoten_20141229_Copano_Rickey.JPG',
-      'https://commons.wikimedia.org/wiki/File:Tokyo_Daishoten_Copano_Rickey_(31997058325).jpg',
-      'https://commons.wikimedia.org/wiki/File:Retirement_ceremony_of_Copano_Rickey_(JPN)_IMG_7380-1_20180106.jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hood', 'gear.blinkers', 'gear.bridle', 'gear.bitLifter', 'style.secondary', 'silks.desc', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001123166/', 'https://ja.wikipedia.org/wiki/コパノリッキー', 'https://db.netkeiba.com/horse/result/2010106548/', 'https://ja.wikipedia.org/wiki/Dr.コパ', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb2014.html', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2014-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2014-4.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb2015.html', 'https://commons.wikimedia.org/wiki/File:Copano-Rickey_February-Stakes_2015(IMG3).jpg', 'https://commons.wikimedia.org/wiki/File:Copano_Rickey_February_Stakes_2015(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Tokyo_Daishoten_20141229_Copano_Rickey.JPG', 'https://commons.wikimedia.org/wiki/File:Tokyo_Daishoten_Copano_Rickey_(31997058325).jpg', 'https://commons.wikimedia.org/wiki/File:Retirement_ceremony_of_Copano_Rickey_(JPN)_IMG_7380-1_20180106.jpg', 'https://uma-furusato.com/search_horse/0001123166.html?gallery', 'https://www.breeders.co.jp/pages/215/', 'https://www.jrha.or.jp/stallion/horse/?name=Copano_Rickey'],
+    uncertain: ['legs.LF', 'legs.RF', 'legs.RH', 'size.build', 'gear.hood', 'gear.blinkers', 'gear.bridle', 'gear.bitLifter', 'style.secondary'],
   },
   {
     id: 'epiphaneia', en: 'Epiphaneia', jp: 'エピファネイア', born: 2010, sex: 'male', // 牡, born 11 Feb 2010 (JBIS), Symboli Kris S x シーザリオ (by Special Week), bred by ノーザンファーム (Abira), trained by 角居勝彦 (Ritto)
@@ -2252,28 +1869,13 @@ window.HORSES = [
     face: { type: 'star', notes: 'photo: a white star high on the forehead that narrows to a point at about eye level. Seen head-on in JRA Kikuka 2013 photo 2, and in profile in JRA JC 2014 photo 4, the 2014 Osaka Hai paddock photo and the 2014 JC presentation photo. The muzzle has no white. No text source; it could also be read as a star with a short stripe.' },
     legs: { LF: 'none', RF: 'none', LH: 'coronet', RH: 'none' }, // photo: in the 2014 Osaka Hai paddock photo (near side) the near hind has white round the coronet, higher at the heel, over a pale striped hoof; put on LH because it overlaps the other hind. Above the fetlock every leg is hidden by bandages
     style: { primary: 'senko', secondary: 'sashi', why: 'netkeiba 通過, first call / field: Kyoto Nisai S 2/10, Radio NIKKEI Hai 2/7, Yayoi 3/12, Kikuka Sho 3/18 (3-3-2-2), Japan Cup 2014 3/18 (3-2-3-4), Arima 2014 2/16 (2-2-2-1). He sat further back in Satsuki 7/18, Derby 9/18, Kobe Shimbun Hai 8/18, Osaka Hai 6/8 and Tenno Sho (Autumn) 9/18. JRA Kikuka 2013 report: 「スッと３番手につける」. JRA JC 2014 report: 「好位の内で追走」. ja.wiki on the Satsuki Sho: 「前へ行きたがり、中団になるはずのポジションが2番手」. A very keen (掛かる) horse.' },
-    size: { weightKg: [478, 494], typicalKg: 490, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba and the ja.wikipedia 競走成績 table: 490 (debut), 488, 486 (Radio NIKKEI Hai), 494 (Yayoi, +8, joint heaviest), 486 (Satsuki), 478 (Derby, -8, lightest), 480 (Kobe Shimbun Hai), 486 (Kikuka win, +6), 484 (Osaka Hai), 483 (QE2 Cup, Sha Tin), 490 (Tenno Sho Autumn), 492 (JC win, +2), 494 (Arima 2014). The JRA result pages confirm 486 for the Kikuka and 492 for the JC. No measurements were found.' },
+    size: { weightKg: [478, 494], typicalKg: 490, withersCm: 162, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba and the ja.wikipedia 競走成績 table: 490 (debut), 488, 486 (Radio NIKKEI Hai), 494 (Yayoi, +8, joint heaviest), 486 (Satsuki), 478 (Derby, -8, lightest), 480 (Kobe Shimbun Hai), 486 (Kikuka win, +6), 484 (Osaka Hai), 483 (QE2 Cup, Sha Tin), 490 (Tenno Sho Autumn), 492 (JC win, +2), 494 (Arima 2014). The JRA result pages confirm 486 for the Kikuka and 492 for the JC. No measurements were found. Measured: 体高 162 cm (At stud, from Shadai Stallion Station\'s current stallion profile (no measurement date given). The page gives only 体高, with no girth or cannon figure).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#8f4a1e', reins: '#e0782c', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'Race: no menko, blinkers or shadow roll, with the ears bare, in the JRA photos of the 2013 Kikuka Sho and 2014 Japan Cup and the Commons Kikuka finish photo. JC 2014: a tan/russet leather bridle with orange rubber-grip reins (JRA race photos and the post-race presentation photo). In the 2013 Kikuka and the 2014 Osaka Hai paddock the bridle is dark brown. All four legs had white bandages with two teal-green stripes (about #2d9081) at the top. ja.wiki: from the 2013 Kobe Shimbun Hai on, 「ハミを替え舌を縛る」 (a changed bit and a tongue tie), which is not drawn.' },
     silks: { owner: 'キャロットファーム (Carrot Farm Co. Ltd., the キャロットクラブ syndicate; JBIS 馬主 「(有) キャロットファーム」)', desc: '緑、白二本輪、白袖赤一本輪', colors: ['#3eb370', '#ffffff', '#e60033'] },
     saddleNumber: 4, // 2014 ジャパンカップ (Tokyo, 30 Nov 2014): 2枠4番 of 18, won by 4 lengths under C. Soumillon (WBRR 129). Confirmed by the JRA result page, netkeiba, ja.wiki and the "4" saddle cloth in the JRA photos. The alternative is the 2013 菊花賞, where he was 2枠3番
     career: 'Kikuka Sho 2013 (by 5 lengths on heavy ground) and Japan Cup 2014 (by 4 lengths, WBRR 129). Also won the Kobe Shimbun Hai 2013, Radio NIKKEI Hai Nisai S 2012 and Kyoto Nisai S 2012. 2nd in the Satsuki Sho and Tokyo Yushun 2013. 14 starts, 6 wins. Retired 2015 with suspensory desmitis; sire of Daring Tact and Efforia.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001124297/',
-      'https://ja.wikipedia.org/wiki/エピファネイア',
-      'https://db.netkeiba.com/horse/result/2010104155/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2014.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2014-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2014-4.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2013.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2013-2.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2013-4.jpg',
-      'https://commons.wikimedia.org/wiki/File:Epiphaneia_Japan_Cup_2014(IMG3).jpg',
-      'https://commons.wikimedia.org/wiki/File:Epiphaneia_Kikuka_Sho_2013(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Epiphaneia_IMG_6985-2_20140406.JPG',
-      'https://ja.wikipedia.org/wiki/キャロットファーム',
-      'https://commons.wikimedia.org/wiki/File:Owner_Carrot_Farm.svg',
-    ],
-    uncertain: ['coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001124297/', 'https://ja.wikipedia.org/wiki/エピファネイア', 'https://db.netkeiba.com/horse/result/2010104155/', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2014.html', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2014-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2014-4.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2013.html', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2013-2.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2013-4.jpg', 'https://commons.wikimedia.org/wiki/File:Epiphaneia_Japan_Cup_2014(IMG3).jpg', 'https://commons.wikimedia.org/wiki/File:Epiphaneia_Kikuka_Sho_2013(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Epiphaneia_IMG_6985-2_20140406.JPG', 'https://ja.wikipedia.org/wiki/キャロットファーム', 'https://commons.wikimedia.org/wiki/File:Owner_Carrot_Farm.svg', 'https://shadai-ss.com/stallion/epiphaneia/', 'https://www.jrha.or.jp/stallion/horse/?name=Epiphaneia'],
+    uncertain: ['coat.tone', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
   },
   // ---- Batch 17 (2026-10): #132–139, foaled 2010–13 ----
   {
@@ -2282,26 +1884,13 @@ window.HORSES = [
     face: { type: 'none', notes: 'photo: no white below the hood. The lower nose, muzzle and lips are dark brown in every photo (Commons 2013 Satsuki presentation close-up, 2016 Yasuda race close-up, JRA and JBIS race photos from 2012 to 2016). The forehead and upper face are always under his black menko, even in the 2015 Osaka Hai paddock, so a star cannot be ruled out. No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // photo: both hinds raced unbandaged and are black to dark hooves; both fores bandaged from knee to fetlock, with black pasterns and dark hooves below
     style: { primary: 'senko', secondary: 'nige', why: 'netkeiba 通過, first call / field: Sapporo 2yo S 1/14 (1-1-1-1), Asahi Hai FS 2/16 (2-2-2), Spring S 3/16, Satsuki 7/18 (7-7-8-5), Derby 4/18, Sapporo Kinen 2014 2/14, Nakayama Kinen 2015 2/11, Osaka Hai 2015 3/14, Fuji S 2015 2/16, Nakayama Kinen 2016 2/11, Lord Derby CT 2016 2/16, Yasuda 2016 1/12 (1-1), Tenno Sho (Autumn) 2016 3/15, Nakayama Kinen 2017 1/11, Yasuda 2017 1/18 (1-1). ja.wiki: Spring S 「好位から早めに抜け出し」, Satsuki 「中団追走から第4コーナーで前へ出る」, Yasuda 2016 「札幌2歳ステークス以来の逃げ策」, Yasuda 2017 「道中軽快に逃げ」.' },
-    size: { weightKg: [460, 502], typicalKg: 486, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba: 474 at his debut, 460 (-12) in the 2012 Clover Sho (his lightest), 482 (-4) in the Asahi Hai FS win, 486 (±0) in the Satsuki Sho win (also on the JRA result page), 484 in the Derby, then 488-502 from 2013 on (502 his heaviest). 496 (-2) in the 2016 Yasuda Kinen win (JRA result page). No measurements or physique text were found.' },
+    size: { weightKg: [460, 502], typicalKg: 486, withersCm: 166, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba: 474 at his debut, 460 (-12) in the 2012 Clover Sho (his lightest), 482 (-4) in the Asahi Hai FS win, 486 (±0) in the Satsuki Sho win (also on the JRA result page), 484 in the Derby, then 488-502 from 2013 on (502 his heaviest). 496 (-2) in the 2016 Yasuda Kinen win (JRA result page). No measurements or physique text were found. Measured: 体高 166 cm (At stud, from the Rex Stud (レックススタッド, his station since 2023) stallion profile (no measurement date given). The page gives only 体高. His old Shadai SS page (2018-2022) now returns 404). The JRHA Stallions in Japan 2026 gives 168 cm.' },
     gear: { hood: true, hoodColors: { main: '#111111', trim: '#111111', ears: false }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', pompom: null, bandages: { fore: '#f2f0ea', hind: null }, notes: 'Photos only; no text mentions his gear. He raced in a plain black menko in every race photo from 2012 to 2017 (Asahi Hai 2012, Satsuki 2013, Yasuda 2016), with black-bound eye holes and bare ears. Satsuki 2013: a round yellow badge with a red emblem at the top of the forehead; Yasuda 2016: a yellow "T" patch and a silver/white browband (not drawn). Black bridle, noseband and reins, a ring snaffle with black rubber bit guards. No blinkers or shadow roll. White bandages on the forelegs only; from 2015-2016 they had yellow, black and red stripes at the top.' },
     silks: { owner: '吉田照哉 (Teruya Yoshida, 社台ファーム; JBIS and netkeiba 馬主)', desc: '黄、黒縦縞、赤袖', colors: ['#f5c800', '#111111', '#d8301e'] }, // ja.wiki 吉田照哉: 「中央競馬においては父の勝負服（黄、黒縦縞、赤袖）の服飾を受け継いでいる」
     saddleNumber: 7, // 2013 皐月賞 (Nakayama, 14 Apr 2013): 4枠7番 of 18, 1st favourite under M. Demuro, won by 1/2 length from Epiphaneia in a course-record 1:58.0 (JRA result page, netkeiba, ja.wiki and the "7 ロゴタイプ" saddle cloth in the JRA and Commons photos). Alternatives: Asahi Hai FS 2012 = 14, Yasuda Kinen 2016 = 6
     career: 'Asahi Hai Futurity Stakes 2012 (7th favourite), Satsuki Sho 2013 (course record 1:58.0) and Yasuda Kinen 2016 (8th favourite, led all the way and beat Maurice by 1¼ lengths). Also won the Spring S 2013 (GII). 2nd in the Yasuda Kinen 2017, Nakayama Kimpai 2015, Nakayama Kinen 2015 and Lord Derby CT 2016. JRA Best Two-Year-Old Colt 2012. 30 starts, 6 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001124405/',
-      'https://db.netkeiba.com/horse/result/2010103783/',
-      'https://ja.wikipedia.org/wiki/ロゴタイプ_(競走馬)',
-      'https://ja.wikipedia.org/wiki/吉田照哉',
-      'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2013.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2013-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda2016.html',
-      'https://commons.wikimedia.org/wiki/Category:Logotype_(horse)',
-      'https://commons.wikimedia.org/wiki/File:Logotype_Satsuki_Sho_2013(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:2013年皐月賞優勝馬ロゴタイプ.JPG',
-      'https://commons.wikimedia.org/wiki/File:Logotype_Yasuda_Kinen_2016(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Logotype_horse_IMG_2667_R_20150405.JPG',
-    ],
-    uncertain: ['coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001124405/', 'https://db.netkeiba.com/horse/result/2010103783/', 'https://ja.wikipedia.org/wiki/ロゴタイプ_(競走馬)', 'https://ja.wikipedia.org/wiki/吉田照哉', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2013.html', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2013-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda2016.html', 'https://commons.wikimedia.org/wiki/Category:Logotype_(horse)', 'https://commons.wikimedia.org/wiki/File:Logotype_Satsuki_Sho_2013(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:2013年皐月賞優勝馬ロゴタイプ.JPG', 'https://commons.wikimedia.org/wiki/File:Logotype_Yasuda_Kinen_2016(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Logotype_horse_IMG_2667_R_20150405.JPG', 'https://uma-furusato.com/search_horse/0001124405.html?gallery', 'https://stud.lex-inc.com/stallions/469/', 'https://www.jrha.or.jp/stallion/horse/?name=Logotype'],
+    uncertain: ['coat.tone', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
   },
   {
     id: 'sounds-of-earth', en: 'Sounds of Earth', jp: 'サウンズオブアース', born: 2011, sex: 'male', // 牡, born 12 Apr 2011 (JBIS), Neo Universe x ファーストバイオリン (by Dixieland Band), bred by 社台ファーム (Chitose), trained by 藤岡健一 (Ritto). Retired after the 2018 Arima Kinen, became a riding horse at モモセライディングファーム (Sapporo), died of colitis 13 Feb 2023 (ja.wiki)
@@ -2314,21 +1903,8 @@ window.HORSES = [
     silks: { owner: '吉田照哉 (Teruya Yoshida; JBIS 馬主)', desc: '黄、黒縦縞、赤袖', colors: ['#f5c800', '#111111', '#d0202e'] },
     saddleNumber: 9, // NO G1 OR GRADED WIN, so this is from his most famous placing: 2015 有馬記念 (Nakayama, 27 Dec 2015), 2nd by a neck to Gold Actor under M. Demuro, 5枠9番 of 16 (JRA result page, netkeiba, and the "9 サウンズオブアース" saddle cloth in the JRA photo). Alternatives: 2014 菊花賞 (2nd) = 4, 2016 ジャパンC (2nd) = 12
     career: 'No graded win: 30 starts, 2 wins (a 3yo maiden and the はなみずき賞 500万下, both 2014), known as 「最強の2勝馬」. Seven graded 2nds: the Kyoto Shimbun Hai (GII) and Kobe Shimbun Hai (GII) 2014, the Kikuka Sho 2014 (to Toho Jackal), the Kyoto Daishoten (GII) 2015, the Arima Kinen 2015 (by a neck to Gold Actor), the Nikkei Sho (GII) 2016 and the Japan Cup 2016 (to Kitasan Black). 6th in the 2017 Dubai Sheema Classic.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001140030/',
-      'https://db.netkeiba.com/horse/result/2011104377/',
-      'https://ja.wikipedia.org/wiki/サウンズオブアース',
-      'https://en.wikipedia.org/wiki/Sounds_of_Earth_(horse)',
-      'https://ja.wikipedia.org/wiki/吉田照哉',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2015.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2015-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2015-3.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2016.html',
-      'https://commons.wikimedia.org/wiki/File:Sounds_of_Earth-2016-05-01.jpg',
-      'https://commons.wikimedia.org/wiki/File:Sounds_of_earth_and_Tanabe_Japan_Cup_(38668863886).jpg',
-      'https://commons.wikimedia.org/wiki/File:Sounds_of_earth,_Paddock_Japan_Cup_(31107697097).jpg',
-    ],
-    uncertain: ['face.type', 'legs.LH', 'legs.RH', 'coat.tone', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.shadowRoll (colour)', 'gear.bridle', 'gear.bitLifter', 'style.secondary', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001140030/', 'https://db.netkeiba.com/horse/result/2011104377/', 'https://ja.wikipedia.org/wiki/サウンズオブアース', 'https://en.wikipedia.org/wiki/Sounds_of_Earth_(horse)', 'https://ja.wikipedia.org/wiki/吉田照哉', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2015.html', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2015-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2015-3.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2016.html', 'https://commons.wikimedia.org/wiki/File:Sounds_of_Earth-2016-05-01.jpg', 'https://commons.wikimedia.org/wiki/File:Sounds_of_earth_and_Tanabe_Japan_Cup_(38668863886).jpg', 'https://commons.wikimedia.org/wiki/File:Sounds_of_earth,_Paddock_Japan_Cup_(31107697097).jpg'],
+    uncertain: ['coat.tone', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.shadowRoll (colour)', 'gear.bridle', 'gear.bitLifter', 'style.secondary', 'silks.colors', 'legs.LH / legs.RH heights (above the ankle boots, unseen)'],
   },
   {
     id: 'cheval-grand', en: 'Cheval Grand', jp: 'シュヴァルグラン', born: 2012, sex: 'male', // 牡 when racing (JBIS, netkeiba, JRA JC 2017 result 「牡5」), born 14 Mar 2012 (JBIS), ハーツクライ x ハルーワスウィート (by Machiavellian), bred by ノーザンファーム (安平), owner 佐々木主浩, trained by 友道康夫 (Ritto). Half-brother to Verxina and Vivlos. The ja.wiki infobox now gives 騸: retired from stud after 2025, show-jumping debut Apr 2026
@@ -2336,53 +1912,27 @@ window.HORSES = [
     face: { type: 'blaze', notes: 'photo: a broad, irregular white patch on the forehead between the eyes runs unbroken down the nasal bone, narrowing a little mid-face, then widens over the muzzle between the nostrils and onto the upper lip (pink skin). Seen head-on in the 2017 JC presentation photo, and in profile in the 2017 JC paddock and 2016 Hanshin Daishoten photos. It could also be read as star-stripe-snip. No text source.' },
     legs: { LF: 'none', RF: 'sock', LH: 'none', RH: 'none' }, // photo: RF white from the coronet over a pale hoof to just above the fetlock in front, higher up the back of the cannon (2016 Hanshin Daishoten, 2017 JC finish and presentation); the other three chestnut down to dark hooves
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba 通過, first call / field: Mainichi Hai 13/15, Kyoto Shimbun Hai 8/16, Hanshin Daishoten 2016 7/11 (7-7-7-4, the win), Tenno Sho (Spring) 2016 9/18, AR Kyowakoku Hai 6/15 (the win), JC 2016 9/17, Arima 2016 11/16, Kyoto Daishoten 2017 14/15, Arima 2017 8/16, JC 2018 7/14, Arima 2018 13/16, Arima 2019 14/16; further forward in the Tenno Sho (Spring) 2017 5/17, JC 2017 5/17 (5-4-4-4, the win), Tenno Sho (Spring) 2018 4/17, and he led in the Takarazuka 2017 (1-1-1-1). JRA JC 2017 report: 「ロスのない好位の内で流れに乗り…先行勢の間を割って素早く抜け出し」.' },
-    size: { weightKg: [464, 484], typicalKg: 470, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba (matches the ja.wiki 競走成績 table): 464 at his debut (his lightest), 470 (-10) in the Hanshin Daishoten 2016 win, 474 (+6) in the AR Kyowakoku Hai win, 484 in Arima 2016 (his heaviest), 470 (-2) in the JC 2017 win (also on the JRA result page), and 468-474 through 2017-2019. No measurements or build descriptions were found.' },
+    size: { weightKg: [464, 484], typicalKg: 470, withersCm: 164, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from netkeiba (matches the ja.wiki 競走成績 table): 464 at his debut (his lightest), 470 (-10) in the Hanshin Daishoten 2016 win, 474 (+6) in the AR Kyowakoku Hai win, 484 in Arima 2016 (his heaviest), 470 (-2) in the JC 2017 win (also on the JRA result page), and 468-474 through 2017-2019. No measurements or build descriptions were found. Measured: 体高 164 cm (adult, at stud; JRHA Stallions in Japan 2024 sheet).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', pompom: null, bandages: null, tailRibbon: '#d22630', notes: 'Race (signature JC 2017): bare-headed with the ears uncovered in JRA photos 1-4 and the Commons finish photo; no menko, blinkers, shadow roll or leg bandages. Black bridle with a dark navy noseband, a ring snaffle and black reins. In the 2017 JC paddock he wore a black mesh menko with black ear covers and a light-blue/blue X across the face, the same design as half-sister Verxina\'s; it was off by the race. A red bobble/ribbon (kicker warning) is tied at the top of the tail in the 2016 Hanshin Daishoten and 2017 JC photos.' },
     silks: { owner: '佐々木主浩 (Kazuhiro Sasaki)', desc: '水色、青鋸歯形、白袖青二本輪', colors: ['#59bce7', '#1f3fc8', '#ffffff'] }, // the same silks as the verxina entry: a JRA-style reading of the Commons silks image and the 2017 JC photos, not an official text
     saddleNumber: 1, // 2017 ジャパンカップ (Tokyo, 26 Nov 2017): 1枠1番 of 17 under H. Bowman, won by 1 1/4 lengths from Rey de Oro with Kitasan Black 3rd (JRA result page, netkeiba, ja.wiki; "1" on the saddle cloth in the JRA and Commons photos). Alternatives: Hanshin Daishoten 2016 = 11, AR Kyowakoku Hai 2016 = 11
     career: 'Japan Cup 2017 (GI). Also won the Hanshin Daishoten 2016 and Argentina Republic Cup 2016 (GII). 2nd in the Tenno Sho (Spring) 2017 and 2018 and the Dubai Sheema Classic 2019; 3rd in the Tenno Sho (Spring) 2016, Japan Cup 2016 and Arima Kinen 2017 and 2018. Ran in the 2019 King George (6th) and Juddmonte International (8th). 33 starts, 7 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001152403/',
-      'https://db.netkeiba.com/horse/result/2012104759/',
-      'https://ja.wikipedia.org/wiki/シュヴァルグラン',
-      'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2017.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2017-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2017-4.jpg',
-      'https://ja.wikipedia.org/wiki/佐々木主浩',
-      'https://commons.wikimedia.org/wiki/File:Owner_Sasaki_Kazuhiro.svg',
-      'https://commons.wikimedia.org/wiki/File:Cheval_Grand_Japan_Cup_2017(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Cheval_Grand_Hanshin_Daishoten_2016(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Cheval_Grand_Japan_Cup_(38692115732).jpg',
-      'https://commons.wikimedia.org/wiki/File:Japan_Cup_winner_Cheval_Grand_(38775045741).jpg',
-    ],
-    uncertain: ['sex (ja.wiki now lists 騸; he raced as an entire)', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.tailRibbon', 'style.secondary', 'silks.desc', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001152403/', 'https://db.netkeiba.com/horse/result/2012104759/', 'https://ja.wikipedia.org/wiki/シュヴァルグラン', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2017.html', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2017-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2017-4.jpg', 'https://ja.wikipedia.org/wiki/佐々木主浩', 'https://commons.wikimedia.org/wiki/File:Owner_Sasaki_Kazuhiro.svg', 'https://commons.wikimedia.org/wiki/File:Cheval_Grand_Japan_Cup_2017(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Cheval_Grand_Hanshin_Daishoten_2016(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:Cheval_Grand_Japan_Cup_(38692115732).jpg', 'https://commons.wikimedia.org/wiki/File:Japan_Cup_winner_Cheval_Grand_(38775045741).jpg', 'https://cdn.jrha.or.jp/stallion_2024/pdf/black/Cheval_Grand.pdf'],
+    uncertain: ['size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.tailRibbon', 'style.secondary', 'silks.desc', 'silks.colors'],
   },
   {
     id: 'duramente', en: 'Duramente', jp: 'ドゥラメンテ', born: 2012, sex: 'male', // 牡, born 22 Mar 2012 (ja.wiki infobox, en.netkeiba). King Kamehameha x アドマイヤグルーヴ ('admire-groove', by Sunday Silence). Bred by ノーザンファーム, owned by サンデーレーシング, trained by 堀宣行 (Miho). Died 31 Aug 2021 of acute colitis (急性大腸炎) at Shadai Stallion Station
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: -0.3, mane: null, notes: 'Registered 鹿毛 (ja.wiki infobox; en.netkeiba and en.wiki give "Bay"; JBIS returned 403). Photos (2015 Satsuki Sho and Derby, Commons and JRA): a very dark bay, near-black on the neck, shoulders and legs, with red-brown showing on the barrel, flank and quarters in sun, and a black mane and tail. The tone comes from photos only.' },
-    face: { type: 'none', notes: 'en.wiki names only one white marking, the coronet on the left hind. In every race and post-race photo the forehead and upper face are under his brown menko. The uncovered muzzle below the noseband is dark with no snip (JRA-VAN Derby close-up; Commons Derby IMG2 at full size). A star under the hood cannot be ruled out.' },
+    face: { type: 'star', notes: 'A small irregular star under the forelock (netkeiba photo, Shadai Stallion Station 2019); the same photo shows the white coronet on his left hind. In races the star is under his brown menko.' },
     legs: { LF: 'none', RF: 'none', LH: 'coronet', RH: 'none' }, // en.wiki: "a white coronet marking on his left hind leg"; photo: Commons Derby IMG2 (near side) and JRA Satsuki 2015 photos show white at the near-hind hoof
     style: { primary: 'sashi', secondary: 'oikomi', why: 'netkeiba 通過, first call / field: debut 6/11, maiden 4/14, St Paulia Sho 6/14, Kyodo Tsushin Hai 3/12 (3-7-7, keen; ja.wiki 「道中では折り合いを欠き」), Satsuki Sho 13/15 (13-13-11-7, won), Derby 8/18 (8-8-8-7, won), Nakayama Kinen 2016 5/11 (5-5-5-4, won), Takarazuka 2016 13/17 (13-13-10-9, 2nd). ja.wiki, Satsuki: 「序盤は後方からのレース…第4コーナーで内側から大外まで大きく斜行…直線では強烈な末脚を披露」. Derby: 「道中は中団に位置し、直線に入ると坂の途中で先頭に立ち」. Hori: 「3速を入れたつもりが、6速のスピードに達していた」.' },
-    size: { weightKg: [474, 502], typicalKg: 484, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from the ja.wiki 競走成績 table, matching netkeiba and the JRA Derby page: 480 (debut), 474 (maiden win, his lightest), 488 (St Paulia Sho), 488 (Kyodo Tsushin Hai), 486 (Satsuki win), 484 (-2, Derby win), 502 (+18, Nakayama Kinen after 9 months off, his heaviest), 498 (Takarazuka). ja.wiki: as a foal 「骨の成長が早かった反面やや馬体が薄く」. No measurements were found.' },
+    size: { weightKg: [474, 502], typicalKg: 484, withersCm: 166, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from the ja.wiki 競走成績 table, matching netkeiba and the JRA Derby page: 480 (debut), 474 (maiden win, his lightest), 488 (St Paulia Sho), 488 (Kyodo Tsushin Hai), 486 (Satsuki win), 484 (-2, Derby win), 502 (+18, Nakayama Kinen after 9 months off, his heaviest), 498 (Takarazuka). ja.wiki: as a foal 「骨の成長が早かった反面やや馬体が薄く」. No measurements were found. Measured: 体高 166 cm (adult, at stud; JRHA Stallions in Japan 2026, listed as a pensioned sire (功労馬)).' },
     gear: { hood: true, hoodColors: { main: '#6a4232', trim: '#4a2c20', ears: '#6a4232' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#6b3a22', pompom: null, bandages: null, notes: 'Photo only (no text source names his gear). In the 2015 Satsuki Sho and Derby he wore a brown menko close to his coat colour, slightly redder in sun, with brown ear covers; it covers the face down to the noseband, and the eye holes are edged a shade darker (JRA-VAN Derby close-up, Commons Derby IMG2 and the post-race "ヒコーキ" photo, Commons Satsuki IMG1). No blinkers, shadow roll or bit lifter. Russet-brown leather bridle and noseband; the reins are the same leather. Bare legs in all race photos.' },
     silks: { owner: '(有)サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#111111', '#d22630', '#f5c800'] },
     saddleNumber: 14, // 2015 東京優駿 (Tokyo, 31 May 2015): 7枠14番 of 18 under M. Demuro, won in a race-record 2:23.2 (JRA result page, ja.wiki table, netkeiba, and the "14 ドゥラメンテ" saddle cloth in the JRA, JRA-VAN and Commons photos). Alternative: 2015 皐月賞 = 2枠2番
     career: 'Satsuki Sho 2015 (after swerving from the inside to the far outside on the final turn) and Tokyo Yushun 2015 (race record 2:23.2), Nakayama Kinen 2016. Fractures of both radii found after the Derby ended his 2015 Arc plans. 2nd in the Kyodo Tsushin Hai 2015, Dubai Sheema Classic 2016 and Takarazuka Kinen 2016 (beaten a neck by Marialite); pulled up lame after the Takarazuka and retired. JRA Best 3yo Colt 2015. 9 starts, 5 wins. Son of Admire Groove.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ドゥラメンテ',
-      'https://en.wikipedia.org/wiki/Duramente',
-      'https://db.netkeiba.com/horse/result/2012104511/',
-      'https://en.netkeiba.com/db/horse/result/2012104511/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2015.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2015.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2015-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2015-2.jpg',
-      'https://jra-van.jp/fun/memorial/img/horses/l_2012104511.jpg',
-      'https://commons.wikimedia.org/wiki/Category:Duramente',
-      'https://commons.wikimedia.org/wiki/File:Duramente_Tokyo_Yushun_2015(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Duramente_Satsuki_Sho_2015(IMG1).jpg',
-    ],
-    uncertain: ['coat.reg', 'coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hood', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ドゥラメンテ', 'https://en.wikipedia.org/wiki/Duramente', 'https://db.netkeiba.com/horse/result/2012104511/', 'https://en.netkeiba.com/db/horse/result/2012104511/', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2015.html', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2015.html', 'https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2015-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2015-2.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2012104511.jpg', 'https://commons.wikimedia.org/wiki/Category:Duramente', 'https://commons.wikimedia.org/wiki/File:Duramente_Tokyo_Yushun_2015(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:Duramente_Satsuki_Sho_2015(IMG1).jpg', 'https://www.jbis.or.jp/horse/0001151936/', 'https://db.netkeiba.com/photo/list.html?id=2012104511', 'https://www.jrha.or.jp/stallion/horse/?name=Duramente'],
+    uncertain: ['coat.tone', 'legs.LF', 'legs.RF', 'legs.RH', 'style.secondary', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'silks.colors', 'legs.LH height (one check read pastern in the 2015 Derby winner\'s photo)'],
   },
   {
     id: 'kitasan-black', en: 'Kitasan Black', jp: 'キタサンブラック', born: 2012, sex: 'male', // 牡, born 10 Mar 2012 (ja.wiki), ブラックタイド x シュガーハート (by サクラバクシンオー), bred by ヤナガワ牧場, trained by 清水久詞. Ridden by 北村宏司 early in his career and by 武豊 later
@@ -2390,27 +1940,13 @@ window.HORSES = [
     face: { type: 'star-stripe', notes: 'photo: a small white star at about eye level that runs into a narrow stripe down the bridge of the nose, ending about halfway down, well above the nostrils; no snip. Clearest in the two Commons JC 2017 paddock photos and JRA Arima 2017 photo 4. No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' }, // photo: one hind white from the coronet to the lower pastern over a pale, striped hoof (near side in both JC 2017 paddock photos, far leg in the off-side 2015 Kikuka presentation photo), so LH. The fores are always under yellow bandages, with dark pasterns and hooves below
     style: { primary: 'nige', secondary: 'senko', why: 'netkeiba 通過, first call / field: Spring S 2/12, Satsuki 2/15, Derby 2/18, St Lite 2/15, Kikuka 5/18 (5-5-10-8, the win), Arima 2015 1/16 (1-1-1-1), Osaka Hai 2016 1/11, Tenno Sho (Spring) 2016 1/18 (1-1-1-1, the win), Takarazuka 2016 1/17, Kyoto Daishoten 2016 2/10, JC 2016 1/17 (1-1-1-1, the win), Arima 2016 2/16, Osaka Hai 2017 4/14 (the win), Tenno Sho (Spring) 2017 2/17 (2-2-2-1, the win), Takarazuka 2017 3/11, Tenno Sho (Autumn) 2017 11/18 (11-5-2, the win after a slow start), JC 2017 1/17, Arima 2017 1/16 (1-1-1-1, the win). ja.wiki: 「単騎逃げ」 in the JC 2016.' },
-    size: { weightKg: [504, 542], typicalKg: 540, withersCm: 170, girthCm: 190, cannonCm: null, build: 'tall', notes: 'Race-day 馬体重 from netkeiba: 510 at his debut, a low of 504 (Feb and Mar 2015), 530 (-2, Kikuka win), 524 (Tenno Sho Spring 2016 win), 536 (-2, JC 2016 win), 542 in the 2017 Takarazuka, Tenno Sho (Autumn) and JC (his heaviest), 540 (-2) in his final race, the 2017 Arima (also on the JRA result page). ja.wiki measurements, taken at the end of his year at the 育成公社 (to Nov 2014, aged 2, before he raced): 「体高は164センチメートルから170センチメートルに伸び、体重は484キログラムから544キログラムに、胸囲は183センチメートルから190センチメートルにまで増大していた」. Also on ja.wiki: 「体高があって脚が長く」, 「キタサンブラックは、ブラックタイドを引き継いで大柄だった」, the trainer\'s 「馬格があって品のある馬」.' },
+    size: { weightKg: [504, 542], typicalKg: 540, withersCm: 172, girthCm: 190, cannonCm: null, build: 'tall', notes: 'Race-day 馬体重 from netkeiba: 510 at his debut, a low of 504 (Feb and Mar 2015), 530 (-2, Kikuka win), 524 (Tenno Sho Spring 2016 win), 536 (-2, JC 2016 win), 542 in the 2017 Takarazuka, Tenno Sho (Autumn) and JC (his heaviest), 540 (-2) in his final race, the 2017 Arima (also on the JRA result page). ja.wiki measurements, taken at the end of his year at the 育成公社 (to Nov 2014, aged 2, before he raced): 「体高は164センチメートルから170センチメートルに伸び、体重は484キログラムから544キログラムに、胸囲は183センチメートルから190センチメートルにまで増大していた」. Also on ja.wiki: 「体高があって脚が長く」, 「キタサンブラックは、ブラックタイドを引き継いで大柄だった」, the trainer\'s 「馬格があって品のある馬」. Measured as an adult at stud: 体高 172 cm (JRHA Stallions in Japan 2026, standing at 社台スタリオンステーション); the earlier figure here was 170 cm.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', pompom: null, bandages: { fore: '#f2cc2a', hind: null }, notes: 'Signature race (2017 Arima Kinen: Commons finish photo and JRA photos 1-4): no menko, blinkers or shadow roll, ears bare. A black bridle with a ring snaffle and black reins. Bright yellow bandages on both forelegs; the hinds are bare. The same set-up appears in the 2015 Kikuka, the 2015 Arima post parade, the 2016 Osaka Hai and the JC 2017 paddock (a black cavesson with a flash strap). Early on (2015 debut and Satsuki Sho) he wore yellow bandages on all four legs.' },
     silks: { owner: '(有)大野商事 (北島三郎 / Saburo Kitajima, the enka singer; 冠名 キタサン)', desc: '黒、茶三本輪', colors: ['#151515', '#c97a2e'] }, // ja.wiki 大野商事: 「勝負服の柄は黒、茶三本輪」, modelled on the 函館西高校 rugby jersey. In photos the 茶 reads as an orange-tan, and the hoops continue round the sleeves
     saddleNumber: 2, // 2017 有馬記念 (Nakayama, 24 Dec 2017, his final start, under 武豊): 1枠2番 of 16, led all the way (1-1-1-1); netkeiba, ja.wiki, the JRA result page and the "2 キタサンブラック" saddle cloth in the Commons and JRA photos. Alternatives: Kikuka 2015 = 4, Tenno Sho (Spring) 2016 = 1, JC 2016 = 1, Osaka Hai 2017 = 5, Tenno Sho (Spring) 2017 = 3, Tenno Sho (Autumn) 2017 = 7
     career: 'Kikuka Sho 2015, Tenno Sho (Spring) 2016 and 2017, Japan Cup 2016, Osaka Hai 2017 (its first year as a GI), Tenno Sho (Autumn) 2017 and Arima Kinen 2017 (his farewell, from the front): 7 GI wins. Also won the Spring S and St Lite Kinen 2015 and the Kyoto Daishoten 2016. JRA Horse of the Year 2016 and 2017. 20 starts, 12 wins. Elected to the JRA Hall of Fame (顕彰馬) in 2020.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/キタサンブラック',
-      'https://db.netkeiba.com/horse/result/2012102013/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2017.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2017-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2017-4.jpg',
-      'https://ja.wikipedia.org/wiki/大野商事',
-      'https://ja.wikipedia.org/wiki/北島三郎',
-      'https://commons.wikimedia.org/wiki/Category:Kitasan_Black',
-      'https://commons.wikimedia.org/wiki/File:第62回有馬記念優勝馬キタサンブラック.jpg',
-      'https://commons.wikimedia.org/wiki/File:Kitasan-Black_IMG_7729r_R_20151025.JPG',
-      'https://commons.wikimedia.org/wiki/File:Kitasan_Black_Japan_Cup_(38692096812).jpg',
-      'https://commons.wikimedia.org/wiki/File:Kitasan_Black_Japan_Cup_(26948462229).jpg',
-      'https://commons.wikimedia.org/wiki/File:Kitasan_Black_Arima_Kinen_2015.jpg',
-    ],
-    uncertain: ['coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm (measured at 2, before he raced)', 'size.girthCm (measured at 2)', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/キタサンブラック', 'https://db.netkeiba.com/horse/result/2012102013/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2017.html', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2017-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2017-4.jpg', 'https://ja.wikipedia.org/wiki/大野商事', 'https://ja.wikipedia.org/wiki/北島三郎', 'https://commons.wikimedia.org/wiki/Category:Kitasan_Black', 'https://commons.wikimedia.org/wiki/File:第62回有馬記念優勝馬キタサンブラック.jpg', 'https://commons.wikimedia.org/wiki/File:Kitasan-Black_IMG_7729r_R_20151025.JPG', 'https://commons.wikimedia.org/wiki/File:Kitasan_Black_Japan_Cup_(38692096812).jpg', 'https://commons.wikimedia.org/wiki/File:Kitasan_Black_Japan_Cup_(26948462229).jpg', 'https://commons.wikimedia.org/wiki/File:Kitasan_Black_Arima_Kinen_2015.jpg', 'https://www.jrha.or.jp/stallion/horse/?name=Kitasan_Black'],
+    uncertain: ['coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.girthCm (measured at 2)', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'style.secondary', 'silks.colors'],
   },
   {
     id: 'satono-crown', en: 'Satono Crown', jp: 'サトノクラウン', born: 2012, sex: 'male', // 牡, born 10 Mar 2012 (ja.wiki infobox, en.netkeiba), Marju x ジョコンダII, bred by ノーザンファーム, trained by 堀宣行 (Miho)
@@ -2418,24 +1954,13 @@ window.HORSES = [
     face: { type: 'none', notes: 'photo: in the 2017 Japan Cup off-side head close-up there is no white below the forelock, and the nose and muzzle are plain brown with no snip. In the 2016 Kyoto Kinen near-side three-quarter photo a tiny pale fleck shows just under the forelock: a few white hairs (a very small star) or a glint. No text source names a marking.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // photo: all four legs black down to dark hooves, unbandaged (2016 Kyoto Kinen, 2017 Takarazuka race, 2017 and 2018 JC paddock)
     style: { primary: 'sashi', secondary: 'senko', why: 'en.netkeiba passing order, first call / field: debut 7/16, Tokyo Sports Hai 9/13, Yayoi 4/11, Satsuki 12/15, Derby 14/18, Tenno Sho (Autumn) 2015 5/18, Kyoto Kinen 2016 2/15 (2-2-3-1), Takarazuka 2016 13/17, Tenno Sho (Autumn) 2016 5/15, Kyoto Kinen 2017 3/10 (3-3-3-3), Osaka Hai 5/14, Takarazuka 2017 7/11 (7-6-6-6, the win), Tenno Sho (Autumn) 2017 7/18 (7-2-2), JC 2017 13/17, Arima 2017 10/16, Takarazuka 2018 7/16, JC 2018 11/14. ja.wiki on the 2017 Tenno Sho (Autumn): 「好位追走から…キタサンブラックとのマッチレース」. A mid-pack closer who also raced close up in both Kyoto Kinen wins.' },
-    size: { weightKg: [468, 500], typicalKg: 488, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 (ja.wiki 競走成績 table, matching en.netkeiba): 468 at his debut (the lightest), 474 (Tokyo Sports Hai), 482 (Yayoi), 474 (Kyoto Kinen 2016), 477 (QEII Cup, Sha Tin), 484 (HK Vase), 490 (Kyoto Kinen 2017), 488 (+10, Takarazuka 2017 win), 498 (Tenno Sho Autumn 2017), 500 (+18, JC 2018, the heaviest). No measurements were found.' },
+    size: { weightKg: [468, 500], typicalKg: 488, withersCm: 160, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 (ja.wiki 競走成績 table, matching en.netkeiba): 468 at his debut (the lightest), 474 (Tokyo Sports Hai), 482 (Yayoi), 474 (Kyoto Kinen 2016), 477 (QEII Cup, Sha Tin), 484 (HK Vase), 490 (Kyoto Kinen 2017), 488 (+10, Takarazuka 2017 win), 498 (Tenno Sho Autumn 2017), 500 (+18, JC 2018, the heaviest). No measurements were found. Measured: 体高 160 cm (At stud, from Shadai Stallion Station\'s current stallion profile (no measurement date given). The page gives only 体高).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#6a3a20', reins: '#e2742a', pompom: null, bandages: null, notes: 'photo: in the 2017 Takarazuka race photo (signature race, near side) he raced bare-headed: no menko, blinkers or shadow roll, ears bare. Brown leather bridle and noseband with orange rubber-grip reins, no leg bandages. In the 2017 JC paddock the bridle is a lighter tan leather with orange reins, and small white sheepskin tufts sit on the noseband at the bit rings (not drawn).' },
     silks: { owner: '里見治 (Hajime Satomi; from 2017 (株)サトミホースカンパニー)', desc: '緑、黄菱山形、袖黄縦縞', colors: ['#1e9e46', '#f2d200'] },
     saddleNumber: 11, // 2017 宝塚記念 (Hanshin, 25 Jun 2017): 8枠11番 of 11 under M. Demuro, his only JRA GI win, beating Gold Actor (ja.wiki table, en.netkeiba, and the "11 サトノクラウン" saddle cloth in the Commons race photo). The 2016 Hong Kong Vase number (4 per ja.wiki) could not be cross-checked
     career: 'Hong Kong Vase 2016 (G1, at 20-1, catching Highland Reel near the line) and Takarazuka Kinen 2017 (GI). Also won the Tokyo Sports Hai Nisai S 2014 (GIII), Yayoi Sho 2015 (GII), and Kyoto Kinen 2016 (on heavy ground, by 3 lengths) and 2017 (GII). 3rd in the 2015 Tokyo Yushun. 2nd by a neck to Kitasan Black in the 2017 Tenno Sho (Autumn) on 不良 ground. 20 starts, 7 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/サトノクラウン',
-      'https://en.netkeiba.com/db/horse/result/2012104668/',
-      'https://en.netkeiba.com/db/horse/2012104668/',
-      'https://ja.wikipedia.org/wiki/里見治',
-      'https://commons.wikimedia.org/wiki/Category:Satono_Crown',
-      'https://commons.wikimedia.org/wiki/File:Satono_Crown_Takarazuka_kinen_2017(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Satono_Crown_Takarazuka_kinen_2017(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Satono_Crown_IMG_5697r_20160214.JPG',
-      'https://commons.wikimedia.org/wiki/File:Satono_Crown_Japan_Cup_(26948588389).jpg',
-      'https://commons.wikimedia.org/wiki/File:Satono_Crown,_Paddock_Japan_Cup_(45134871665).jpg',
-    ],
-    uncertain: ['coat.reg (JBIS not read)', 'coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.reins', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/サトノクラウン', 'https://en.netkeiba.com/db/horse/result/2012104668/', 'https://en.netkeiba.com/db/horse/2012104668/', 'https://ja.wikipedia.org/wiki/里見治', 'https://commons.wikimedia.org/wiki/Category:Satono_Crown', 'https://commons.wikimedia.org/wiki/File:Satono_Crown_Takarazuka_kinen_2017(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Satono_Crown_Takarazuka_kinen_2017(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:Satono_Crown_IMG_5697r_20160214.JPG', 'https://commons.wikimedia.org/wiki/File:Satono_Crown_Japan_Cup_(26948588389).jpg', 'https://commons.wikimedia.org/wiki/File:Satono_Crown,_Paddock_Japan_Cup_(45134871665).jpg', 'https://uma-furusato.com/search_horse/0001162905.html?gallery', 'https://shadai-ss.com/stallion/satono-crown/', 'https://www.jrha.or.jp/stallion/horse/?name=Satono_Crown'],
+    uncertain: ['coat.tone', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.reins', 'gear.bitLifter', 'silks.colors'],
   },
   {
     id: 'satono-diamond', en: 'Satono Diamond', jp: 'サトノダイヤモンド', born: 2013, sex: 'male', // 牡, born 30 Jan 2013 (JBIS), Deep Impact x マルペンサ (Malpensa, by Orpen), bred by ノーザンファーム (安平), trained by 池江泰寿 (Ritto). Sold as a foal at the 2013 Select Sale to 里見治 for 230m yen
@@ -2443,27 +1968,13 @@ window.HORSES = [
     face: { type: 'star', notes: 'ja.wiki: the name came from the shape of his forehead marking (「額の流星の形から連想」), i.e. a diamond. photo: a small, irregular, roughly diamond-shaped white star in the middle of the forehead between the eyes (2016 Kikuka Sho presentation close-up, 2017 Hanshin Daishoten race photo, 2018 Japan Cup paddock photo). No stripe runs down the nose and there is no snip; the text says 流星, but the photos show only a star.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // photo: all four lower legs black down to dark hooves in the 2016 Kisaragi paddock, 2016 Kikuka, 2017 Hanshin Daishoten and 2018 JC paddock photos
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba 通過, first call / field: Kisaragi 5/9 (5-4), Satsuki 8/18 (8-8-9-5), Derby 7/18 (7-7-6-7), Kobe Shimbun Hai 6/15 (6-7-8-8), Kikuka 8/18 (8-8-9-5), Hanshin Daishoten 2017 7/10 (7-8-8-4), Tenno Sho (Spring) 2017 7/17, Osaka Hai 6/16, Kyoto Daishoten 2018 6/11 (6-6-7-4), JC 2018 9/14, Arima 2018 8/16; further forward in his debut (2/10) and the Arima 2016 (4/16, 4-3-3-3). ja.wiki: Kikuka「道中は中団に位置し」, Arima 2016「中団あたりを追走…3コーナーあたりから一気にまくり」. JRA Kikuka report: 「７〜８番手で力をためている」.' },
-    size: { weightKg: [498, 512], typicalKg: 500, withersCm: null, girthCm: null, cannonCm: null, build: 'rangy', notes: 'Race-day 馬体重 from netkeiba (matches the JRA Kikuka page; France not weighed): 502 at his debut, 498 in the Kisaragi Sho (joint lightest), 504 Satsuki, 500 Derby, 498 (-2) in the Kikuka Sho win, 502 (+4) in the Arima 2016 win, 506 in 2017, 512 (+4) in the 2018 Kyoto Daishoten (heaviest), 506 in his final race (Arima 2018). No measurements were found; build comes from photos only: long-legged and long in the body, lean rather than heavy-set.' },
+    size: { weightKg: [498, 512], typicalKg: 500, withersCm: 165, girthCm: 190, cannonCm: 21, build: 'rangy', notes: 'Race-day 馬体重 from netkeiba (matches the JRA Kikuka page; France not weighed): 502 at his debut, 498 in the Kisaragi Sho (joint lightest), 504 Satsuki, 500 Derby, 498 (-2) in the Kikuka Sho win, 502 (+4) in the Arima 2016 win, 506 in 2017, 512 (+4) in the 2018 Kyoto Daishoten (heaviest), 506 in his final race (Arima 2018). No measurements were found; build comes from photos only: long-legged and long in the body, lean rather than heavy-set. Measured: 体高 165 cm, 胸囲 190 cm, 管囲 21 cm (At stud, from the Breeders\' Stallion Station (Thoroughbred Breeders Club) stallion profile (no measurement date given)). The JRHA Stallions in Japan 2026 gives 167 cm.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', reins: '#b8683c', pompom: null, bandages: null, notes: 'Photos of the 2016 Kikuka Sho (JRA photos 1-4, Commons race and presentation), the 2016 Arima Kinen finish, the 2016 Kisaragi paddock and the 2017 Hanshin Daishoten all show the same gear: bare-headed, no menko, blinkers or shadow roll, ears bare. Black leather bridle with a plain black cavesson and a ring snaffle; the reins are black near the bit, with tan/orange-brown rubber grips over the neck. No leg bandages.' },
     silks: { owner: '里見治 (Hajime Satomi; JBIS now lists (株)サトミホースカンパニー)', desc: '緑、黄菱山形、袖黄縦縞', colors: ['#12955a', '#f5d000'] },
     saddleNumber: 3, // 2016 菊花賞 (Kyoto, 23 Oct 2016): 2枠3番 of 18 under C. Lemaire, won by 2.5 lengths from Rainbow Line, his and Satomi's first GI (JRA result page, netkeiba, ja.wiki and the "3 サトノダイヤモンド" saddle cloth in the JRA and Commons photos). Alternative: 2016 有馬記念 (beat Kitasan Black by a neck) = 11
     career: 'Kikuka Sho 2016 and Arima Kinen 2016 (beating Kitasan Black by a neck as a 3yo). Also won the Kisaragi Sho 2016 (race record 1:46.9), Kobe Shimbun Hai 2016, Hanshin Daishoten 2017 and Kyoto Daishoten 2018. 2nd in the Tokyo Yushun 2016 (beaten 8 cm by Makahiki), 3rd in the Satsuki Sho 2016 and Tenno Sho (Spring) 2017, 15th in the 2017 Arc. JRA Best 3yo Colt 2016. 18 starts, 8 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001175221/',
-      'https://ja.wikipedia.org/wiki/サトノダイヤモンド',
-      'https://db.netkeiba.com/horse/result/2013106101/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2016.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2016-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2016-4.jpg',
-      'https://ja.wikipedia.org/wiki/里見治',
-      'https://commons.wikimedia.org/wiki/File:Satono_Diamond_Kikuka_Sho_2016(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Satono_Diamond_IMG_9079-1_20161023.jpg',
-      'https://commons.wikimedia.org/wiki/File:第61回有馬記念を勝ったサトノダイヤモンド.jpg',
-      'https://commons.wikimedia.org/wiki/File:Satono_Diamond_IMG_4503r_20160207.JPG',
-      'https://commons.wikimedia.org/wiki/File:Satono_Diamond_Hanshin_Daishoten_2017(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Satono_Diamond,_Paddock_Japan_Cup_(45134869855).jpg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.reins', 'gear.bitLifter', 'style.secondary', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001175221/', 'https://ja.wikipedia.org/wiki/サトノダイヤモンド', 'https://db.netkeiba.com/horse/result/2013106101/', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2016.html', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2016-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2016-4.jpg', 'https://ja.wikipedia.org/wiki/里見治', 'https://commons.wikimedia.org/wiki/File:Satono_Diamond_Kikuka_Sho_2016(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Satono_Diamond_IMG_9079-1_20161023.jpg', 'https://commons.wikimedia.org/wiki/File:第61回有馬記念を勝ったサトノダイヤモンド.jpg', 'https://commons.wikimedia.org/wiki/File:Satono_Diamond_IMG_4503r_20160207.JPG', 'https://commons.wikimedia.org/wiki/File:Satono_Diamond_Hanshin_Daishoten_2017(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Satono_Diamond,_Paddock_Japan_Cup_(45134869855).jpg', 'https://uma-furusato.com/search_horse/0001175221.html?gallery', 'https://www.breeders.co.jp/pages/227/', 'https://www.jrha.or.jp/stallion/horse/?name=Satono_Diamond'],
+    uncertain: ['legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.build', 'gear.bridle', 'gear.reins', 'gear.bitLifter', 'style.secondary', 'silks.colors'],
   },
   {
     id: 'vivlos', en: 'Vivlos', jp: 'ヴィブロス', born: 2013, sex: 'female', // 牝, born 9 Apr 2013 (ja.wiki, en.netkeiba), Deep Impact x ハルーワスウィート (Machiavellian), the full sister of Verxina and half-sister of Cheval Grand. Bred by ノーザンファーム (Abira), trained by 友道康夫 (Ritto). Retired 10 Apr 2019 to stud at Northern Farm
@@ -2476,19 +1987,8 @@ window.HORSES = [
     silks: { owner: '佐々木主浩 (Kazuhiro Sasaki)', desc: '水色、青鋸歯形、白袖青二本輪', colors: ['#59bce7', '#1f3fc8', '#ffffff'] }, // same owner and silks as Verxina (a JRA-style reading of the photos and the Commons silks image, not an official text)
     saddleNumber: 7, // 2016 秋華賞 (Kyoto, 16 Oct 2016): 4枠7番 of 18 under 福永祐一, her first GI, won by 1/2 length from Pearl Code (JRA result page, netkeiba, and the "7 ヴィブロス" saddle cloth in the JRA and Commons photos). Alternative: 2017 Dubai Turf = 9 (gate 9)
     career: 'Shuka Sho 2016 (at a record-low 414 kg) and Dubai Turf 2017. 2nd in the Dubai Turf 2018 and 2019, the Hong Kong Mile 2018, the Fuchu Himba S 2017 and the Shion S 2016. 4th in the Takarazuka Kinen 2018. JRA Award Best Older Filly or Mare 2017. Placed in the first two in all 4 of her overseas starts. 17 starts, 4 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ヴィブロス',
-      'https://db.netkeiba.com/horse/result/2013106007/',
-      'https://en.netkeiba.com/db/horse/2013106007/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2016.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2016-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2016-4.jpg',
-      'https://jra.jp/keiba/overseas/race/2017dubai/turf/kaiko.html',
-      'https://jra.jp/keiba/overseas/race/2017dubai/turf/img/pic_kaiko3.jpg',
-      'https://commons.wikimedia.org/wiki/File:Vivlos_IMG_8524-1_20161016.jpg',
-      'https://commons.wikimedia.org/wiki/File:Owner_Sasaki_Kazuhiro.svg',
-    ],
-    uncertain: ['face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'silks.desc', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ヴィブロス', 'https://db.netkeiba.com/horse/result/2013106007/', 'https://en.netkeiba.com/db/horse/2013106007/', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2016.html', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2016-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2016-4.jpg', 'https://jra.jp/keiba/overseas/race/2017dubai/turf/kaiko.html', 'https://jra.jp/keiba/overseas/race/2017dubai/turf/img/pic_kaiko3.jpg', 'https://commons.wikimedia.org/wiki/File:Vivlos_IMG_8524-1_20161016.jpg', 'https://commons.wikimedia.org/wiki/File:Owner_Sasaki_Kazuhiro.svg', 'https://db.netkeiba.com/photo/list.html?id=2013106007'],
+    uncertain: ['legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'silks.desc', 'silks.colors'],
   },
   // ---- Batch 18 (2026-10): #140–147, foaled 2014–16 ----
   {
@@ -2497,39 +1997,27 @@ window.HORSES = [
     face: { type: 'star', notes: 'photo: a small, narrow white star high on the forehead between the eyes, a little off-centre; no stripe, and the nose and muzzle are plain brown with no snip (Commons 2017 Sumire S head-on photo, 2018 JC paddock photo). No text source.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // photo: he raced and paraded with all four legs bandaged; the pasterns below are black over dark hooves. White under the bandages can't be ruled out
     style: { primary: 'nige', secondary: 'sashi', why: 'en.netkeiba 通過, first call / field: Mainichi Hai 7/8, Kobe Shimbun Hai 9/14, Kikuka 2017 14/18 (14-14-12-7, the win), Takarazuka 2018 14/16, Mainichi Okan 2/13, Tenno Sho (Autumn) 2018 1/12 (1-1-1), JC 2018 1/14 (1-1-1-1), Arima 2018 1/16, Osaka Hai 2019 2/14, Takarazuka 2019 1/12 (1-1-1-1), Tenno Sho (Spring) 2020 1/14, JC 2020 1/15, and from the back at times after 2020 gate trouble (JC 2021 18/18). A closer at 3, then a front-runner from autumn 2018. ja.wiki: JC 2018 「好スタートからハナを奪って」; Kikuka 「逃げ粘るクリンチャーらを残り100m付近で差し切り」.' },
-    size: { weightKg: [482, 516], typicalKg: 488, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 from en.netkeiba (overseas starts not weighed): 494 at his debut, 482 (-4, 2017 Mainichi Hai, the lightest), 488 (+2) in the 2017 Kikuka Sho win (also on the JRA result page), 504 (+8) in the 2018 JC, 506 to 508 in 2019, 516 in the 2020 and 2021 Arima Kinen (the heaviest). No measurements were found.' },
+    size: { weightKg: [482, 516], typicalKg: 488, withersCm: 164, girthCm: 183, cannonCm: 21, build: 'average', notes: 'Race-day 馬体重 from en.netkeiba (overseas starts not weighed): 494 at his debut, 482 (-4, 2017 Mainichi Hai, the lightest), 488 (+2) in the 2017 Kikuka Sho win (also on the JRA result page), 504 (+8) in the 2018 JC, 506 to 508 in 2019, 516 in the 2020 and 2021 Arima Kinen (the heaviest). No measurements were found. Measured: 体高 164 cm, 胸囲 183 cm, 管囲 21 cm (At stud, from the Breeders\' Stallion Station (Thoroughbred Breeders Club) stallion profile (no measurement date given). He has stood there since 2022).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', pompom: null, bandages: { fore: '#f2f0ea', hind: '#f2f0ea' }, notes: 'photo: in the 2017 Kikuka Sho (Commons race photo, JRA photos 1-4) he raced bare-headed, with no menko, blinkers or shadow roll and bare ears. A black bridle and black reins with a ring snaffle. White bandages on all four legs, each finished at the top with white tape carrying two green bands (not drawn). The same in the 2018 Japan Cup. In the 2017 Sumire S photo his black bridle has a gold-studded browband.' },
     silks: { owner: '石川達絵 (Tatsue Ishikawa)', desc: '白、緑二本輪、白袖', colors: ['#ffffff', '#1f9a55'] }, // read from the Commons silks image "Owner_Ishikawa_Tatsue.svg" (white body and sleeves, two green hoops on the lower body) and race photos; 白袖 is written out so the hoops stay on the body. Not an official JRA text
     saddleNumber: 13, // 2017 菊花賞 (Kyoto, 22 Oct 2017, 不良): 7枠13番 of 18 under M. デムーロ, 1番人気, won by 2 lengths, his only graded win (JRA result page, en.netkeiba, ja.wiki, and the "13 キセキ" saddle cloth in the JRA and Commons photos). Alternative: 2018 Japan Cup (2nd to Almond Eye's record) = 8
     career: 'Kikuka Sho 2017 (GI, on 不良 ground, from 14th at the first corner). 2nd in the Japan Cup 2018 (leading until the last 150 m, beaten 1 3/4 lengths by Almond Eye in a world record), the Osaka Hai 2019, the Takarazuka Kinen 2019 and 2020, the Kobe Shimbun Hai 2017 and the Kyoto Daishoten 2020. 7th in the 2019 Arc. 33 starts, 4 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/キセキ_(競走馬)',
-      'https://en.wikipedia.org/wiki/Kiseki_(horse)',
-      'https://en.netkeiba.com/db/horse/result/2014101976/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2017.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2017-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2017-4.jpg',
-      'https://commons.wikimedia.org/wiki/Category:Kiseki_(horse)',
-      'https://commons.wikimedia.org/wiki/File:Kiseki_Kikuka_Syo_2017(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Kiseki_(JPN)_IMG_5297-1_20170226.jpg',
-      'https://commons.wikimedia.org/wiki/File:Kiseki,_Paddock_Japan_Cup_(45322370344).jpg',
-      'https://commons.wikimedia.org/wiki/File:Owner_Ishikawa_Tatsue.svg',
-    ],
-    uncertain: ['coat.reg (JBIS 403; ja.wiki and en.netkeiba agree)', 'coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'silks.desc', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/キセキ_(競走馬)', 'https://en.wikipedia.org/wiki/Kiseki_(horse)', 'https://en.netkeiba.com/db/horse/result/2014101976/', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2017.html', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2017-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2017-4.jpg', 'https://commons.wikimedia.org/wiki/Category:Kiseki_(horse)', 'https://commons.wikimedia.org/wiki/File:Kiseki_Kikuka_Syo_2017(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Kiseki_(JPN)_IMG_5297-1_20170226.jpg', 'https://commons.wikimedia.org/wiki/File:Kiseki,_Paddock_Japan_Cup_(45322370344).jpg', 'https://commons.wikimedia.org/wiki/File:Owner_Ishikawa_Tatsue.svg', 'https://www.jbis.or.jp/horse/0001190850/', 'https://www.breeders.co.jp/pages/213/', 'https://www.jrha.or.jp/stallion/horse/?name=Kiseki'],
+    uncertain: ['size.build', 'silks.desc', 'silks.colors'],
   },
   {
     id: 'almond-eye', en: 'Almond Eye', jp: 'アーモンドアイ', born: 2015, sex: 'female',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: 'JBIS was 403; 鹿毛 from ja.wikipedia and the netkeiba profile (raw HTML). A medium-dark bay with black mane and tail.' },
-    face: { type: 'star', notes: 'A small irregular star high between the eyes (unhooded retirement-ceremony photo, Commons); a thin mark just above the nostrils may be a snip.' },
+    face: { type: 'star-snip', notes: 'A small irregular star high between the eyes (unhooded retirement-ceremony photo, Commons); a thin mark just above the nostrils may be a snip.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // no leg white (2018 Japan Cup paddock + retirement photos); the white behind in race photos is bandages
     style: { primary: 'senko', secondary: 'sashi', why: 'netkeiba 通過: from the 2018 Japan Cup on she raced near the front (JC 2018 3-2-2-2 of 14, VM 2020 4-4, Tenno Sho Autumn 2020 3-3-4, JC 2020 4-5-4-4); in the 2018 classics and both Yasuda Kinen she came from behind (Oka Sho 15-16 of 17, Shuka Sho 11-11-11-12).' },
     size: { weightKg: [462, 490], typicalKg: 486, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race weights from the ja.wikipedia table: 462 (2018 Oka Sho) to 490 (2020 Tenno Sho Autumn and Japan Cup). The 153.5 cm / 175.5 cm / 19.7 cm measurements were taken as a yearling, so they are left out. She over-reached (追突) and raced in custom rubber shoes.' },
-    gear: { hood: true, hoodColors: { main: '#1a1a1a', trim: '#f2f0ea', ears: '#1a1a1a' }, blinkers: false, shadowRoll: true, bitLifter: false, bridle: '#1a1a1a', pompom: null, bandages: { hind: '#eef0f4' }, notes: 'Black hood with ear covers and a white sheepskin noseband (2018 Japan Cup paddock and race photos; JRA-VAN photo from the 2020 Japan Cup); white hind bandages with blue stripes (stripes not drawn).' },
+    gear: { hood: true, hoodColors: { main: '#1a1a1a', trim: '#1a1a1a', ears: '#1a1a1a' }, blinkers: false, shadowRoll: true, bitLifter: false, bridle: '#1a1a1a', pompom: null, bandages: { hind: '#eef0f4' }, notes: 'Black hood with ear covers and a white sheepskin noseband (2018 Japan Cup paddock and race photos; JRA-VAN photo from the 2020 Japan Cup); white hind bandages with blue stripes (stripes not drawn).' },
     silks: { owner: 'シルクレーシング', desc: '水色、赤玉霰、袖赤一本輪', colors: ['#7fd0ee', '#e8384f'] },
     saddleNumber: 1, // 2018 Japan Cup: 1枠1番 of 14 (netkeiba result page; ja.wikipedia 「1枠1番から先行し」)
     career: 'Filly Triple Crown 2018 (Oka Sho, Yushun Himba, Shuka Sho); Japan Cup 2018 (record time) and 2020; Dubai Turf 2019; Tenno Sho (Autumn) 2019 and 2020; Victoria Mile 2020: 9 G1 wins from 15 starts.',
-    sources: ['https://ja.wikipedia.org/wiki/アーモンドアイ', 'https://en.wikipedia.org/wiki/Almond_Eye', 'https://db.netkeiba.com/horse/result/2015104961/', 'https://ja.wikipedia.org/wiki/シルクレーシング', 'https://commons.wikimedia.org/wiki/File:Almond_Eye_Retirement_Celemony(IMG3).jpg', 'https://commons.wikimedia.org/wiki/File:Almond_Eye,_Paddock_Japan_Cup_(45134778585).jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2015104961.jpg'],
-    uncertain: ['face.type (a possible snip)', 'style (先行 for her peak, 差し for the 2018 classics)', 'size.typicalKg', 'gear.hoodColors.trim', 'gear.bridle', 'coat.reg (JBIS not read)'],
+    sources: ['https://ja.wikipedia.org/wiki/アーモンドアイ', 'https://en.wikipedia.org/wiki/Almond_Eye', 'https://db.netkeiba.com/horse/result/2015104961/', 'https://ja.wikipedia.org/wiki/シルクレーシング', 'https://commons.wikimedia.org/wiki/File:Almond_Eye_Retirement_Celemony(IMG3).jpg', 'https://commons.wikimedia.org/wiki/File:Almond_Eye,_Paddock_Japan_Cup_(45134778585).jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_2015104961.jpg', 'https://www.jbis.or.jp/horse/0001203363/'],
+    uncertain: ['size.typicalKg'],
   },
   {
     id: 'blast-onepiece', en: 'Blast Onepiece', jp: 'ブラストワンピース', born: 2015, sex: 'male', // 牡, born 2 Apr 2015 (ja.wiki), ハービンジャー x ツルマルワンピース (by キングカメハメハ), bred by ノーザンファーム, trained by 大竹正博 (Miho). Raced as an entire (「牡3」 in the 2018 Arima); retired Jan 2022 to be a riding horse at Northern Horse Park (the ja.wiki infobox now reads 牡→せん)
@@ -2540,23 +2028,11 @@ window.HORSES = [
     style: { primary: 'sashi', secondary: 'senko', why: 'en.netkeiba passing order, first call / field: Mainichi Hai 2/10 (2-2, the win), Derby 8/18 (8-5-5-4), Niigata Kinen 11/13 (11-11, the win), Kikuka 12/18 (12-11-10-9), Arima 2018 6/16 (6-6-7-4, the win), Osaka Hai 2019 11/14, Sapporo Kinen 2019 9/14 (9-9-8-6, the win), AJCC 2020 4/12 (4-4-5-3, the win), Takarazuka 2020 5/18, Tenno Sho (Autumn) 2020 8/12. ja.wiki on the Arima: 「道中は6～7番手の外を追走。4角地点から一気に仕掛けられ」; Niigata Kinen: 「後方待機から直線では大外」. Usually mid-pack with a long run from the far turn.' },
     size: { weightKg: [520, 550], typicalKg: 534, withersCm: null, girthCm: null, cannonCm: null, build: 'heavy', notes: 'Race-day 馬体重 from en.netkeiba (debut, Mainichi Hai and Arima 2018 match the ja.wiki table): 520 at his debut (the lightest), 532 (+10) Derby, 534 (+4) in the 2018 Arima win (also on the JRA result page), 536 Sapporo Kinen 2019, 546 AJCC 2020, 550 (+8) Tenno Sho (Autumn) 2020 (the heaviest). ja.wiki: 「巨漢」; his legs turned in at birth (「出生時より脚が内向しており」). No measurements were found.' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: '#2fa84f', bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: null, notes: 'ja.wiki: 「本馬はレースに出走する際、緑色のシャドーロールを装着している」, worn 「見栄えを良くするため」 rather than to stop shying. Signature race, the 2018 Arima Kinen (Commons post-parade and race photos, JRA photos 1-4): a thick bright-green sheepskin shadow roll and no menko, blinkers or leg bandages; ears bare. Brown leather bridle with a ring snaffle. In the 2018 Derby paddock he also wore a black mesh menko, not seen in a race photo.' },
-    silks: { owner: '(有)シルクレーシング (Silk Racing, a racehorse-owning club)', desc: '水色、赤玉霰、袖赤一本輪', colors: ['#00bfff', '#e60033'] }, // ja.wiki シルクレーシング: 「勝負服の柄は「水色、赤玉霰、袖赤一本輪」」; hexes from Commons Owner_Silk_Racing.svg
+    silks: { owner: '(有)シルクレーシング (Silk Racing, a racehorse-owning club)', desc: '水色、赤玉霰、袖赤一本輪', colors: ['#4cc6eb', '#e8384f'] }, // ja.wiki シルクレーシング: 「勝負服の柄は「水色、赤玉霰、袖赤一本輪」」; hexes from Commons Owner_Silk_Racing.svg
     saddleNumber: 8, // 2018 有馬記念 (Nakayama, 23 Dec 2018, under 池添謙一, 3rd favourite): 4枠8番 of 16, won by a neck from Rey de Oro (ja.wiki, en.netkeiba, the JRA result page and the "8 ブラストワンピース" saddle cloth in the Commons and JRA photos)
     career: 'Arima Kinen 2018 (his only GI, as a 3yo, beating Rey de Oro by a neck). Also won the Mainichi Hai 2018 (GIII), Niigata Kinen 2018 (GIII), Sapporo Kinen 2019 (GII) and American Jockey Club Cup 2020 (GII). 4th in the 2018 Kikuka Sho and 11th in the 2019 Arc. Pulled up with atrial fibrillation in the 2020 Arima. 18 starts, 7 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/ブラストワンピース',
-      'https://en.netkeiba.com/db/horse/result/2015104882/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2018.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2018-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2018-4.jpg',
-      'https://ja.wikipedia.org/wiki/シルクレーシング',
-      'https://commons.wikimedia.org/wiki/File:Owner_Silk_Racing.svg',
-      'https://commons.wikimedia.org/wiki/Category:Blast_Onepiece',
-      'https://commons.wikimedia.org/wiki/File:Blast_Onepiece_(Arina_Kinenn).jpg',
-      'https://commons.wikimedia.org/wiki/File:Blast_Onepiece(Arima).jpg',
-      'https://commons.wikimedia.org/wiki/File:Blast_Onepiece(JPN)_IMG_1038-1_20180324.jpg',
-    ],
-    uncertain: ['coat.reg (JBIS not read)', 'coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'conf.head (magnitude)', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.shadowRoll (hex from photos)', 'gear.bridle', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/ブラストワンピース', 'https://en.netkeiba.com/db/horse/result/2015104882/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2018.html', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2018-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2018-4.jpg', 'https://ja.wikipedia.org/wiki/シルクレーシング', 'https://commons.wikimedia.org/wiki/File:Owner_Silk_Racing.svg', 'https://commons.wikimedia.org/wiki/Category:Blast_Onepiece', 'https://commons.wikimedia.org/wiki/File:Blast_Onepiece_(Arina_Kinenn).jpg', 'https://commons.wikimedia.org/wiki/File:Blast_Onepiece(Arima).jpg', 'https://commons.wikimedia.org/wiki/File:Blast_Onepiece(JPN)_IMG_1038-1_20180324.jpg', 'https://www.jbis.or.jp/horse/0001208511/'],
+    uncertain: ['conf.head (magnitude)', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'silks.colors (light blue sampled #38c8ee to #5ec4e8 across six photos; hazy Arima light washes it out)'],
   },
   {
     id: 'lucky-lilac', en: 'Lucky Lilac', jp: 'ラッキーライラック', born: 2015, sex: 'female', // 牝, born 3 Apr 2015 (JBIS), オルフェーヴル x ライラックスアンドレース (by Flower Alley; dam won the US G1 Ashland S), bred by ノーザンファーム (安平), trained by 松永幹夫 (Ritto). From Orfevre's first crop. Retired 4 Jan 2021 to be a broodmare at Northern Farm
@@ -2569,21 +2045,8 @@ window.HORSES = [
     silks: { owner: '(有)サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#111111', '#d22630', '#f5c800'] },
     saddleNumber: 5, // 2020 大阪杯 (Hanshin, 5 Apr 2020, behind closed doors, under M. Demuro): 5枠5番 of 12, beating Chrono Genesis by a neck (JRA result page, netkeiba, ja.wiki, and the "5" saddle cloth in JRA photo 2). Alternatives: 2017 阪神JF = 11, 2019 エリザベス女王杯 = 2, 2020 エリザベス女王杯 = 18
     career: 'Hanshin Juvenile Fillies 2017, Queen Elizabeth II Cup 2019 and 2020, and Osaka Hai 2020 (the first filly or mare to win it since it became a GI): 4 GI wins. Also won the Artemis S 2017 and Tulip Sho 2018, unbeaten in her first 4 starts. 2nd in the Oka Sho 2018 (to Almond Eye) and the Hong Kong Vase 2019. JRA Best 2yo Filly 2017. 19 starts, 7 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001208248/',
-      'https://ja.wikipedia.org/wiki/ラッキーライラック',
-      'https://db.netkeiba.com/horse/result/2015105046/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/osaka/result/osaka2020.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/osaka/result/photo/2020-2.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/eliza2019.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/eliza2020.html',
-      'https://ja.wikipedia.org/wiki/サンデーレーシング',
-      'https://commons.wikimedia.org/wiki/Category:Lucky_Lilac_(horse)',
-      'https://commons.wikimedia.org/wiki/File:Lucky-Lilac_(JPN)_IMG_6405-1_20171210.jpg',
-      'https://commons.wikimedia.org/wiki/File:Lucky_Lilac_Tulip_syo_2018(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Lucky_Lilac_Queen_Elizabeth_II_Cup_2019(IMG2).jpg',
-    ],
-    uncertain: ['coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'gear.bridle', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://www.jbis.or.jp/horse/0001208248/', 'https://ja.wikipedia.org/wiki/ラッキーライラック', 'https://db.netkeiba.com/horse/result/2015105046/', 'https://www.jra.go.jp/datafile/seiseki/g1/osaka/result/osaka2020.html', 'https://www.jra.go.jp/datafile/seiseki/g1/osaka/result/photo/2020-2.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/eliza2019.html', 'https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/eliza2020.html', 'https://ja.wikipedia.org/wiki/サンデーレーシング', 'https://commons.wikimedia.org/wiki/Category:Lucky_Lilac_(horse)', 'https://commons.wikimedia.org/wiki/File:Lucky-Lilac_(JPN)_IMG_6405-1_20171210.jpg', 'https://commons.wikimedia.org/wiki/File:Lucky_Lilac_Tulip_syo_2018(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Lucky_Lilac_Queen_Elizabeth_II_Cup_2019(IMG2).jpg'],
+    uncertain: ['face.type', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors', 'silks.colors'],
   },
   {
     id: 'chrono-genesis', en: 'Chrono Genesis', jp: 'クロノジェネシス', born: 2016, sex: 'female', // 牝, born 6 Mar 2016 (ja.wiki infobox, en.netkeiba), バゴ x クロノロジスト, bred by ノーザンファーム, owner (有)サンデーレーシング, trained by 斉藤崇史 (Ritto). Ridden by 北村友一 up to the 2021 Dubai SC, then by C. Lemaire and O. Murphy
@@ -2596,35 +2059,22 @@ window.HORSES = [
     silks: { owner: '(有)サンデーレーシング (Sunday Racing)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#111111', '#d8301e', '#f2c800'] },
     saddleNumber: 16, // 2020 宝塚記念 (Hanshin, 28 Jun 2020, 稍重 after rain): 8枠16番 of 18 under 北村友一, won by 6 lengths from Kiseki (ja.wiki, netkeiba, the JRA result page, and "16 クロノジェネシス" on the saddle cloth in JRA photos). Alternatives: Shuka Sho 2019 = 5, Arima Kinen 2020 = 9, Takarazuka Kinen 2021 = 7
     career: 'Shuka Sho 2019, Takarazuka Kinen 2020 (by 6 lengths on 稍重) and 2021, and Arima Kinen 2020: three Grand Prix wins in a row. Also won the Queen Cup 2019 (GIII) and Kyoto Kinen 2020 (GII). 2nd in the Hanshin JF 2018, Osaka Hai 2020 and Dubai Sheema Classic 2021, 7th in the 2021 Arc. ja.wiki calls her 「当時の現役競走馬中屈指の道悪巧者」. 17 starts, 8 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/クロノジェネシス',
-      'https://db.netkeiba.com/horse/result/2016104750/',
-      'https://en.netkeiba.com/db/horse/result/2016104750/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/takara2020.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2020-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2020-2.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2020-2.jpg',
-      'https://ja.wikipedia.org/wiki/サンデーレーシング',
-      'https://commons.wikimedia.org/wiki/Category:Chrono_Genesis',
-      'https://commons.wikimedia.org/wiki/File:Chrono_Genesis_Shukasho_2019(IMG4).jpg',
-      'https://commons.wikimedia.org/wiki/File:Chrono_Genesis_Kyoto_kinen_2020(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Chrono_Genesis_Takarazuka_Kinen_2021(IMG1).jpg',
-    ],
-    uncertain: ['coat.reg (JBIS not read directly)', 'coat.greyness', 'coat.tail', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.reins', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/クロノジェネシス', 'https://db.netkeiba.com/horse/result/2016104750/', 'https://en.netkeiba.com/db/horse/result/2016104750/', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/takara2020.html', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2020-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2020-2.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2020-2.jpg', 'https://ja.wikipedia.org/wiki/サンデーレーシング', 'https://commons.wikimedia.org/wiki/Category:Chrono_Genesis', 'https://commons.wikimedia.org/wiki/File:Chrono_Genesis_Shukasho_2019(IMG4).jpg', 'https://commons.wikimedia.org/wiki/File:Chrono_Genesis_Kyoto_kinen_2020(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:Chrono_Genesis_Takarazuka_Kinen_2021(IMG1).jpg', 'https://www.jbis.or.jp/horse/0001216129/'],
+    uncertain: ['coat.tail', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'silks.colors'],
   },
   {
     id: 'curren-bouquetd-or', en: "Curren Bouquetd'or", jp: 'カレンブーケドール', born: 2016, sex: 'female',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0, mane: null, notes: '牝・鹿毛 on the netkeiba profile (raw HTML) and Wikipedia.' },
     face: { type: 'none', notes: 'UNCONFIRMED: hooded in every usable photo; no white below the noseband.' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' }, // one hind has a white pastern and pale hoof (2019 Shuka Sho, off side); which hind is not confirmed
+    legs: { LF: 'pastern', RF: 'none', LH: 'fetlock', RH: 'none' }, // one hind has a white pastern and pale hoof (2019 Shuka Sho, off side); which hind is not confirmed
     style: { primary: 'senko', secondary: null, why: 'netkeiba 通過: front third in most G1s (Oaks 2019 4-4-4-4 of 18, JC 2019 4-4-3-2 of 15, Tenno Sho Spring 2021 3-3-2-2, Tenno Sho Autumn 2021 4-3-3); midfield in the Shuka Sho and 2020 Japan Cup.' },
     size: { weightKg: [460, 482], typicalKg: 460, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Weights from the Wikipedia table rows that could be read (8 of 17 starts): 460 at the Oaks, 464 at the Shuka Sho, 466 at the Japan Cup.' },
-    gear: { hood: true, hoodColors: { main: '#1a1a1a', trim: '#1a1a1a', ears: '#1a1a1a' }, blinkers: false, shadowRoll: true, bitLifter: false, bridle: '#3a2a20', pompom: null, bandages: { fore: '#f2f0ea' }, notes: 'Black hood with ear covers, white sheepskin shadow roll and white fore bandages with red stripes in the 2019 Shuka Sho (Commons photo); the shadow roll shows in the 2019 Japan Cup too.' },
+    gear: { hood: true, hoodColors: { main: '#1a1a1a', trim: '#1a1a1a', ears: '#1a1a1a' }, blinkers: false, shadowRoll: true, bitLifter: false, bridle: '#1a1a1a', pompom: null, bandages: { fore: '#f2f0ea' }, notes: 'Black hood with ear covers, white sheepskin shadow roll and white fore bandages with red stripes in the 2019 Shuka Sho (Commons photo); the shadow roll shows in the 2019 Japan Cup too.' },
     silks: { owner: '鈴木隆司', desc: '黒、白縦縞、袖赤一本輪', colors: ['#111111', '#f2f0ea', '#d22630'] },
     saddleNumber: 10, // 2019 Yushun Himba: 5枠10番 of 18, 2nd (netkeiba result page)
     career: "Sweet Pea S. (L) 2019; G1 seconds in the 2019 Yushun Himba (a neck behind Loves Only You), Shuka Sho and Japan Cup: 17 starts, 2 wins, 7 seconds.",
-    sources: ['https://ja.wikipedia.org/wiki/カレンブーケドール', 'https://db.netkeiba.com/horse/result/2016105089/', 'https://ja.wikipedia.org/wiki/鈴木隆司', 'https://commons.wikimedia.org/wiki/File:Curren_Bouquetd%27or_Shukasho_2019.jpg', 'https://uma-furi.com/curren-bouquetdor/'],
-    uncertain: ['face.type', 'legs.RH (one hind white; which one is not confirmed)', 'legs.LF / RF (bandaged in photos; one fore hoof looks pale)', 'gear.hood (seen in the Shuka Sho; the Oaks not checked)', 'size.weightKg', 'gear.bridle'],
+    sources: ['https://ja.wikipedia.org/wiki/カレンブーケドール', 'https://db.netkeiba.com/horse/result/2016105089/', 'https://ja.wikipedia.org/wiki/鈴木隆司', 'https://commons.wikimedia.org/wiki/File:Curren_Bouquetd%27or_Shukasho_2019.jpg', 'https://uma-furi.com/curren-bouquetdor/', 'https://www.jbis.or.jp/horse/0001221953/', 'https://commons.wikimedia.org/wiki/File:Curren_Bouquetd\'or_Shukasho_2019.jpg'],
+    uncertain: ['face.type', 'legs.LH height (pastern or fetlock; checkers split)', 'face.type (one check saw a star and stripe in two unhooded race photos)'],
   },
   {
     id: 'gran-alegria', en: 'Gran Alegria', jp: 'グランアレグリア', born: 2016, sex: 'female', // 牝, born 24 Jan 2016 (JBIS), ディープインパクト x タピッツフライ (by Tapit), bred by ノーザンファーム (安平), trained by 藤沢和雄 (Miho), owned by (有)サンデーレーシング. Ridden by C. ルメール, except the 2020 Takamatsunomiya Kinen and Yasuda Kinen (池添謙一)
@@ -2637,34 +2087,22 @@ window.HORSES = [
     silks: { owner: '(有)サンデーレーシング (Sunday Racing, the Northern Farm group club)', desc: '黒、赤十字襷、袖黄縦縞', colors: ['#141414', '#e0301e', '#f4c51a'] },
     saddleNumber: 11, // 2020 安田記念 (Tokyo, 7 Jun 2020): 7枠11番 of 14 under 池添謙一, beating Almond Eye by 2 1/2 lengths (netkeiba, the ja.wiki table, the JRA result page and the "11 グランアレグリア" saddle cloth in the JRA photos). Alternatives: Oka Sho 2019 = 8, Sprinters S 2020 = 10, Mile CS 2020 = 4, Victoria Mile 2021 = 6, Mile CS 2021 = 12
     career: 'Oka Sho 2019 (race record 1:32.7), Yasuda Kinen 2020 (beating Almond Eye), Sprinters S 2020, Mile CS 2020 and 2021, and Victoria Mile 2021 (by 4 lengths): 6 GI wins. Also won the Saudi Arabia RC 2018 (GIII) and Hanshin C 2019 (GII). JRA Best 3yo Filly 2019 and Best Sprinter/Miler 2020 and 2021. 15 starts, 9 wins.',
-    sources: [
-      'https://www.jbis.or.jp/horse/0001220947/',
-      'https://ja.wikipedia.org/wiki/グランアレグリア',
-      'https://db.netkeiba.com/horse/result/2016104532/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda2020.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/photo/2020-4.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/photo/2020-2.jpg',
-      'https://ja.wikipedia.org/wiki/サンデーレーシング',
-      'https://commons.wikimedia.org/wiki/Category:Gran_Alegria',
-      'https://commons.wikimedia.org/wiki/File:Gran_Alegria_Victoria_Mile_2021.jpg',
-      'https://commons.wikimedia.org/wiki/File:Gran_Alegria_Ouka_Syo_2019.jpg',
-      'https://commons.wikimedia.org/wiki/File:Gran_Alegria_Maiden_2018.jpg',
-    ],
-    uncertain: ['coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'silks.colors', 'saddleNumber (choice of signature race)'],
+    sources: ['https://www.jbis.or.jp/horse/0001220947/', 'https://ja.wikipedia.org/wiki/グランアレグリア', 'https://db.netkeiba.com/horse/result/2016104532/', 'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda2020.html', 'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/photo/2020-4.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/photo/2020-2.jpg', 'https://ja.wikipedia.org/wiki/サンデーレーシング', 'https://commons.wikimedia.org/wiki/Category:Gran_Alegria', 'https://commons.wikimedia.org/wiki/File:Gran_Alegria_Victoria_Mile_2021.jpg', 'https://commons.wikimedia.org/wiki/File:Gran_Alegria_Ouka_Syo_2019.jpg', 'https://commons.wikimedia.org/wiki/File:Gran_Alegria_Maiden_2018.jpg'],
+    uncertain: ['size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bitLifter', 'silks.colors'],
   },
   {
     id: 'loves-only-you', en: 'Loves Only You', jp: 'ラヴズオンリーユー', born: 2016, sex: 'female',
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: -0.4, mane: null, notes: 'Registered 鹿毛 (ja.wikipedia, netkeiba raw HTML) but photographs very dark, almost 黒鹿毛.' },
-    face: { type: 'star', notes: 'A small star on the forehead (2019 Queen Elizabeth II Cup photo on Commons, 2021 BC photo on JRA-VAN); no blaze or snip.' },
-    legs: { LF: 'pastern', RF: 'none', LH: 'pastern', RH: 'none' }, // one fore and one hind white to the pastern with pale hooves (near-side photo); sides not confirmed
+    face: { type: 'star-stripe', notes: 'A small star on the forehead (2019 Queen Elizabeth II Cup photo on Commons, 2021 BC photo on JRA-VAN); no blaze or snip.' },
+    legs: { LF: 'pastern', RF: 'none', LH: 'sock', RH: 'none' }, // one fore and one hind white to the pastern with pale hooves (near-side photo); sides not confirmed
     style: { primary: 'sashi', secondary: 'senko', why: 'netkeiba 通過: Oaks 2019 9-8-10-10 of 18, Victoria Mile 2020 8-8, Queen Elizabeth II Cup 2020 11-11-13-8, Arima 2020 9-9-10-9; but 2-2-2-2 in the 2019 Queen Elizabeth II Cup.' },
     size: { weightKg: [452, 486], typicalKg: 456, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'netkeiba 馬体重: 452 (Nov 2018) to 486 (2020); 456 at the 2019 Oaks. Overseas weights not shown.' },
     gear: { hood: false, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#c8202f', pompom: null, bandages: null, notes: 'Wore a メンコ at her debut (ja.wikipedia, citing 週刊競馬ブック) but raced bare-faced in the 2019 Queen Elizabeth II Cup and the 2021 BC F&M Turf, in a red-and-white bridle and breastplate (breastplate not drawn).' },
     silks: { owner: 'DMMドリームクラブ', desc: '黒、緑山形一文字', colors: ['#111111', '#1f9d55'] },
     saddleNumber: 13, // 2019 Yushun Himba (Oaks), won: 7枠13番 of 18 (netkeiba result page, ja.wikipedia table)
     career: 'Yushun Himba (Oaks) 2019; then the 2021 Queen Elizabeth II Cup (Hong Kong), Breeders\' Cup Filly & Mare Turf and Hong Kong Cup.',
-    sources: ['https://ja.wikipedia.org/wiki/ラヴズオンリーユー', 'https://db.netkeiba.com/horse/result/2016104648/', 'https://ja.wikipedia.org/wiki/DMMドリームクラブ', 'https://commons.wikimedia.org/wiki/File:Loves_Only_You(JPN)_IMG_7016-1_20191110.jpg', 'https://jra-van.jp/fun/memorial/2016104648.html'],
-    uncertain: ['face.type (small star, distant photos)', 'legs (which fore and which hind are white; another leg may have a white coronet)', 'gear for the 2019 Oaks itself', 'gear.bridle (red and white; drawn red)', 'coat.tone'],
+    sources: ['https://ja.wikipedia.org/wiki/ラヴズオンリーユー', 'https://db.netkeiba.com/horse/result/2016104648/', 'https://ja.wikipedia.org/wiki/DMMドリームクラブ', 'https://commons.wikimedia.org/wiki/File:Loves_Only_You(JPN)_IMG_7016-1_20191110.jpg', 'https://jra-van.jp/fun/memorial/2016104648.html', 'https://www.jbis.or.jp/horse/0001221351/'],
+    uncertain: ['gear.bridle (red and white; drawn red)', 'coat.tone', 'legs.LH height (sock or fetlock)', 'legs.RH (one check saw a white coronet)'],
   },
   // ---- Batch 19 (2026-10): #148–152, foaled 2016–21 ----
   {
@@ -2678,101 +2116,64 @@ window.HORSES = [
     silks: { owner: '(有)キャロットファーム (Carrot Farm, the Northern Farm-linked owners\' club)', desc: '緑、白二本輪、白袖赤一本輪', colors: ['#1f9e4f', '#ffffff', '#d8262e'] }, // ja.wiki キャロットファーム; matches the netkeiba colours gif and Murphy's silks in the BC photos
     saddleNumber: 10, // 2021 Breeders' Cup Distaff (Del Mar, 6 Nov 2021, dirt 9 f): program number 10 from post 10 of 11, under Oisin Murphy, won by a nose from Dunbar Road (ja.wiki 馬番10, en.wiki post 10, en.netkeiba, and the "10 MARCHE LORRAINE" saddle cloth in the finish and winner's-circle photos). Alternative: 2021 Heian S = 11
     career: 'Breeders\' Cup Distaff 2021 at Del Mar (G1, from the back, by a nose from Dunbar Road): the first win by a Japan-trained horse in a dirt G1 outside Japan. Also won the Ladies\' Prelude 2020 (JpnII), TCK Jo-o Hai 2021 (JpnIII), Empress Hai 2021 (JpnII) and Breeders\' Gold Cup 2021 (JpnIII). 3rd in the JBC Ladies\' Classic 2020 and the Heian S 2021. 22 starts, 9 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/マルシュロレーヌ',
-      'https://en.wikipedia.org/wiki/Marche_Lorraine_(horse)',
-      'https://en.netkeiba.com/db/horse/result/2016104426/',
-      'https://en.netkeiba.com/db/horse/2016104426/',
-      'https://rcdnv2.netkeiba.com/img/db/colours/486800.gif',
-      'https://ja.wikipedia.org/wiki/キャロットファーム',
-      'https://jra.jp/keiba/overseas/race/2021bc/distaff/kaiko.html',
-      'https://jra.jp/keiba/overseas/race/2021bc/distaff/img/pic_kaiko1.jpg',
-      'https://jra.jp/keiba/overseas/race/2021bc/distaff/img/pic_kaiko2.jpg',
-      'https://commons.wikimedia.org/wiki/File:Marche_Lorraine_Heihan_Stakes_2021.jpg',
-    ],
-    uncertain: ['coat.reg (JBIS not read)', 'coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors (BC photos only 480 px; one ear cover white)', 'gear.bridle', 'gear.blinkers', 'gear.bitLifter', 'gear.bandages (none seen at Del Mar; bandaged at the Heian S)', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/マルシュロレーヌ', 'https://en.wikipedia.org/wiki/Marche_Lorraine_(horse)', 'https://en.netkeiba.com/db/horse/result/2016104426/', 'https://en.netkeiba.com/db/horse/2016104426/', 'https://rcdnv2.netkeiba.com/img/db/colours/486800.gif', 'https://ja.wikipedia.org/wiki/キャロットファーム', 'https://jra.jp/keiba/overseas/race/2021bc/distaff/kaiko.html', 'https://jra.jp/keiba/overseas/race/2021bc/distaff/img/pic_kaiko1.jpg', 'https://jra.jp/keiba/overseas/race/2021bc/distaff/img/pic_kaiko2.jpg', 'https://commons.wikimedia.org/wiki/File:Marche_Lorraine_Heihan_Stakes_2021.jpg', 'https://www.jbis.or.jp/horse/0001215728/'],
+    uncertain: ['coat.tone', 'face.type', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bitLifter', 'silks.colors', 'gear.hoodColors.ears (left ear cover white, right red; one colour drawn)'],
   },
   {
     id: 'daring-tact', en: 'Daring Tact', jp: 'デアリングタクト', born: 2017, sex: 'female', // 牝, born 15 Apr 2017 (ja.wiki, en.netkeiba), エピファネイア ('epiphaneia') x デアリングバード (by キングカメハメハ); granddam デアリングハート ('daring-heart'). Bred by 長谷川牧場, trained by 杉山晴紀 (Ritto). Ridden by 松山弘平 in 12 of her 13 starts
     coat: { reg: '青鹿毛', key: 'aokage', greyness: null, tone: 0, mane: null, notes: 'ja.wiki infobox: 青鹿毛; the JRA 2020 Shuka Sho result page gives 「牝3・青鹿毛」; en.netkeiba says "Dark Bay". JBIS returned 403. Photos: in sun (2020 Oaks, 2020 Shuka Sho finish) a very dark brown with brown showing on the flank, quarters and muzzle; under cloud (2022 Victoria Mile) almost black. Black mane, tail and legs.' },
-    face: { type: 'none', notes: 'photo: in the 2020 Oka Sho, Oaks and Shuka Sho race photos (JRA) she raced bare-headed, and no white shows on the forehead, nose or muzzle, including the head-on Shuka Sho photo 3. The JRA photos are only 330 px wide, so a small star cannot be ruled out. No text source names a marking.' },
+    face: { type: 'star', notes: 'photo: in the 2020 Oka Sho, Oaks and Shuka Sho race photos (JRA) she raced bare-headed, and no white shows on the forehead, nose or muzzle, including the head-on Shuka Sho photo 3. The JRA photos are only 330 px wide, so a small star cannot be ruled out. No text source names a marking.' },
     legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'none' }, // photo: in the 2020 crown-race photos (JRA) all four legs are dark down to dark hooves and unbandaged
     style: { primary: 'sashi', secondary: 'oikomi', why: 'en.netkeiba passing order, first call / field: debut 3/11, Elfin S 9/12, Oka Sho 13/18 (13-12, the win), Oaks 11/18 (11-12-12-13, the win, last 3F 33.1), Shuka Sho 13/18 (13-13-8-5, the win, after a slow start), JC 2020 7/15, Kinko Sho 6/10, Victoria Mile 2022 6/18, Takarazuka 2022 10/17, EQ 2022 8/18, JC 2022 12/18. ja.wiki on the Oka Sho: 「直線を向くと、一番外から一気に差し切り」.' },
     size: { weightKg: [464, 486], typicalKg: 466, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 (en.netkeiba): 464 at her debut (her lightest), 466 (±0) in both the Oka Sho (also on the JRA result page) and the Oaks, 480 (+14) in the Shuka Sho, 474 in the JC 2020, 486 (+22) on her return in the 2022 Victoria Mile and in the 2022 EQ (her heaviest). ja.wiki: 「小柄な馬であったという」 as a youngster. No measurements were found.' },
-    gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', pompom: null, bandages: null, notes: 'Signature race (2020 Shuka Sho): per ja.wiki she was very worked up from the paddock, so 「メンコを装着し、発走前にメンコをはずした」. The JRA race photos show her bare-headed (no menko, blinkers or shadow roll, ears bare) with a black bridle, noseband and reins and no leg wraps; the 2020 Oka Sho and Oaks photos show the same. In the 2022 Victoria Mile canter she wore a black menko and white leg wraps with two black bands; not known whether she raced in them.' },
+    gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', pompom: null, bandages: { hind: '#f2f0ea' }, notes: 'Signature race (2020 Shuka Sho): per ja.wiki she was very worked up from the paddock, so 「メンコを装着し、発走前にメンコをはずした」. The JRA race photos show her bare-headed (no menko, blinkers or shadow roll, ears bare) with a black bridle, noseband and reins, and white wraps with dark bands on both hind legs (JRA 2020-1.jpg and netkeiba race photos); the forelegs bare. In the 2022 Victoria Mile canter she wore a black menko and white wraps with two black bands.' },
     silks: { owner: '(株)ノルマンディーサラブレッドレーシング (Normandy Thoroughbred Racing; 代表 岡田将一)', desc: '水色、白山形二本輪、袖白縦縞', colors: ['#6cc8e8', '#ffffff'] }, // ja.wiki ノルマンディーサラブレッドレーシング and Commons Owner_Normandy_Thoroughbred_Racing.svg
     saddleNumber: 13, // 2020 秋華賞 (Kyoto, 18 Oct 2020): 7枠13番 of 18 under 松山弘平, 480 kg, completing the first unbeaten Fillies' Triple Crown (en.netkeiba, ja.wiki, the JRA result page and the "13" saddle cloth in the JRA photos). Alternatives: 2020 桜花賞 = 9, 2020 優駿牝馬 = 4
     career: 'Oka Sho, Yushun Himba (Oaks) and Shuka Sho 2020: the first unbeaten Fillies\' Triple Crown in JRA history. Also won the Elfin S (L) 2020. 3rd in the 2020 Japan Cup, 2nd in the 2021 Kinko Sho, 3rd in the 2021 QEII Cup (Sha Tin) and the 2022 Takarazuka Kinen. A right-fore suspensory injury kept her out for a year, and a recurrence ended her career. 13 starts, 5 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/デアリングタクト',
-      'https://en.netkeiba.com/db/horse/2017100720/',
-      'https://en.netkeiba.com/db/horse/result/2017100720/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/ouka2020.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2020.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2020-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2020-3.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2020-2.jpg',
-      'https://commons.wikimedia.org/wiki/File:Daring_Tact_Victoria_Mile_2022.jpg',
-      'https://ja.wikipedia.org/wiki/ノルマンディーサラブレッドレーシング',
-      'https://commons.wikimedia.org/wiki/File:Owner_Normandy_Thoroughbred_Racing.svg',
-    ],
-    uncertain: ['coat.reg (JBIS 403; en.netkeiba says "Dark Bay")', 'coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bridle', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/デアリングタクト', 'https://en.netkeiba.com/db/horse/2017100720/', 'https://en.netkeiba.com/db/horse/result/2017100720/', 'https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/ouka2020.html', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2020.html', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2020-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2020-3.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2020-2.jpg', 'https://commons.wikimedia.org/wiki/File:Daring_Tact_Victoria_Mile_2022.jpg', 'https://ja.wikipedia.org/wiki/ノルマンディーサラブレッドレーシング', 'https://commons.wikimedia.org/wiki/File:Owner_Normandy_Thoroughbred_Racing.svg', 'https://www.jbis.or.jp/horse/0001236599/'],
+    uncertain: ['coat.tone', 'legs.LH', 'legs.RH', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bitLifter', 'silks.colors'],
+  },
+  {
+    id: 'win-marilyn', en: 'Win Marilyn', jp: 'ウインマリリン', born: 2017, sex: 'female',
+    coat: { reg: '栗毛', key: 'kuri', greyness: null, tone: 0, mane: null, notes: '栗毛 per netkeiba and ja.wikipedia (foaled 2017-05-23, 生産 コスモヴューファーム, 新冠). Mid red chestnut in 2021–22 photos; mane and tail the same chestnut tone.' },
+    face: { type: 'star', notes: 'Small white star, roughly central or a touch to her right, no stripe or snip (photo): netkeiba photo-list image "CVF(240312)", taken at Cosmo View Farm after she retired. A navy hood covers the forehead in every race and paddock photo. Below the hood the nose and muzzle are plain chestnut in the 2022 HK Vase winning-post photo (breednet, Alex Evers) and the 2023 Sapporo Kinen paddock photo (netkeiba). Legs (photo): Commons "Win_Marilyn_Takarazuka_Kinen_2022.jpg" faces right, so it shows her RIGHT side; the near hind, which overlaps the far hind, has a white pastern. Commons "Win_Marilyn_Queen_Elizabeth_II_Commemorative_Cup_2021.jpg" (paddock, saddle cloth 9) faces left, so it shows her LEFT side; the white pastern is on the far hind and the near LH is plain. Both fore pasterns are chestnut in the 2021 paddock photo.' },
+    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' },
+    style: { primary: 'senko', secondary: 'sashi', why: 'netkeiba 通過 first call, graded races: Flora 4/17, Oaks 2/18, Shuka Sho 3/18, EW 2020 3/18, AJCC 2/17, Nikkei Sho 3/15, All Comers 2021 2/16, Osaka Hai 3/16, Sapporo Kinen 3/16, so mostly top third. But her signature 2022 HK Vase came from off the pace: HKJC running positions 4-5-7-8-8-1 of 9, and ja.wikipedia says レーン騎手が後方待機策, 道中8番手.' },
+    size: { weightKg: [450, 494], typicalKg: 474, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'netkeiba 馬体重: 450 kg (2020 Flora S) to 494 kg (2023 Sapporo Kinen). 2022 HK Vase declared weight 1045 lb = 474 kg (HKJC; ja.wikipedia also gives 474). Other wins: 456 (2021 Nikkei Sho), 476 (2021 All Comers). Not weighed at Dubai or the Breeders’ Cup (計不).' },
+    gear: { hood: true, hoodColors: { main: '#1c2a5a', trim: '#f2f0ea', ears: '#1c2a5a' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1c2a5a', pompom: null, bandages: null, notes: '2022 HK Vase (breednet winning-post photo, Alex Evers; brisnet HKJC race photo): navy hood with navy ear covers, white piping across the brow and around the eye holes, and a white "T" (Tezuka stable) logo on the forehead. Also navy bridle and reins, white-and-navy striped noseband. The same hood appears in the Commons 2022 canter photo. That file is titled Takarazuka Kinen 2022, but its saddle cloth 7 matches her 2022 Osaka Hai draw, not her Takarazuka draw (12). In the paddock (EW 2021 Commons, Sapporo Kinen 2023 netkeiba) the hood has black eye cups, but the eye holes are open in the race photos, so no blinkers. No leg bandages visible in the 2022 canter or HK Vase photos.' },
+    silks: { owner: 'ウイン（株式会社ウイン / ウインレーシングクラブ）', desc: '赤、黒縦縞、白袖赤一本輪 (red, black vertical stripes, white sleeves with one red hoop)', colors: ['#e4262c', '#111111', '#f2f0ea'] },
+    saddleNumber: 9, // 2022 Hong Kong Vase, HKJC result (draw 3, D. Lane)
+    career: '2020 Flora Stakes (G2), 2021 Nikkei Sho (G2) and Sankei Sho All Comers (G2), 2022 Hong Kong Vase (G1); 2nd in the 2020 Yushun Himba and 2022 Queen Elizabeth II Cup. 22 starts, 6 wins.',
+    sources: ['https://db.netkeiba.com/horse/2017101431/', 'https://db.netkeiba.com/horse/result/2017101431/', 'https://ja.wikipedia.org/wiki/ウインマリリン', 'https://ja.wikipedia.org/wiki/ウインレーシングクラブ', 'https://racing.hkjc.com/racing/information/English/Racing/LocalResults.aspx?RaceDate=2022/12/11&Racecourse=ST&RaceNo=4', 'https://cdnv2.netkeiba.com/img/db/colours/494800.gif', 'https://commons.wikimedia.org/wiki/File:Win_Marilyn_Takarazuka_Kinen_2022.jpg', 'https://commons.wikimedia.org/wiki/File:Win_Marilyn_Queen_Elizabeth_II_Commemorative_Cup_2021.jpg', 'https://www.breednet.com.au/news/20078/hong-kong-vase-winner-win-marilyn-has-an-australian-connection', 'https://www.brisnet.com/racing/news/win-marilyn-takes-starring-role-in-hong-kong-vase/', 'https://db.netkeiba.com/photo/list.html?id=2017101431'],
+    uncertain: ['hoodColors (shades from photos)', 'silks.colors (hex from netkeiba icon and photos)', 'legs.RH height (pastern; one of three checks read fetlock)'],
   },
   {
     id: 'efforia', en: 'Efforia', jp: 'エフフォーリア', born: 2018, sex: 'male', // 牡, born 10 Mar 2018 (ja.wiki infobox), エピファネイア ('epiphaneia') x ケイティーズハート, bred by ノーザンファーム, owned by (有)キャロットファーム, trained by 鹿戸雄一 (Miho), regular jockey 横山武史. Retired 16 Feb 2023 to 社台スタリオンステーション
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: 0.2, mane: null, notes: 'Registered 鹿毛 (ja.wiki infobox; en.netkeiba says "Bay Horse"). JBIS returned 403. Photos (Commons 2021 Satsuki Sho race and presentation, 2021 Derby paddock; JRA 2021 Tenno Sho (Autumn) and Arima Kinen photos): a bright, clear, warm reddish bay that looks golden in sun and a little deeper under cloud. Black lower legs, black mane and tail.' },
     face: { type: 'none', notes: 'photo: no white on the forehead, nose or muzzle in the profile views (Commons Derby paddock, both sides, and the Satsuki race and presentation photos). A tiny star cannot be ruled out because there is no clear head-on close-up. No text source.' },
-    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'pastern' }, // photo: one hind white from the coronet to the lower pastern over a pale hoof; RH from both-side Derby paddock photos and the Satsuki presentation photo
+    legs: { LF: 'none', RF: 'none', LH: 'pastern', RH: 'none' }, // photo: one hind white from the coronet to the lower pastern over a pale hoof; RH from both-side Derby paddock photos and the Satsuki presentation photo
     style: { primary: 'senko', secondary: 'sashi', why: 'netkeiba 通過, first call / field: debut 3/7 (3-3-2-2), Hyakunichiso Tokubetsu 4/8, Kyodo Tsushin Hai 2/12 (2-4-3), Satsuki 3/16 (3-4-4-4, the win), Derby 3/17 (3-4-9-9, 2nd), Tenno Sho (Autumn) 2021 6/16 (6-6-6, the win), Arima 2021 9/16 (9-9-8-5, the win), Osaka Hai 2022 9/16, Takarazuka 2022 9/17, Arima 2022 5/16, Kyoto Kinen 2023 2/13. ja.wiki: Satsuki 「道中好位でレースを進めると内から抜け出し」, Tenno Sho 「道中は中団やや前目の位置に控え」.' },
-    size: { weightKg: [504, 532], typicalKg: 514, withersCm: null, girthCm: null, cannonCm: null, build: 'rangy', notes: 'Race-day 馬体重 from netkeiba: 516 at his debut, 504 (-10) in the Satsuki win (his lightest), 510 (Derby), 514 (+4) in the Tenno Sho (Autumn) win, 516 (+2) in the Arima 2021 win (also on the JRA result page), 532 (+12, Arima 2022, his heaviest). ja.wiki gives only yearling club-offer figures: 「体高158.0cm、胸囲176.5cm、管囲20.8cm、馬体重489kg」 (left out of the cm fields). ja.wiki (club catalogue): 「脚長で胴伸びの良い馬体」, hence rangy.' },
+    size: { weightKg: [504, 532], typicalKg: 514, withersCm: 165, girthCm: null, cannonCm: null, build: 'rangy', notes: 'Race-day 馬体重 from netkeiba: 516 at his debut, 504 (-10) in the Satsuki win (his lightest), 510 (Derby), 514 (+4) in the Tenno Sho (Autumn) win, 516 (+2) in the Arima 2021 win (also on the JRA result page), 532 (+12, Arima 2022, his heaviest). ja.wiki gives only yearling club-offer figures: 「体高158.0cm、胸囲176.5cm、管囲20.8cm、馬体重489kg」 (left out of the cm fields). ja.wiki (club catalogue): 「脚長で胴伸びの良い馬体」, hence rangy. Measured: 体高 165 cm (Adult height 165 cm from the Shadai Stallion Station stallion profile (at stud since 2023; measurement date not stated). The only published girth and cannon figures are yearling sale measurements (Carrot Club, 2019-08-22: 158.0 / 176.5 / 20.8 cm, 489 kg). They are not adult, so they stay null).' },
     gear: { hood: false, hoodColors: null, blinkers: false, shadowRoll: '#1a1714', bitLifter: false, bridle: '#1a1714', reins: '#d8742e', pompom: null, bandages: null, notes: 'photo: in the 2021 Satsuki Sho race (Commons) and the JRA 2021 Tenno Sho (Autumn) and Arima Kinen photos he raced bare-headed, with no menko or blinkers and bare ears. A black leather bridle with a ring snaffle and a black sheepskin noseband (a black shadow roll), clearest in the 2021 Derby paddock photos. The reins are black near the bit, with orange rubber grips over the neck. No leg bandages in any race photo.' },
     silks: { owner: '(有)キャロットファーム (Carrot Farm, the club behind キャロットクラブ)', desc: '緑、白二本輪、白袖赤一本輪', colors: ['#1e8c4e', '#ffffff', '#e0262e'] }, // ja.wiki キャロットファーム: 「緑、白二本輪、白袖赤一本輪」 (same as 'epiphaneia'); deeper green in the 2021 Derby paddock close-up
     saddleNumber: 5, // 2021 天皇賞(秋) (Tokyo, 31 Oct 2021): 3枠5番 of 16 under 横山武史, won in 1:57.9 as a 3yo (JRA result page, netkeiba, ja.wiki, and the "5" saddle cloth in JRA photos 1 and 4). Alternatives: 2021 皐月賞 = 7, 2021 有馬記念 = 10
     career: 'Satsuki Sho 2021, Tenno Sho (Autumn) 2021 (as a 3yo) and Arima Kinen 2021: 3 GI wins. Also won the Kyodo Tsushin Hai 2021 (GIII). 2nd in the 2021 Tokyo Yushun, beaten by 0.0 s. Unplaced in 2022. Pulled up in the 2023 Kyoto Kinen (run at Hanshin) with atrial fibrillation (心房細動) and retired to stud. 11 starts, 6 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/エフフォーリア',
-      'https://db.netkeiba.com/horse/result/2018105027/',
-      'https://en.netkeiba.com/db/horse/result/2018105027/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten2021.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2021-1.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2021-4.jpg',
-      'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2021.html',
-      'https://ja.wikipedia.org/wiki/キャロットファーム',
-      'https://commons.wikimedia.org/wiki/File:Owner_Carrot_Farm.svg',
-      'https://commons.wikimedia.org/wiki/Category:Efforia',
-      'https://commons.wikimedia.org/wiki/File:Efforia_Satsuki_Sho_2021(IMG1).jpg',
-      'https://commons.wikimedia.org/wiki/File:Efforia_Satsuki_Sho_2021(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:11R_Tokyo_Yushun_(Japanese_Derby)_(Grade_1,_3yo)_Turf_2400m_2021_at_tokyo_racecourse_(51211963252).jpg',
-      'https://commons.wikimedia.org/wiki/File:11R_Tokyo_Yushun_(Japanese_Derby)_(Grade_1,_3yo)_Turf_2400m_2021_at_tokyo_racecourse_(51211964037).jpg',
-    ],
-    uncertain: ['coat.reg (JBIS 403, from ja.wiki/netkeiba)', 'coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm (only a yearling figure, 158.0)', 'size.girthCm (only a yearling figure, 176.5)', 'size.cannonCm (only a yearling figure, 20.8)', 'gear.shadowRoll', 'gear.bridle', 'gear.reins', 'gear.bitLifter', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/エフフォーリア', 'https://db.netkeiba.com/horse/result/2018105027/', 'https://en.netkeiba.com/db/horse/result/2018105027/', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten2021.html', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2021-1.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2021-4.jpg', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2021.html', 'https://ja.wikipedia.org/wiki/キャロットファーム', 'https://commons.wikimedia.org/wiki/File:Owner_Carrot_Farm.svg', 'https://commons.wikimedia.org/wiki/Category:Efforia', 'https://commons.wikimedia.org/wiki/File:Efforia_Satsuki_Sho_2021(IMG1).jpg', 'https://commons.wikimedia.org/wiki/File:Efforia_Satsuki_Sho_2021(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:11R_Tokyo_Yushun_(Japanese_Derby)_(Grade_1,_3yo)_Turf_2400m_2021_at_tokyo_racecourse_(51211963252).jpg', 'https://commons.wikimedia.org/wiki/File:11R_Tokyo_Yushun_(Japanese_Derby)_(Grade_1,_3yo)_Turf_2400m_2021_at_tokyo_racecourse_(51211964037).jpg', 'https://www.jbis.or.jp/horse/0001266977/', 'https://shadai-ss.com/stallion/efforia/', 'https://carrotclub.net/horse/201908-measure.asp', 'https://www.jrha.or.jp/stallion/horse/?name=Efforia'],
+    uncertain: ['coat.tone', 'size.build', 'size.girthCm (only a yearling figure, 176.5)', 'size.cannonCm (only a yearling figure, 20.8)', 'gear.reins', 'silks.colors'],
   },
   {
     id: 'titleholder', en: 'Titleholder', jp: 'タイトルホルダー', born: 2018, sex: 'male', // 牡, born 10 Feb 2018 (ja.wiki infobox), ドゥラメンテ ('duramente') x メーヴェ, bred by 岡田スタッド, trained by 栗田徹. Ridden by 戸崎圭太 at 2, 横山武史 / 田辺裕信 at 3 (Kikuka Sho under 横山武史), then 横山和生 from the 2021 Arima Kinen to his retirement
     coat: { reg: '鹿毛', key: 'kage', greyness: null, tone: -0.5, mane: null, notes: 'Registered 鹿毛 (ja.wiki infobox 「色 = 鹿毛」; the JRA 2021 Kikuka Sho result page gives 牡3・鹿毛; en.netkeiba says "bay"). JBIS returned 403. Photos (Commons 2021 Kikuka, 2022 Tenno Sho (Spring) and Takarazuka Kinen, 2023 retirement ceremony): a very dark bay that looks almost black on the neck, back and quarters, with brown showing on the flank, elbow, cheeks and around the eyes and muzzle. Black legs, mane and tail.' },
-    face: { type: 'none', notes: 'photo: in races and at the presentations his black hood covers the forehead and nose bridge, so a star or stripe cannot be ruled out. The uncovered muzzle is dark brown with no snip (Commons Tenno Sho 2022 IMG2/IMG3, Takarazuka 2022 IMG2, 2023 retirement close-up). No text source names a marking.' },
-    legs: { LF: 'none', RF: 'none', LH: 'coronet', RH: 'none' }, // photo: the fores are always under white bandages; one hind has a thin white coronet over a pale, horn-coloured hoof and the other hind is dark (near-side views); judged LH from which leg overlaps the other
+    face: { type: 'star-stripe-snip', notes: 'photo: in races and at the presentations his black hood covers the forehead and nose bridge, so a star or stripe cannot be ruled out. The uncovered muzzle is dark brown with no snip (Commons Tenno Sho 2022 IMG2/IMG3, Takarazuka 2022 IMG2, 2023 retirement close-up). No text source names a marking.' },
+    legs: { LF: 'none', RF: 'none', LH: 'none', RH: 'coronet' }, // photo: the fores are always under white bandages; one hind has a thin white coronet over a pale, horn-coloured hoof and the other hind is dark (near-side views); judged LH from which leg overlaps the other
     style: { primary: 'nige', secondary: 'senko', why: 'en.netkeiba passing order, first call / field: debut 1/14 (1-1-1-1), Tokyo Sports Hai 1/10, Hopeful 2/15, Yayoi 1/10 (1-1-1-1, the win), Satsuki 2/16 (2-2-1-1), Derby 2/17, St Lite 2/14, Kikuka 1/18 (1-1-1-1, the win), Arima 2021 2/16, Nikkei 2022 1/15 (1-1-1-1), Tenno Sho (Spring) 2022 1/18 (1-1-1-1, the win), Takarazuka 2022 2/17 (2-2-2-2, the win behind the pace-setting Panthalassa), Arima 2022 1/16, AOC 2023 1/15, JC 2023 2/18, Arima 2023 1/16 (1-1-1-1, 3rd). ja.wiki: 「単騎の逃げに持ち込んだ」.' },
-    size: { weightKg: [462, 478], typicalKg: 474, withersCm: null, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 (en.netkeiba, matching the ja.wiki 競走成績 table): 472 at his debut, a low of 462 in the 2021 Satsuki Sho, 464 (-2) in the Kikuka Sho win (also on the JRA result page), 474 in the 2022 Tenno Sho (Spring) win, 476 in the 2022 Takarazuka win, 478 in the 2023 Nikkei Sho (the heaviest), 474 in his final race (2023 Arima). ja.wiki: 「姉のメロディーレーンと違って馬格の心配もない」. No measurements were found.' },
+    size: { weightKg: [462, 478], typicalKg: 474, withersCm: 163, girthCm: null, cannonCm: null, build: 'average', notes: 'Race-day 馬体重 (en.netkeiba, matching the ja.wiki 競走成績 table): 472 at his debut, a low of 462 in the 2021 Satsuki Sho, 464 (-2) in the Kikuka Sho win (also on the JRA result page), 474 in the 2022 Tenno Sho (Spring) win, 476 in the 2022 Takarazuka win, 478 in the 2023 Nikkei Sho (the heaviest), 474 in his final race (2023 Arima). ja.wiki: 「姉のメロディーレーンと違って馬格の心配もない」. No measurements were found. Measured: 体高 163 cm (Adult height 163 cm from the Rex Stud (Lex Inc.) stallion profile, published after he went to stud in 2024; measurement date not stated. No girth or cannon is published).' },
     gear: { hood: true, hoodColors: { main: '#111111', trim: '#111111', ears: '#111111' }, blinkers: false, shadowRoll: false, bitLifter: false, bridle: '#1a1714', pompom: null, bandages: { fore: '#f2f0ea', hind: null }, notes: 'photo: in the signature race (2022 Tenno Sho (Spring): Commons race photo IMG1, presentation photos IMG2 and IMG3) he wore a plain black menko over the forehead and down the nose bridge to the noseband, with open eye holes and no coloured trim, and a small round gold crest by the ear (not drawn). The ears look covered in black (hard to confirm on a near-black horse). Black bridle and reins, a gold-studded browband (not drawn). White bandages with two navy stripes at the top on both forelegs; the hinds bare. No shadow roll in the Tenno Sho; a thin white noseband sheepskin appears in 2022-23 presentation photos. The same hood and bandages in the 2021 Kikuka Sho and the 2022 Takarazuka Kinen.' },
     silks: { owner: '山田弘 (Hiroshi Yamada; no 冠名)', desc: '緑、黒袖、黄鋸歯形', colors: ['#1a9a4a', '#111111', '#f2d200'] }, // ja.wiki 山田弘 (馬主): 「勝負服の柄は緑，黒袖，黄鋸歯形」; photos: a bright green body, a yellow sawtooth yoke, black sleeves
     saddleNumber: 16, // 2022 天皇賞（春） (Hanshin, 1 May 2022): 8枠16番 of 18 under 横山和生, led all the way (1-1-1-1) (ja.wiki table, en.netkeiba, and the "16 タイトルホルダー" saddle cloth in Commons IMG1). Alternatives: 2021 菊花賞 = 3 (his first GI), 2022 宝塚記念 = 6
     career: 'Kikuka Sho 2021 (from the front, under 横山武史), Tenno Sho (Spring) 2022 and Takarazuka Kinen 2022 (both under 横山和生): 3 GI wins. Also won the Yayoi Sho Deep Impact Kinen 2021 and the Nikkei Sho 2022 and 2023 (GII). 2nd in the 2021 Satsuki Sho and the 2023 All Comers, 11th in the 2022 Arc, 3rd in his final race, the 2023 Arima Kinen. Pulled up in the 2023 Tenno Sho (Spring). 19 starts, 7 wins. Son of Duramente.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/タイトルホルダー',
-      'https://en.netkeiba.com/db/horse/result/2018103559/',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2021.html',
-      'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2021-1.jpg',
-      'https://ja.wikipedia.org/wiki/山田弘_(馬主)',
-      'https://commons.wikimedia.org/wiki/Category:Titleholder_(horse)',
-      'https://commons.wikimedia.org/wiki/File:Titleholder_Tenno_Sho(Spring)_2022(IMG1).JPG',
-      'https://commons.wikimedia.org/wiki/File:Titleholder_Tenno_Sho(Spring)_2022(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Titleholder_Tenno_Sho(Spring)_2022(IMG3).jpg',
-      'https://commons.wikimedia.org/wiki/File:Titleholder_Takarazuka_Kinen_2022(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:Titleholder_Kikuka_Sho_2021(IMG2).jpg',
-      'https://commons.wikimedia.org/wiki/File:20231224タイトルホルダー引退式.jpg',
-    ],
-    uncertain: ['coat.reg (JBIS not read)', 'coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'style.secondary', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors.ears', 'gear.shadowRoll', 'gear.blinkers', 'gear.bridle', 'gear.bitLifter', 'silks.desc (word order)', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/タイトルホルダー', 'https://en.netkeiba.com/db/horse/result/2018103559/', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2021.html', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2021-1.jpg', 'https://ja.wikipedia.org/wiki/山田弘_(馬主)', 'https://commons.wikimedia.org/wiki/Category:Titleholder_(horse)', 'https://commons.wikimedia.org/wiki/File:Titleholder_Tenno_Sho(Spring)_2022(IMG1).JPG', 'https://commons.wikimedia.org/wiki/File:Titleholder_Tenno_Sho(Spring)_2022(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:Titleholder_Tenno_Sho(Spring)_2022(IMG3).jpg', 'https://commons.wikimedia.org/wiki/File:Titleholder_Takarazuka_Kinen_2022(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:Titleholder_Kikuka_Sho_2021(IMG2).jpg', 'https://commons.wikimedia.org/wiki/File:20231224タイトルホルダー引退式.jpg', 'https://www.jbis.or.jp/horse/0001267543/', 'https://stud.lex-inc.com/stallions/1075/', 'https://stud.lex-inc.com/stallions/', 'https://www.jrha.or.jp/stallion/horse/?name=Titleholder'],
+    uncertain: ['coat.tone', 'legs.LF', 'legs.RF', 'size.build', 'size.girthCm', 'size.cannonCm', 'gear.bitLifter', 'silks.desc (word order)', 'silks.colors', 'legs (hind side from one head-on stud photo; RF may have a small white coronet)', 'gear.shadowRoll (a white sheepskin pad on a crossed noseband in 2022-23 presentation photos; not a shadow roll, not drawn)'],
   },
   {
     id: 'forever-young', en: 'Forever Young', jp: 'フォーエバーヤング', born: 2021, sex: 'male', // 牡, born 24 Feb 2021 (ja.wiki, en.netkeiba), リアルスティール x フォエヴァーダーリング (by Congrats), bred by ノーザンファーム, trained by 矢作芳人 (Ritto), ridden by 坂井瑠星 in all 16 starts. Still in training as of Oct 2026
@@ -2785,22 +2186,7 @@ window.HORSES = [
     silks: { owner: '藤田晋 (Susumu Fujita, founder of CyberAgent)', desc: '海老、袖白二本輪', colors: ['#9b2440', '#ffffff'] }, // ja.wiki 藤田晋: 「海老、袖白二本輪」, 「大好きなワイン色にちなんで」; the hex from the BC Classic photos (the Commons SVG uses #a73836)
     saddleNumber: 5, // 2025 Breeders' Cup Classic (Del Mar, 1 Nov 2025, 2000 m dirt): program number 5 from post 5, won by 1/2 length from Sierra Leone, the first Japanese-trained winner (the JRA result page 馬番5, en.wiki, and the "5 FOREVER YOUNG" saddle cloth in the JRA photos). Alternatives: JDC 2024 = 1, Tokyo Daishoten 2024 = 4, Saudi Cup 2025 = 5
     career: 'Wins: Zen-Nippon Nisai Yushun 2023, Saudi Derby 2024, UAE Derby 2024, Japan Dirt Classic 2024, Tokyo Daishoten 2024, Saudi Cup 2025 and 2026, Nippon TV Hai 2025, Breeders\' Cup Classic 2025 (the first Japanese-trained winner) and Jockey Club Gold Cup 2026. 3rd in the 2024 Kentucky Derby, the 2024 BC Classic and the 2025 Dubai World Cup; 2nd in the 2026 Dubai World Cup. JRA Horse of the Year 2025 and Eclipse champion older dirt male 2025. 16 starts, 12 wins.',
-    sources: [
-      'https://ja.wikipedia.org/wiki/フォーエバーヤング_(競走馬)',
-      'https://en.wikipedia.org/wiki/Forever_Young_(horse)',
-      'https://en.netkeiba.com/db/horse/2021105727/',
-      'https://en.netkeiba.com/db/horse/result/2021105727/',
-      'https://jra.jp/keiba/overseas/race/2025bc/classic/kaiko.html',
-      'https://jra.jp/keiba/overseas/race/2025bc/classic/img/pic_kaiko1.jpg',
-      'https://jra.jp/keiba/overseas/race/2025bc/classic/img/pic_kaiko4.jpg',
-      'https://en.wikipedia.org/wiki/2025_Breeders%27_Cup_Classic',
-      'https://ja.wikipedia.org/wiki/藤田晋',
-      'https://commons.wikimedia.org/wiki/File:Owner_Fujita_Susumu.svg',
-      'https://commons.wikimedia.org/wiki/Category:Forever_Young_(horse)',
-      'https://commons.wikimedia.org/wiki/File:ForeverYoung-20231014-kyotorc.jpg',
-      'https://commons.wikimedia.org/wiki/File:フォーエバーヤング_東京大賞典優勝時.jpg',
-      'https://commons.wikimedia.org/wiki/File:Forever_Young_2024_Japan_Dirt_Classic.jpg',
-    ],
-    uncertain: ['coat.reg (JBIS 403)', 'coat.tone', 'face.type', 'legs.LF', 'legs.RF', 'legs.LH', 'legs.RH', 'size.typicalKg (prep-race weight; not weighed abroad)', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.hoodColors (the centre pattern approximates the white face panel)', 'gear.bridle', 'gear.bitLifter', 'gear.bandages', 'silks.colors'],
+    sources: ['https://ja.wikipedia.org/wiki/フォーエバーヤング_(競走馬)', 'https://en.wikipedia.org/wiki/Forever_Young_(horse)', 'https://en.netkeiba.com/db/horse/2021105727/', 'https://en.netkeiba.com/db/horse/result/2021105727/', 'https://jra.jp/keiba/overseas/race/2025bc/classic/kaiko.html', 'https://jra.jp/keiba/overseas/race/2025bc/classic/img/pic_kaiko1.jpg', 'https://jra.jp/keiba/overseas/race/2025bc/classic/img/pic_kaiko4.jpg', 'https://en.wikipedia.org/wiki/2025_Breeders%27_Cup_Classic', 'https://ja.wikipedia.org/wiki/藤田晋', 'https://commons.wikimedia.org/wiki/File:Owner_Fujita_Susumu.svg', 'https://commons.wikimedia.org/wiki/Category:Forever_Young_(horse)', 'https://commons.wikimedia.org/wiki/File:ForeverYoung-20231014-kyotorc.jpg', 'https://commons.wikimedia.org/wiki/File:フォーエバーヤング_東京大賞典優勝時.jpg', 'https://commons.wikimedia.org/wiki/File:Forever_Young_2024_Japan_Dirt_Classic.jpg', 'https://www.jbis.or.jp/horse/0001339834/'],
+    uncertain: ['coat.tone', 'size.typicalKg (prep-race weight; not weighed abroad)', 'size.build', 'size.withersCm', 'size.girthCm', 'size.cannonCm', 'gear.bitLifter', 'silks.colors'],
   },
 ];

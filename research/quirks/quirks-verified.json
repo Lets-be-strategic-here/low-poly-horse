@@ -1,5 +1,5 @@
 {
- "note": "Every quirk the skeptics kept (verdict verified or adjusted), with the exact supporting quote, sources and the skeptic's note. 0 were unsupported.",
+ "note": "Every quirk the skeptics kept (verdict verified or adjusted), with the exact supporting quote, sources and the skeptic's note. 0 were unsupported. Entries with \"pass\": 2 come from the second pass of 30 Nov 2026 (research/workflows/horse-gap-research.js); their \"n\" is the roster number at that date (the first-pass numbers predate Win Marilyn, #151).",
  "kept": [
   {
    "n": 2,
@@ -4537,6 +4537,916 @@
    ],
    "verdict": "adjusted",
    "note": "The quote is verified (Sponichi, 2026-01-10, assistant 渋田). The original 'about 570-580 kg' did not match the source, which gives about 580 kg unsaddled and a race weight of about 560 kg. I corrected the figures and added the race weights from the ja.wikipedia record (526 kg debut, 543 kg in the 2024 Tokyo Daishoten)."
+  },
+  {
+   "n": 24,
+   "en": "Ikuno Dictus",
+   "id": "ikuno-dictus",
+   "pass": 2,
+   "description": "A netkeiba column describes her as a graceful beauty with a lovely face marked by a narrow blaze, a supple chestnut body and elegant movement [細い流星が特徴的な顔は愛らしく、栗毛の馬体はしなやかで、身のこなしは優雅]. It is a general impression and fits none of the parameters (the narrow blaze is a face marking).",
+   "param": null,
+   "quote": "細い流星が特徴的な顔は愛らしく、栗毛の馬体はしなやかで、身のこなしは優雅な美女だった。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=42510"
+   ],
+   "verdict": "verified",
+   "note": "I reopened the page. It is about the real イクノディクタス: it reports her death on 7 Feb 2019 at 32, which fits her 1987 foaling. The quote is there word for word. Leaving param as null is right because nothing measurable about conformation is stated."
+  },
+  {
+   "n": 30,
+   "en": "Nice Nature",
+   "id": "nice-nature",
+   "pass": 2,
+   "description": "He usually raced in a hood (menko). A 1993 Arima Kinen photo caption describes him in a green and red menko [緑と赤のメンコ], and Wikipedia says he ran without the hood for the first time in the 1994 Takamatsunomiya Hai [初めてメンコ（覆面）を外して出走]. This is gear rather than conformation, so it maps to no parameter.",
+   "param": null,
+   "quote": "1993年の有馬記念の直線。緑と赤のメンコをつけたオレンジの帽子の馬がナイスネイチャ / 初めてメンコ（覆面）を外して出走したナイスネイチャは",
+   "sources": [
+    "https://number.bunshun.jp/articles/-/851391?page=2",
+    "https://ja.wikipedia.org/wiki/ナイスネイチャ"
+   ],
+   "verdict": "verified",
+   "note": "The Number article is about the real horse (aged 33 in Dec 2021, so foaled 1988) and has the photo caption word for word. Japanese Wikipedia (foaled 16 Apr 1988) has 初めてメンコ（覆面）を外して出走したナイスネイチャは for the 1994 Takamatsunomiya Hai. 'Usually' is an inference from 'for the first time', which is fair. This is gear, so null is right."
+  },
+  {
+   "n": 30,
+   "en": "Nice Nature",
+   "id": "nice-nature",
+   "pass": 2,
+   "description": "He would not go near the starting gate unless his groom, Hideki Baba, was with him, and in training he often planted himself and refused to move [発馬機に近づこうとせず / 駐立したまま動かなくなってしまう]. This is a behavioural quirk that fits no parameter.",
+   "param": null,
+   "quote": "競馬のときに馬場が付いていなければ発馬機に近づこうとせず、調教でも駐立したまま動かなくなってしまうことがしばしばあった",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/ナイスネイチャ"
+   ],
+   "verdict": "verified",
+   "note": "The quote is on Japanese Wikipedia word for word. The same article names the groom as 馬場秀輝, his groom during his racing career (競走馬時代の担当厩務員). This is behaviour, so null is right."
+  },
+  {
+   "n": 30,
+   "en": "Nice Nature",
+   "id": "nice-nature",
+   "pass": 2,
+   "description": "From four years old he was a typical one-paced 'grinding' closer [典型的なジリ脚]: he came with a good run every time but only crept forward rather than producing a sharp burst. This is a race-pace trait, not a body or form parameter.",
+   "param": null,
+   "quote": "競馬では、典型的なジリ脚。毎回、いい感じで追い込んでくるが、そこからジリジリとしか伸びない。 / 古馬になってから「ジリ脚」との評価が定着した",
+   "sources": [
+    "https://sportiva.shueisha.co.jp/clm/keiba/keiba/2017/08/03/___split_103/",
+    "https://ja.wikipedia.org/wiki/ナイスネイチャ"
+   ],
+   "verdict": "verified",
+   "note": "Both quotes are there word for word, and the Sportiva article is about the real horse. On ages: 'four' is his modern age (from 1992, as a 古馬). Wikipedia notes that at 4歳 in the old count (aged three, in the Kokura Kinen and Kyoto Shimbun Hai) he still had a sharp burst (豪脚, 剃刀). So the 'grinding' label belongs only to his older-horse career. This is a pace trait, so null is right."
+  },
+  {
+   "n": 34,
+   "en": "Matikanetannhauser",
+   "id": "matikanetannhauser",
+   "pass": 2,
+   "description": "He was headstrong and ran flat out, so he was very hard to hold back in his races [猪突猛進 / 道中抑えるのがたいへん]. He pulled for his head rather than settling, a running-behaviour quirk that fits no parameter.",
+   "param": null,
+   "quote": "猪突猛進というか、とにかく一生懸命走ろうとする性格のため、道中抑えるのがたいへんだったようだ。",
+   "sources": [
+    "https://www.famitsu.com/news/202202/24252389.html"
+   ],
+   "verdict": "verified",
+   "note": "The Famitsu page covers both the game character and the real horse. This sentence is in the section on the real racehorse (競走馬のマチカネタンホイザ / 生い立ち). The quote is there word for word. The same sentence says he had a good turn of foot and suited a come-from-behind plan. This is behaviour, so null is right."
+  },
+  {
+   "n": 34,
+   "en": "Matikanetannhauser",
+   "id": "matikanetannhauser",
+   "pass": 2,
+   "description": "Farm staff said he had always had weak intestines and was a poor doer who could not put on weight however much he ate [元々、腸が弱かった / 食べてもなかなか太れませんでした]. The only sources for this are recollections from his retirement at Kosuda Farm (from 2010). No source describes his body shape while racing or a tucked-up belly, so this is a health and condition note with no parameter.",
+   "param": null,
+   "quote": "元々、腸が弱かったようで、食べてもなかなか太れませんでした。 / 腸に不安があって食べても肥えることがなかったという",
+   "sources": [
+    "https://news.netkeiba.com/?pid=news_view&no=82324",
+    "https://ja.wikipedia.org/wiki/マチカネタンホイザ"
+   ],
+   "verdict": "adjusted",
+   "note": "Both quotes are real and about the right horse (gelding foaled 1989, died of colic in 2013). Farm manager 小須田稔 said the netkeiba line, and Wikipedia ties its line explicitly to his time at Kosuda Farm (小須田牧場繋養時). Neither source describes his outline while racing or a tucked-up belly, so tuckUp 0.5 overreads them. I changed param from conf.tuckUp 0.5 to null and reworded the description to say this is a retirement-era condition note."
+  },
+  {
+   "n": 42,
+   "en": "Royce and Royce",
+   "id": "royce-and-royce",
+   "pass": 2,
+   "description": "Jockey Hiroki Goto said he was very clever: he knew the whole daily training routine and ignored the rider, and in races his intelligence got in the way, as if he lost on purpose [頭の良さが邪魔をしていた / 負けたくて負けていた]. This is a temperament and racing-effort quirk with no matching parameter. Japanese Wikipedia cites UMAJIN, December 2011, p. 94.",
+   "param": null,
+   "quote": "調教では、日々のメニューをすべて把握しており、後藤の言うことを全く聞かず / レースでも、その頭の良さが邪魔をしていた。彼は負けたくて負けていた のだ。",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/ロイスアンドロイス"
+   ],
+   "verdict": "verified",
+   "note": "Both phrases are on Japanese Wikipedia word for word (foaled 10 Mar 1990), in the エピソード section citing UMAJIN Dec 2011 p.94. The same passage says he still did the workouts the trainer had set. This is temperament, so null is right. The only source is Wikipedia relaying the magazine; I did not open the magazine itself."
+  },
+  {
+   "n": 47,
+   "en": "Hishi Amazon",
+   "id": "hishi-amazon",
+   "pass": 2,
+   "description": "She was a habitually slow starter. Number calls a poor start her only real weakness and says she missed the break 'as usual' [スタートの悪さが唯一の欠点 / いつものように出遅れ]. Wikipedia also notes a slow start in the 1995 Arima Kinen [スタートでの出遅れ]. This is a gate quirk with no matching parameter.",
+   "param": null,
+   "quote": "スタートの悪さが唯一の欠点といってもいいヒシアマゾンは、いつものように出遅れ、後方からのレースになったが、この日はそれが功を奏した。",
+   "sources": [
+    "https://number.bunshun.jp/articles/-/12464?page=2",
+    "https://ja.wikipedia.org/wiki/ヒシアマゾン"
+   ],
+   "verdict": "verified",
+   "note": "The Number article is about the real Hishi Amazon, and its quote is there word for word; its subheading also has 唯一の欠点であるスタートの悪さ. Japanese Wikipedia (foaled 26 Mar 1991) has スタートでの出遅れもあり5着. That is the race after her 1995 Japan Cup, where she started favourite over an out-of-form Narita Brian, so it is the 1995 Arima Kinen. This is a gate habit, so null is right."
+  },
+  {
+   "n": 70,
+   "en": "Seiun Sky",
+   "id": "seiun-sky",
+   "pass": 2,
+   "description": "His ears were pricked and relaxed while he cruised alone in front, then pinned flat back in the final spurt. In the 1998 Kyoto Daishoten he 'accelerated with ears pricked, not straining at all' and still had 'his ears up' with 600 m to go (耳をピンと立てて / 耳を立てたまま). In the 1998 Kikuka Sho, trainer Kazutaka Yasuda said that once he was alone on the back straight he was 'moving his ears and playing' (耳を動かして馬が遊んでいました).",
+   "param": {
+    "group": "run",
+    "key": "earsAtSpeed",
+    "value": -0.4
+   },
+   "quote": "耳をピンと立てて、まったく力むことなくさらに加速。…セイウンスカイも耳を立てたままだ。 / 「向正面で1頭になると、耳を動かして馬が遊んでいましたから、これなら大丈夫と思いました」",
+   "sources": [
+    "https://number.bunshun.jp/articles/-/850127?page=2",
+    "https://number.bunshun.jp/articles/-/850369?page=4"
+   ],
+   "verdict": "adjusted",
+   "note": "I re-opened both Number Web pages. Both are about the real Seiun Sky: one covers the 33rd Kyoto Daishoten (1998), the other the 1998 Kikuka Sho with trainer Yasuda (保田一隆). Every quoted phrase appears word for word. I changed the value from -0.6 to -0.4. Both races end with him pinning his ears for the spurt, and the Kikuka Sho quote says his ears were moving, not held pricked. A single at-speed value should sit nearer the middle."
+  },
+  {
+   "n": 70,
+   "en": "Seiun Sky",
+   "id": "seiun-sky",
+   "pass": 2,
+   "description": "He pinned his ears flat back when he kicked for home (耳を絞ってスパート / 耳を絞って加速), in both the 1998 Kyoto Daishoten and the 1998 Kikuka Sho. Together with the quirk above, his ears were pricked while cruising and pinned in the final spurt. This is a candidate for a phase-dependent ear parameter, since earsAtSpeed is a single value.",
+   "param": null,
+   "quote": "それに応えたセイウンスカイは耳を絞ってスパートし、後続を突き放しにかかる。 / 耳を絞って加速したセイウンスカイは、最後の1000mを59秒3で駆け抜けた計算になる。",
+   "sources": [
+    "https://number.bunshun.jp/articles/-/850127?page=3",
+    "https://number.bunshun.jp/articles/-/850369?page=4"
+   ],
+   "verdict": "verified",
+   "note": "Both sentences appear word for word: one on page 3 of the Kyoto Daishoten article, one in the narration on page 4 of the Kikuka Sho article. Both pages are about the real horse."
+  },
+  {
+   "n": 70,
+   "en": "Seiun Sky",
+   "id": "seiun-sky",
+   "pass": 2,
+   "description": "As a yearling at Nishiyama Farm in 1996 he was thin-bodied (薄い体つき) and unimpressive to look at, and Japanese Wikipedia says his build was poorly balanced at that time (馬体のバランスが悪く). By autumn 1998, his three-year-old season, his balance had improved beyond recognition (見違えるほどバランスが良くなり), so this describes the young horse, not his racing build. I found no source that calls his mature racing frame thin. His race-day weights were roughly 470 to 494 kg.",
+   "param": null,
+   "quote": "薄い体つきでお尻が高く、お世辞にも見栄えのする馬ではなかった / 3歳の秋には見違えるほどバランスが良くなり保田を驚かせた",
+   "sources": [
+    "https://number.bunshun.jp/articles/-/850369?page=2",
+    "https://ja.wikipedia.org/wiki/セイウンスカイ"
+   ],
+   "verdict": "adjusted",
+   "note": "Both quotes are real. The Number line is writer 石田敏徳's narration of the 1996 farm visit, and Wikipedia confirms he was foaled on 26 April 1995 at Nishiyama Farm. I changed the parameter from barrel 0.95 to null. The only evidence of a thin body is from the yearling, and the same sources say his build changed a great deal by the time he raced, so applying 0.95 to the racing model overstates it."
+  },
+  {
+   "n": 70,
+   "en": "Seiun Sky",
+   "id": "seiun-sky",
+   "pass": 2,
+   "description": "As a young horse he was high in the rump, standing higher at the croup than at the withers (お尻が高く). This is a candidate for a croup-height or rump-high parameter. It describes the 1996 yearling only: Wikipedia says his balance improved greatly by autumn 1998, so this may not hold for his racing build.",
+   "param": null,
+   "quote": "薄い体つきでお尻が高く、お世辞にも見栄えのする馬ではなかった",
+   "sources": [
+    "https://number.bunshun.jp/articles/-/850369?page=2"
+   ],
+   "verdict": "verified",
+   "note": "The quote appears word for word on page 2, about the real horse at Nishiyama Farm in 1996. Leaving the param null is right, and the young-horse caveat is kept."
+  },
+  {
+   "n": 71,
+   "en": "Special Week",
+   "id": "special-week",
+   "pass": 2,
+   "description": "Slim and thin-bodied when young. After his 1997 debut win as a two-year-old, Yutaka Take called him 'thin, long-legged, a good horse' (薄くて、脚の長い) and said he was 'still a child'. Trainer Toshiaki Shirai, seeing him a day or two after foaling in 1995, called him 'slender, like a Sunday Silence foal' (サンデー産駒らしく、すらっとした). Neither quote describes his mature build. His winning or placed race weights were a normal 464 to 480 kg (Yahoo! Sports Navi listing, seen only in search results).",
+   "param": {
+    "group": "conf",
+    "key": "barrel",
+    "value": 0.97
+   },
+   "quote": "「…まだ子供ですが、薄くて、脚の長い、いい馬ですよ」 / 「サンデー産駒らしく、すらっとした、いい馬でしたよ」",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=40362",
+    "https://number.bunshun.jp/articles/-/853237"
+   ],
+   "verdict": "adjusted",
+   "note": "Both quotes are real and about the real horse: the netkeiba column is by 島田明宏 (2018-05-03), and Number quotes trainer 白井寿昭. I changed the value from 0.95 to 0.97 and added the ages to the description. One quote is about a newborn foal and the other about a green two-year-old, so 0.95 overstated how slab-sided his racing build was."
+  },
+  {
+   "n": 71,
+   "en": "Special Week",
+   "id": "special-week",
+   "pass": 2,
+   "description": "Long-legged (脚の長い / 脚長), according to both Take and Shirai. Shirai also said he was already supple as a youngster (しなやかさ). This is a candidate for a leg-length parameter, which the vocabulary does not have.",
+   "param": null,
+   "quote": "「…薄くて、脚の長い、いい馬ですよ」 / 「スラッとした脚長の馬体。このころから、すでにしなやかさを感じさせていてね。」",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=40362",
+    "https://yahoosports.blog.jp/archives/12877227.html?id=8214729"
+   ],
+   "verdict": "verified",
+   "note": "Take's '脚の長い' appears word for word in the netkeiba column, which is the main source. The Shirai quote appears word for word on the yahoosports.blog.jp page. That page is a fan blog reprinting a Tokyo Sports (東スポ) interview by 松浪大樹 from January 2022. I could not find the original Tokyo Sports page, so treat that second source as secondary."
+  },
+  {
+   "n": 71,
+   "en": "Special Week",
+   "id": "special-week",
+   "pass": 2,
+   "description": "In his debut race he pricked his ears and looked around once he hit the front (先頭に立つと耳を立ててキョロキョロ). Take mentioned it after the win and put it down to greenness ('still a child'). This is one juvenile observation, not a documented habit across his career.",
+   "param": {
+    "group": "run",
+    "key": "earsAtSpeed",
+    "value": -0.25
+   },
+   "quote": "先頭に立つと耳を立ててキョロキョロしたりと、まだ子供ですが",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=40362"
+   ],
+   "verdict": "adjusted",
+   "note": "The quote appears word for word in Take's comment after the debut, as quoted in the netkeiba column. I changed the value from -0.5 to -0.25. The source describes one race and calls it greenness, so a strong career-long value is not justified."
+  },
+  {
+   "n": 71,
+   "en": "Special Week",
+   "id": "special-week",
+   "pass": 2,
+   "description": "A free-flowing, extended running action (伸びやかな走り), in the columnist's own words. This is a mild pointer toward a longer stride.",
+   "param": {
+    "group": "run",
+    "key": "stride",
+    "value": 1.04
+   },
+   "quote": "その伸びやかな走りと、端正なルックスを、次はどんなときに、どんな馬が思い出させてくれるのだろう。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=40362"
+   ],
+   "verdict": "verified",
+   "note": "The sentence appears word for word in 島田明宏's column about the real Special Week. It is the columnist's general description, not a technical gait analysis, so the small value of 1.04 is a fair, unexaggerated reading."
+  },
+  {
+   "n": 75,
+   "en": "Meisho Doto",
+   "id": "meisho-doto",
+   "pass": 2,
+   "description": "A muscular, European-type build (欧州産馬らしい筋肉質な馬体). At 14, on a 2010 stud visit, he was still muscular and holding his shape (筋肉質の体に大きな崩れはない). No vocabulary key fits a general 'muscular' build. A slightly heavier crest or hindquarters would be the closest, at the integrator's discretion.",
+   "param": null,
+   "quote": "ドトウは額の大きな“流星”という模様と、欧州産馬らしい筋肉質な馬体が特徴 / そして14歳になった今も筋肉質の体に大きな崩れはない。",
+   "sources": [
+    "https://www.famitsu.com/news/202108/11229822.html",
+    "https://uma-furusato.com/column/56599.html"
+   ],
+   "verdict": "verified",
+   "note": "Both quotes appear word for word. The Famitsu feature (2021-08-11) covers both the game character and the real Ireland-bred 1996 horse. This sentence describes the real horse's traits that the game design reflects. The uma-furusato column (dated 2010-12-22) describes the real stallion at East Stud, aged 14."
+  },
+  {
+   "n": 75,
+   "en": "Meisho Doto",
+   "id": "meisho-doto",
+   "pass": 2,
+   "description": "A large horse (大型馬) who was somewhat slow to come to hand. This belongs to overall size, which is handled separately.",
+   "param": null,
+   "quote": "大型馬でもあることから、やや仕上がりは遅かったメイショウドトウ。",
+   "sources": [
+    "https://www.famitsu.com/news/202108/11229822.html"
+   ],
+   "verdict": "verified",
+   "note": "The quote appears word for word in the Famitsu article's section on the real horse's career."
+  },
+  {
+   "n": 75,
+   "en": "Meisho Doto",
+   "id": "meisho-doto",
+   "pass": 2,
+   "description": "A big blaze running straight from the forehead down the nose (額から鼻筋に伸びる大流星) on a bright bay coat. This is a face marking, not a body parameter.",
+   "param": null,
+   "quote": "明るい鹿毛に、額から鼻筋に伸びる大流星。",
+   "sources": [
+    "https://uma-furusato.com/column/56599.html",
+    "https://www.famitsu.com/news/202108/11229822.html"
+   ],
+   "verdict": "verified",
+   "note": "The exact quote appears in the uma-furusato column. Famitsu does not use the phrase '額から鼻筋'. It supports the marking with '額の大きな“流星”' instead."
+  },
+  {
+   "n": 75,
+   "en": "Meisho Doto",
+   "id": "meisho-doto",
+   "pass": 2,
+   "description": "Raced in a menko (メンコ, hood or face mask), which hid his blaze from many fans. This is gear, not a body parameter.",
+   "param": null,
+   "quote": "現役時はレースではメンコ（馬の覆面のこと。音に驚いたり、砂を被るのを嫌がる馬に使われている）を被っていたので、当時の競馬ファンでも、ドトウに流星があることを知らない人はいたようだ。",
+   "sources": [
+    "https://www.famitsu.com/news/202108/11229822.html"
+   ],
+   "verdict": "verified",
+   "note": "The quote appears word for word in the Famitsu article and is about the real horse's racing career."
+  },
+  {
+   "n": 81,
+   "en": "Agnes Tachyon",
+   "id": "agnes-tachyon",
+   "pass": 2,
+   "description": "Described as having an imposing, large frame of about 500 kg at his 2000 debut [500キロの雄大な馬体]. This is overall size, which no conf parameter covers.",
+   "param": null,
+   "quote": "500キロの雄大な馬体を誇るアグネスタキオンは五分のスタートを切ると、慌てず騒がず中団のインに収まる。",
+   "sources": [
+    "https://umanity.jp/keibasapuri/view.php?id=858"
+   ],
+   "verdict": "verified",
+   "note": "Re-opened: the umanity '名馬、はじめの一歩' piece on Agnes Tachyon's December 2000 Hanshin 2yo newcomer race (right horse). The quote is there word for word. Overall size only, so param null is correct."
+  },
+  {
+   "n": 81,
+   "en": "Agnes Tachyon",
+   "id": "agnes-tachyon",
+   "pass": 2,
+   "description": "In his debut, when asked 200 m out, his stride lengthened further as he quickened [ストライドはさらに大きくなり]. This comes from one race narrative and does not label him a stride runner.",
+   "param": {
+    "group": "run",
+    "key": "stride",
+    "value": 1.04
+   },
+   "quote": "アグネスタキオンのストライドはさらに大きくなり、瞬く間に先頭を奪う。",
+   "sources": [
+    "https://umanity.jp/keibasapuri/view.php?id=858"
+   ],
+   "verdict": "verified",
+   "note": "The quote is in the same debut-race article. A small rise to 1.04 is a fair, cautious reading of one race narrative that does not call him a ストライド走法 horse."
+  },
+  {
+   "n": 81,
+   "en": "Agnes Tachyon",
+   "id": "agnes-tachyon",
+   "pass": 2,
+   "description": "In his debut he lugged or drifted inward while accelerating [内にササるような仕草]. The writer takes it as a sign his action was not yet finished. One race only.",
+   "param": null,
+   "quote": "その間、内にササるような仕草をみせたのは、その走りがまだ完成していないことを示す。",
+   "sources": [
+    "https://umanity.jp/keibasapuri/view.php?id=858"
+   ],
+   "verdict": "verified",
+   "note": "The quote is there word for word. Drifting fits no parameter, so it stays null as a candidate."
+  },
+  {
+   "n": 81,
+   "en": "Agnes Tachyon",
+   "id": "agnes-tachyon",
+   "pass": 2,
+   "description": "In the heavy-ground 2001 Yayoi Sho he never changed his leading leg [手前を変えることなく] and still won by 5 lengths. One race only; a possible lead-change parameter.",
+   "param": null,
+   "quote": "不良馬場の中、手前を変えることなく2着のボーンキングに5馬身差をつけ勝利",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/アグネスタキオン",
+    "https://umamusu.wiki/IRL:Agnes_Tachyon"
+   ],
+   "verdict": "verified",
+   "note": "ja.wikipedia is about the horse foaled 1998-04-13, and it has the quoted sentence. The umamusu.wiki IRL page agrees: 'On a \"heavy\" rated track, Agnes Tachyon destroyed his rivals despite never changing leads throughout the race'."
+  },
+  {
+   "n": 90,
+   "en": "No Reason",
+   "id": "no-reason",
+   "pass": 2,
+   "description": "Stallion staff said his foals move softly, like their sire, and that No Reason himself still moved elegantly in the paddock [父親に似た柔らかい動き / 優雅な動き]. Supple, elegant action; no parameter fits.",
+   "param": null,
+   "quote": "「実際に産駒を何頭か見ていますが、父親に似た柔らかい動きをする馬が多いようです。」…放牧地では、相変わらずの優雅な動きで見るものを楽しませてくれている。",
+   "sources": [
+    "https://uma-furusato.com/column/23050.html"
+   ],
+   "verdict": "verified",
+   "note": "The column is 'ノーリーズンを訪ねて' (2008-12-24) about a Brian's Time G1-winning stallion, which is the right horse. Both phrases are there, quoted from unnamed スタリオンスタッフ. The supple movement is said of his foals 'like their father' (No Reason), so it describes him only indirectly. The 優雅な動き line describes him directly."
+  },
+  {
+   "n": 90,
+   "en": "No Reason",
+   "id": "no-reason",
+   "pass": 2,
+   "description": "At 23, once tacked up for the Soma Nomaoi, he pinned his ears and made a fierce face when people touched him [耳を絞り、キツい顔をする]. This is handling behaviour at rest, not racing.",
+   "param": null,
+   "quote": "人が触ると耳を絞り、キツい顔をする。",
+   "sources": [
+    "https://news.yahoo.co.jp/expert/articles/dd43cca65623009a52d1be7be72bc546639aa6b9"
+   ],
+   "verdict": "verified",
+   "note": "The 2022 Yahoo expert article names him as the 2002 Satsuki Sho winner, aged 23 at the Soma Nomaoi. The quote follows '背中に鞍を乗せられ、腹帯を締められると' and 'ノーリーズンの顔はすっかり戦闘モードだ', so the tacked-up context is correct. It is not racing behaviour, so it should not map to earsAtSpeed. Null is correct."
+  },
+  {
+   "n": 92,
+   "en": "Tanino Gimlet",
+   "id": "tanino-gimlet",
+   "pass": 2,
+   "description": "The stud manager said sturdy, strong muscling is his defining feature, and that he puts on weight easily [丈夫で強い筋肉が特徴]. The writer adds that he still has a punchy, powerful body [パンチのある馬体]. This is overall muscularity; a candidate muscle-mass parameter.",
+   "param": null,
+   "quote": "丈夫で強い筋肉が特徴ですね。太りやすい面があり…威圧感のある顔つきに加え、パンチのある馬体は変わらず。",
+   "sources": [
+    "https://uma-furusato.com/column/80091.html"
+   ],
+   "verdict": "verified",
+   "note": "The column is 'タニノギムレットを訪ねて～レックススタッド' (2015-02-02) and names him as the 1999-foaled 69th Derby winner. Rex Stud station manager 泉山義春 said the muscle and weight lines. The パンチのある馬体 line is the writer's own narration, which the description correctly reports."
+  },
+  {
+   "n": 92,
+   "en": "Tanino Gimlet",
+   "id": "tanino-gimlet",
+   "pass": 2,
+   "description": "He has an intimidating face, and his eyes make him look hot-tempered [威圧感のある顔つき / 目つきの感じから気性がキツそう], though staff say he is usually quiet. Facial expression; no parameter fits.",
+   "param": null,
+   "quote": "威圧感のある顔つきに加え…「目つきの感じから気性がキツそうに見えますが、普段は大人しいですよ。」",
+   "sources": [
+    "https://uma-furusato.com/column/80091.html"
+   ],
+   "verdict": "verified",
+   "note": "Both phrases are on the page: the first is the writer's narration, the second is Rex Stud manager 泉山義春. Expression only, so null is correct."
+  },
+  {
+   "n": 92,
+   "en": "Tanino Gimlet",
+   "id": "tanino-gimlet",
+   "pass": 2,
+   "description": "A 2006 uma-furusato stud-visit column, in the writer's own words, called him a Brian's Time son with a roomy, relaxed frame and a calm temperament [ゆったりとした馬体].",
+   "param": null,
+   "quote": "ブライアンズタイム産駒でゆったりとした馬体に落ち着いた性格の同馬だけに",
+   "sources": [
+    "https://uma-furusato.com/column/33453.html"
+   ],
+   "verdict": "adjusted",
+   "note": "The quote is real, on 'タニノギムレットを訪ねて' (2006-12-12). The claim credited it to Shadai Stallion Station, but the page never names the station. The sentence is the writer's narration, not a station quote; the only quoted speaker is an unnamed-organisation 事務局 徳武英介. The claim also added 'typical of Brian's Time stock', which the text does not say. The attribution is now the writer, and that gloss is removed."
+  },
+  {
+   "n": 92,
+   "en": "Tanino Gimlet",
+   "id": "tanino-gimlet",
+   "pass": 2,
+   "description": "In the 2002 Derby straight he surged home with big strides [大きなストライドで豪快に伸びた]. This is one race narrative.",
+   "param": {
+    "group": "run",
+    "key": "stride",
+    "value": 1.06
+   },
+   "quote": "最後の直線は大きなストライドで豪快に伸びた。",
+   "sources": [
+    "https://uma-furusato.com/column/80091.html"
+   ],
+   "verdict": "verified",
+   "note": "The full sentence is 'レースでは天才・武豊騎手を背に人馬一体となった走りを見せ、最後の直線は大きなストライドで豪快に伸びた。', about his Derby. 1.06 is a moderate reading of a single race; it is not a stated ストライド走法 label, so it should not go higher."
+  },
+  {
+   "n": 95,
+   "en": "Still in Love",
+   "id": "still-in-love",
+   "pass": 2,
+   "description": "Her breeder, on her first foal, said the foal's beautiful body lines and soft, supple look were just like the mother's [体の線が綺麗で、柔らかそうな所が母親そっくり]. Elegant lines and a supple look; no parameter fits.",
+   "param": null,
+   "quote": "「体の線が綺麗で、柔らかそうな所が母親そっくりですね。」",
+   "sources": [
+    "http://uma-furusato.com/news/detail/_id_50506",
+    "https://ja.wikipedia.org/wiki/スティルインラブ"
+   ],
+   "verdict": "verified",
+   "note": "The 2007-02-24 news item reports the 2003 filly triple crown winner's first foal (a colt) at Shimokobe Farm. 下河辺行雄 of Shimokobe Farm said it. ja.wikipedia (foaled 2000-05-02) lists 生産者 下河辺牧場, so 'her breeder' is correct; I added it as a source for that. This describes her only indirectly, through the foal's resemblance, so null is correct."
+  },
+  {
+   "n": 98,
+   "en": "Air Messiah",
+   "id": "air-messiah",
+   "pass": 2,
+   "description": "She was slow to respond to the jockey's cue: after Take asked her it took several seconds for her to pick up [反応の遅さ / 瞬時に反応しない] (2005 Rose Stakes review). A slow-to-quicken trait; no parameter fits.",
+   "param": null,
+   "quote": "豊がＧＯサインを出して馬がその気になるまで数秒を要した反応の遅さ…瞬時に反応しないエアメサイア",
+   "sources": [
+    "http://www2.keibado.ne.jp/keibabook/051003/column.html"
+   ],
+   "verdict": "verified",
+   "note": "WebFetch failed with an SSL error, so I read the page with plain HTTP (generic UA). It is the 'ローズＳ回顧' column: Air Messiah, the Oaks runner-up, trained by 伊藤雄二 and ridden by 武豊, beat Rhein Kraft by half a length. Both phrases are there word for word. The writer also says she 'captured her rival cleanly in the straight', so the slowness concerns her reaction to the cue, not her final speed."
+  },
+  {
+   "n": 98,
+   "en": "Air Messiah",
+   "id": "air-messiah",
+   "pass": 2,
+   "description": "Farm staff called her a beautiful mare, the horse equivalent of a beautiful woman [美人な馬]. A pretty face; no parameter fits.",
+   "param": null,
+   "quote": "「人間で例えるのなら美人な馬ですよね。」",
+   "sources": [
+    "https://uma-furusato.com/column/33825.html"
+   ],
+   "verdict": "verified",
+   "note": "The column is 'エアメサイアを訪ねて' (2007-11-27). 柳沢さん says it, then adds that everyone at the farm hoped she would come home safe from racing, which identifies the retired race mare. The page gives no race record or foaling year, but no other notable エアメサイア mare exists in that period. General looks only, so null is correct."
+  },
+  {
+   "n": 100,
+   "en": "Daring Heart",
+   "id": "daring-heart",
+   "pass": 2,
+   "description": "A small, light filly: she raced at a body weight in the 410s kg (\"a small body in the 410 kg range\" [410キロ台の小さな馬体]). This is overall size, which none of the parameters covers. The size dataset may already handle it.",
+   "param": null,
+   "quote": "410キロ台の小さな馬体ながら、先行力と決め脚を武器に活躍し、フィリーズレビュー(G2)ではエアメサイアを抑えて2着。",
+   "sources": [
+    "https://uma-furusato.com/search_horse/0000750310.html"
+   ],
+   "verdict": "verified",
+   "note": "Reopened the page. It is the right horse: デアリングハート, a 2002 filly by Sunday Silence out of Daring Danzig. The quote appears there word for word. param null is correct because this is overall size."
+  },
+  {
+   "n": 101,
+   "en": "Rhein Kraft",
+   "id": "rhein-kraft",
+   "pass": 2,
+   "description": "A temporary head-raising habit while racing in spring 2005. After a spell at pasture her mouth became sensitive to the bit (\"became sensitive to the bit\" [ハミに敏感になって]). In the 2005 Fillies' Revue she raised her head about twice (\"showed a head-raising gesture about twice\" [２度ほど頭を上げる仕草]). Fukunaga said she was not fighting him for her head: she was only bothered by the bit. The trainer blamed the bit pressing hard when she was restrained, and said he would consider corrective tack (矯正馬具). This is a candidate for a new 'head toss / fights the bit' parameter, but it is documented only for this period and not as a lifelong trait.",
+   "param": null,
+   "quote": "放牧から帰ってきてからハミに敏感になって、頭を上げるようなところが出てきました。(Fukunaga, 2005 Fillies' Revue, radionikkei 2005/03/13) / 「２度ほど頭を上げる仕草を見せましたが、折り合いを欠いた訳ではないですし、口が敏感になっていたのでハミを気にしていただけで…」「今回も頭を上げるかもしれませんが問題ないと思います。」(Fukunaga) / 「道中、クビを上げる仕草を見せましたが、抑えた事でハミがきつく当たったことが原因でしょう。」「矯正馬具をつけるかつけないかは、今後、考えたいと思います。」(Trainer Setoguchi, pre-Oka Sho report 2005/04/06)",
+   "sources": [
+    "https://www.radionikkei.jp/keiba_article/news/entry-129368.html",
+    "https://www.radionikkei.jp/keiba_article/news/entry-129780.html"
+   ],
+   "verdict": "adjusted",
+   "note": "Both pages are about ラインクラフト in spring 2005: the Fillies' Revue on 2005/03/13 and the pre-Oka Sho report on 2005/04/06. Corrected the first quote: the page says 「放牧から帰ってきてからハミに敏感になって、頭を上げるようなところが出てきました。」, not 「休養明けで、…」. Added the trainer's own explanation that the bit pressed hard when she was restrained. The description now calls it a temporary habit, because the sources tie it to coming back from pasture. Fukunaga also says it was not loss of composure. param stays null."
+  },
+  {
+   "n": 104,
+   "en": "Aston Machan",
+   "id": "aston-machan",
+   "pass": 2,
+   "description": "A pitch runner, short and very quick strides (\"pitch running style\" [ピッチ走法]). Her speed was said to come from how fast her legs turned over (\"leg turnover\" [脚の回転力]). Japanese Wikipedia's ピッチ走法 article lists her as an example racehorse.",
+   "param": {
+    "group": "run",
+    "key": "stride",
+    "value": 0.9
+   },
+   "quote": "ピッチ走法からくり出す、とてつもない加速力と最高速はまさにスポーツカーと賞されるものだった。(famitsu) / 軽快そうに見えるピッチ走法。そのスピードの根幹は脚の回転力。(ameblo) / (ja.wikipedia ピッチ走法, list 'ピッチ走法の競走馬': アストンマーチャン)",
+   "sources": [
+    "https://www.famitsu.com/news/202210/11278789.html",
+    "https://ja.wikipedia.org/wiki/ピッチ走法",
+    "https://ameblo.jp/isavich/entry-11030290300.html"
+   ],
+   "verdict": "verified",
+   "note": "All three pages are about the real filly, foaled 2004 at Shadai Farm, who won the 2007 Sprinters Stakes and died in 2008. Each quote is present. 脚の回転力 is in the ameblo post, not in famitsu, so the quote is now labelled by source. The Wikipedia list 'ピッチ走法の競走馬' includes her. stride 0.9, the pitch-runner end of the scale, is a fair reading."
+  },
+  {
+   "n": 104,
+   "en": "Aston Machan",
+   "id": "aston-machan",
+   "pass": 2,
+   "description": "Small but well-fleshed, compact body (\"small but well-fleshed body\" [小柄ながら肉付きのいい馬体]), with a well-shaped face (整った顔立ち). This is overall compactness and muscling, which no single parameter covers.",
+   "param": null,
+   "quote": "整った顔立ちに加え、小柄ながら肉付きのいい馬体をしており、かわいらしいと人気を博したアストンマーチャン。",
+   "sources": [
+    "https://www.famitsu.com/news/202210/11278789.html"
+   ],
+   "verdict": "verified",
+   "note": "The quote appears word for word, in the part of the famitsu article about the real horse. The article's other 小柄 sentence (グラマラスなボディー) is about the game character, so it is not used. A well-shaped face does not mean a small head, so param null is correct."
+  },
+  {
+   "n": 109,
+   "en": "Casino Drive",
+   "id": "casino-drive",
+   "pass": 2,
+   "description": "A big, imposing chestnut, well over 500 kg when he arrived at stud in 2011 (\"a chestnut body well over 500 kg\" [500kgを優に超える栗毛色の馬体]). This is overall size, which none of the parameters covers. The size dataset may already handle it.",
+   "param": null,
+   "quote": "厩舎からゆっくりと現れると500kgを優に超える栗毛色の馬体で存在感を示した。",
+   "sources": [
+    "https://uma-furusato.com/news/59982.html"
+   ],
+   "verdict": "verified",
+   "note": "The article, dated 2011-07-20, is about カジノドライヴ (Mineshaft out of Better Than Honour, aged 6 at the time) and his stallion debut at Shadai Stallion Station. The quote appears word for word. param null is correct because this is overall size."
+  },
+  {
+   "n": 109,
+   "en": "Casino Drive",
+   "id": "casino-drive",
+   "pass": 2,
+   "description": "Jockey Kent Desormeaux singled out his stride after the 2008 Peter Pan Stakes. The quote praises the stride but does not say whether it was long or efficient, so it is not mapped to the stride parameter.",
+   "param": null,
+   "quote": "He's got that stride; that's what I call it, that stride.",
+   "sources": [
+    "https://www.drf.com/news/casino-drive-spices-belmont"
+   ],
+   "verdict": "verified",
+   "note": "The DRF article is dated 2008-05-10 and covers the Peter Pan Stakes, which he won by 5 3/4 lengths. The quote is there. The article does not describe the stride's length or his physique, so leaving param null is the fair reading."
+  },
+  {
+   "n": 111,
+   "en": "Smart Falcon",
+   "id": "smart-falcon",
+   "pass": 2,
+   "description": "Had a long-standing weakness in the back/loins [腰の弱点] that the stable worked to overcome with careful conditioning. This is a soundness note, not a visible conformation trait, and no vocabulary parameter fits it.",
+   "param": null,
+   "quote": "もともと抱えていた腰の弱点を解消するため地道に調整を積み、また、引っ掛かる気性の克服へ向け様々な条件のレースを使い、一歩一歩と馬を鍛えてきた。",
+   "sources": [
+    "https://sports.yahoo.co.jp/column/detail/201012300008-spnavi"
+   ],
+   "verdict": "verified",
+   "note": "Re-opened. The Sportsnavi report on the 2010 Tokyo Daishoten is about the real horse: Smart Falcon, aged 5, by Gold Allure, trained by Kozaki. The sentence appears word for word. A null param is correct."
+  },
+  {
+   "n": 111,
+   "en": "Smart Falcon",
+   "id": "smart-falcon",
+   "pass": 2,
+   "description": "Keen temperament: he tended to pull hard against the rider [引っ掛かる気性]. The stable raced him under a range of conditions to overcome it. The same report shows him taking the lead early and running from the front. It could become a 'fights the bit / pulls' parameter.",
+   "param": null,
+   "quote": "引っ掛かる気性の克服へ向け様々な条件のレースを使い",
+   "sources": [
+    "https://sports.yahoo.co.jp/column/detail/201012300008-spnavi"
+   ],
+   "verdict": "adjusted",
+   "note": "The quote is present and the page is about the right horse. I removed the claim 'This is why he suited flat-out front-running' from the description because the source never links the keen temperament to front-running. It only says the stable used varied races to overcome it, and it describes him leading (スタートから果敢にハイペースで逃走). The param stays null."
+  },
+  {
+   "n": 125,
+   "en": "Fenomeno",
+   "id": "fenomeno",
+   "pass": 2,
+   "description": "Big, long-striding action [トビが大きい / 大きなストライド]. His jockey Masayoshi Ebina said after the 2012 Aoba Sho that he was a big horse with a big stride, a little short on handiness, and suited to wide, galloping courses. The 2013 Tenno Sho (Spring) account also has him finishing with a big stride. The Ebina quote comes from a fan site that collects race comments; I could not find the original newspaper article.",
+   "param": {
+    "group": "run",
+    "key": "stride",
+    "value": 1.07
+   },
+   "quote": "大きな馬でトビが大きく、追って追っていいタイプの馬ですから、広いコースが合っています。／トビが大きく器用さに欠けるところがあるので、その点を気をつけて乗りました。",
+   "sources": [
+    "https://keiba1.net/fenomeno/",
+    "https://gamewith.jp/uma-musume/article/show/495220"
+   ],
+   "verdict": "verified",
+   "note": "keiba1.net is about the real Fenomeno (by Stay Gold, aged 5 in 2014). It gives both Ebina quotes word for word and credits them to the 2012 Aoba Sho. The GameWith page's real-horse section independently says '最後まで大きなストライドで走りきったフェノーメノ' (2013 Tenno Sho Spring). I could not find the original newspaper source: the JRA 2012 Aoba Sho results page has no comments. Two independent sources say 'big stride', so 1.07 is a fair, moderate value."
+  },
+  {
+   "n": 125,
+   "en": "Fenomeno",
+   "id": "fenomeno",
+   "pass": 2,
+   "description": "Up to age 3 he would idle and wander or drift once he was alone in front in the straight [直線で1頭になると遊んでフラつく]. Assistant trainer Yoshinori Saito said in April 2013, at age 4, that this habit had gone. It could become a 'drifts / idles when in front' parameter.",
+   "param": null,
+   "quote": "去年までは直線で1頭になると遊んでフラつく面があったのですが、今はそういうこともなく最後まで集中して走れています。",
+   "sources": [
+    "https://www.radionikkei.jp/keiba_article/news/post_269.html"
+   ],
+   "verdict": "verified",
+   "note": "Radio Nikkei, 2013-04-24, pre-race comments before the Tenno Sho (Spring). The quote is from assistant trainer 斉藤吉則 about Fenomeno (aged 4, Toda stable, Miho) and appears word for word. A null param is correct."
+  },
+  {
+   "n": 125,
+   "en": "Fenomeno",
+   "id": "fenomeno",
+   "pass": 2,
+   "description": "A big, imposing jet-black frame, close to 500 kg before his debut. That is unusually large for a Stay Gold son, because most of Stay Gold's progeny were compact [500kg近い立派な馬体 / 黒光りする雄大な馬体]. This is overall size, so it belongs to the size data, not to a quirk parameter.",
+   "param": null,
+   "quote": "小柄だった父の産駒はドリームジャーニーを筆頭にコンパクトな馬体の馬が多いが、本馬はデビュー前の時点で500kg近い立派な馬体の持ち主だった。",
+   "sources": [
+    "https://gamewith.jp/uma-musume/article/show/495220"
+   ],
+   "verdict": "adjusted",
+   "note": "I removed keiba1.net from the sources because its text has no '500kg' and no '馬体' statement. The quote appears on GameWith in the real-horse 血統 section, split over two sentences, along with '黒光りする雄大な馬体'. A null param is correct."
+  },
+  {
+   "n": 130,
+   "en": "Copano Rickey",
+   "id": "copano-rickey",
+   "pass": 2,
+   "description": "Heavily muscled all over in a typical dirt-horse way, not elegant in outline [全身がガッチリと筋肉の鎧]. A Daily Sports conformation check before the 2017 Champions Cup praised his rounded hindquarters [丸みを帯びた臀部] and called them better than at his previous start. I map this to slightly above-average quarters. The Famitsu article is about the real horse (chestnut with a blaze, the owner's silks, born 2010 according to its intro), but its biography section wrongly gives the foaling year as 2006.",
+   "param": {
+    "group": "conf",
+    "key": "hindquarters",
+    "value": 1.04
+   },
+   "quote": "流麗なフォルムとはとても言えないが、ダート馬らしく全身がガッチリと筋肉の鎧に覆われていた。／肩の筋肉の質感や、丸みを帯びた臀部（でんぶ）は前走時以上と思えるほどで",
+   "sources": [
+    "https://www.famitsu.com/news/202208/19272663.html",
+    "https://www.daily.co.jp/horse/horsecheck/2017/11/27/0010768520.shtml"
+   ],
+   "verdict": "adjusted",
+   "note": "Both quotes are present and both pages are about the real Copano Rickey. I lowered the value from 1.07 to 1.04. Famitsu describes muscling over the whole body, not the quarters in particular. The Daily Sports line (by trackman 竹原伸介) compares his condition with his previous run ('前走時以上'), which is a fitness note rather than a statement that his quarters are unusually big for a Thoroughbred. No source uses トモが発達 or anything similar, so only a mild above-average value is justified."
+  },
+  {
+   "n": 130,
+   "en": "Copano Rickey",
+   "id": "copano-rickey",
+   "pass": 2,
+   "description": "A large frame [馬格は大柄], racing at about 530 to 540 kg. This is overall size, so it belongs to the size data, not to a quirk parameter.",
+   "param": null,
+   "quote": "リッキーの馬格は大柄だった。／現役時代の馬体重は530～540キロ前後。",
+   "sources": [
+    "https://www.famitsu.com/news/202208/19272663.html"
+   ],
+   "verdict": "verified",
+   "note": "Both sentences appear in the Famitsu article; the first is a fragment of '穏やかな性格の一方、ウマ娘ではやや高身長の165センチとあるように、リッキーの馬格は大柄だった。' The race weight refers to the real horse. A null param is correct."
+  },
+  {
+   "n": 132,
+   "en": "Logotype",
+   "id": "logotype",
+   "pass": 2,
+   "description": "Hindquarters looked very large when seen from above before the 2013 Satsuki Sho [上から見たトモの容量が凄く]. This comes from 古澤秀和's netkeiba WIN5 preview the day before the race (13 Apr 2013), not from a paddock review. The passage is behind the page's paywall, but the full text is in netkeiba's column-search API. His Satsuki Sho paddock review three days later also said the hindquarters had filled out [トモの張りは増していました]. At the Derby a month later he said they were less full than at the Satsuki Sho [トモの容量は皐月賞時に比べると物足りなかった], so treat it as moderate.",
+   "param": {
+    "group": "conf",
+    "key": "hindquarters",
+    "value": 1.07
+   },
+   "quote": "ロゴタイプは昨年とは明らかに走りっぷりが変わっているし、馬体も上から見たトモの容量が凄く、順調に成長している。 / 前走時よりもスッキリとした仕上がりで、それでいながらトモの張りは増していました。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=22992",
+    "https://nknewsapi.netkeiba.com/?pid=api_get_column_search&input=UTF-8&output=json&keyword=%E3%83%AD%E3%82%B4%E3%82%BF%E3%82%A4%E3%83%97&limit=100&page=4",
+    "https://news.netkeiba.com/?pid=column_view&cid=23005",
+    "https://news.netkeiba.com/?pid=column_view&cid=23387"
+   ],
+   "verdict": "adjusted",
+   "note": "The quote is real (cid 22992, 古澤秀和, 2013-04-13), but that page is a WIN5 prediction column and the Logotype passage is paywalled. I confirmed it in the column-search API text. I changed the description from 'paddock and photo judgement at the Satsuki Sho' to 'pre-race WIN5 preview', and added the paddock-review support (cid 23005) and the Derby caveat (cid 23387). The value 1.07 is a fair moderate reading and is unchanged."
+  },
+  {
+   "n": 132,
+   "en": "Logotype",
+   "id": "logotype",
+   "pass": 2,
+   "description": "Upright, high hooves [蹄が立ち気味 / 蹄に高さがあって], which the paddock analyst 古澤秀和 said suited soft ground (2013 Satsuki Sho and Sapporo Kinen paddock reviews). He did poorly on heavy ground in the Sapporo Kinen all the same. This is hoof shape, not size, so it has no matching parameter and is a candidate for a hoof-angle parameter.",
+   "param": null,
+   "quote": "蹄が立ち気味なので、道悪になっても大丈夫です。 / 5着のロゴタイプは蹄に高さがあって、ツナギの踏ん張りも利いていた",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=23005",
+    "https://news.netkeiba.com/?pid=column_view&cid=24082",
+    "https://nknewsapi.netkeiba.com/?pid=api_get_column_search&input=UTF-8&output=json&keyword=%E3%83%AD%E3%82%B4%E3%82%BF%E3%82%A4%E3%83%97&limit=100&page=4"
+   ],
+   "verdict": "verified",
+   "note": "Both quotes are present. cid 23005 is the 2013 Satsuki Sho paddock review (古澤秀和, 2013-04-16), where the sentence sits in the paragraph that opens 'ロゴタイプが優勝'. cid 24082 is the 2013 Sapporo Kinen paddock review (2013-08-20), which names ロゴタイプ explicitly. Both are about the right horse (2013 Satsuki Sho winner)."
+  },
+  {
+   "n": 132,
+   "en": "Logotype",
+   "id": "logotype",
+   "pass": 2,
+   "description": "Long, sloping pasterns [ツナギが長めで寝ている], from the 2013 Derby paddock review. There is no pastern parameter, so this is a candidate for a pastern length/angle parameter.",
+   "param": null,
+   "quote": "ツナギが長めで寝ているので、距離は大丈夫かと思いましたが、結果的には厳しかったようです。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=23387",
+    "https://nknewsapi.netkeiba.com/?pid=api_get_column_search&input=UTF-8&output=json&keyword=%E3%83%AD%E3%82%B4%E3%82%BA%E3%82%A4%E3%83%97&limit=100&page=3"
+   ],
+   "verdict": "verified",
+   "note": "The quote is present in cid 23387 (日本ダービーパドック回顧, 古澤秀和, 2013-05-28), in the paragraph on 5着のロゴタイプ. It is the right horse. Param null is appropriate."
+  },
+  {
+   "n": 132,
+   "en": "Logotype",
+   "id": "logotype",
+   "pass": 2,
+   "description": "Worked with a low-centred action on soft going [重心の低いフォーム], in a Miho woodchip workout before his first dirt race (Negishi S, 2015). This is a single workout report (Daily Sports, carried by netkeiba).",
+   "param": {
+    "group": "run",
+    "key": "bodyLow",
+    "value": 0.4
+   },
+   "quote": "重心の低いフォームでぬかるんだチップを楽々とクリア。初のダート戦に挑む13年皐月賞馬ロゴタイプが、美浦Wで躍動した。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=news_view&no=95188"
+   ],
+   "verdict": "verified",
+   "note": "The quote is present verbatim (2015-01-29, trainer 田中剛, '13年皐月賞馬ロゴタイプ'), so it is the right horse. 0.4 is a modest reading of one workout remark and not exaggerated, though it rests on a single report on muddy going."
+  },
+  {
+   "n": 133,
+   "en": "Sounds of Earth",
+   "id": "sounds-of-earth",
+   "pass": 2,
+   "description": "A 'sinking' footwork when pushed [追われてから沈むようなフットワーク]: he lowered himself as he lengthened. This was noted in a CW-course workout on 2 Oct 2013, before his debut, so it is a 2yo workout observation (栗東 trackman column).",
+   "param": {
+    "group": "run",
+    "key": "bodyLow",
+    "value": 0.4
+   },
+   "quote": "時計は6F88.0秒と少し遅かったが、追われてから沈むようなフットワークは印象的。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=24483"
+   ],
+   "verdict": "verified",
+   "note": "The quote is present (netkeiba 東西トラックマン, 2013-10-07). The section heading identifies the horse: サウンズオブアース, 牡, 父ネオユニヴァース, 母ファーストバイオリン, 栗東・藤岡健一, so it is the right horse. The phrase describes body-lowering at speed directly, and 0.4 is fair for a single 2yo workout note."
+  },
+  {
+   "n": 133,
+   "en": "Sounds of Earth",
+   "id": "sounds-of-earth",
+   "pass": 2,
+   "description": "At 3 he hung out in the straight because his back and loins were still loose [背中や腰が緩くて外へ張ってしまい] (jockey 浜中俊 after finishing 2nd in the 2014 Kyoto Shimbun Hai). This is immaturity seen in one race, with no matching parameter (drifting).",
+   "param": null,
+   "quote": "道中はいい感じで走れていましたが、まだ背中や腰が緩くて外へ張ってしまい、そこで脚を使ってしまいました。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=news_view&no=86887"
+   ],
+   "verdict": "verified",
+   "note": "The quote is present verbatim (2014-05-10 Kyoto Shimbun Hai result, 2着 サウンズオブアース, 浜中俊騎手). It is the right horse, and param null is appropriate."
+  },
+  {
+   "n": 137,
+   "en": "Satono Crown",
+   "id": "satono-crown",
+   "pass": 2,
+   "description": "Short-coupled, with a short back [胴の詰まった / 背中は…短め]. Two netkeiba conformation columns on his son Tastiera (2023; 細江純子, and the 馬サブロー trackman 加藤剛史) describe it as a trait of the sire. There is no body-length parameter, so this is a candidate for a new one.",
+   "param": null,
+   "quote": "パパのサトノクラウンは胴の詰まったコロンとした馬でしたが / 背中は父サトノクラウン同様に短めだが",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=53736",
+    "https://news.netkeiba.com/?pid=column_view&cid=52474",
+    "https://nknewsapi.netkeiba.com/?pid=api_get_column_search&input=UTF-8&output=json&keyword=%E3%82%B5%E3%83%88%E3%83%8E%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3&limit=100&page=1"
+   ],
+   "verdict": "verified",
+   "note": "Both quotes are present in the タスティエーラ (美浦・堀宣行, 牡3) sections. cid 52474 (2023-02-06) shows it in the free text. cid 53736 (2023-10-17) has it behind the paywall, and I confirmed it in the column-search API text. Tastiera is by this Satono Crown (2012, Marju x Jioconda), so it is the right horse."
+  },
+  {
+   "n": 137,
+   "en": "Satono Crown",
+   "id": "satono-crown",
+   "pass": 2,
+   "description": "A rounded, compact outline [コロンとした馬], from 細江純子's 2023 Kikuka Sho conformation column comparing Tastiera with his sire. The roundness comes in the same breath as the short coupling [胴の詰まった], so it says more about the compact outline than about rib spring. Mapped to a slightly well-sprung barrel.",
+   "param": {
+    "group": "conf",
+    "key": "barrel",
+    "value": 1.04
+   },
+   "quote": "パパのサトノクラウンは胴の詰まったコロンとした馬でしたが、この仔においては胴を長く見せるタイプで",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=53736",
+    "https://nknewsapi.netkeiba.com/?pid=api_get_column_search&input=UTF-8&output=json&keyword=%E3%82%B5%E3%83%88%E3%83%8E%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3&limit=100&page=1"
+   ],
+   "verdict": "adjusted",
+   "note": "The quote is genuine. I lowered barrel from 1.06 to 1.04. 'コロンとした' is a single, retrospective, casual remark tied to the short coupling already captured above, and it does not state that the ribcage is well sprung. 1.06 read too much into it."
+  },
+  {
+   "n": 137,
+   "en": "Satono Crown",
+   "id": "satono-crown",
+   "pass": 2,
+   "description": "A big stride [ストライドも大きい], according to jockey Christophe Lemaire at the 2015 Derby joint press conference.",
+   "param": {
+    "group": "run",
+    "key": "stride",
+    "value": 1.06
+   },
+   "quote": "ストライドも大きいので、多分、東京競馬場が大好きですし、向いていると思います。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=news_view&no=98717"
+   ],
+   "verdict": "verified",
+   "note": "The quote is present verbatim in Lemaire's remarks (netkeiba, 2015-05-28, サトノクラウン 牡3 美浦・堀宣行), so it is the right horse. 1.06 is a fair reading of a direct jockey statement."
+  },
+  {
+   "n": 137,
+   "en": "Satono Crown",
+   "id": "satono-crown",
+   "pass": 2,
+   "description": "Looks around at everything [あちこちを見る馬] (Lemaire, 2015) and idles or loses focus once he hits the front [抜け出してからソラを使う（気が散る）] (trainer 堀宣行 after the 2017 Takarazuka Kinen, in Number). JRA-VAN also notes that from age 4 he lost concentration during races [レース中に集中力を欠く]. This is behavioural with no matching parameter (looking around / idling in front).",
+   "param": null,
+   "quote": "サトノクラウンは、いろいろな環境に興味津々で、あちこちを見る馬です。 / 抜け出してからソラを使う（気が散る）ところがあるのですが、鞭を使って、それにも上手く対処してくれましたね / その後はレース中に集中力を欠くなど気性の難しさが表面化。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=news_view&no=98717",
+    "https://number.bunshun.jp/articles/-/828333?page=3",
+    "https://jra-van.jp/fun/memorial/2012104668.html"
+   ],
+   "verdict": "verified",
+   "note": "All three statements are present. Number (島田明宏, 2017-06-26, 'キタサンを見ていたサトノクラウン。宝塚の運命を変えたデムーロの腕力。') quotes Hori. The JRA-VAN memorial page (2012-03-10, 父Marju, 母ジョコンダ2) is Shift_JIS; I decoded it and found the 集中力を欠く sentence. Right horse."
+  },
+  {
+   "n": 150,
+   "en": "Win Marilyn",
+   "id": "win-marilyn",
+   "pass": 2,
+   "description": "A deep chest, said to give her the heart and lung capacity for long distances [胸が深く心肺機能の高さで長丁場を走る]. From netkeiba's 2021 All Comers conformation check (photo 15 Sept 2021, 牝4), which also called her as powerful as a colt [牡馬顔負けの力強さ].",
+   "param": {
+    "group": "conf",
+    "key": "chestDepth",
+    "value": 1.08
+   },
+   "quote": "胸が深く心肺機能の高さで長丁場を走るが、背中のバランスからは2000m前後がピッタリだろう。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=49682",
+    "https://nknewsapi.netkeiba.com/?pid=api_get_column_search&input=UTF-8&output=json&keyword=%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%AA%E3%83%AA%E3%83%B3&limit=100&page=11"
+   ],
+   "verdict": "verified",
+   "note": "The quote and '牡馬顔負けの力強さ' are both present in the ウインマリリン (美浦・手塚貴久, 牝4) section of cid 49682 (2021-09-21). I confirmed this in the column-search API text. It is the right horse. 1.08 fairly reflects a plain 'deep chest' statement."
+  },
+  {
+   "n": 150,
+   "en": "Win Marilyn",
+   "id": "win-marilyn",
+   "pass": 2,
+   "description": "Her balance is slightly stronger in front than behind [少し前が強いバランス] (netkeiba conformation check before the 2022 Queen Elizabeth II Cup, 牝5). As a 3yo her hindquarters looked very loose and her hind legs did not keep up with her forelegs [トモのユルサが非常に目立ち…] (細江純子, 2020 Shuka Sho column). The 2021 All Comers check says that looseness had gone [緩さが目立っていた昨秋とは大差ある仕上がり具合], so it was immaturity rather than build. The value rests on the 2022 remark alone: very slightly light behind relative to the front.",
+   "param": {
+    "group": "conf",
+    "key": "hindquarters",
+    "value": 0.97
+   },
+   "quote": "少し前が強いバランスになっており、前でしのぐような形が合いそうだ。 / 春の頃は、トモのユルサが非常に目立ち、前肢に後肢がついてこない印象を受けていました。",
+   "sources": [
+    "https://news.netkeiba.com/?pid=column_view&cid=52053",
+    "https://news.netkeiba.com/?pid=column_view&cid=47530",
+    "https://news.netkeiba.com/?pid=column_view&cid=49682",
+    "https://nknewsapi.netkeiba.com/?pid=api_get_column_search&input=UTF-8&output=json&keyword=%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%AA%E3%83%AA%E3%83%B3&limit=100&page=9",
+    "https://nknewsapi.netkeiba.com/?pid=api_get_column_search&input=UTF-8&output=json&keyword=%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%9E%E3%83%AA%E3%83%AA%E3%83%B3&limit=100&page=13"
+   ],
+   "verdict": "adjusted",
+   "note": "Both quotes are genuine: cid 52053 (2022-11-07, 牝5) and cid 47530 (2020-10-17, 細江純子, 牝3). The 2020 quote describes looseness, which is a condition and not size, and cid 49682 says it had been resolved by autumn 2021. The same 2022 column also praises her muscling. I lowered the value from 0.96 to 0.97, rested it on the 2022 balance remark only, and noted that the 2020 looseness was immaturity."
   }
  ]
 }

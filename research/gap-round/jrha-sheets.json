@@ -1,0 +1,108 @@
+[
+ {
+  "id": "taiki-shuttle",
+  "url": "https://cdn.jrha.or.jp/stallion_2019/pdf/black/Taiki_Shuttle.pdf",
+  "problem": "no height in the sheet",
+  "head": "タ イ キ シ ャト ルTaiki Shuttle （USA） 栗 1994年生 米国産 51 タイキシャトル 牡・栗 / /c033 /c034 /c037 /c039 デヴィル ズ バッグ /c033 /c036 /c039 ヘイロー /c035 /c038 Hail to Reason Halo Cosmah D"
+ },
+ {
+  "id": "jungle-pocket",
+  "en": "Jungle Pocket",
+  "url": "https://cdn.jrha.or.jp/stallion_2022/pdf/black/Jungle_Pocket.pdf",
+  "year": 2022,
+  "born": 1998,
+  "withersCm": 162.0,
+  "match": false,
+  "quote": "産駒型台紙３６Ｌ／ブラックタイプ 2020.01.23 17.19.03 Page 46(1) ジ ャ ン グ ル ポ ケ ットJungle Pocket （JPN） 鹿毛 1998年生 早来産 体高：162cm 繋養場"
+ },
+ {
+  "id": "zenno-rob-roy",
+  "en": "Zenno Rob Roy",
+  "url": "https://cdn.jrha.or.jp/stallion_2022/pdf/black/Zenno_Rob_Roy.pdf",
+  "year": 2022,
+  "born": 2000,
+  "withersCm": 167.0,
+  "match": true,
+  "quote": "ＢＴ・産駒型／産駒型台紙３６Ｌ／ブラックタイプ 2020.01.23 17.19.03 Page 99(1) ゼンノロブロイ Zenno Rob Roy （JPN） 黒鹿毛 2000年生 白老産 体高：167cm 繋養場"
+ },
+ {
+  "id": "furioso",
+  "en": "Furioso",
+  "url": "https://cdn.jrha.or.jp/stallion_2024/pdf/black/Furioso.pdf",
+  "year": 2024,
+  "born": 2004,
+  "withersCm": 167.0,
+  "match": true,
+  "quote": "フリオーソ Furioso（JPN） 栗毛 2004年生 新冠産 体高：167cm 繋養場"
+ },
+ {
+  "id": "smart-falcon",
+  "en": "Smart Falcon",
+  "url": "https://cdn.jrha.or.jp/stallion_2024/pdf/black/Smart_Falcon.pdf",
+  "year": 2024,
+  "born": 2005,
+  "withersCm": 165.0,
+  "match": false,
+  "quote": "スマー トファルコンSmart Falcon （JPN） 栗毛 2005年生 静内産 体高：165cm 繋養場"
+ },
+ {
+  "id": "tosen-jordan",
+  "en": "Tosen Jordan",
+  "url": "https://cdn.jrha.or.jp/stallion_2019/pdf/black/Tosen_Jordan.pdf",
+  "year": 2019,
+  "born": 2006,
+  "withersCm": 165.0,
+  "match": true,
+  "quote": "トーセンジョーダンTosen Jordan （JPN） 鹿毛 2006年生 早来産 体高：165cm 繋養場"
+ },
+ {
+  "id": "transcend",
+  "en": "Transcend",
+  "url": "https://cdn.jrha.or.jp/stallion_2019/pdf/black/Transcend.pdf",
+  "year": 2019,
+  "born": 2006,
+  "withersCm": 168.0,
+  "match": false,
+  "quote": "ト ラン セ ンドTranscend（JPN） 鹿毛 2006年生 新冠産 体高：168cm 繋養場"
+ },
+ {
+  "id": "eishin-flash",
+  "en": "Eishin Flash",
+  "url": "https://cdn.jrha.or.jp/stallion_2024/pdf/black/Eishin_Flash.pdf",
+  "year": 2024,
+  "born": 2007,
+  "withersCm": 164.0,
+  "match": true,
+  "quote": "エイシンフラッシュEishin Flash （JPN） 黒鹿 2007年生 千歳産 体高：164cm 繋養場"
+ },
+ {
+  "id": "victoire-pisa",
+  "en": "Victoire Pisa",
+  "url": "https://cdn.jrha.or.jp/stallion_2022/pdf/black/Victoire_Pisa.pdf",
+  "year": 2022,
+  "born": 2007,
+  "withersCm": 172.0,
+  "match": false,
+  "quote": "・産駒型／産駒型台紙３６Ｌ／ブラックタイプ 2020.01.23 17.19.03 Page 96(1) ヴィク トワールピサVictoire Pisa （JPN） 黒鹿毛 2007年生 千歳産 体高：172cm 繋養場"
+ },
+ {
+  "id": "fenomeno",
+  "en": "Fenomeno",
+  "url": "https://cdn.jrha.or.jp/stallion_2022/pdf/black/Fenomeno.pdf",
+  "year": 2022,
+  "born": 2009,
+  "withersCm": 166.0,
+  "match": true,
+  "quote": "ディラローシェ ＢＴ・産駒型／産駒型台紙３６Ｌ／ブラックタイプ 2020.01.23 17.19.03 Page 34(1) フェノーメノ Fenomeno（JPN） 青鹿 2009年生 平取産 体高：166cm 繋養場"
+ },
+ {
+  "id": "cheval-grand",
+  "en": "Cheval Grand",
+  "url": "https://cdn.jrha.or.jp/stallion_2024/pdf/black/Cheval_Grand.pdf",
+  "year": 2024,
+  "born": 2012,
+  "withersCm": 164.0,
+  "match": true,
+  "quote": "シュヴァルグラン Cheval Grand （JPN） 栗 2012年生 安平産 体高：164cm 繋養場"
+ }
+]

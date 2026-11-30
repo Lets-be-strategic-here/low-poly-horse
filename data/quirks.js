@@ -6,7 +6,10 @@
    conf: build, run: running style (ranges and meanings: CONF_CONTROLS / RUN_CONTROLS in index.html; 1 or 0 = an average
    Thoroughbred). When several sources set the same value, it is their mean. notes: what the horse was known for, with
    its source, shown on the horse card ("Known for"); notes without a param fit no control yet.
-   Precedence: build default < quirks < the horse's own conf / run in data/horses.js < the viewer's sliders. */
+   Precedence: build default < quirks < the horse's own conf / run in data/horses.js < the viewer's sliders.
+   Second pass (research/workflows/horse-gap-research.js, 30 Nov 2026): the horses the first pass found nothing for were
+   researched again from interviews, race reviews and conformation columns, and each claim re-read by a skeptic; that
+   added 58 quirks on 24 more horses (146 horses in all). The #numbers are the horses' places in the roster. */
 
 window.QUIRKS = {
   // #2 Darley Arabian ダーレーアラビアン
@@ -216,6 +219,12 @@ window.QUIRKS = {
       {"text":"Called 'the big dark-bay body' in a stud-days anecdote [黒鹿毛の巨体].","source":"https://ja.wikipedia.org/wiki/ダイタクヘリオス","param":null},
     ],
   },
+  // #24 Ikuno Dictus イクノディクタス
+  "ikuno-dictus": {
+    notes: [
+      {"text":"A netkeiba column describes her as a graceful beauty with a lovely face marked by a narrow blaze, a supple chestnut body and elegant movement…","source":"https://news.netkeiba.com/?pid=column_view&cid=42510","param":null},
+    ],
+  },
   // #25 Ines Fujin アイネスフウジン
   "ines-fujin": {
     conf: {hindquarters: 1.12, chestWidth: 0.95},
@@ -263,6 +272,14 @@ window.QUIRKS = {
       {"text":"Hooves with ridges along the hoof wall and small pits along them.","source":"https://ja.wikipedia.org/wiki/ケイエスミラクル","param":null},
     ],
   },
+  // #30 Nice Nature ナイスネイチャ
+  "nice-nature": {
+    notes: [
+      {"text":"He usually raced in a hood (menko).","source":"https://number.bunshun.jp/articles/-/851391?page=2","param":null},
+      {"text":"He would not go near the starting gate unless his groom, Hideki Baba, was with him, and in training he often planted himself and refused to move [発馬機に近づこうとせず / 駐立したまま動かなくなってしまう].","source":"https://ja.wikipedia.org/wiki/ナイスネイチャ","param":null},
+      {"text":"From four years old he was a typical one-paced 'grinding' closer [典型的なジリ脚]: he came with a good run every time but only crept forward rather than producing a sharp burst.","source":"https://sportiva.shueisha.co.jp/clm/keiba/keiba/2017/08/03/___split_103/","param":null},
+    ],
+  },
   // #31 Tokai Teio トウカイテイオー
   "tokai-teio": {
     conf: {barrel: 0.95},
@@ -289,6 +306,13 @@ window.QUIRKS = {
       {"text":"Well-developed fore- and hindquarters typical of a sprinter, from foalhood; the breeder had mated for a sprinter.","source":"https://ja.wikipedia.org/wiki/ヤマニンゼファー","param":"conf.hindquarters"},
       {"text":"Short-coupled (compact, short body/back), the classic sprinter type.","source":"https://ja.wikipedia.org/wiki/ヤマニンゼファー","param":null},
       {"text":"A small horse, per Suzuki Shiori, the Nishikioka Farm staff member who cared for him in retirement.","source":"https://uma-furusato.com/column/85247.html","param":null},
+    ],
+  },
+  // #34 Matikanetannhauser マチカネタンホイザ
+  "matikanetannhauser": {
+    notes: [
+      {"text":"He was headstrong and ran flat out, so he was very hard to hold back in his races [猪突猛進 / 道中抑えるのがたいへん].","source":"https://www.famitsu.com/news/202202/24252389.html","param":null},
+      {"text":"Farm staff said he had always had weak intestines and was a poor doer who could not put on weight however much he ate [元々、腸が弱かった / 食べてもなかなか太れませんでした].","source":"https://news.netkeiba.com/?pid=news_view&no=82324","param":null},
     ],
   },
   // #35 Mihono Bourbon ミホノブルボン
@@ -341,6 +365,12 @@ window.QUIRKS = {
       {"text":"A big, well-balanced filly. Yushun calls her build 大柄でバランスのよい好馬体, and her breeder said that at birth she had such a good frame he 'almost thought she was a colt'…","source":"https://www.yushunweb.jp/story/story71/2567/","param":null},
     ],
   },
+  // #42 Royce and Royce ロイスアンドロイス
+  "royce-and-royce": {
+    notes: [
+      {"text":"Jockey Hiroki Goto said he was very clever: he knew the whole daily training routine and ignored the rider, and in races his intelligence got in the way, as if he lost on…","source":"https://ja.wikipedia.org/wiki/ロイスアンドロイス","param":null},
+    ],
+  },
   // #43 Sakura Chitose O サクラチトセオー
   "sakura-chitose-o": {
     notes: [
@@ -365,6 +395,12 @@ window.QUIRKS = {
     notes: [
       {"text":"Small-bodied: never weighed more than 442 kg [最大でも442キロの小柄な馬体].","source":"https://ja.wikipedia.org/wiki/ビコーペガサス","param":null},
       {"text":"Crooked legs [曲がった脚]. Together with his small frame, this is why he sold cheaply as a 2-year-old and drew few mares at stud. This leg conformation fault has no parameter.","source":"https://ja.wikipedia.org/wiki/ビコーペガサス","param":null},
+    ],
+  },
+  // #47 Hishi Amazon ヒシアマゾン
+  "hishi-amazon": {
+    notes: [
+      {"text":"She was a habitually slow starter.","source":"https://number.bunshun.jp/articles/-/12464?page=2","param":null},
     ],
   },
   // #48 Narita Brian ナリタブライアン
@@ -534,6 +570,27 @@ window.QUIRKS = {
       {"text":"A small, slight, delicate filly [小柄な…牝馬 / 繊細].","source":"https://uma-furi.com/phalaenopsis/","param":null},
     ],
   },
+  // #70 Seiun Sky セイウンスカイ
+  "seiun-sky": {
+    run: {earsAtSpeed: -0.4},
+    notes: [
+      {"text":"His ears were pricked and relaxed while he cruised alone in front, then pinned flat back in the final spurt.","source":"https://number.bunshun.jp/articles/-/850127?page=2","param":"run.earsAtSpeed"},
+      {"text":"He pinned his ears flat back when he kicked for home (耳を絞ってスパート / 耳を絞って加速), in both the 1998 Kyoto Daishoten and the 1998 Kikuka Sho.","source":"https://number.bunshun.jp/articles/-/850127?page=3","param":null},
+      {"text":"As a yearling at Nishiyama Farm in 1996 he was thin-bodied (薄い体つき) and unimpressive to look at, and Japanese Wikipedia says his build was poorly balanced at that time (馬体のバランスが悪く).","source":"https://number.bunshun.jp/articles/-/850369?page=2","param":null},
+      {"text":"As a young horse he was high in the rump, standing higher at the croup than at the withers (お尻が高く).","source":"https://number.bunshun.jp/articles/-/850369?page=2","param":null},
+    ],
+  },
+  // #71 Special Week スペシャルウィーク
+  "special-week": {
+    conf: {barrel: 0.97},
+    run: {earsAtSpeed: -0.25, stride: 1.04},
+    notes: [
+      {"text":"Slim and thin-bodied when young.","source":"https://news.netkeiba.com/?pid=column_view&cid=40362","param":"conf.barrel"},
+      {"text":"In his debut race he pricked his ears and looked around once he hit the front (先頭に立つと耳を立ててキョロキョロ).","source":"https://news.netkeiba.com/?pid=column_view&cid=40362","param":"run.earsAtSpeed"},
+      {"text":"A free-flowing, extended running action (伸びやかな走り), in the columnist's own words.","source":"https://news.netkeiba.com/?pid=column_view&cid=40362","param":"run.stride"},
+      {"text":"Long-legged (脚の長い / 脚長), according to both Take and Shirai.","source":"https://news.netkeiba.com/?pid=column_view&cid=40362","param":null},
+    ],
+  },
   // #73 Admire Vega アドマイヤベガ
   "admire-vega": {
     conf: {bone: 0.92},
@@ -550,6 +607,15 @@ window.QUIRKS = {
       {"text":"Thin pasterns [繋ぎが細い]. On seeing them, her trainer predicted she would never grow much. This indicates fine bone.","source":"https://ja.wikipedia.org/wiki/ハルウララ","param":"conf.bone"},
       {"text":"A very small mare: 397 kg at her debut [体格的には小柄な馬].","source":"https://ja.wikipedia.org/wiki/ハルウララ","param":null},
       {"text":"In races she would suddenly try to pull up just when she looked like getting there [ピタッと、突然に止まろうとする], or stop running in the straight.","source":"https://ja.wikipedia.org/wiki/ハルウララ","param":null},
+    ],
+  },
+  // #75 Meisho Doto メイショウドトウ
+  "meisho-doto": {
+    notes: [
+      {"text":"A muscular, European-type build (欧州産馬らしい筋肉質な馬体).","source":"https://www.famitsu.com/news/202108/11229822.html","param":null},
+      {"text":"A large horse (大型馬) who was somewhat slow to come to hand.","source":"https://www.famitsu.com/news/202108/11229822.html","param":null},
+      {"text":"A big blaze running straight from the forehead down the nose (額から鼻筋に伸びる大流星) on a bright bay coat.","source":"https://uma-furusato.com/column/56599.html","param":null},
+      {"text":"Raced in a menko (メンコ, hood or face mask), which hid his blaze from many fans.","source":"https://www.famitsu.com/news/202108/11229822.html","param":null},
     ],
   },
   // #76 Narita Top Road ナリタトップロード
@@ -590,6 +656,16 @@ window.QUIRKS = {
       {"text":"Pre-race 'tap dance': once saddled he got so wound up that he could not walk normally and jig-jogged as if tap-dancing, so he needed two handlers in the paddock [タップを踏むような歩様 /…","source":"https://number.bunshun.jp/articles/-/852323?page=1","param":null},
       {"text":"In his early career he tended to bolt or drift toward the outside in races [外側への逃避癖].","source":"https://ja.wikipedia.org/wiki/タップダンスシチー","param":null},
       {"text":"Big, imposing frame of over 500 kg [500㌔を超す雄大な馬体].","source":"https://www.yushunweb.jp/story/story61/2508/","param":null},
+    ],
+  },
+  // #81 Agnes Tachyon アグネスタキオン
+  "agnes-tachyon": {
+    run: {stride: 1.04},
+    notes: [
+      {"text":"In his debut, when asked 200 m out, his stride lengthened further as he quickened [ストライドはさらに大きくなり].","source":"https://umanity.jp/keibasapuri/view.php?id=858","param":"run.stride"},
+      {"text":"Described as having an imposing, large frame of about 500 kg at his 2000 debut [500キロの雄大な馬体].","source":"https://umanity.jp/keibasapuri/view.php?id=858","param":null},
+      {"text":"In his debut he lugged or drifted inward while accelerating [内にササるような仕草].","source":"https://umanity.jp/keibasapuri/view.php?id=858","param":null},
+      {"text":"In the heavy-ground 2001 Yayoi Sho he never changed his leading leg [手前を変えることなく] and still won by 5 lengths.","source":"https://ja.wikipedia.org/wiki/アグネスタキオン","param":null},
     ],
   },
   // #82 Believe ビリーヴ
@@ -655,12 +731,29 @@ window.QUIRKS = {
       {"text":"Won the 2003 Tenno Sho (Spring) 'with a stride even more powerful than in the Kikuka Sho' [力強いストライド].","source":"https://jra-van.jp/fun/memorial/1999104693.html","param":null},
     ],
   },
+  // #90 No Reason ノーリーズン
+  "no-reason": {
+    notes: [
+      {"text":"Stallion staff said his foals move softly, like their sire, and that No Reason himself still moved elegantly in the paddock [父親に似た柔らかい動き / 優雅な動き].","source":"https://uma-furusato.com/column/23050.html","param":null},
+      {"text":"At 23, once tacked up for the Soma Nomaoi, he pinned his ears and made a fierce face when people touched him [耳を絞り、キツい顔をする].","source":"https://news.yahoo.co.jp/expert/articles/dd43cca65623009a52d1be7be72bc546639aa6b9","param":null},
+    ],
+  },
   // #91 Symboli Kris S シンボリクリスエス
   "symboli-kris-s": {
     notes: [
       {"text":"A very big, imposing black horse: 540 kg at his debut, towering over his rivals.","source":"https://uma-furi.com/symboli-kris-s/","param":null},
       {"text":"As a three-month-old foal he looked long-legged and gangly [脚の長い、ひょろっとした馬].","source":"https://ja.wikipedia.org/wiki/シンボリクリスエス","param":null},
       {"text":"Wandered and drifted in the straight on right-handed tracks: he lugged in and wavered in the Arima Kinen and veered both ways in the 2003 Takarazuka Kinen, so Fujisawa…","source":"https://ja.wikipedia.org/wiki/シンボリクリスエス","param":null},
+    ],
+  },
+  // #92 Tanino Gimlet タニノギムレット
+  "tanino-gimlet": {
+    run: {stride: 1.06},
+    notes: [
+      {"text":"In the 2002 Derby straight he surged home with big strides [大きなストライドで豪快に伸びた].","source":"https://uma-furusato.com/column/80091.html","param":"run.stride"},
+      {"text":"The stud manager said sturdy, strong muscling is his defining feature, and that he puts on weight easily [丈夫で強い筋肉が特徴].","source":"https://uma-furusato.com/column/80091.html","param":null},
+      {"text":"He has an intimidating face, and his eyes make him look hot-tempered [威圧感のある顔つき / 目つきの感じから気性がキツそう], though staff say he is usually quiet.","source":"https://uma-furusato.com/column/80091.html","param":null},
+      {"text":"A 2006 uma-furusato stud-visit column, in the writer's own words, called him a Brian's Time son with a roomy, relaxed frame and a calm temperament [ゆったりとした馬体].","source":"https://uma-furusato.com/column/33453.html","param":null},
     ],
   },
   // #93 Admire Groove アドマイヤグルーヴ
@@ -679,6 +772,12 @@ window.QUIRKS = {
       {"text":"Teruya Yoshida (Shadai Farm) said Neo Universe's hocks were deeply angled (飛節の折りが深い).","source":"https://ja.wikipedia.org/wiki/ネオユニヴァース","param":null},
     ],
   },
+  // #95 Still in Love スティルインラブ
+  "still-in-love": {
+    notes: [
+      {"text":"Her breeder, on her first foal, said the foal's beautiful body lines and soft, supple look were just like the mother's [体の線が綺麗で、柔らかそうな所が母親そっくり].","source":"http://uma-furusato.com/news/detail/_id_50506","param":null},
+    ],
+  },
   // #96 Zenno Rob Roy ゼンノロブロイ
   "zenno-rob-roy": {
     notes: [
@@ -691,6 +790,13 @@ window.QUIRKS = {
       {"text":"Her eyes were 'sanpaku' (三白眼): white sclera showed around the iris, the same as her damsire Dancing Brave.","source":"https://ja.wikipedia.org/wiki/スイープトウショウ","param":null},
     ],
   },
+  // #98 Air Messiah エアメサイア
+  "air-messiah": {
+    notes: [
+      {"text":"She was slow to respond to the jockey's cue: after Take asked her it took several seconds for her to pick up [反応の遅さ / 瞬時に反応しない] (2005 Rose Stakes review).","source":"http://www2.keibado.ne.jp/keibabook/051003/column.html","param":null},
+      {"text":"Farm staff called her a beautiful mare, the horse equivalent of a beautiful woman [美人な馬].","source":"https://uma-furusato.com/column/33825.html","param":null},
+    ],
+  },
   // #99 Cesario シーザリオ
   "cesario": {
     conf: {hindquarters: 1.06},
@@ -698,11 +804,31 @@ window.QUIRKS = {
       {"text":"Carrot Farm's Kazuki Nagashima described her as having a muscular body that would put a colt to shame (牡馬顔負けの筋肉質な馬体).","source":"https://sportiva.shueisha.co.jp/clm/keiba/keiba/2013/05/22/post_124/index.php","param":"conf.hindquarters"},
     ],
   },
+  // #100 Daring Heart デアリングハート
+  "daring-heart": {
+    notes: [
+      {"text":"A small, light filly: she raced at a body weight in the 410s kg (\"a small body in the 410 kg range\" [410キロ台の小さな馬体]).","source":"https://uma-furusato.com/search_horse/0000750310.html","param":null},
+    ],
+  },
+  // #101 Rhein Kraft ラインクラフト
+  "rhein-kraft": {
+    notes: [
+      {"text":"A temporary head-raising habit while racing in spring 2005.","source":"https://www.radionikkei.jp/keiba_article/news/entry-129368.html","param":null},
+    ],
+  },
   // #103 Kawakami Princess カワカミプリンセス
   "kawakami-princess": {
     notes: [
       {"text":"She was a big, heavy filly. She won the Oaks at 484 kg (馬体重484kg), the second-heaviest Oaks winner after Tesco Gaby (486 kg). Her dam, Takano Secretary, was also large, taking…","source":"https://ja.wikipedia.org/wiki/カワカミプリンセス","param":null},
       {"text":"She raced in a hood (覆面) from her second start, the Kunshiran Sho, because she was sensitive to sound.","source":"https://ja.wikipedia.org/wiki/カワカミプリンセス","param":null},
+    ],
+  },
+  // #104 Aston Machan アストンマーチャン
+  "aston-machan": {
+    run: {stride: 0.9},
+    notes: [
+      {"text":"A pitch runner, short and very quick strides (\"pitch running style\" [ピッチ走法]).","source":"https://www.famitsu.com/news/202210/11278789.html","param":"run.stride"},
+      {"text":"Small but well-fleshed, compact body (\"small but well-fleshed body\" [小柄ながら肉付きのいい馬体]), with a well-shaped face (整った顔立ち).","source":"https://www.famitsu.com/news/202210/11278789.html","param":null},
     ],
   },
   // #105 Daiwa Scarlet ダイワスカーレット
@@ -731,10 +857,24 @@ window.QUIRKS = {
       {"text":"An asymmetric hind action. Trainer Katsuhiko Sumii said she twisted her right hind leg as she brought it forward [右トモをひねりながら前に出していた]. Energy leaked out through that twist, so…","source":"https://news.netkeiba.com/?pid=column_view&cid=43723","param":null},
     ],
   },
+  // #109 Casino Drive カジノドライヴ
+  "casino-drive": {
+    notes: [
+      {"text":"A big, imposing chestnut, well over 500 kg when he arrived at stud in 2011 (\"a chestnut body well over 500 kg\" [500kgを優に超える栗毛色の馬体]).","source":"https://uma-furusato.com/news/59982.html","param":null},
+      {"text":"Jockey Kent Desormeaux singled out his stride after the 2008 Peter Pan Stakes.","source":"https://www.drf.com/news/casino-drive-spices-belmont","param":null},
+    ],
+  },
   // #110 Espoir City エスポワールシチー
   "espoir-city": {
     notes: [
       {"text":"A tall, large-framed horse. When he arrived at stud, breeders called him tall with a striking body [背が高く、すごい馬体だ]. A photo caption describes a large frame that still did not…","source":"https://uma-furusato.com/news/74823.html","param":null},
+    ],
+  },
+  // #111 Smart Falcon スマートファルコン
+  "smart-falcon": {
+    notes: [
+      {"text":"Had a long-standing weakness in the back/loins [腰の弱点] that the stable worked to overcome with careful conditioning.","source":"https://sports.yahoo.co.jp/column/detail/201012300008-spnavi","param":null},
+      {"text":"Keen temperament: he tended to pull hard against the rider [引っ掛かる気性].","source":"https://sports.yahoo.co.jp/column/detail/201012300008-spnavi","param":null},
     ],
   },
   // #112 Buena Vista ブエナビスタ
@@ -833,6 +973,15 @@ window.QUIRKS = {
       {"text":"Former jockey Katsumi Ando said the horse's gait [歩様] was already suspect, slightly irregular, from the first time he rode him at three.","source":"https://en.wikipedia.org/wiki/Win_Variation","param":null},
     ],
   },
+  // #125 Fenomeno フェノーメノ
+  "fenomeno": {
+    run: {stride: 1.07},
+    notes: [
+      {"text":"Big, long-striding action [トビが大きい / 大きなストライド].","source":"https://keiba1.net/fenomeno/","param":"run.stride"},
+      {"text":"Up to age 3 he would idle and wander or drift once he was alone in front in the straight [直線で1頭になると遊んでフラつく].","source":"https://www.radionikkei.jp/keiba_article/news/post_269.html","param":null},
+      {"text":"A big, imposing jet-black frame, close to 500 kg before his debut.","source":"https://gamewith.jp/uma-musume/article/show/495220","param":null},
+    ],
+  },
   // #126 Gentildonna ジェンティルドンナ
   "gentildonna": {
     conf: {chestDepth: 1.07, tuckUp: 0.25},
@@ -867,11 +1016,38 @@ window.QUIRKS = {
       {"text":"Equipment: after losing to Gentildonna throughout the 2012 fillies' Triple Crown, she raced in a hood [メンコ] marked with a large X [バツ印].","source":"https://www.chunichi.co.jp/article/733447","param":null},
     ],
   },
+  // #130 Copano Rickey コパノリッキー
+  "copano-rickey": {
+    conf: {hindquarters: 1.04},
+    notes: [
+      {"text":"Heavily muscled all over in a typical dirt-horse way, not elegant in outline [全身がガッチリと筋肉の鎧].","source":"https://www.famitsu.com/news/202208/19272663.html","param":"conf.hindquarters"},
+      {"text":"A large frame [馬格は大柄], racing at about 530 to 540 kg.","source":"https://www.famitsu.com/news/202208/19272663.html","param":null},
+    ],
+  },
   // #131 Epiphaneia エピファネイア
   "epiphaneia": {
     notes: [
       {"text":"A keen, hard-pulling horse. Japanese Wikipedia says the 2013 Yayoi Sho defeat exposed his problem with settling against an intense forward urge [激しい前進気勢], which his dam Cesario…","source":"https://ja.wikipedia.org/wiki/エピファネイア","param":null},
       {"text":"Yuta Kimiya, manager of Northern Farm Tenei, worked with Epiphaneia during his racing career.","source":"https://news.netkeiba.com/?pid=news_view&no=186765","param":null},
+    ],
+  },
+  // #132 Logotype ロゴタイプ
+  "logotype": {
+    conf: {hindquarters: 1.07},
+    run: {bodyLow: 0.4},
+    notes: [
+      {"text":"Hindquarters looked very large when seen from above before the 2013 Satsuki Sho [上から見たトモの容量が凄く].","source":"https://news.netkeiba.com/?pid=column_view&cid=22992","param":"conf.hindquarters"},
+      {"text":"Worked with a low-centred action on soft going [重心の低いフォーム], in a Miho woodchip workout before his first dirt race (Negishi S, 2015).","source":"https://news.netkeiba.com/?pid=news_view&no=95188","param":"run.bodyLow"},
+      {"text":"Upright, high hooves [蹄が立ち気味 / 蹄に高さがあって], which the paddock analyst 古澤秀和 said suited soft ground (2013 Satsuki Sho and Sapporo Kinen paddock reviews).","source":"https://news.netkeiba.com/?pid=column_view&cid=23005","param":null},
+      {"text":"Long, sloping pasterns [ツナギが長めで寝ている], from the 2013 Derby paddock review.","source":"https://news.netkeiba.com/?pid=column_view&cid=23387","param":null},
+    ],
+  },
+  // #133 Sounds of Earth サウンズオブアース
+  "sounds-of-earth": {
+    run: {bodyLow: 0.4},
+    notes: [
+      {"text":"A 'sinking' footwork when pushed [追われてから沈むようなフットワーク]: he lowered himself as he lengthened.","source":"https://news.netkeiba.com/?pid=column_view&cid=24483","param":"run.bodyLow"},
+      {"text":"At 3 he hung out in the straight because his back and loins were still loose [背中や腰が緩くて外へ張ってしまい] (jockey 浜中俊 after finishing 2nd in the 2014 Kyoto Shimbun Hai).","source":"https://news.netkeiba.com/?pid=news_view&no=86887","param":null},
     ],
   },
   // #134 Cheval Grand シュヴァルグラン
@@ -901,6 +1077,17 @@ window.QUIRKS = {
       {"text":"Several sources describe his hindquarters as loose or unfinished [トモに緩さ].","source":"https://www.nikkei.com/article/DGXMZO17655100U7A610C1000000/","param":null},
     ],
   },
+  // #137 Satono Crown サトノクラウン
+  "satono-crown": {
+    conf: {barrel: 1.04},
+    run: {stride: 1.06},
+    notes: [
+      {"text":"A rounded, compact outline [コロンとした馬], from 細江純子's 2023 Kikuka Sho conformation column comparing Tastiera with his sire.","source":"https://news.netkeiba.com/?pid=column_view&cid=53736","param":"conf.barrel"},
+      {"text":"A big stride [ストライドも大きい], according to jockey Christophe Lemaire at the 2015 Derby joint press conference.","source":"https://news.netkeiba.com/?pid=news_view&no=98717","param":"run.stride"},
+      {"text":"Short-coupled, with a short back [胴の詰まった / 背中は…短め].","source":"https://news.netkeiba.com/?pid=column_view&cid=53736","param":null},
+      {"text":"Looks around at everything [あちこちを見る馬] (Lemaire, 2015) and idles or loses focus once he hits the front [抜け出してからソラを使う（気が散る）] (trainer 堀宣行 after the 2017 Takarazuka Kinen, in Number).","source":"https://news.netkeiba.com/?pid=news_view&no=98717","param":null},
+    ],
+  },
   // #138 Satono Diamond サトノダイヤモンド
   "satono-diamond": {
     run: {stride: 1.07, bodyLow: 0.55},
@@ -923,7 +1110,7 @@ window.QUIRKS = {
       {"text":"Trainer Yasuyuki Tsujino said Kiseki raises his head a little when ridden hard, and that he had always done so.","source":"https://japanracing.jp/_news2021/211224-02.html","param":"run.headCarriage"},
     ],
   },
-  // #141 Almond Eye アーモンドアイ (not in data/horses.js yet)
+  // #141 Almond Eye アーモンドアイ
   "almond-eye": {
     conf: {chestDepth: 1.1},
     run: {hindDrive: 1.2, stride: 1.08, roll: 0.7},
@@ -960,7 +1147,7 @@ window.QUIRKS = {
       {"text":"Pitch-type runner. A stride-pitch blog analysis (Mahmoud, note.com, June 2021) covered all 15 of her races. It compared her 2020 Takarazuka Kinen, 2020 Tenno Sho (Autumn) and…","source":"https://note.com/mahmoud1933/n/nc250e621291c","param":"run.stride"},
     ],
   },
-  // #145 Curren Bouquetd'or カレンブーケドール (not in data/horses.js yet)
+  // #145 Curren Bouquetd'or カレンブーケドール
   "curren-bouquetd-or": {
     conf: {barrel: 1.06, hindquarters: 1.05},
     notes: [
@@ -980,7 +1167,7 @@ window.QUIRKS = {
       {"text":"Forelegs slightly short, so her balance tips a little forward [前脚がやや短いため、重心がやや前傾].","source":"https://www.keibalab.jp/column/focus/350/","param":null},
     ],
   },
-  // #147 Loves Only You ラヴズオンリーユー (not in data/horses.js yet)
+  // #147 Loves Only You ラヴズオンリーユー
   "loves-only-you": {
     run: {headCarriage: 0.3, neckPump: 1.15},
     notes: [
@@ -999,7 +1186,15 @@ window.QUIRKS = {
       {"text":"In one 2020 photo her ears were spread outward in a 'ハ' shape [ハの字に広げた耳].","source":"https://keiba.sponichi.co.jp/news/20200406s00004145300000c","param":null},
     ],
   },
-  // #150 Efforia エフフォーリア
+  // #150 Win Marilyn ウインマリリン
+  "win-marilyn": {
+    conf: {chestDepth: 1.08, hindquarters: 0.97},
+    notes: [
+      {"text":"A deep chest, said to give her the heart and lung capacity for long distances [胸が深く心肺機能の高さで長丁場を走る].","source":"https://news.netkeiba.com/?pid=column_view&cid=49682","param":"conf.chestDepth"},
+      {"text":"Her balance is slightly stronger in front than behind [少し前が強いバランス] (netkeiba conformation check before the 2022 Queen Elizabeth II Cup, 牝5).","source":"https://news.netkeiba.com/?pid=column_view&cid=52053","param":"conf.hindquarters"},
+    ],
+  },
+  // #151 Efforia エフフォーリア
   "efforia": {
     run: {stride: 1.07, hindDrive: 1.08},
     notes: [
@@ -1008,7 +1203,7 @@ window.QUIRKS = {
       {"text":"Long-legged and long-bodied [脚長で胴伸びの良い馬体], per the Carrot Club yearling catalog quoted in Wikipedia.","source":"https://ja.wikipedia.org/wiki/エフフォーリア","param":null},
     ],
   },
-  // #151 Titleholder タイトルホルダー
+  // #152 Titleholder タイトルホルダー
   "titleholder": {
     conf: {chestWidth: 1.06, hindquarters: 1.06, withers: 0.4},
     run: {stride: 1.05},
@@ -1020,7 +1215,7 @@ window.QUIRKS = {
       {"text":"Habitually stood with his forelegs set forward, leaning forward [前肢を前踏み / 前方にせり出すように立っていた].","source":"https://www.sponichi.co.jp/gamble/news/2021/12/21/kiji/20211220s00004000506000c.html","param":null},
     ],
   },
-  // #152 Forever Young フォーエバーヤング
+  // #153 Forever Young フォーエバーヤング
   "forever-young": {
     conf: {crest: 1.3},
     run: {stride: 1.08},
