@@ -1,5 +1,5 @@
-/* The build queue: every real horse behind a character on https://umamusume.jp/character/ (read 2026-10-02:
-   173 characters = 152 real horses + 10 game originals + 11 humans), in generation order (foaling year,
+/* The build queue: every real horse behind a character on https://umamusume.jp/character/ (read 2026-11-30:
+   175 characters = 153 real horses + 10 game originals + 12 humans), in generation order (foaling year,
    oldest first; ties alphabetical). Re-check the official page before each batch: new characters are added.
    [born, English (as printed on the official card), Japanese] — entries already in data/horses.js are "built". */
 window.ROSTER = [
@@ -52,8 +52,10 @@ window.ROSTER = [
   [2013, 'Vivlos', 'ヴィブロス'], [2014, 'Kiseki', 'キセキ'], [2015, 'Almond Eye', 'アーモンドアイ'],
   [2015, 'Blast Onepiece', 'ブラストワンピース'], [2015, 'Lucky Lilac', 'ラッキーライラック'], [2016, 'Chrono Genesis', 'クロノジェネシス'],
   [2016, "Curren Bouquetd'or", 'カレンブーケドール'], [2016, 'Gran Alegria', 'グランアレグリア'], [2016, 'Loves Only You', 'ラヴズオンリーユー'],
-  [2016, 'Marche Lorraine', 'マルシュロレーヌ'], [2017, 'Daring Tact', 'デアリングタクト'], [2018, 'Efforia', 'エフフォーリア'],
+  [2016, 'Marche Lorraine', 'マルシュロレーヌ'], [2017, 'Daring Tact', 'デアリングタクト'], [2017, 'Win Marilyn', 'ウインマリリン'],
+  [2018, 'Efforia', 'エフフォーリア'],
   [2018, 'Titleholder', 'タイトルホルダー'], [2021, 'Forever Young', 'フォーエバーヤング'],
 ];
 // On the page but with no real horse (skipped): game originals Happy Meek, Bitter Glasse, Little Cocon, Venus Paques,
-// Rigantona, Sonon Elfie, Light Hello, Sugar Lights, Tucker Bryne, Yunohana Bloom; and 11 human staff characters.
+// Rigantona, Sonon Elfie, Light Hello, Sugar Lights, Tucker Bryne, Yunohana Bloom; and 12 human characters (staff,
+// reporters, and Azuma 吾妻, the shrine maiden added with Win Marilyn on 24 Oct 2026).
