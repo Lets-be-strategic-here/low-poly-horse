@@ -3428,8 +3428,10 @@ function spawnExtras() {
 /* ----- Race mode (racecourses): the hero races a field of roster racehorses -----
    The hero stays at the origin, so every runner is placed relative to it. A race is a short story told in
    metres behind a virtual leader: out of the gate abreast, settled into running-style order (逃げ in front,
-   追込 at the back) in lanes off the inner rail, then the home straight, where the field fans out across the
-   course and the closers come wide. The story runs at 16 m/s; at a slower gait its clock slows by the same
+   追込 at the back) in lanes off the inner rail, then, off the home turn, fanned out across the course, where
+   the order changes down the straight. The story is where each runner wants to be; the runners are solid, so
+   runRace plays it with bodies that cannot pass through each other (a runner that is shut in waits, eases
+   back or goes round). The story runs at 16 m/s; at a slower gait its clock slows by the same
    factor, so the field keeps its shape. Each runner's gait phase follows the ground it covers (the scroll plus
    its own offset), so its hooves stay planted while it gains or drops back; it turns into its sideways drift.
    The field is 18 runners (the cap colours assume a full field): the hero plus the 17 roster racehorses
@@ -3446,10 +3448,17 @@ const RACE = {
   spacing: 4,      // m nose to nose in one lane
   stall: 1.15,     // m from one gate stall to the next
   split: 0.3,      // m between the gate's two sections (stalls 1-10 and 11-18)
+  long: 3.5,       // m centre to centre that two runners in line need (the model: 3.46 m, stretched nose to tail tip)
+  wide: 0.9,       // m centre to centre that two runners abreast need (the model: 0.70 m across)
+  inside: 0.55,    // m: no runner's centre comes closer to a rail
+  side: 2.3,       // m/s: the fastest a runner moves across the course
+  give: 2.2,       // m/s: how fast a runner eases back, or goes on, to cross behind or ahead of one in its way
+  brake: 2.2,      // per s2, in body lengths along and widths across: the braking that sets the closing speed
+  step: 1 / 60,    // s of story per step of the played race
 };
 const STYLE_GAP = { nige: [0, 2.5], senko: [4, 10], sashi: [11, 18], oikomi: [19, 27] }; // m behind the leader in the back straight
 const STYLE_KICK = { nige: -0.22, senko: 0, sashi: 0.14, oikomi: 0.1 };                 // finishing order bias
-let raceT = 0, raceNo = 0, racePlan = null, raceGate = null, racePost = null;
+let raceT = 0, raceNo = 0, racePlan = null, raceGate = null, racePost = null, raceWidth = 30; // raceWidth: the course, rail to rail (m)
 const _v = V(0, 0);
 const raceOn = () => !!racePlan && state.race && state.loc?.builder === 'track' && ['race', 'gallop'].includes(state.gait);
 
@@ -3479,23 +3488,25 @@ function planRace(entries, seed) {
     e.wob = [0.25 + 0.25 * rnd(), 0.3 + 0.3 * rnd(), rnd() * TAU]; // amplitude (m), rate (rad/s), phase
     e.slow = rnd() < 0.15 ? 1 + 1.5 * rnd() : 0;                    // a slow break costs a length or so
   }
-  const byGap = [...entries].sort((a, b) => a.c - b.c), laneEnd = [];
-  byGap.forEach((e, r) => { // the innermost lane that is clear of the horse ahead in it; abreast, the one ahead is inside
-    e.rank = r;
-    if (e.hero) return;
-    let l = 0;
-    while (laneEnd[l] !== undefined && e.c - laneEnd[l] < RACE.spacing) l++;
-    laneEnd[l] = e.c; e.lane = l;
-  });
+  // Lanes in the back straight. Nobody is asked to cross a runner it is alongside: of two within RACE.spacing of
+  // each other along the course, the one from the inner stall runs inside, and each takes the innermost lane that
+  // allows (two in one lane are at least RACE.spacing apart, so the one behind tucks in once it is clear).
+  const outside = (e, others) => 1 + Math.max(-1, ...others.filter((o) => Math.abs(o.c - e.c) < RACE.spacing).map((o) => o.lane));
+  const field = entries.filter((e) => !e.hero).sort((a, b) => a.number - b.number);
+  field.forEach((e, k) => { e.lane = outside(e, field.slice(0, k)); });
   // The camera watches the hero from the stand side, so nobody runs abreast outside it: in the back straight it
   // sits just outside its row, and off the home turn it comes wide round the field (a front-runner keeps its line).
-  const hero = entries.find((e) => e.hero), fan = byGap.filter((e) => !e.hero);
-  hero.lane = 1 + Math.max(-1, ...fan.filter((e) => Math.abs(e.c - hero.c) < RACE.spacing).map((e) => e.lane));
-  fan.splice(hero.style === 'nige' ? hero.rank : fan.length, 0, hero);
+  const hero = entries.find((e) => e.hero);
+  hero.lane = outside(hero, field);
+  // Off the home turn the field fans out across the course in the order it already runs in, from the rail outward
+  // (lane by lane; in one lane the one in front keeps the inside and the one behind pulls out), so nobody crosses
+  // anybody here either, and every runner has its own strip of ground to make its run in.
+  const across = (a, b) => a.lane - b.lane || a.c - b.c, fan = [...field].sort(across);
+  if (hero.style === 'nige') fan.splice(fan.filter((e) => across(e, hero) < 0).length, 0, hero); else fan.push(hero);
   fan.forEach((e, k) => { e.home = RACE.rail + k * RACE.fan; });
   let f = 0;
   [...entries].sort((a, b) => b.score - a.score).forEach((e, i) => { e.place = i + 1; e.f = f; f += 0.3 + 4 * rnd() * rnd(); });
-  return entries;
+  return runRace(entries);
 }
 
 // Gap behind the virtual leader (m) and distance out from the inner rail (m) at story time t
@@ -3503,21 +3514,122 @@ function raceSpot(e, t) {
   const e1 = smoothstep(0, RACE.settle, t), e2 = smoothstep(RACE.turnIn, RACE.post, t), w = e1 * (1 - e2);
   const gap = lerp(lerp(e.slow * smoothstep(0, 1.5, t), e.c, e1), e.f, e2) + e.wob[0] * Math.sin(e.wob[1] * t + e.wob[2]) * w;
   const gate = stallOut(e.number), back = RACE.rail + e.lane * RACE.lane;
-  const out = lerp(lerp(gate, back, smoothstep(0, 14, t)), e.home, smoothstep(RACE.turnIn - 6, RACE.turnIn + 5, t));
+  // straight out of the stalls until the field has strung out, then in to the lane; fanned out before the order changes
+  const out = lerp(lerp(gate, back, smoothstep(4, 14, t)), e.home, smoothstep(RACE.turnIn - 6, RACE.turnIn + 2, t));
   return [gap, out];
 }
 
-// Everyone's position at story time t: x ahead of the hero, out from the rail; side by side, a soft push apart.
+// The runners are solid, so the story is only where each one wants to be. runRace plays the race in steps of
+// RACE.step, as far as the clock has got (P.play): every runner steers for its story spot at a limited speed and
+// acceleration, and the bodies are kept apart. A body is an ellipse RACE.long by RACE.wide, so two runners touch where
+// (dx / long)^2 + (dz / wide)^2 = 1: one that comes up behind another cannot run through it, it has to get a body
+// to the side first. A runner whose way sideways is shut by one alongside gives way: from behind it eases back and
+// crosses behind the other's tail, from in front it goes on and crosses ahead of its nose. Everyone brakes before
+// touching (closing speed <= sqrt(2 a gap)), so nobody is jolted, and of two in line the one behind gives most.
+// What has been played is kept per runner (e.track: metres ahead of the virtual leader and out from the rail, per
+// step), so the layout stays a lookup by story time: the clock can still be set, slowed or looped, and the same
+// race always runs the same way.
+function runRace(P) {
+  const h = RACE.step, K = Math.ceil(RACE.secs / h) + 12, n = P.length, A = RACE.long, B = RACE.wide, lo = RACE.inside;
+  const arr = () => new Float64Array(n);
+  const s = arr(), o = arr(), vs = arr(), vo = arr(), s0 = arr(), o0 = arr(), ts = arr(), to = arr(), ws = arr(), wo = arr(), aim = arr(), hi = arr();
+  P.forEach((e, i) => { const [g, out] = raceSpot(e, 0); s[i] = -g; o[i] = out; e.track = new Float32Array(2 * (K + 1)); });
+  // the unit vector (nu, nv) from j to i in body lengths and widths, and that distance d (dead level and in line:
+  // the one that wants to be outside goes outside)
+  let nu = 0, nv = 0, d = 0;
+  const apart = (i, j) => {
+    const du = (s[i] - s[j]) / A, dv = (o[i] - o[j]) / B;
+    d = Math.sqrt(du * du + dv * dv);
+    if (d < 1e-6) { nu = 0; nv = to[i] >= to[j] ? 1 : -1; d = 0; } else { nu = du / d; nv = dv / d; }
+  };
+  const behind = (i, j) => (s[i] < s[j] ? 0.75 : 0.25); // i's share of the way given along the course
+  let k = 0; // steps played so far
+  const keep = () => { for (let i = 0; i < n; i++) { P[i].track[2 * k] = s[i]; P[i].track[2 * k + 1] = o[i]; } };
+  keep();
+  const step = () => {
+    const t = k * h;
+    for (let i = 0; i < n; i++) { s0[i] = s[i]; o0[i] = o[i]; }
+    // the story a step from now, and the speed it asks for: its own motion plus closing the distance to it
+    for (let i = 0; i < n; i++) {
+      const [g0, out0] = raceSpot(P[i], t), [g1, out1] = raceSpot(P[i], t + h);
+      ts[i] = -g1; to[i] = out1; hi[i] = Math.max(raceWidth - lo, out1);
+      ws[i] = (g0 - g1) / h; wo[i] = (out1 - out0) / h; aim[i] = out1;
+    }
+    for (let i = 0; i < n; i++) {
+      // passing: the nearest runner just ahead in the same line, whose story spot is behind this one's, is gone
+      // round: pull out a body's width, on the side this runner is already on (the outside from dead behind)
+      let d0 = A + 1;
+      for (let j = 0; j < n; j++) {
+        const ds = s[j] - s[i];
+        if (j === i || ds <= 0 || ds >= d0 || Math.abs(o[j] - o[i]) >= B || ts[i] - ts[j] < 0.5) continue;
+        const side = o[i] - o[j] < -0.1 && o[j] - B - 0.15 >= lo ? -1 : 1;
+        d0 = ds; aim[i] = o[j] + side * (B + 0.15); wo[i] = 0;
+      }
+      wo[i] = clamp(wo[i] + (aim[i] - o[i]) / 0.6, -RACE.side, RACE.side);
+    }
+    for (let i = 0; i < n; i++) {
+      // giving way: is a runner alongside in the way of the move sideways, within a second? The one whose story spot
+      // is ahead goes on and crosses in front; the other eases back and crosses behind
+      const want = aim[i] - o[i], dir = Math.sign(want);
+      let hold = 0, give = 0;
+      if (Math.abs(want) > 0.25) for (let j = 0; j < n; j++) {
+        if (j === i) continue;
+        const lat = (o[j] - o[i]) * dir, ds = s[j] - s[i], near = 1 - smoothstep(A, A + 0.6, Math.abs(ds)), closing = (wo[i] - vo[j]) * dir;
+        if (lat <= 0 || near <= hold || closing < 0.15 || lat - B > closing) continue;
+        hold = near;
+        give = (Math.abs(ts[i] - ts[j]) > 0.5 ? ts[i] < ts[j] : Math.abs(ds) > 0.05 ? ds > 0 : i > j) ? -1 : 1;
+      }
+      const err = ts[i] - s[i];
+      ws[i] = clamp(ws[i] + lerp(err / 0.8, give * RACE.give, hold), -6, 6);
+      vs[i] += clamp(ws[i] - vs[i], -8 * h, 8 * h);
+      vo[i] += clamp(wo[i] - vo[i], -3 * h, 3 * h);
+    }
+    // braking: no pair closes faster than it can stop in the room it has, and nobody runs at a rail
+    for (let it = 0; it < 3; it++) {
+      for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+        if (Math.abs(s[i] - s[j]) > 3 * A || Math.abs(o[i] - o[j]) > 3 * B) continue;
+        apart(i, j);
+        const over = -(((vs[i] - vs[j]) / A) * nu + ((vo[i] - vo[j]) / B) * nv) - Math.sqrt(2 * RACE.brake * Math.max(d - 1, 0));
+        if (over <= 0) continue;
+        const wi = behind(i, j);
+        vs[i] += A * over * nu * wi; vs[j] -= A * over * nu * (1 - wi);
+        vo[i] += (B * over * nv) / 2; vo[j] -= (B * over * nv) / 2;
+      }
+      for (let i = 0; i < n; i++) vo[i] = clamp(vo[i], -Math.sqrt(6 * Math.max(o[i] - lo, 0)), Math.sqrt(6 * Math.max(hi[i] - o[i], 0)));
+    }
+    for (let i = 0; i < n; i++) { s[i] += vs[i] * h; o[i] += vo[i] * h; }
+    // and whatever still overlaps is moved apart
+    for (let it = 0; it < 4; it++) {
+      for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+        if (Math.abs(s[i] - s[j]) > A || Math.abs(o[i] - o[j]) > B) continue;
+        apart(i, j);
+        if (d >= 1) continue;
+        const wi = behind(i, j), pen = 1 - d;
+        s[i] += A * pen * nu * wi; s[j] -= A * pen * nu * (1 - wi);
+        o[i] += (B * pen * nv) / 2; o[j] -= (B * pen * nv) / 2;
+      }
+      for (let i = 0; i < n; i++) o[i] = clamp(o[i], lo, hi[i]);
+    }
+    for (let i = 0; i < n; i++) { vs[i] = (s[i] - s0[i]) / h; vo[i] = (o[i] - o0[i]) / h; }
+    k++; keep();
+  };
+  P.play = (steps) => { while (k < Math.min(steps, K)) step(); };
+  return P;
+}
+
+// A runner's place at story time t, from its track (played that far): c = 0 metres ahead of the virtual leader,
+// c = 1 out from the rail
+function raceAt(e, t, c) {
+  const k = clamp(t / RACE.step, 0, e.track.length / 2 - 1.001), k0 = Math.floor(k);
+  return lerp(e.track[2 * k0 + c], e.track[2 * k0 + 2 + c], k - k0);
+}
+
+// Everyone's position at story time t: x ahead of the hero, out from the rail
 function raceLayout(t) {
-  const P = racePlan, spots = P.map((e) => raceSpot(e, t)), hero = spots[0];
-  const xs = spots.map(([g]) => hero[0] - g), outs = spots.map(([, o]) => o);
-  for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {
-    const dx = Math.abs(xs[i] - xs[j]), dz = outs[i] - outs[j];
-    if (dx > 2.8 || Math.abs(dz) > 0.95) continue;
-    const push = ((0.95 - Math.abs(dz)) / 2) * (1 - smoothstep(2.1, 2.8, dx)) * (dz < 0 ? -1 : 1);
-    outs[i] += push; outs[j] -= push;
-  }
-  return { xs, outs };
+  const P = racePlan;
+  P.play(Math.floor(Math.max(0, t) / RACE.step) + 1);
+  const s0 = raceAt(P[0], t, 0);
+  return { xs: P.map((e) => raceAt(e, t, 0) - s0), outs: P.map((e) => raceAt(e, t, 1)) };
 }
 
 function spawnField() {
@@ -3537,6 +3649,7 @@ function spawnField() {
     entries.push(e);
     extras.push({ mode: 'field', rigs: [r], entry: e, phase: (number * 0.61) % 1 });
   }
+  raceWidth = trackLayout(loc).turfW;
   racePlan = planRace(entries, 101 + raceNo);
   if (!raceGate) { raceGate = buildGate(world.S, loc); racePost = buildPost(); }
   world.group.add(raceGate, racePost);
@@ -3644,8 +3757,8 @@ function updateRace(p, scroll, under, y0) {
   for (const ex of extras) if (ex.mode === 'field') ex.rigs[0].root.visible = on;
   if (!on) { world.group.position.z = 0; rig.root.rotation.y = 0; raceHud(''); return; }
   if (raceT >= RACE.secs) { raceT %= RACE.secs; raceNo++; racePlan = planRace(racePlan, 101 + raceNo); }
-  const t = raceT, now = raceLayout(t), soon = raceLayout(t + 0.05); // heading: into the drift over the next 0.05 s
-  const heading = (i) => -Math.atan2(S * (soon.outs[i] - now.outs[i]), RACE.speed * 0.05 + soon.xs[i] - now.xs[i]);
+  const t = raceT, now = raceLayout(t), was = raceLayout(t - 0.1), soon = raceLayout(t + 0.1); // heading: along the path over 0.2 s
+  const heading = (i) => -Math.atan2(S * (soon.outs[i] - was.outs[i]), RACE.speed * 0.2 + soon.xs[i] - was.xs[i]);
   const heroOut = inner + now.outs[0], push = 0.22 * smoothstep(RACE.turnIn + 3, RACE.turnIn + 8, t) * (1 - smoothstep(RACE.post + 0.5, RACE.post + 3, t));
   rig.push = push;
   for (const e of racePlan) if (!e.hero) e.rig.push = push * (0.8 + 0.4 * ((e.number * 0.37) % 1));
