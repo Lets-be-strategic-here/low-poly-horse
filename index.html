@@ -3202,12 +3202,12 @@ let loopPhase = 0, playing = true, speed = 1;
 // rider in a dark vest and a blue jockey's helmet (JRA helmet colours: jockeys blue).
 function jockeyFor(h, loc) {
   if (loc.builder === 'hill') return { training: true, vest: '#2a3340', cap: '#2a4fb8' };
-  return { silks: parseSilks(h.silks), cap: BRACKET_CAP[(bracketOf(h.saddleNumber) ?? 1) - 1] };
+  return { silks: parseSilks(h.silks), cap: BRACKET_CAP[(bracketOf(numberAt(h, loc), fieldSize(loc)) ?? 1) - 1] };
 }
 
 function saddleFor(h, loc) {
   const c = { cloth: '#3a2a96', ink: '#ffffff', ...(loc.saddleCloth ?? {}) };
-  return { ...c, number: c.numbered === false ? null : h.saddleNumber ?? null, label: h.jp }; // training cloths carry no race number
+  return { ...c, number: c.numbered === false ? null : numberAt(h, loc), label: h.jp }; // training cloths carry no race number
 }
 
 // Owner's silks (勝負服) from the JRA notation in `silks.desc`, e.g. 「黄、青一本輪、袖青」: body colour, then the pattern on
@@ -3287,7 +3287,21 @@ const RUN_CONTROLS = [
 ];
 const ctlDefault = (min) => (min <= 0 ? 0 : 1);
 const BRACKET_CAP = ['#f4f4f0', '#151515', '#d22630', '#1f4fb4', '#f5d000', '#1f8a3c', '#f08020', '#f080c0'];
-const bracketOf = (n) => (n == null ? null : n <= 12 ? Math.ceil(n / 2) : n <= 15 ? 7 : 8);
+// The bracket (枠) of horse number n in a field of N, by JRA's rule: up to 8 runners one bracket each; with more,
+// every bracket takes N / 8 runners and the outermost brackets take the ones left over (18 runners: 7 and 8 take three).
+const bracketOf = (n, N = 18) => {
+  if (n == null) return null;
+  if (N <= 8) return Math.min(n, 8);
+  const q = Math.floor(N / 8), r = N % 8, cut = (8 - r) * q;
+  return n <= cut ? Math.ceil(n / q) : Math.min(8, 8 - r + Math.ceil((n - cut) / (q + 1)));
+};
+// The full gate on a racecourse (`facts.maxRunners`: { turf, dirt }, researched; 18 where it is not known), and the
+// number a horse wears there: its signature number, or the highest one the course has.
+const fieldSize = (loc) => {
+  const m = loc?.builder === 'track' ? loc.facts?.maxRunners : null, dirt = loc?.dirtOnly || loc?.innerTurf;
+  return clamp(Math.round((m ? (dirt ? m.dirt ?? m.turf : m.turf ?? m.dirt) : 18) ?? 18), 8, 18);
+};
+const numberAt = (h, loc) => (h.saddleNumber == null ? null : Math.min(h.saddleNumber, fieldSize(loc)));
 
 // Conformation from the profile: explicit `conf` wins; otherwise a gentle default from `size.build`.
 const BUILD_CONF = { rangy: { neck: 1.04 }, tall: { neck: 1.03 }, compact: { neck: 0.97 }, heavy: { neck: 0.98, crest: 1.1 } };
@@ -3434,8 +3448,9 @@ function spawnExtras() {
    back or goes round). The story runs at 16 m/s; at a slower gait its clock slows by the same
    factor, so the field keeps its shape. Each runner's gait phase follows the ground it covers (the scroll plus
    its own offset), so its hooves stay planted while it gains or drops back; it turns into its sideways drift.
-   The field is 18 runners (the cap colours assume a full field): the hero plus the 17 roster racehorses
-   foaled closest to it, each in its own silks, gear and coat, numbered round the hero's own number. */
+   The field is the course's full gate (18 at Tokyo, 12 at Kanazawa: `facts.maxRunners`, 18 where it is not known):
+   the hero plus the roster racehorses foaled closest to it, each in its own silks, gear and coat, numbered round
+   the hero's own number, with caps in the bracket colours of a field that size. */
 const RACE = {
   secs: 52,        // one race, start to restart (s of story at 16 m/s)
   settle: 8,       // out of the gate and into running-style order
@@ -3459,12 +3474,14 @@ const RACE = {
 const STYLE_GAP = { nige: [0, 2.5], senko: [4, 10], sashi: [11, 18], oikomi: [19, 27] }; // m behind the leader in the back straight
 const STYLE_KICK = { nige: -0.22, senko: 0, sashi: 0.14, oikomi: 0.1 };                 // finishing order bias
 let raceT = 0, raceNo = 0, racePlan = null, raceGate = null, racePost = null, raceWidth = 30; // raceWidth: the course, rail to rail (m)
+let raceN = 18, raceFirst = 10; // runners in the field, and stalls in the gate's first section (the rest are in the second)
+const setField = (n) => { raceN = n; raceFirst = n > 16 ? 10 : n > 12 ? Math.ceil(n / 2) : n; };
 const _v = V(0, 0);
 const raceOn = () => !!racePlan && state.race && state.loc?.builder === 'track' && ['race', 'gallop'].includes(state.gait);
 
-// 17 roster racehorses nearest the hero by foaling year; numbers 1-18 dealt round the hero's own number
+// The roster racehorses nearest the hero by foaling year (one fewer than the field); the numbers dealt round the hero's own
 function raceField(hero) {
-  const N = 18, mine = clamp(hero.saddleNumber ?? 1, 1, N), born = hero.born ?? 2000;
+  const N = raceN, mine = clamp(hero.saddleNumber ?? 1, 1, N), born = hero.born ?? 2000;
   const pool = ROSTER.filter((h) => h.silks && h.id !== hero.id)
     .sort((a, b) => Math.abs((a.born ?? 2000) - born) - Math.abs((b.born ?? 2000) - born) || a.en.localeCompare(b.en))
     .slice(0, N - 1);
@@ -3641,11 +3658,12 @@ function raceLayout(t) {
 
 function spawnField() {
   const loc = state.loc, hero = state.horse;
-  const entries = [{ h: hero, number: clamp(hero.saddleNumber ?? 1, 1, 18), hero: true }];
+  setField(fieldSize(loc));
+  const entries = [{ h: hero, number: clamp(hero.saddleNumber ?? 1, 1, raceN), hero: true }];
   for (const { h, number } of raceField(hero)) {
     const look = lookFor(h, {}, loc);
     if (look.saddle) look.saddle = { ...look.saddle, number };
-    if (look.jockey) look.jockey = { ...look.jockey, cap: BRACKET_CAP[bracketOf(number) - 1] };
+    if (look.jockey) look.jockey = { ...look.jockey, cap: BRACKET_CAP[bracketOf(number, raceN) - 1] };
     const r = buildHorse(look, 1000 + number * 37);
     r.phaseOffset = (number * 0.37) % 1;
     r.root.traverse((o) => { o.castShadow = false; }); // outside the shadow map: a soft blob instead
@@ -3662,13 +3680,15 @@ function spawnField() {
   world.group.add(raceGate, racePost);
 }
 
-// The starting gate (発馬機), JRA's JSS40 as photographed: 18 stalls in two towed sections (1-10 and 11-18), stall 1
+// The starting gate (発馬機), JRA's JSS40 as photographed: 18 stalls in two towed sections (1-10 and 11-18; a smaller
+// field gets a stall each: one section up to 12, two halves up to 16), stall 1
 // on the inner rail. White aluminium posts, grey padded partitions and doors (the front ones flung open), a green
 // truss over the top carrying yellow number plates, and a white sign band with the course's name on top.
 // Sizes are read off photos against the tractor (no published spec): stalls ~1.15 m apart, the truss ~4.3 m up.
-const stallOut = (n) => RACE.rail + (n - 1) * RACE.stall + (n > 10 ? RACE.split : 0); // stall n's centre, m off the rail
+const stallOut = (n) => RACE.rail + (n - 1) * RACE.stall + (n > raceFirst ? RACE.split : 0); // stall n's centre, m off the rail
 function buildGate(S, loc) {
-  const rnd = mulberry32(18), N = 18, L = 2.9, TOP = 4.3, geos = [];
+  const rnd = mulberry32(18), N = raceN, F = raceFirst, L = 2.9, TOP = 4.3, geos = [];
+  const sections = F < N ? [[1, F], [F + 1, N]] : [[1, N]];
   const box = (w, h, d, x, y, z, color, ry = 0) => {
     const g = new THREE.BoxGeometry(w, h, d);
     if (ry) g.rotateY(ry);
@@ -3679,7 +3699,7 @@ function buildGate(S, loc) {
   const half = RACE.stall / 2, z0 = stallOut(1) - half, z1 = stallOut(N) + half;
   const walls = [];
   for (let n = 1; n <= N + 1; n++) walls.push(n <= N ? stallOut(n) - half : z1);
-  walls.push(stallOut(11) - half - RACE.split); // the end wall of the first section
+  if (F < N) walls.push(stallOut(F + 1) - half - RACE.split); // the end wall of the first section
   for (const z of walls) {
     for (const x of [L / 2, -L / 2]) box(0.1, TOP, 0.1, x, TOP / 2, z, POST);      // posts, front and back
     box(L, 1.0, 0.09, 0, 0.95, z, PAD);                                            // padded partition
@@ -3691,7 +3711,7 @@ function buildGate(S, loc) {
     for (const side of [-1, 1]) box(w, 1.4, 0.05, L / 2 + w * 0.47, 1.05, z + side * (half - 0.05 - w * 0.17), PAD, side * S * 0.35);
     box(0.06, 1.4, RACE.stall - 0.14, -L / 2, 1.05, z, PAD);
   }
-  for (const [a, b] of [[z0, stallOut(10) + half], [stallOut(11) - half, z1]]) { // each section's truss and wheels
+  for (const [a, b] of sections.map(([n0, n1]) => [stallOut(n0) - half, stallOut(n1) + half])) { // each section's truss and wheels
     const mid = (a + b) / 2, span = b - a + 0.1;
     for (const x of [L / 2, -L / 2]) {
       box(0.18, 0.18, span, x, TOP - 0.62, mid, GREEN);
@@ -3731,7 +3751,7 @@ function buildGate(S, loc) {
   face(TOP + 0.15, 0.8, (g, u, k, H) => { // the course's name in white on dark green boxes, one per section
     const name = (loc.en ?? '').replace(/\s*\(.*\)/, '').toUpperCase();
     g.font = `700 ${Math.round(H * 0.42)}px system-ui, sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
-    for (const [a, b] of [[stallOut(1), stallOut(10)], [stallOut(11), stallOut(N)]]) {
+    for (const [a, b] of sections.map(([n0, n1]) => [stallOut(n0), stallOut(n1)])) {
       const c = (u(a) + u(b)) / 2, w = Math.abs(u(b) - u(a)) * 0.7;
       g.fillStyle = '#1e6b45'; g.fillRect(c - w / 2, H * 0.14, w, H * 0.72);
       g.fillStyle = '#f4f6f4'; g.fillText(name, c, H * 0.52, w * 0.92);
