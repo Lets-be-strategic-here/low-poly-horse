@@ -4020,12 +4020,82 @@ function syncTitle() {
 
 function writeHash() {
   if (!state.horse || !state.loc) return;
-  const q = new URLSearchParams({ h: state.horse.id, l: state.loc.id, g: state.gait, ...(state.race ? { race: 1 } : {}) });
-  try { history.replaceState(null, '', `#${q}`); } catch { /* sandboxed previews may refuse */ }
+  const q = new URLSearchParams({ h: state.horse.id, l: state.loc.id, g: state.gait, ...(state.race ? { race: 1 } : {}) }), c = customToHash(state.custom);
+  try { history.replaceState(null, '', `#${q}${c ? `&c=${c}` : ''}`); } catch { /* sandboxed previews may refuse */ }
 }
 function readHash() {
   const q = new URLSearchParams(location.hash.slice(1));
-  return { h: q.get('h'), l: q.get('l'), g: q.get('g'), race: q.get('race') === '1' };
+  return { h: q.get('h'), l: q.get('l'), g: q.get('g'), race: q.get('race') === '1', custom: customFromHash(q.get('c')) };
+}
+
+// The viewer's overrides (state.custom) travel in the hash as `c`: name:value pairs in the panel's own terms, e.g.
+// c=coat:kuri,face:blaze,LF:sock,height:170,neck:1.1,headCarriage:-0.5 (colours as 6 hex digits, null as an empty
+// value). The nulls a control always writes along with a value (a coat swatch clears the colour pickers, the mane
+// picker the tail colour, the weight slider the profile's weight range) are implied, not written. `c` comes from a
+// URL, so it is read strictly: only these names, each with a value its control can produce (a number on the slider's
+// own range and step, one of the select's options, a colour); anything else, a repeated name or more than C_MAX
+// characters, and the whole of `c` is ignored. Values only ever reach state.custom.
+const C_MAX = 1024;
+const C_FIELDS = (() => {
+  const fields = new Map(), num4 = /^-?\d{1,4}(\.\d{1,4})?$/;
+  const oneOf = (table) => ({ parse: (s) => (Object.hasOwn(table, s) ? s : undefined), fmt: (v) => String(v) });
+  const onStep = (v, min, step) => Math.abs((v - min) / step - Math.round((v - min) / step)) < 1e-6;
+  const range = (min, max, step) => ({ parse: (s) => (num4.test(s) && +s >= min && +s <= max && onStep(+s, min, step) ? +s : undefined), fmt: (v) => String(+(+v).toFixed(4)) });
+  const slider = (id) => range(+$(id).min, +$(id).max, +$(id).step);
+  const colour = { parse: (s) => (s === '' ? null : /^[0-9a-f]{6}$/i.test(s) ? `#${s.toLowerCase()}` : undefined), fmt: (v) => (v == null ? '' : String(v).replace(/^#/, '')) };
+  const flag = { parse: (s) => (s === '1' ? true : s === '0' ? false : undefined), fmt: (v) => (v ? '1' : '0') };
+  const nullOnly = { parse: (s) => (s === '' ? null : undefined), fmt: () => '' };
+  const add = (name, path, kind, implies = []) => fields.set(name, { name, path, implies, ...kind });
+  add('coat', ['coat', 'key'], oneOf(COATS), ['coatHex', 'mane', 'tail', 'pointsHex']);
+  add('greyness', ['coat', 'greyness'], slider('greyness'));
+  add('dapple', ['coat', 'dapple'], slider('dapple'));
+  add('coatHex', ['coat', 'coatHex'], colour);
+  add('mane', ['coat', 'mane'], colour, ['tail']);
+  add('tail', ['coat', 'tail'], colour);
+  add('pointsHex', ['coat', 'pointsHex'], colour);
+  add('face', ['face'], oneOf(MARKS));
+  for (const id of ['LF', 'RF', 'LH', 'RH']) add(id, ['legs', id], oneOf(LEG_MARKS));
+  add('height', ['size', 'withersCm'], slider('withers'));
+  add('weight', ['size', 'typicalKg'], slider('weight'), ['weightKg']);
+  add('weightKg', ['size', 'weightKg'], nullOnly);
+  add('maneLen', ['maneLen'], slider('maneLen'));
+  add('tailLen', ['tailLen'], slider('tailLen'));
+  add('gearOff', ['gearOff'], flag);
+  add('noRider', ['noRider'], flag);
+  for (const [group, table] of [['conf', CONF_CONTROLS], ['run', RUN_CONTROLS]]) {
+    for (const [key, , min, max, step] of table) add(fields.has(key) ? `${group}.${key}` : key, [group, key], range(min, max, step));
+  }
+  return fields;
+})();
+const cGet = (o, [g, k]) => (k === undefined ? o?.[g] : o?.[g]?.[k]);
+function customToHash(custom = {}) {
+  const has = (name) => cGet(custom, C_FIELDS.get(name).path) != null;
+  const out = [];
+  for (const f of C_FIELDS.values()) {
+    const v = cGet(custom, f.path);
+    if (v === undefined) continue;
+    if (v === null && [...C_FIELDS.values()].some((g) => g.implies.includes(f.name) && has(g.name))) continue; // implied
+    const s = f.fmt(v);
+    if (f.parse(s) !== undefined) out.push(`${f.name}:${s}`); // write only what reads back
+  }
+  return out.join(',');
+}
+function customFromHash(c) {
+  if (typeof c !== 'string' || !c || c.length > C_MAX) return {};
+  try {
+    const vals = new Map();
+    for (const part of c.split(',')) {
+      const i = part.indexOf(':'), f = i > 0 ? C_FIELDS.get(part.slice(0, i)) : undefined;
+      if (!f || vals.has(f)) return {};
+      const v = f.parse(part.slice(i + 1));
+      if (v === undefined) return {};
+      vals.set(f, v);
+    }
+    const out = {}, put = ([g, k], v) => { if (k === undefined) out[g] = v; else (out[g] ??= {})[k] = v; };
+    for (const [f, v] of vals) if (v != null) for (const n of f.implies) put(C_FIELDS.get(n).path, null);
+    for (const [f, v] of vals) put(f.path, v);
+    return out;
+  } catch { return {}; }
 }
 
 // ----- panel: pickers, the horse's card, coat / markings / build controls -----
@@ -4193,6 +4263,7 @@ panelBtn.setAttribute('aria-expanded', String(!panelEl.hidden));
 panelBtn.classList.toggle('on', !panelEl.hidden);
 const init = readHash();
 state.horse = HORSE_LIST.find((h) => h.id === init.h) ?? HORSE_LIST[0];
+state.custom = init.custom; // a shared customized horse (`c`), or {}
 state.race = init.race;
 rig = buildHorse(currentLook()); // sized first: the world's stride count depends on the horse's scale
 rig.tackKey = tackKey();

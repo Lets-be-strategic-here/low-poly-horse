@@ -159,7 +159,7 @@ is kept for history.
 - ~~Dapples~~ (done in B2); roan and flea-bitten (age-greying) patterns.
 - Flaxen mane toggle (today: a `coat.mane` hex, as on Gold City).
 - Lighter muzzle and flank (soft-tan) for 青鹿毛.
-- Share a customized horse through the URL hash; today the hash stores the horse, location and gait, not the overrides.
+- ~~Share a customized horse through the URL hash.~~ Done (November 2026): the hash's `c` parameter carries the panel's overrides (see the README's Controls).
 - `recolor()` without rebuilding the geometry.
 
 ## Part customization

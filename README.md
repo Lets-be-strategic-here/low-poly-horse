@@ -44,7 +44,7 @@ A low-poly 3D horse built with Three.js from primitive geometry. It walks or gal
 - Drag to orbit, scroll to zoom. Space or ▶ plays and pauses; the slider sets speed from 0.25× to 2×.
 - **Walk / Trot / Canter / Gallop / Race** switches gait. **Side, ¾, Front, Far** set camera presets; at a racecourse, Far looks across from the infield side. **Field** (racecourses) runs a race against a field of 17. **Wire** shows a wireframe.
 - **Horse** opens the panel with the horse and location pickers, the horse's info card and the customization controls.
-- The URL hash stores the horse, location, gait and race mode, for example `#h=symboli-rudolf&l=tokyo&g=race&race=1`.
+- The URL hash stores the horse, location, gait and race mode, for example `#h=symboli-rudolf&l=tokyo&g=race&race=1`. A customized horse adds `c`, the panel's overrides as `name:value` pairs (colours as 6 hex digits), for example `&c=coat:kuri,face:blaze,LF:sock,height:170,neck:1.1`; the link opens with the same look. A `c` that doesn't parse, or holds a name or value the panel can't produce, is ignored as a whole.
 
 ## Files
 
