@@ -174,7 +174,7 @@
     <button data-view="side">Side</button><button data-view="three-quarter">3/4</button><button data-view="front">Front</button><button data-view="far" title="From the far side (the infield at a racetrack)">Far</button>
   </div>
   <div class="sep"></div>
-  <button id="fieldBtn" aria-pressed="false" title="Race against a field of 17 roster horses (racecourses)">Field</button>
+  <button id="fieldBtn" aria-pressed="false" title="Race against a full field of roster horses (racecourses)">Field</button>
   <button id="wire" aria-pressed="false" title="Show the horse's polygons">Wire</button>
   <button id="panelBtn" aria-expanded="false" aria-controls="panel" title="Horse, location and customization">Horse</button>
 </div>
@@ -3214,10 +3214,13 @@ function saddleFor(h, loc) {
 // the body, then the sleeves (X袖 = sleeves of colour X, 袖X一本輪 = a hoop of X on the sleeves). Colour words are matched to
 // the nearest of the researched `silks.colors`; without a JRA string the body is colors[0] and the sleeves colors[1].
 const SILK_WORDS = [['水色', '#6ec6ea'], ['薄紫', '#b49bd3'], ['海老', '#8a2a3a'], ['えんじ', '#8a2030'], ['桃', '#f080c0'], ['紫', '#6a3a9a'], ['赤', '#d22630'], ['青', '#1f4fb4'], ['黄', '#f5d000'], ['緑', '#1f8a3c'], ['白', '#f4f4f0'], ['黒', '#151515'], ['茶', '#7a4a2a'], ['鼠', '#8a8a8a'], ['灰', '#8a8a8a'], ['橙', '#f08020']];
-const SILK_PATTERNS = [['十字襷', 'cross'], ['襷', 'sash'], ['山形一文字', 'chevronBand'], ['山形', 'chevron'], ['菱山形', 'chevron'], ['一文字', 'band'], ['縦縞', 'stripes'], ['格子', 'checks'], ['元禄', 'checks'], ['鋸歯形', 'sawtooth'], ['玉霰', 'spots'], ['銭形', 'spots'], ['星', 'stars'], ['菱形', 'diamonds'], ['蛇目', 'ring'], ['段', 'bands'], ['輪', 'hoops']];
+const SILK_PATTERNS = [['十字襷', 'cross'], ['襷', 'sash'], ['山形一文字', 'chevronBand'], ['山形', 'chevron'], ['菱山形', 'chevron'], ['一文字', 'band'], ['縦縞', 'stripes'], ['格子', 'checks'], ['元禄', 'checks'], ['鋸歯形', 'sawtooth'], ['玉霰', 'spots'], ['銭形', 'spots'], ['星', 'stars'], ['菱形', 'diamonds'], ['ダイヤモンド', 'diamonds'], ['蛇目', 'ring'], ['段', 'bands'], ['輪', 'hoops']];
 function parseSilks(silks) {
   const cols = (silks?.colors ?? ['#f4f4f0']).map(colorOf);
-  const near = (hexv) => { const c = colorOf(hexv); let best = null, bd = 1e9; for (const k of cols) { const d = (k.r - c.r) ** 2 + (k.g - c.g) ** 2 + (k.b - c.b) ** 2; if (d < bd) { bd = d; best = k; } } return bd < 0.18 ? best.clone() : c; };
+  // a colour word snaps to the nearest researched colour; the distance is taken in sRGB (in linear light the dark
+  // colours bunch together: brown sat nearer to black than to the researched brown, and Kitasan Black lost his hoops)
+  const srgb = (k) => k.getRGB({}, THREE.SRGBColorSpace);
+  const near = (hexv) => { const c = colorOf(hexv), p = srgb(c); let best = null, bd = 1e9; for (const k of cols) { const q = srgb(k), d = (q.r - p.r) ** 2 + (q.g - p.g) ** 2 + (q.b - p.b) ** 2; if (d < bd) { bd = d; best = k; } } return bd < 0.25 ? best.clone() : c; };
   const colourIn = (t) => { for (const [w, h] of SILK_WORDS) { const i = t.indexOf(w); if (i >= 0) return { c: near(h), i, w }; } return null; };
   const patternIn = (t) => {
     for (const [w, kind] of SILK_PATTERNS) if (t.includes(w)) {
@@ -3253,7 +3256,7 @@ function parseSilks(silks) {
   }
   return out;
 }
-// JRA cap colours follow the gate bracket (枠); with the field size unknown, a full 18-runner field is assumed.
+// JRA cap colours follow the gate bracket (枠), which depends on the field size (bracketOf below).
 // Build (look.conf) and running-style (look.run) controls: [key, label, min, max, step, hint]. The average Thoroughbred
 // is 1 for a scale, 0 for a centred or one-sided range (ctlDefault).
 const CONF_CONTROLS = [
@@ -3299,9 +3302,10 @@ const bracketOf = (n, N = 18) => {
 // number a horse wears there: its signature number, or the highest one the course has.
 const fieldSize = (loc) => {
   const m = loc?.builder === 'track' ? loc.facts?.maxRunners : null, dirt = loc?.dirtOnly || loc?.innerTurf;
-  return clamp(Math.round((m ? (dirt ? m.dirt ?? m.turf : m.turf ?? m.dirt) : 18) ?? 18), 8, 18);
+  const n = Math.round(Number(m ? (dirt ? m.dirt ?? m.turf : m.turf ?? m.dirt) : 18));
+  return Number.isFinite(n) && n > 0 ? clamp(n, 8, 18) : 18;
 };
-const numberAt = (h, loc) => (h.saddleNumber == null ? null : Math.min(h.saddleNumber, fieldSize(loc)));
+const numberAt = (h, loc) => (h.saddleNumber == null ? null : clamp(h.saddleNumber, 1, fieldSize(loc)));
 
 // Conformation from the profile: explicit `conf` wins; otherwise a gentle default from `size.build`.
 const BUILD_CONF = { rangy: { neck: 1.04 }, tall: { neck: 1.03 }, compact: { neck: 0.97 }, heavy: { neck: 0.98, crest: 1.1 } };
@@ -3462,7 +3466,7 @@ const RACE = {
   rail: 0.9,       // m from the inner rail to the first lane
   spacing: 4,      // m nose to nose in one lane
   stall: 1.15,     // m from one gate stall to the next
-  split: 0.3,      // m between the gate's two sections (stalls 1-10 and 11-18)
+  split: 0.3,      // m between the gate's two sections (stalls 1-10 and 11-18 in a full field)
   long: 3.5,       // m centre to centre that two runners in line need (the model: 3.46 m, stretched nose to tail tip)
   wide: 0.9,       // m centre to centre that two runners abreast need (the model: 0.70 m across)
   inside: 0.55,    // m: no runner's centre comes closer to a rail

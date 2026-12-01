@@ -184,16 +184,17 @@ window.LOCATIONS = [
         { name: 'Nakayama Daishogai', jp: '中山大障害', surface: 'jump', distM: 4100, month: 12 },
         { name: 'Hopeful Stakes', jp: 'ホープフルステークス', surface: 'turf', distM: 2000, month: 12 },
         { name: 'Arima Kinen', jp: '有馬記念', surface: 'turf', distM: 2500, month: 12 },
-      ], maxRunners: { turf: 18, dirt: 16 }
+      ], maxRunners: { turf: 16, dirt: 16 }
     },
     signature: 'A short 310 m straight ending in the JRA’s steepest hill (+2.2 m), and the giant hedge and brush jumps of the steeplechase course in the infield.',
     sources: ['https://www.jra.go.jp/facilities/race/nakayama/course/index.html', 'https://ja.wikipedia.org/wiki/中山競馬場', 'https://www.openstreetmap.org/way/145659834', 'https://www.openstreetmap.org/way/145659840', 'https://commons.wikimedia.org/wiki/File:中山競馬場スタンド20260124-P1079041.jpg', 'https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf'],
-    uncertain: ['stand.colors.seats (mostly blue, with red, green and orange blocks; not sampled)', 'backdrop.ranges and skyline (by eye)', 'backdrop.landmarks[0] (the screen looks to stand inside the dirt course near the 1st corner, about +50° and ~170 m out, from a GSI aerial and a 2024 photo; not moved)', 'turf.widthM / dirt.widthM (JRA gives ranges: turf A course inner 20–32 m, dirt 20–25 m; 30 and 25 are used for the home straight)'],
+    uncertain: ['stand.colors.seats (mostly blue, with red, green and orange blocks; not sampled)', 'backdrop.ranges and skyline (by eye)', 'backdrop.landmarks[0] (the screen looks to stand inside the dirt course near the 1st corner, about +50° and ~170 m out, from a GSI aerial and a 2024 photo; not moved)', 'turf.widthM / dirt.widthM (JRA gives ranges: turf A course inner 20–32 m, dirt 20–25 m; 30 and 25 are used for the home straight)', 'facts.maxRunners (16 is the Arima Kinen’s 2500 m on the A course; the turf course allows 18 only at 2000 m and 2200 m)'],
   },
   {
     // Seasonal variant: Nakayama on Satsuki Sho day (皐月賞). `variantOf` takes the 'nakayama' entry (stand, course, jumps, backdrop, facts)
     // and merges these fields over it.
     id: 'nakayama-satsuki', variantOf: 'nakayama', en: 'Nakayama Racecourse (Satsuki Sho)', jp: '中山競馬場（皐月賞）', group: 'JRA G1',
+    facts: { maxRunners: { turf: 18 } }, // the Satsuki Sho's 2000 m is the one inner-course distance with an 18-horse gate (the base scene is the Arima Kinen, 2500 m: 16)
     // Turf 2000 m, right-handed. Run between 14 and 20 April in every year 2019-2026 (ja.wikipedia); post 15:40 in every running checked (netkeiba 2021-2026).
     // Sun (NOAA algorithm) for 19 Apr 2026, 15:40 JST, at 35.7259N 139.9624E: elevation 30.6°, true azimuth 261.5°. In the base entry's
     // frame (stand facing 105.2° true from the OSM rails): sunAzimDeg = trueAz - 285.2 = -24.
@@ -714,11 +715,11 @@ window.LOCATIONS = [
         { name: 'JBC Classic (2019)', jp: 'JBCクラシック', surface: 'dirt', distM: 2000, month: 11 },
         { name: 'JBC Sprint (2019)', jp: 'JBCスプリント', surface: 'dirt', distM: 1400, month: 11 },
         { name: 'JBC Ladies’ Classic (2019)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: 1400, month: 11 },
-      ],
+      ], maxRunners: { dirt: 12 }
     },
     signature: 'A tight, flat 1,200 m left-handed sand oval with a 220 m straight packed into Saitama housing; an infield memorial park of clipped shrubs and a pond; glass stands with dark slab roofs; twilight (薄暮) racing under new floodlights since 2023.',
     sources: ['https://ja.wikipedia.org/wiki/浦和競馬場', 'https://en.wikipedia.org/wiki/Urawa_Racecourse', 'https://ja.wikipedia.org/wiki/さきたま杯', 'https://nar.netkeiba.com/race/result.html?race_id=202542062511', 'https://ja.wikipedia.org/wiki/ゼッケン_(競馬)', 'https://commons.wikimedia.org/wiki/File:Urawa_Racecourse_Aerial_photograph.1989.jpg', 'https://www.urawa-keiba.jp/guide/course_paddock/'],
-    uncertain: ['time (computed; sun raised from 1.5° to 8° for readable shading)', 'sky / light values (the 2025 Sakitama Hai was run 曇 (overcast) on 不良 going per netkeiba; the clear golden sunset is artistic)', 'floodlights (from a photo)', 'dirt.color', 'lawn (June assumed)', 'stand size and colours', 'infield pond size and position', 'backdrop.landmarks (screen size estimated; really ~140 m away)', 'skyline bearings and heights', 'needs new kits: topiary, the dark slab stand roof, the narrower back straight', 'dirt.widthM (the official page gives 16–21.5 m; the home straight is taken as the widest, 21.5; ja.wikipedia says 24 m there without a source)', 'facts.maxRunners (no official page gives the full gate; the engine uses 18)'],
+    uncertain: ['time (computed; sun raised from 1.5° to 8° for readable shading)', 'sky / light values (the 2025 Sakitama Hai was run 曇 (overcast) on 不良 going per netkeiba; the clear golden sunset is artistic)', 'floodlights (from a photo)', 'dirt.color', 'lawn (June assumed)', 'stand size and colours', 'infield pond size and position', 'backdrop.landmarks (screen size estimated; really ~140 m away)', 'skyline bearings and heights', 'needs new kits: topiary, the dark slab stand roof, the narrower back straight', 'dirt.widthM (the official page gives 16–21.5 m; the home straight is taken as the widest, 21.5; ja.wikipedia says 24 m there without a source)', 'facts.maxRunners (12 from ja.wikipedia: 12 at 800, 1500 and 2000 m, 11 at 1300, 1600 and 1900 m; at 1400 m graded races ran 13 from March 2025 and a first 14-runner race was held in February 2026; the official course page gives no figure)'],
   },
   {
     id: 'morioka', en: 'Morioka Racecourse (night)', jp: '盛岡競馬場', group: 'NAR JpnI', builder: 'track', gait: 'race',
