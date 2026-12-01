@@ -323,3 +323,19 @@ The first pass found nothing it could source for 30 roster horses. The **gap-res
 | 133 | Sounds of Earth (サウンズオブアース) |  | bodyLow 0.4 | 1 |
 | 137 | Satono Crown (サトノクラウン) | barrel 1.04 | stride 1.06 | 2 |
 | 150 | Win Marilyn (ウインマリリン) | chestDepth 1.08, hindquarters 0.97 |  | 0 |
+
+## Third pass (30 Nov 2026)
+
+The six horses still without a sourced quirk got one researcher each (`research/workflows/quirks-third-pass.js`), with a brief to go well beyond Wikipedia (retirement pieces, farm visits, conformation columns, English reports), and a skeptic re-read every cited page.
+
+- **58 quirks** on **6 horses** survived (verified or adjusted). 3 map onto a control; the rest show on the horse card under "Known for".
+- Still without a sourced quirk: Byerley Turk.
+
+| # | Horse | Build | Running style | Known for (no control) |
+|---|---|---|---|---|
+| 57 | Bubble Gum Fellow (バブルガムフェロー) |  |  | 10 |
+| 72 | Tsurumaru Tsuyoshi (ツルマルツヨシ) |  |  | 9 |
+| 102 | Fusaichi Pandora (フサイチパンドラ) | hindquarters 1.08, barrel 1.05 |  | 5 |
+| 118 | Curren Chan (カレンチャン) |  |  | 6 |
+| 120 | Rose Kingdom (ローズキングダム) |  |  | 6 |
+| 148 | Marche Lorraine (マルシュロレーヌ) | crest 1.1 |  | 19 |
