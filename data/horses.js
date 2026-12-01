@@ -77,8 +77,8 @@ window.HORSES = [
     silks: { owner: '和田共弘', desc: '緑、白襷 (green, white sash)', colors: ['#00843d', '#ffffff'] },
     saddleNumber: 9, // 1969 Arima Kinen (race-result page)
     career: 'Tenno Sho (Spring) 1967, Takarazuka Kinen 1970, Arima Kinen 1969 and 1970; ran in the 1969 King George VI and the Arc.',
-    sources: ['https://ja.wikipedia.org/wiki/スピードシンボリ', 'https://en.wikipedia.org/wiki/Speed_Symboli', 'https://www.jra.go.jp/gallery/dendo/horse17/'],
-    uncertain: ['face.type', 'legs.LF', 'size.weightKg[1]', 'silks (red sleeve hoop?)', 'face.type (one check saw a small star in the JRA gallery)', 'legs.LF height (one check read pastern, not coronet)'],
+    sources: ['https://ja.wikipedia.org/wiki/スピードシンボリ', 'https://en.wikipedia.org/wiki/Speed_Symboli', 'https://www.jra.go.jp/gallery/dendo/horse17/', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima1969.html'],
+    uncertain: ['face.type', 'legs.LF', 'size.weightKg[1]', 'silks (red sleeve hoop?)', 'face.type (one check saw a small star in the JRA gallery)', 'legs.LF height (one check read pastern, not coronet)'], saddleBracket: 5, saddleRace: '1969 Arima Kinen (有馬記念), 1969-12-21, Nakayama: bracket 5, number 9 of 15, finished 1'
   },
   {
     id: 'haiseiko', en: 'Haiseiko', jp: 'ハイセイコー', born: 1970, sex: 'male',
@@ -92,8 +92,8 @@ window.HORSES = [
     silks: { owner: 'ホースマンクラブ', desc: 'White, purple sleeves (drawn as 白、紫袖: the pattern above in JRA notation, for the renderer; not a registry quote)', colors: ['#ffffff', '#6a2c91'] },
     saddleNumber: 7, // 1973 Satsuki Sho (race-result page)
     career: 'Unbeaten in 6 at Oi, then the 1973 Satsuki Sho and 1974 Takarazuka Kinen: the national idol horse of the 1970s.',
-    sources: ['https://ja.wikipedia.org/wiki/ハイセイコー', 'https://en.wikipedia.org/wiki/Haiseiko', 'https://www.jra.go.jp/gallery/dendo/horse11/'],
-    uncertain: ['size.weightKg', 'silks (registry wording not found)'],
+    sources: ['https://ja.wikipedia.org/wiki/ハイセイコー', 'https://en.wikipedia.org/wiki/Haiseiko', 'https://www.jra.go.jp/gallery/dendo/horse11/', 'https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki1973.html'],
+    uncertain: ['size.weightKg', 'silks (registry wording not found)'], saddleBracket: 4, saddleRace: '1973 Satsuki Sho (皐月賞), 1973-04-15, Nakayama: bracket 4, number 7 of 16, finished 1'
   },
   {
     id: 'maruzensky', en: 'Maruzensky', jp: 'マルゼンスキー', born: 1974, sex: 'male',
@@ -107,7 +107,7 @@ window.HORSES = [
     saddleNumber: 6, // 1976 Asahi Hai Sansai Stakes (race-result page)
     career: 'Unbeaten in 8 starts; 1976 Asahi Hai Sansai Stakes in record time. Barred from the classics as a 持込馬 (foaled from an imported in-foal mare).',
     sources: ['https://ja.wikipedia.org/wiki/マルゼンスキー', 'https://www.jbis.or.jp/horse/0000069360/', 'https://www.jra.go.jp/gallery/dendo/horse19/'],
-    uncertain: [],
+    uncertain: [], saddleBracket: 6, saddleRace: '1976 Asahi Hai Sansai Stakes (朝日杯3歳ステークス), 1976-12-12, Nakayama: bracket 6, number 6 of 6, finished 1'
   },
   {
     id: 'katsuragi-ace', en: 'Katsuragi Ace', jp: 'カツラギエース', born: 1980, sex: 'male',
@@ -120,8 +120,8 @@ window.HORSES = [
     silks: { owner: '野出一三', desc: '水色、桃襷、桃袖 (light blue, pink sash, pink sleeves)', colors: ['#7ec8e3', '#f4a6c0'] },
     saddleNumber: 10, // 1984 Japan Cup (race-result page)
     career: '1984 Takarazuka Kinen; 1984 Japan Cup, the first Japanese-trained winner, beating Symboli Rudolf and Mr. C.B.',
-    sources: ['https://ja.wikipedia.org/wiki/カツラギエース', 'https://en.wikipedia.org/wiki/Katsuragi_Ace', 'https://www.jbis.or.jp/horse/0000124927/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980101425'],
-    uncertain: [],
+    sources: ['https://ja.wikipedia.org/wiki/カツラギエース', 'https://en.wikipedia.org/wiki/Katsuragi_Ace', 'https://www.jbis.or.jp/horse/0000124927/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980101425', 'https://db.netkeiba.com/horse/result/1980101425/'],
+    uncertain: [], saddleBracket: 6, saddleRace: '1984 Japan Cup (ジャパンカップ), 1984-11-25, Tokyo: bracket 6, number 10 of 14, finished 1'
   },
   {
     id: 'mr-cb', en: 'Mr. C.B.', jp: 'ミスターシービー', born: 1980, sex: 'male',
@@ -134,8 +134,8 @@ window.HORSES = [
     silks: { owner: '千明牧場', desc: '緑、黄山形一本輪、白袖 (green, one yellow chevron hoop, white sleeves)', colors: ['#00843d', '#f5c400', '#ffffff'] },
     saddleNumber: 9, // 1983 Kikuka Sho (race-result page)
     career: '1983 Triple Crown (Satsuki Sho, Tokyo Yushun, Kikuka Sho); 1984 Tenno Sho (Autumn).',
-    sources: ['https://ja.wikipedia.org/wiki/ミスターシービー', 'https://www.jbis.or.jp/horse/0000130523/', 'https://www.jra.go.jp/gallery/dendo/horse13/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980107022'],
-    uncertain: ['legs.RH (side read from two right-side photos; low-medium)'],
+    sources: ['https://ja.wikipedia.org/wiki/ミスターシービー', 'https://www.jbis.or.jp/horse/0000130523/', 'https://www.jra.go.jp/gallery/dendo/horse13/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980107022', 'https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka1983.html'],
+    uncertain: ['legs.RH (side read from two right-side photos; low-medium)'], saddleBracket: 4, saddleRace: '1983 Kikuka Sho (Japanese St. Leger) (菊花賞), 1983-11-13, Kyoto: bracket 4, number 9 of 21, finished 1'
   },
   {
     id: 'symboli-rudolf', en: 'Symboli Rudolf', jp: 'シンボリルドルフ', born: 1981, sex: 'male',
@@ -149,7 +149,7 @@ window.HORSES = [
     saddleNumber: 10, // 1984 Tokyo Yushun (race-result page)
     career: 'Unbeaten 1984 Triple Crown; seven G1 wins including the 1985 Japan Cup and two Arima Kinen.',
     sources: ['https://ja.wikipedia.org/wiki/シンボリルドルフ', 'https://www.jra.go.jp/gallery/dendo/horse14/', 'https://commons.wikimedia.org/wiki/File:Symboli_rudolf.jpg'],
-    uncertain: [],
+    uncertain: [], saddleBracket: 4, saddleRace: '1984 Tokyo Yushun (Japanese Derby) (東京優駿), 1984-05-27, Tokyo: bracket 4, number 10 of 21, finished 1'
   },
   {
     id: 'sirius-symboli', en: 'Sirius Symboli', jp: 'シリウスシンボリ', born: 1982, sex: 'male',
@@ -163,7 +163,7 @@ window.HORSES = [
     saddleNumber: 16, // 1985 Tokyo Yushun (race-result page)
     career: '1985 Tokyo Yushun (Japanese Derby); then 14 starts in Europe without a win.',
     sources: ['https://ja.wikipedia.org/wiki/シリウスシンボリ', 'https://en.wikipedia.org/wiki/Sirius_Symboli', 'https://www.jbis.or.jp/horse/0000147332/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1982103448'],
-    uncertain: [],
+    uncertain: [], saddleBracket: 6, saddleRace: '1985 Tokyo Yushun (Japanese Derby) (東京優駿), 1985-05-26, Tokyo: bracket 6, number 16 of 26, finished 1'
   },
   // ---- Batch 2 (2026-10): #12–19, foaled 1983–85 ----
   {
@@ -177,8 +177,8 @@ window.HORSES = [
     silks: { owner: 'メジロ牧場', desc: '白、緑一本輪、袖緑縦縞 (white, one green hoop, white sleeves with green stripes)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 13, // 1986 Oka Sho (race-result page)
     career: '1986 Oka Sho, Yushun Himba and Queen Elizabeth II Cup: Japan’s first fillies’ Triple Crown. 12 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/メジロラモーヌ', 'https://db.netkeiba.com/horse/result/1983103914/', 'https://www.jra.go.jp/gallery/dendo/horse15/', 'https://ja.wikipedia.org/wiki/メジロ牧場', 'https://commons.wikimedia.org/wiki/File:Mejiro_r.jpg'],
-    uncertain: ['gear'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロラモーヌ', 'https://db.netkeiba.com/horse/result/1983103914/', 'https://www.jra.go.jp/gallery/dendo/horse15/', 'https://ja.wikipedia.org/wiki/メジロ牧場', 'https://commons.wikimedia.org/wiki/File:Mejiro_r.jpg', 'https://db.netkeiba.com/race/198608050210/'],
+    uncertain: ['gear'], saddleBracket: 6, saddleRace: '1986 Queen Elizabeth II Cup (エリザベス女王杯), 1986-11-02, Kyoto: bracket 6, number 13 of 19, finished 1'
   },
   {
     id: 'gold-city', en: 'Gold City', jp: 'ゴールドシチー', born: 1984, sex: 'male',
@@ -191,8 +191,8 @@ window.HORSES = [
     silks: { owner: '友駿ホースクラブ', desc: '青、赤袖、白三本輪 (blue, red sleeves with three white hoops)', colors: ['#1f4e9e', '#d22630', '#ffffff'] },
     saddleNumber: 2, // 1986 Hanshin Sansai Stakes (race-result page)
     career: '1986 Hanshin Sansai Stakes; 2nd in the 1987 Satsuki Sho and Kikuka Sho. 20 starts, 3 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ゴールドシチー', 'https://en.wikipedia.org/wiki/Gold_City_(horse)', 'https://en.netkeiba.com/db/horse/result/1984105823/', 'https://ja.wikipedia.org/wiki/友駿ホースクラブ', 'https://www.jbis.or.jp/horse/0000170831/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984105823', 'https://mille37717.livedoor.blog/archives/19778153.html'],
-    uncertain: ['face width', 'legs sides (medium)', 'legs.LH height (one check read pastern)', 'gear.hoodColors.trim (one check saw pale blue-grey edging round the eye cups of the white hood)'],
+    sources: ['https://ja.wikipedia.org/wiki/ゴールドシチー', 'https://en.wikipedia.org/wiki/Gold_City_(horse)', 'https://en.netkeiba.com/db/horse/result/1984105823/', 'https://ja.wikipedia.org/wiki/友駿ホースクラブ', 'https://www.jbis.or.jp/horse/0000170831/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984105823', 'https://mille37717.livedoor.blog/archives/19778153.html', 'https://db.netkeiba.com/race/198609050610/'],
+    uncertain: ['face width', 'legs sides (medium)', 'legs.LH height (one check read pastern)', 'gear.hoodColors.trim (one check saw pale blue-grey edging round the eye cups of the white hood)'], saddleBracket: 2, saddleRace: '1986 Hanshin Sansai Stakes (Hanshin 3-sai Stakes, G1) (阪神3歳ステークス), 1986-12-14, Hanshin: bracket 2, number 2 of 8, finished 1'
   },
   {
     id: 'inari-one', en: 'Inari One', jp: 'イナリワン', born: 1984, sex: 'male',
@@ -205,8 +205,8 @@ window.HORSES = [
     silks: { owner: '保手浜弘規', desc: '桃、紫袖、紫鋸歯形 (pink, purple sleeves, purple sawtooth yoke)', colors: ['#f392d6', '#6633bb'] },
     saddleNumber: 15, // 1989 Arima Kinen (race-result page)
     career: 'Oi (NAR) to the JRA: 1988 Tokyo Daishoten, then 1989 Tenno Sho (Spring), Takarazuka Kinen and Arima Kinen; 1989 Horse of the Year.',
-    sources: ['https://ja.wikipedia.org/wiki/イナリワン', 'https://db.netkeiba.com/horse/result/1984106229/', 'https://www.famitsu.com/news/202206/10264361.html', 'https://jra-van.jp/fun/memorial/1984106229.html', 'https://meiba.jp/horses/view/1984106229', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984106229'],
-    uncertain: ['coat.tone'],
+    sources: ['https://ja.wikipedia.org/wiki/イナリワン', 'https://db.netkeiba.com/horse/result/1984106229/', 'https://www.famitsu.com/news/202206/10264361.html', 'https://jra-van.jp/fun/memorial/1984106229.html', 'https://meiba.jp/horses/view/1984106229', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984106229', 'https://db.netkeiba.com/race/198906050809/'],
+    uncertain: ['coat.tone'], saddleBracket: 8, saddleRace: '1989 Arima Kinen (有馬記念), 1989-12-24, Nakayama: bracket 8, number 15 of 16, finished 1'
   },
   {
     id: 'tamamo-cross', en: 'Tamamo Cross', jp: 'タマモクロス', born: 1984, sex: 'male',
@@ -219,8 +219,8 @@ window.HORSES = [
     silks: { owner: 'タマモ', desc: '水色、赤二本輪、赤袖 (light blue, two red hoops, red sleeves)', colors: ['#6cc4e8', '#d8232a'] },
     saddleNumber: 9, // 1988 Tenno Sho (Autumn) (race-result page)
     career: '1988 Tenno Sho (Spring), Takarazuka Kinen and Tenno Sho (Autumn) in an 8-race winning streak; 2nd in the 1988 Japan Cup and Arima Kinen. 18 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/タマモクロス', 'https://en.netkeiba.com/db/horse/result/1984101673/', 'https://en.netkeiba.com/library/detail.html?no=275', 'https://ja.wikipedia.org/wiki/タマモ', 'https://www.jra.go.jp/gallery/dendo/horse21/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984101673'],
-    uncertain: ['coat.mane / coat.tail (read from photos)', 'face.type (hidden by the hood / grey)', 'legs', 'gear.shadowRoll'],
+    sources: ['https://ja.wikipedia.org/wiki/タマモクロス', 'https://en.netkeiba.com/db/horse/result/1984101673/', 'https://en.netkeiba.com/library/detail.html?no=275', 'https://ja.wikipedia.org/wiki/タマモ', 'https://www.jra.go.jp/gallery/dendo/horse21/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984101673', 'https://db.netkeiba.com/race/198805060810/'],
+    uncertain: ['coat.mane / coat.tail (read from photos)', 'face.type (hidden by the hood / grey)', 'legs', 'gear.shadowRoll'], saddleBracket: 6, saddleRace: '1988 Tenno Sho (Autumn) (天皇賞(秋)), 1988-10-30, Tokyo: bracket 6, number 9 of 13, finished 1'
   },
   {
     id: 'bamboo-memory', en: 'Bamboo Memory', jp: 'バンブーメモリー', born: 1985, sex: 'male',
@@ -234,7 +234,7 @@ window.HORSES = [
     saddleNumber: 14, // 1989 Yasuda Kinen (race-result page)
     career: '1989 Yasuda Kinen and 1990 Sprinters Stakes (Japanese record); best sprinter 1989–90; beaten a nose by Oguri Cap in the 1989 Mile CS. 39 starts, 8 wins.',
     sources: ['https://ja.wikipedia.org/wiki/バンブーメモリー', 'https://db.netkeiba.com/horse/result/1985104122/', 'https://jra-van.jp/fun/memorial/1985104122.html', 'https://uma-furusato.com/search_horse/0000179605.html', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985104122'],
-    uncertain: ['gear (one photo)', 'legs.RF height (one check read stocking)'],
+    uncertain: ['gear (one photo)', 'legs.RF height (one check read stocking)'], saddleBracket: 7, saddleRace: '1989 Yasuda Kinen (安田記念(GI)), 1989-05-14, Tokyo: bracket 7, number 14 of 17, finished 1'
   },
   {
     id: 'mejiro-ardan', en: 'Mejiro Ardan', jp: 'メジロアルダン', born: 1985, sex: 'male',
@@ -247,8 +247,8 @@ window.HORSES = [
     silks: { owner: 'メジロ牧場', desc: '白、緑一本輪、袖緑縦縞 (white, one green hoop, white sleeves with green stripes)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 8, // 1989 Takamatsunomiya Hai (race-result page)
     career: '1989 Takamatsunomiya Hai; 2nd in the 1988 Tokyo Yushun and the 1990 Tenno Sho (Autumn, by a head). 14 starts, 4 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/メジロアルダン', 'https://db.netkeiba.com/horse/1985103406/', 'https://jra-van.jp/fun/memorial/1985103406.html', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985103406'],
-    uncertain: [],
+    sources: ['https://ja.wikipedia.org/wiki/メジロアルダン', 'https://db.netkeiba.com/horse/1985103406/', 'https://jra-van.jp/fun/memorial/1985103406.html', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985103406', 'https://db.netkeiba.com/race/198907020811/'],
+    uncertain: [], saddleBracket: 5, saddleRace: '1989 Takamatsunomiya Hai (高松宮杯(GII)), 1989-07-09, Chukyo: bracket 5, number 8 of 14, finished 1'
   },
   {
     id: 'oguri-cap', en: 'Oguri Cap', jp: 'オグリキャップ', born: 1985, sex: 'male',
@@ -261,8 +261,8 @@ window.HORSES = [
     silks: { owner: '佐橋五十雄 → 近藤俊典 (same design)', desc: '青、黄菱山形、赤袖 (blue, yellow diamond chevron, red sleeves)', colors: ['#1f3fa8', '#f2d21b', '#e0301e'] },
     saddleNumber: 8, // 1990 Arima Kinen (race-result page)
     career: 'From Kasamatsu to the JRA: Arima Kinen 1988 and 1990, Mile Championship 1989, Yasuda Kinen 1990; Horse of the Year 1990. 32 starts, 22 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/オグリキャップ', 'https://en.netkeiba.com/db/horse/result/1985102167/', 'https://www.jra.go.jp/gallery/dendo/horse21/', 'https://ja.wikipedia.org/wiki/佐橋五十雄'],
-    uncertain: [],
+    sources: ['https://ja.wikipedia.org/wiki/オグリキャップ', 'https://en.netkeiba.com/db/horse/result/1985102167/', 'https://www.jra.go.jp/gallery/dendo/horse21/', 'https://ja.wikipedia.org/wiki/佐橋五十雄', 'https://db.netkeiba.com/race/199006050809/'],
+    uncertain: [], saddleBracket: 4, saddleRace: '1990 Arima Kinen (有馬記念(GI)), 1990-12-23, Nakayama: bracket 4, number 8 of 16, finished 1'
   },
   {
     id: 'sakura-chiyono-o', en: 'Sakura Chiyono O', jp: 'サクラチヨノオー', born: 1985, sex: 'male',
@@ -275,8 +275,8 @@ window.HORSES = [
     silks: { owner: 'さくらコマース', desc: '桃、白一本輪、桃袖 (pink, one white hoop, pink sleeves)', colors: ['#f4a3bf', '#ffffff'] },
     saddleNumber: 5, // 1988 Tokyo Yushun (race-result page)
     career: '1987 Asahi Hai Sansai Stakes, 1988 Yayoi Sho and 1988 Tokyo Yushun (Japanese Derby). 10 starts, 5 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/サクラチヨノオー', 'https://uma-furusato.com/search_horse/0000176226.html', 'https://www.famitsu.com/news/202201/20248388.html', 'https://ja.wikipedia.org/wiki/さくらコマース', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985100743'],
-    uncertain: [],
+    sources: ['https://ja.wikipedia.org/wiki/サクラチヨノオー', 'https://uma-furusato.com/search_horse/0000176226.html', 'https://www.famitsu.com/news/202201/20248388.html', 'https://ja.wikipedia.org/wiki/さくらコマース', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985100743', 'https://db.netkeiba.com/race/198805050410/'],
+    uncertain: [], saddleBracket: 2, saddleRace: '1988 Tokyo Yushun (Japanese Derby) (東京優駿), 1988-05-29, Tokyo: bracket 2, number 5 of 24, finished 1'
   },
   // ---- Batch 3 (2026-10): #20–27, foaled 1985–87 ----
   {
@@ -290,8 +290,8 @@ window.HORSES = [
     silks: { owner: '勝野憲明', desc: '緑、鼠縦縞、袖赤一本輪 (green with grey vertical stripes, red hoop on the sleeves)', colors: ['#1f9e6e', '#8c8c8c', '#d7262e'] },
     saddleNumber: 1, // 1992 Kokura Kinen (race-result page)
     career: '1991 Keihan Hai; 1992 Kinko Sho, Kokura Kinen and Sankei Sho All Comers; 2nd in the 1993 Yasuda Kinen and Takarazuka Kinen. 51 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/イクノディクタス', 'https://en.netkeiba.com/db/horse/result/1987104784/', 'https://news.netkeiba.com/?pid=column_view&cid=42510', 'https://jra-van.jp/fun/memorial/1987104784.html', 'https://meiba.jp/horses/view/1987104784', 'https://uma-furusato.com/search_horse/0000200905.html?gallery', 'https://db.netkeiba.com/owner/241002/', 'https://tospo-keiba.jp/horse/1987104784', 'https://db.netkeiba.com/horse/1987104784/'],
-    uncertain: ['gear'],
+    sources: ['https://ja.wikipedia.org/wiki/イクノディクタス', 'https://en.netkeiba.com/db/horse/result/1987104784/', 'https://news.netkeiba.com/?pid=column_view&cid=42510', 'https://jra-van.jp/fun/memorial/1987104784.html', 'https://meiba.jp/horses/view/1987104784', 'https://uma-furusato.com/search_horse/0000200905.html?gallery', 'https://db.netkeiba.com/owner/241002/', 'https://tospo-keiba.jp/horse/1987104784', 'https://db.netkeiba.com/horse/1987104784/', 'https://db.netkeiba.com/horse/result/1987104784/'],
+    uncertain: ['gear'], saddleBracket: 1, saddleRace: '1992 Kokura Kinen (小倉記念), 1992-08-30, Kokura: bracket 1, number 1 of 10, finished 1'
   },
   {
     id: 'mejiro-mcqueen', en: 'Mejiro McQueen', jp: 'メジロマックイーン', born: 1987, sex: 'male',
@@ -304,8 +304,8 @@ window.HORSES = [
     silks: { owner: 'メジロ商事 (メジロ牧場)', desc: '白、緑一本輪、緑袖 (white, one green hoop, green sleeves)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 15, // 1991 Tenno Sho (Spring) (race-result page)
     career: '1990 Kikuka Sho; Tenno Sho (Spring) 1991 and 1992; 1993 Takarazuka Kinen; first past the post in the 1991 Tenno Sho (Autumn) but placed last. 21 starts, 12 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/メジロマックイーン', 'https://en.netkeiba.com/db/horse/result/1987107235/', 'https://www.jra.go.jp/gallery/dendo/horse22/', 'https://www.jra.go.jp/gallery/3minmeiba/horse41/'],
-    uncertain: ['coat.greyness / dapple / mane / tail (photos)', 'size.build'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロマックイーン', 'https://en.netkeiba.com/db/horse/result/1987107235/', 'https://www.jra.go.jp/gallery/dendo/horse22/', 'https://www.jra.go.jp/gallery/3minmeiba/horse41/', 'https://db.netkeiba.com/horse/result/1987107235/'],
+    uncertain: ['coat.greyness / dapple / mane / tail (photos)', 'size.build'], saddleBracket: 7, saddleRace: '1991 Tenno Sho (Spring) (天皇賞(春)), 1991-04-28, Kyoto: bracket 7, number 15 of 18, finished 1'
   },
   {
     id: 'daitaku-helios', en: 'Daitaku Helios', jp: 'ダイタクヘリオス', born: 1987, sex: 'male',
@@ -319,7 +319,7 @@ window.HORSES = [
     saddleNumber: 18, // 1992 Mile Championship (race-result page)
     career: 'Mile Championship 1991 and 1992; 1992 Mainichi Okan, 1991 Takamatsunomiya Hai, Milers Cup 1991 and 1992. 35 starts, 10 wins.',
     sources: ['https://ja.wikipedia.org/wiki/ダイタクヘリオス', 'https://db.netkeiba.com/horse/result/1987102798/', 'https://en.netkeiba.com/db/horse/1987102798/', 'https://upload.wikimedia.org/wikipedia/commons/d/d4/Daitaku_Helios.jpg', 'https://www.famitsu.com/news/202301/20290035.html', 'https://jra-van.jp/fun/memorial/1987102798.html', 'https://tospo-keiba.jp/horse/1987102798'],
-    uncertain: ['face.type'],
+    uncertain: ['face.type'], saddleBracket: 8, saddleRace: '1992 Mile Championship (マイルチャンピオンシップ), 1992-11-22, Kyoto: bracket 8, number 18 of 18, finished 1'
   },
   {
     id: 'daiichi-ruby', en: 'Daiichi Ruby', jp: 'ダイイチルビー', born: 1987, sex: 'female',
@@ -332,8 +332,8 @@ window.HORSES = [
     silks: { owner: '辻本春雄', desc: '黄、赤一本輪、紫袖 (yellow, one red hoop, purple sleeves)', colors: ['#f5d800', '#d42a2a', '#6a3d9a'] },
     saddleNumber: 4, // 1991 Yasuda Kinen (race-result page)
     career: '1991 Yasuda Kinen and Sprinters Stakes; best older filly 1991. 18 starts, 6 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ダイイチルビー', 'https://en.netkeiba.com/db/horse/1987100260/', 'https://jra-van.jp/fun/memorial/img/horses/l_1987100260.jpg', 'https://www.jbis.or.jp/horse/0000196381/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1987100260'],
-    uncertain: ['face.type', 'gear (one photo)'],
+    sources: ['https://ja.wikipedia.org/wiki/ダイイチルビー', 'https://en.netkeiba.com/db/horse/1987100260/', 'https://jra-van.jp/fun/memorial/img/horses/l_1987100260.jpg', 'https://www.jbis.or.jp/horse/0000196381/', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1987100260', 'https://db.netkeiba.com/horse/result/1987100260/'],
+    uncertain: ['face.type', 'gear (one photo)'], saddleBracket: 2, saddleRace: '1991 Yasuda Kinen (安田記念), 1991-05-12, Tokyo: bracket 2, number 4 of 16, finished 1'
   },
   {
     id: 'mejiro-palmer', en: 'Mejiro Palmer', jp: 'メジロパーマー', born: 1987, sex: 'male',
@@ -346,8 +346,8 @@ window.HORSES = [
     silks: { owner: 'メジロ牧場', desc: '白、緑一本輪、袖緑縦縞 (white, one green hoop, white sleeves with green stripes)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 3, // 1992 Arima Kinen (race-result page)
     career: '1992 Takarazuka Kinen and Arima Kinen (both from the front), 1993 Hanshin Daishoten. 38 starts, 9 wins (including a jump race).',
-    sources: ['https://ja.wikipedia.org/wiki/メジロパーマー', 'https://en.netkeiba.com/db/horse/result/1987105372/', 'https://jra-van.jp/fun/memorial/1987105372.html', 'https://www.famitsu.com/news/202205/20261943.html', 'https://en.wikipedia.org/wiki/Mejiro_Palmer', 'https://uma-furusato.com/search_horse/0000201493.html?gallery'],
-    uncertain: ['gear.hood', 'legs.RH (one small old photo)'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロパーマー', 'https://en.netkeiba.com/db/horse/result/1987105372/', 'https://jra-van.jp/fun/memorial/1987105372.html', 'https://www.famitsu.com/news/202205/20261943.html', 'https://en.wikipedia.org/wiki/Mejiro_Palmer', 'https://uma-furusato.com/search_horse/0000201493.html?gallery', 'https://db.netkeiba.com/horse/result/1987105372/'],
+    uncertain: ['gear.hood', 'legs.RH (one small old photo)'], saddleBracket: 2, saddleRace: '1992 Arima Kinen (有馬記念), 1992-12-27, Nakayama: bracket 2, number 3 of 16, finished 1'
   },
   {
     id: 'yaeno-muteki', en: 'Yaeno Muteki', jp: 'ヤエノムテキ', born: 1985, sex: 'male',
@@ -360,8 +360,8 @@ window.HORSES = [
     silks: { owner: '富士 (冠名 ヤエノ)', desc: '白、赤一本輪、黄袖青一本輪 (white, one red hoop, yellow sleeves with a blue hoop)', colors: ['#ffffff', '#e60012', '#ffe100', '#1f5fc8'] },
     saddleNumber: 7, // 1990 Tenno Sho (Autumn) (race-result page)
     career: '1988 Satsuki Sho; 1990 Tenno Sho (Autumn) in record time, beating Mejiro Ardan by a head. 23 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ヤエノムテキ', 'https://en.netkeiba.com/db/horse/1985104215/', 'https://jra-van.jp/fun/memorial/1985104215.html', 'https://umafiles.com/1981-1985/yaeno-muteki.html', 'https://uma-furusato.com/search_horse/0000179698.html', 'https://uma-furusato.com/search_horse/0000179698.html?gallery'],
-    uncertain: ['gear'],
+    sources: ['https://ja.wikipedia.org/wiki/ヤエノムテキ', 'https://en.netkeiba.com/db/horse/1985104215/', 'https://jra-van.jp/fun/memorial/1985104215.html', 'https://umafiles.com/1981-1985/yaeno-muteki.html', 'https://uma-furusato.com/search_horse/0000179698.html', 'https://uma-furusato.com/search_horse/0000179698.html?gallery', 'https://db.netkeiba.com/race/199005040810/'],
+    uncertain: ['gear'], saddleBracket: 4, saddleRace: '1990 Tenno Sho (Autumn) (天皇賞(秋)), 1990-10-28, Tokyo: bracket 4, number 7 of 18, finished 1'
   },
   {
     id: 'ines-fujin', en: 'Ines Fujin', jp: 'アイネスフウジン', born: 1987, sex: 'male',
@@ -374,8 +374,8 @@ window.HORSES = [
     silks: { owner: '小林正明', desc: '桃、緑十字襷 (pink with green cross-sashes)', colors: ['#f4a7c9', '#1a9c3c'] },
     saddleNumber: 12, // 1990 Tokyo Yushun (race-result page)
     career: '1989 Asahi Hai Sansai Stakes; 1990 Tokyo Yushun (Japanese Derby) in record time; 2nd in the 1990 Satsuki Sho. 8 starts, 4 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/アイネスフウジン', 'https://en.netkeiba.com/db/horse/result/1987100579/', 'https://p.keibabook.co.jp/db/uma/0082280', 'https://www.yushunweb.jp/story/story74/2578/', 'https://www.famitsu.com/news/202205/10260805.html', 'https://en.wikipedia.org/wiki/Ines_Fujin', 'https://uma-furusato.com/search_horse/0000196700.html?gallery'],
-    uncertain: ['face.type (hidden by the hood)', 'legs (LF coronet from photo angles)', 'gear.blinkers'],
+    sources: ['https://ja.wikipedia.org/wiki/アイネスフウジン', 'https://en.netkeiba.com/db/horse/result/1987100579/', 'https://p.keibabook.co.jp/db/uma/0082280', 'https://www.yushunweb.jp/story/story74/2578/', 'https://www.famitsu.com/news/202205/10260805.html', 'https://en.wikipedia.org/wiki/Ines_Fujin', 'https://uma-furusato.com/search_horse/0000196700.html?gallery', 'https://db.netkeiba.com/horse/result/1987100579/'],
+    uncertain: ['face.type (hidden by the hood)', 'legs (LF coronet from photo angles)', 'gear.blinkers'], saddleBracket: 5, saddleRace: '1990 Tokyo Yushun (Japanese Derby) (東京優駿), 1990-05-27, Tokyo: bracket 5, number 12 of 22, finished 1'
   },
   {
     id: 'super-creek', en: 'Super Creek', jp: 'スーパークリーク', born: 1985, sex: 'male',
@@ -389,8 +389,8 @@ window.HORSES = [
     silks: { owner: '木倉誠', desc: '鼠、青襷、青袖 (grey, blue sash, blue sleeves)', colors: ['#a9adb2', '#1f5fd0'] },
     saddleNumber: 14, // 1989 Tenno Sho (Autumn) (race-result page)
     career: '1988 Kikuka Sho, 1989 Tenno Sho (Autumn), 1990 Tenno Sho (Spring), all under Yutaka Take; 2nd by a nose in the 1989 Arima Kinen. 16 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/スーパークリーク', 'https://en.netkeiba.com/db/horse/result/1985104409/', 'https://jra-van.jp/fun/memorial/1985104409.html', 'https://upload.wikimedia.org/wikipedia/commons/5/53/SuperCreek1996.jpg', 'https://www.yushunweb.jp/story/story68/2557/', 'https://en.wikipedia.org/wiki/Super_Creek', 'https://uma-furusato.com/search_horse/0000179892.html?gallery', 'https://commons.wikimedia.org/wiki/File:SuperCreek1996.jpg'],
-    uncertain: ['gear'],
+    sources: ['https://ja.wikipedia.org/wiki/スーパークリーク', 'https://en.netkeiba.com/db/horse/result/1985104409/', 'https://jra-van.jp/fun/memorial/1985104409.html', 'https://upload.wikimedia.org/wikipedia/commons/5/53/SuperCreek1996.jpg', 'https://www.yushunweb.jp/story/story68/2557/', 'https://en.wikipedia.org/wiki/Super_Creek', 'https://uma-furusato.com/search_horse/0000179892.html?gallery', 'https://commons.wikimedia.org/wiki/File:SuperCreek1996.jpg', 'https://db.netkeiba.com/race/198905040810/'],
+    uncertain: ['gear'], saddleBracket: 8, saddleRace: '1989 Tenno Sho (Autumn) (天皇賞(秋)), 1989-10-29, Tokyo: bracket 8, number 14 of 14, finished 1'
   },
   // ---- Batch 4 (2026-10): #28–35, foaled 1987–89 ----
   {
@@ -404,8 +404,8 @@ window.HORSES = [
     silks: { owner: '高田喜嘉', desc: 'Blue, yellow sash, black sleeves with one yellow hoop (青、黄襷、黒袖黄一本輪)', colors: ['#1d65fc', '#feed1b', '#2b2b2b'] },
     saddleNumber: 7, // 1991 Swan Stakes (race-result page)
     career: '1991 Swan Stakes in national-record time; 3rd in the 1991 Mile Championship; broke down fatally in the 1991 Sprinters Stakes. 10 starts, 5 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ケイエスミラクル', 'https://en.netkeiba.com/db/horse/result/1988107943/', 'https://dir.netkeiba.com/keibamatome/detail.html?no=2664', 'https://umamusu.wiki/IRL:K.S.Miracle', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1988107943', 'https://db.netkeiba.com/owner/444009/'],
-    uncertain: ['coat.tone', 'face.type (hidden by the hood)', 'legs', 'gear (one race, two photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/ケイエスミラクル', 'https://en.netkeiba.com/db/horse/result/1988107943/', 'https://dir.netkeiba.com/keibamatome/detail.html?no=2664', 'https://umamusu.wiki/IRL:K.S.Miracle', 'https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1988107943', 'https://db.netkeiba.com/owner/444009/', 'https://db.netkeiba.com/race/199108060711/'],
+    uncertain: ['coat.tone', 'face.type (hidden by the hood)', 'legs', 'gear (one race, two photos)'], saddleBracket: 4, saddleRace: '1991 Swan Stakes (スワンステークス), 1991-10-26, Kyoto: bracket 4, number 7 of 16, finished 1'
   },
   {
     id: 'mihono-bourbon', en: 'Mihono Bourbon', jp: 'ミホノブルボン', born: 1989, sex: 'male',
@@ -418,8 +418,8 @@ window.HORSES = [
     silks: { owner: 'ミホノインターナショナル', desc: '桃、黄銭形散、桃袖 (pink with scattered yellow coin rings, pink sleeves)', colors: ['#f07fc0', '#f5d300'] },
     saddleNumber: 15, // 1992 Tokyo Yushun (race-result page)
     career: 'Unbeaten through the 1991 Asahi Hai Sansai Stakes, 1992 Satsuki Sho and Tokyo Yushun (Japanese Derby); 2nd to Rice Shower in the 1992 Kikuka Sho. Horse of the Year 1992. 8 starts, 7 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ミホノブルボン', 'https://en.netkeiba.com/db/horse/result/1989103049/', 'https://jra-van.jp/fun/memorial/1989103049.html', 'https://umafiles.com/1989/mihono-bourbon.html', 'https://en.wikipedia.org/wiki/Mihono_Bourbon', 'https://uma-furusato.com/search_horse/0000220336.html?gallery'],
-    uncertain: ['gear (two photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/ミホノブルボン', 'https://en.netkeiba.com/db/horse/result/1989103049/', 'https://jra-van.jp/fun/memorial/1989103049.html', 'https://umafiles.com/1989/mihono-bourbon.html', 'https://en.wikipedia.org/wiki/Mihono_Bourbon', 'https://uma-furusato.com/search_horse/0000220336.html?gallery', 'https://db.netkeiba.com/race/199205030409/'],
+    uncertain: ['gear (two photos)'], saddleBracket: 7, saddleRace: '1992 Tokyo Yushun (Japanese Derby) (東京優駿), 1992-05-31, Tokyo: bracket 7, number 15 of 18, finished 1'
   },
   {
     id: 'yamanin-zephyr', en: 'Yamanin Zephyr', jp: 'ヤマニンゼファー', born: 1988, sex: 'male',
@@ -432,8 +432,8 @@ window.HORSES = [
     silks: { owner: '土井宏二 → 土井肇 (Yamanin)', desc: '水色、袖赤三本輪 (light blue, three red hoops on the sleeves)', colors: ['#5ec8e5', '#d7263d'] },
     saddleNumber: 8, // 1993 Tenno Sho (Autumn) (race-result page)
     career: 'Yasuda Kinen 1992 and 1993, Tenno Sho (Autumn) 1993; 2nd in the Sprinters Stakes 1992 and 1993. 20 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ヤマニンゼファー', 'https://en.netkeiba.com/db/horse/result/1988101069/', 'https://ja.wikipedia.org/wiki/土井宏二', 'https://meiba.jp/horses/view/1988101069', 'https://uma-furusato.com/search_horse/0000207667.html?gallery'],
-    uncertain: ['gear.bandages (1993 Yasuda only)'],
+    sources: ['https://ja.wikipedia.org/wiki/ヤマニンゼファー', 'https://en.netkeiba.com/db/horse/result/1988101069/', 'https://ja.wikipedia.org/wiki/土井宏二', 'https://meiba.jp/horses/view/1988101069', 'https://uma-furusato.com/search_horse/0000207667.html?gallery', 'https://db.netkeiba.com/race/199305040810/'],
+    uncertain: ['gear.bandages (1993 Yasuda only)'], saddleBracket: 4, saddleRace: '1993 Tenno Sho (Autumn) (天皇賞(秋)), 1993-10-31, Tokyo: bracket 4, number 8 of 17, finished 1'
   },
   {
     id: 'mejiro-ryan', en: 'Mejiro Ryan', jp: 'メジロライアン', born: 1987, sex: 'male',
@@ -446,8 +446,8 @@ window.HORSES = [
     silks: { owner: 'メジロ牧場', desc: '白、緑一本輪、袖緑縦縞 (white, one green hoop, white sleeves with green stripes)', colors: ['#ffffff', '#3eb370'] },
     saddleNumber: 1, // 1991 Takarazuka Kinen (race-result page)
     career: '1991 Takarazuka Kinen; 1990 Yayoi Sho and Kyoto Shimbun Hai; 2nd in the 1990 Tokyo Yushun and Arima Kinen. 19 starts, 7 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/メジロライアン', 'https://en.netkeiba.com/db/horse/result/1987105368/', 'https://jra-van.jp/fun/memorial/img/horses/l_1987105368.jpg', 'https://uma-furusato.com/search_horse/0000201489.html?gallery', 'https://commons.wikimedia.org/wiki/File:メジロライアン.jpg'],
-    uncertain: ['legs (one side-on photo; left and right may be swapped)', 'gear (one race photo)', 'legs heights (one check read LF/RF fetlock and both hinds sock)'],
+    sources: ['https://ja.wikipedia.org/wiki/メジロライアン', 'https://en.netkeiba.com/db/horse/result/1987105368/', 'https://jra-van.jp/fun/memorial/img/horses/l_1987105368.jpg', 'https://uma-furusato.com/search_horse/0000201489.html?gallery', 'https://commons.wikimedia.org/wiki/File:メジロライアン.jpg', 'https://db.netkeiba.com/race/199108050810/'],
+    uncertain: ['legs (one side-on photo; left and right may be swapped)', 'gear (one race photo)', 'legs heights (one check read LF/RF fetlock and both hinds sock)'], saddleBracket: 1, saddleRace: '1991 Takarazuka Kinen (宝塚記念), 1991-06-09, Kyoto: bracket 1, number 1 of 10, finished 1'
   },
   {
     id: 'nice-nature', en: 'Nice Nature', jp: 'ナイスネイチャ', born: 1988, sex: 'male',
@@ -460,8 +460,8 @@ window.HORSES = [
     silks: { owner: '豊嶌正雄 → 豊嶌泰三', desc: '緑、赤縦縞、赤袖 (green with red vertical stripes, red sleeves)', colors: ['#009944', '#e60012'] },
     saddleNumber: 12, // 1994 Takamatsunomiya Hai (race-result page)
     career: '1991 Kokura Kinen, Kyoto Shimbun Hai and Naruo Kinen; 1994 Takamatsunomiya Hai; 3rd in the Arima Kinen three years running (1991–93). 41 starts, 7 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ナイスネイチャ', 'https://db.netkeiba.com/horse/result/1988104866/', 'https://jra-van.jp/fun/memorial/1988104866.html', 'https://commons.wikimedia.org/wiki/File:Owner_Toyoshima_Masao.svg', 'https://en.wikipedia.org/wiki/Nice_Nature', 'https://uma-furusato.com/search_horse/0000211464.html?gallery', 'https://commons.wikimedia.org/wiki/File:ナイスネイチャ.jpg'],
-    uncertain: ['coat.tone'],
+    sources: ['https://ja.wikipedia.org/wiki/ナイスネイチャ', 'https://db.netkeiba.com/horse/result/1988104866/', 'https://jra-van.jp/fun/memorial/1988104866.html', 'https://commons.wikimedia.org/wiki/File:Owner_Toyoshima_Masao.svg', 'https://en.wikipedia.org/wiki/Nice_Nature', 'https://uma-furusato.com/search_horse/0000211464.html?gallery', 'https://commons.wikimedia.org/wiki/File:ナイスネイチャ.jpg', 'https://db.netkeiba.com/race/199407020811/'],
+    uncertain: ['coat.tone'], saddleBracket: 8, saddleRace: '1994 Takamatsunomiya Hai (高松宮杯), 1994-07-10, Chukyo: bracket 8, number 12 of 13, finished 1'
   },
   {
     id: 'tokai-teio', en: 'Tokai Teio', jp: 'トウカイテイオー', born: 1988, sex: 'male',
@@ -474,8 +474,8 @@ window.HORSES = [
     silks: { owner: '内村正則', desc: '白、青山形一本輪、桃袖 (white, one blue zigzag hoop, pink sleeves)', colors: ['#ffffff', '#1e4fb4', '#f29bc0'] },
     saddleNumber: 4, // 1993 Arima Kinen (race-result page)
     career: '1991 Satsuki Sho and Tokyo Yushun (unbeaten), 1992 Japan Cup, 1993 Arima Kinen after a year off. Horse of the Year 1991. 12 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/トウカイテイオー', 'https://en.netkeiba.com/db/horse/result/1988101025/', 'https://www.jra.go.jp/gallery/dendo/horse23/', 'https://ja.wikipedia.org/wiki/内村正則', 'https://uma-furusato.com/search_horse/0000207623.html?gallery'],
-    uncertain: ['gear (four race photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/トウカイテイオー', 'https://en.netkeiba.com/db/horse/result/1988101025/', 'https://www.jra.go.jp/gallery/dendo/horse23/', 'https://ja.wikipedia.org/wiki/内村正則', 'https://uma-furusato.com/search_horse/0000207623.html?gallery', 'https://db.netkeiba.com/race/199306050809/'],
+    uncertain: ['gear (four race photos)'], saddleBracket: 3, saddleRace: '1993 Arima Kinen (有馬記念), 1993-12-26, Nakayama: bracket 3, number 4 of 14, finished 1'
   },
   {
     id: 'matikanetannhauser', en: 'Matikanetannhauser', jp: 'マチカネタンホイザ', born: 1989, sex: 'male',
@@ -488,8 +488,8 @@ window.HORSES = [
     silks: { owner: '細川益男', desc: '赤、青二本輪、青袖赤二本輪 (red, two blue hoops, blue sleeves with two red hoops)', colors: ['#e2342b', '#1f4fb4'] },
     saddleNumber: 2, // 1995 Takamatsunomiya Hai (race-result page)
     career: '1993 Diamond S and Meguro Kinen, 1994 AJCC, 1995 Takamatsunomiya Hai; 3rd in the 1992 Kikuka Sho and 4th in five G1s. 32 starts, 8 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/マチカネタンホイザ', 'https://en.netkeiba.com/db/horse/result/1989103489/', 'https://ja.wikipedia.org/wiki/細川益男', 'https://jra-van.jp/fun/memorial/1989103489.html', 'https://uma-furusato.com/search_horse/0000220776.html?gallery', 'https://db.netkeiba.com/horse/result/1989103489/'],
-    uncertain: ['face.type', 'gear (one photo)'],
+    sources: ['https://ja.wikipedia.org/wiki/マチカネタンホイザ', 'https://en.netkeiba.com/db/horse/result/1989103489/', 'https://ja.wikipedia.org/wiki/細川益男', 'https://jra-van.jp/fun/memorial/1989103489.html', 'https://uma-furusato.com/search_horse/0000220776.html?gallery', 'https://db.netkeiba.com/horse/result/1989103489/', 'https://db.netkeiba.com/race/199507030811/'],
+    uncertain: ['face.type', 'gear (one photo)'], saddleBracket: 2, saddleRace: '1995 Takamatsunomiya Hai (G2) (高松宮杯), 1995-07-09, Chukyo: bracket 2, number 2 of 12, finished 1'
   },
   {
     id: 'twin-turbo', en: 'Twin Turbo', jp: 'ツインターボ', born: 1988, sex: 'male',
@@ -502,8 +502,8 @@ window.HORSES = [
     silks: { owner: '黒岩晴男', desc: '青、白袖緑二本輪 (blue, white sleeves with two green hoops)', colors: ['#2350b8', '#ffffff', '#1f9a3e'] },
     saddleNumber: 11, // 1993 Sankei Sho All Comers (race-result page)
     career: '1991 Radio Tampa Sho, 1993 Tanabata Sho and Sankei Sho All Comer (by 5 lengths from Hashiru Shogun, with Rice Shower 3rd); led the 1993 Tenno Sho (Autumn) by a distance before fading. 35 starts, 6 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ツインターボ_(競走馬)', 'https://db.netkeiba.com/horse/result/1988106332/', 'https://jra-van.jp/fun/memorial/1988106332.html', 'https://www.nikkansports.com/keiba/news/202109220000435.html', 'https://umato.jp/story/suzukitadashi/5780/'],
-    uncertain: ['face.type (hidden by the hood)', 'legs', 'gear.blinkers (none seen in 1991–93; 1994–96 unchecked)'],
+    sources: ['https://ja.wikipedia.org/wiki/ツインターボ_(競走馬)', 'https://db.netkeiba.com/horse/result/1988106332/', 'https://jra-van.jp/fun/memorial/1988106332.html', 'https://www.nikkansports.com/keiba/news/202109220000435.html', 'https://umato.jp/story/suzukitadashi/5780/', 'https://db.netkeiba.com/race/199306040411/'],
+    uncertain: ['face.type (hidden by the hood)', 'legs', 'gear.blinkers (none seen in 1991–93; 1994–96 unchecked)'], saddleBracket: 7, saddleRace: '1993 Sankei Sho All Comer (産經賞オールカマー), 1993-09-19, Nakayama: bracket 7, number 11 of 13, finished 1'
   },
   // ---- Batch 5 (2026-10): #36–43, foaled 1989–90 ----
   {
@@ -517,8 +517,8 @@ window.HORSES = [
     silks: { owner: '山路秀則', desc: '桃、紫山形一文字 (pink, one purple chevron band; the same colours as Narita Brian)', colors: ['#f19ec2', '#5e2a84'] },
     saddleNumber: 14, // 1993 Satsuki Sho (race-result page)
     career: '1992 Radio Tampa Hai Sansai Stakes, 1993 Satsuki Sho, 1994 Meguro Kinen; 3rd in the 1993 Derby, 2nd to Biwa Hayahide in the 1994 Tenno Sho (Spring). 15 starts, 4 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ナリタタイシン', 'https://en.netkeiba.com/db/horse/1990102766/', 'https://ja.wikipedia.org/wiki/山路秀則', 'https://upload.wikimedia.org/wikipedia/commons/6/68/Naritataishin.JPG', 'https://uma-furusato.com/search_horse/0000231261.html?gallery'],
-    uncertain: ['face.type', 'gear (two photos)', 'face.type (one check saw a snip in stud photos)', 'legs.LF (one check saw a white coronet)'],
+    sources: ['https://ja.wikipedia.org/wiki/ナリタタイシン', 'https://en.netkeiba.com/db/horse/1990102766/', 'https://ja.wikipedia.org/wiki/山路秀則', 'https://upload.wikimedia.org/wikipedia/commons/6/68/Naritataishin.JPG', 'https://uma-furusato.com/search_horse/0000231261.html?gallery', 'https://db.netkeiba.com/horse/result/1990102766/'],
+    uncertain: ['face.type', 'gear (two photos)', 'face.type (one check saw a snip in stud photos)', 'legs.LF (one check saw a white coronet)'], saddleBracket: 7, saddleRace: '1993 Satsuki Sho (Japanese 2000 Guineas) (皐月賞), 1993-04-18, Nakayama: bracket 7, number 14 of 18, finished 1'
   },
   {
     id: 'nishino-flower', en: 'Nishino Flower', jp: 'ニシノフラワー', born: 1989, sex: 'female',
@@ -531,8 +531,8 @@ window.HORSES = [
     silks: { owner: '西山正行', desc: '黄、紫三本輪、白袖 (yellow, three purple hoops, white sleeves)', colors: ['#f5d800', '#6b2fa8', '#f2f0ea'] },
     saddleNumber: 9, // 1992 Oka Sho (race-result page)
     career: '1991 Hanshin Sansai Himba Stakes, 1992 Oka Sho and Sprinters Stakes. 16 starts, 7 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ニシノフラワー', 'https://en.netkeiba.com/db/horse/1989107262/', 'https://jra-van.jp/fun/memorial/1989107262.html', 'https://ja.wikipedia.org/wiki/西山正行', 'https://en.wikipedia.org/wiki/Nishino_Flower', 'https://uma-furusato.com/search_horse/0000224549.html?gallery'],
-    uncertain: ['gear (two photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/ニシノフラワー', 'https://en.netkeiba.com/db/horse/1989107262/', 'https://jra-van.jp/fun/memorial/1989107262.html', 'https://ja.wikipedia.org/wiki/西山正行', 'https://en.wikipedia.org/wiki/Nishino_Flower', 'https://uma-furusato.com/search_horse/0000224549.html?gallery', 'https://db.netkeiba.com/race/199209020610/'],
+    uncertain: ['gear (two photos)'], saddleBracket: 5, saddleRace: '1992 Oka Sho (Japanese 1000 Guineas) (桜花賞), 1992-04-12, Hanshin: bracket 5, number 9 of 18, finished 1'
   },
   {
     id: 'north-flight', en: 'North Flight', jp: 'ノースフライト', born: 1990, sex: 'female',
@@ -545,8 +545,8 @@ window.HORSES = [
     silks: { owner: '大北牧場', desc: '海老、水色一本輪、海老袖 (shrimp red, one light-blue hoop, shrimp-red sleeves)', colors: ['#a73836', '#00bfff'] },
     saddleNumber: 5, // 1994 Yasuda Kinen (race-result page)
     career: '1994 Yasuda Kinen and Mile Championship; 2nd in the 1993 Queen Elizabeth II Cup. 11 starts, 8 wins (5 from 5 at a mile).',
-    sources: ['https://ja.wikipedia.org/wiki/ノースフライト', 'https://en.netkeiba.com/db/horse/1990100908/', 'https://uma-furusato.com/search_horse/0000229403.html', 'https://commons.wikimedia.org/wiki/File:Owner_Taihoku_Farm.svg', 'https://en.wikipedia.org/wiki/North_Flight', 'https://www.jbis.or.jp/horse/0000229403/', 'https://commons.wikimedia.org/wiki/File:North-flight.jpg', 'https://db.netkeiba.com/owner/234800/'],
-    uncertain: ['face.type', 'gear (one race photo)'],
+    sources: ['https://ja.wikipedia.org/wiki/ノースフライト', 'https://en.netkeiba.com/db/horse/1990100908/', 'https://uma-furusato.com/search_horse/0000229403.html', 'https://commons.wikimedia.org/wiki/File:Owner_Taihoku_Farm.svg', 'https://en.wikipedia.org/wiki/North_Flight', 'https://www.jbis.or.jp/horse/0000229403/', 'https://commons.wikimedia.org/wiki/File:North-flight.jpg', 'https://db.netkeiba.com/owner/234800/', 'https://db.netkeiba.com/horse/result/1990100908/'],
+    uncertain: ['face.type', 'gear (one race photo)'], saddleBracket: 3, saddleRace: '1994 Yasuda Kinen (安田記念), 1994-05-15, Tokyo: bracket 3, number 5 of 16, finished 1'
   },
   {
     id: 'sakura-chitose-o', en: 'Sakura Chitose O', jp: 'サクラチトセオー', born: 1990, sex: 'male',
@@ -559,8 +559,8 @@ window.HORSES = [
     silks: { owner: 'さくらコマース', desc: '桃、白一本輪、桃袖 (pink, one white hoop, pink sleeves)', colors: ['#f4a3bf', '#ffffff'] },
     saddleNumber: 1, // 1995 Tenno Sho (Autumn) (race-result page)
     career: '1995 Tenno Sho (Autumn), 1994 Nakayama Kinen, 1995 AJCC; best older male 1995. 21 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/サクラチトセオー', 'https://en.wikipedia.org/wiki/Sakura_Chitose_O', 'https://en.netkeiba.com/db/horse/1990108898/', 'https://commons.wikimedia.org/wiki/File:Sakurachitoseo.JPG', 'https://www.jbis.or.jp/horse/0000237393/'],
-    uncertain: ['face.type', 'legs', 'gear (one paddock photo)'],
+    sources: ['https://ja.wikipedia.org/wiki/サクラチトセオー', 'https://en.wikipedia.org/wiki/Sakura_Chitose_O', 'https://en.netkeiba.com/db/horse/1990108898/', 'https://commons.wikimedia.org/wiki/File:Sakurachitoseo.JPG', 'https://www.jbis.or.jp/horse/0000237393/', 'https://db.netkeiba.com/horse/result/1990108898/'],
+    uncertain: ['face.type', 'legs', 'gear (one paddock photo)'], saddleBracket: 1, saddleRace: '1995 Tenno Sho (Autumn) (天皇賞(秋)), 1995-10-29, Tokyo: bracket 1, number 1 of 17, finished 1'
   },
   {
     id: 'sakura-bakushin-o', en: 'Sakura Bakushin O', jp: 'サクラバクシンオー', born: 1989, sex: 'male',
@@ -573,8 +573,8 @@ window.HORSES = [
     silks: { owner: 'さくらコマース', desc: '桃、白一本輪、桃袖 (pink, one white hoop, pink sleeves)', colors: ['#f4a3bf', '#ffffff'] },
     saddleNumber: 8, // 1994 Sprinters Stakes (race-result page)
     career: 'Sprinters Stakes 1993 and 1994 (by 4 lengths), 1994 Swan Stakes; 2nd in the 1994 Mile Championship. 21 starts, 11 wins, all under Futoshi Kojima.',
-    sources: ['https://ja.wikipedia.org/wiki/サクラバクシンオー', 'https://en.netkeiba.com/db/horse/result/1989108341/', 'https://jra-van.jp/fun/memorial/img/horses/l_1989108341.jpg', 'https://commons.wikimedia.org/wiki/File:Bakusin-o.jpg', 'https://uma-furusato.com/search_horse/0000225628.html?gallery', 'https://www.jrha.or.jp/stallion/horse/?name=Sakura_Bakushin_O', 'https://cdn.jrha.or.jp/stallion_2026/pdf/black/Sakura_Bakushin_O.pdf', 'https://cdn.jrha.or.jp/stallion_2022/pdf/black/Sakura_Bakushin_O.pdf'],
-    uncertain: ['face.notes', 'gear.pompom', 'legs.RH (which hind; the photos lean RH)', 'face.type (one check saw a snip as well as the star, in a head-on stud photo)', 'legs.LF height (one check read pastern)'],
+    sources: ['https://ja.wikipedia.org/wiki/サクラバクシンオー', 'https://en.netkeiba.com/db/horse/result/1989108341/', 'https://jra-van.jp/fun/memorial/img/horses/l_1989108341.jpg', 'https://commons.wikimedia.org/wiki/File:Bakusin-o.jpg', 'https://uma-furusato.com/search_horse/0000225628.html?gallery', 'https://www.jrha.or.jp/stallion/horse/?name=Sakura_Bakushin_O', 'https://cdn.jrha.or.jp/stallion_2026/pdf/black/Sakura_Bakushin_O.pdf', 'https://cdn.jrha.or.jp/stallion_2022/pdf/black/Sakura_Bakushin_O.pdf', 'https://db.netkeiba.com/race/199406050610/'],
+    uncertain: ['face.notes', 'gear.pompom', 'legs.RH (which hind; the photos lean RH)', 'face.type (one check saw a snip as well as the star, in a head-on stud photo)', 'legs.LF height (one check read pastern)'], saddleBracket: 5, saddleRace: '1994 Sprinters Stakes (スプリンターズステークス), 1994-12-18, Nakayama: bracket 5, number 8 of 14, finished 1'
   },
   {
     id: 'royce-and-royce', en: 'Royce and Royce', jp: 'ロイスアンドロイス', born: 1990, sex: 'male',
@@ -587,8 +587,8 @@ window.HORSES = [
     silks: { owner: 'テンジン', desc: 'Yellow, blue hoops, red sleeves (黄、青二本輪、赤袖)', colors: ['#f5d300', '#1f4fbf', '#d22630'] },
     saddleNumber: 15, // 1994 Japan Cup (3rd) (race-result page)
     career: 'The "bronze collector": no graded win; 3rd in the 1994 Tenno Sho (Autumn) and Japan Cup, 2nd in the 1993 St Lite Kinen. 28 starts, 3 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ロイスアンドロイス', 'https://en.netkeiba.com/db/horse/1990104491/', 'https://db.netkeiba.com/horse/result/1990104491/', 'https://cdnv2.netkeiba.com/img/db/colours/589800.gif'],
-    uncertain: ['face.type (hidden by the hood)', 'legs', 'gear (paddock photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/ロイスアンドロイス', 'https://en.netkeiba.com/db/horse/1990104491/', 'https://db.netkeiba.com/horse/result/1990104491/', 'https://cdnv2.netkeiba.com/img/db/colours/589800.gif', 'https://db.netkeiba.com/race/199405050810/'],
+    uncertain: ['face.type (hidden by the hood)', 'legs', 'gear (paddock photos)'], saddleBracket: 8, saddleRace: '1994 Japan Cup (ジャパンカップ), 1994-11-27, Tokyo: bracket 8, number 15 of 14, finished 3'
   },
   {
     id: 'rice-shower', en: 'Rice Shower', jp: 'ライスシャワー', born: 1989, sex: 'male',
@@ -601,8 +601,8 @@ window.HORSES = [
     silks: { owner: '栗林英雄', desc: 'Blue, red sash, brown sleeves (青、赤襷、茶袖)', colors: ['#2f62c8', '#c8302a', '#8b5a3c'] },
     saddleNumber: 8, // 1992 Kikuka Sho (race-result page)
     career: '1992 Kikuka Sho (record time, ending Mihono Bourbon’s Triple Crown bid); Tenno Sho (Spring) 1993 (ending Mejiro McQueen’s three-peat) and 1995; fatally injured in the 1995 Takarazuka Kinen. 25 starts, 6 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ライスシャワー', 'https://en.netkeiba.com/db/horse/1989107699/', 'https://db.netkeiba.com/owner/852005/', 'https://jra-van.jp/fun/memorial/1989107699.html', 'https://commons.wikimedia.org/wiki/File:Riceshower.JPG'],
-    uncertain: ['coat.tone', 'face.type', 'legs', 'gear (varied by race; the 1993 set is used)'],
+    sources: ['https://ja.wikipedia.org/wiki/ライスシャワー', 'https://en.netkeiba.com/db/horse/1989107699/', 'https://db.netkeiba.com/owner/852005/', 'https://jra-van.jp/fun/memorial/1989107699.html', 'https://commons.wikimedia.org/wiki/File:Riceshower.JPG', 'https://db.netkeiba.com/horse/result/1989107699/'],
+    uncertain: ['coat.tone', 'face.type', 'legs', 'gear (varied by race; the 1993 set is used)'], saddleBracket: 4, saddleRace: '1992 Kikuka Sho (Japanese St. Leger) (菊花賞), 1992-11-08, Kyoto: bracket 4, number 8 of 18, finished 1'
   },
   {
     id: 'biwa-hayahide', en: 'Biwa Hayahide', jp: 'ビワハヤヒデ', born: 1990, sex: 'male',
@@ -616,8 +616,8 @@ window.HORSES = [
     silks: { owner: 'ビワ', desc: '黒、桃鋸歯形 (black, a pink yoke with a sawtooth lower edge, black sleeves; read from the 1993–94 race photos and the Commons owner SVG. The current registry silks are white, red diamonds, light-blue sleeves.)', colors: ['#1a1a1a', '#f2a7c3'] },
     saddleNumber: 7, // 1993 Kikuka Sho (race-result page)
     career: '1993 Kikuka Sho (record), 1994 Tenno Sho (Spring) and Takarazuka Kinen (record); 2nd in the 1993 Satsuki Sho, Derby and Arima Kinen. Narita Brian’s half-brother. 16 starts, 10 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ビワハヤヒデ', 'https://en.netkeiba.com/db/horse/1990103355/', 'https://www.jra.go.jp/gallery/3minmeiba/horse4/index.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1990103355.jpg', 'https://jra-van.jp/fun/memorial/1990103355.html', 'https://commons.wikimedia.org/wiki/File:Owner_Biwa_(forner).svg'],
-    uncertain: ['face (possible snip)', 'legs (near-side photos; sides inferred)', 'gear.bridle', 'silks.desc (JRA wording inferred from photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/ビワハヤヒデ', 'https://en.netkeiba.com/db/horse/1990103355/', 'https://www.jra.go.jp/gallery/3minmeiba/horse4/index.html', 'https://jra-van.jp/fun/memorial/img/horses/l_1990103355.jpg', 'https://jra-van.jp/fun/memorial/1990103355.html', 'https://commons.wikimedia.org/wiki/File:Owner_Biwa_(forner).svg', 'https://db.netkeiba.com/horse/result/1990103355/'],
+    uncertain: ['face (possible snip)', 'legs (near-side photos; sides inferred)', 'gear.bridle', 'silks.desc (JRA wording inferred from photos)'], saddleBracket: 4, saddleRace: '1993 Kikuka Sho (Japanese St. Leger) (菊花賞), 1993-11-07, Kyoto: bracket 4, number 7 of 18, finished 1'
   },
   // ---- Batch 6 (2026-10): #44–51, foaled 1990–92 ----
   {
@@ -632,7 +632,7 @@ window.HORSES = [
     saddleNumber: 10, // 1993 Tokyo Yushun
     career: '1993 Tokyo Yushun (Japanese Derby), Yayoi Sho and Kyoto Shimbun Hai; 3rd in the Kikuka Sho and Japan Cup. One of the "BNW" trio. 14 starts, 6 wins.',
     sources: ['https://ja.wikipedia.org/wiki/ウイニングチケット', 'https://ja.wikipedia.org/wiki/太田美實', 'https://en.netkeiba.com/db/horse/1990102314/', 'https://commons.wikimedia.org/wiki/File:Winning_Ticket_2013.jpg', 'https://jra-van.jp/fun/memorial/img/horses/l_1990102314.jpg'],
-    uncertain: [],
+    uncertain: [], saddleBracket: 5, saddleRace: '1993 Tokyo Yushun (Japanese Derby) (東京優駿), 1993-05-30, Tokyo: bracket 5, number 10 of 18, finished 1'
   },
   {
     id: 'narita-brian', en: 'Narita Brian', jp: 'ナリタブライアン', born: 1991, sex: 'male',
@@ -645,8 +645,8 @@ window.HORSES = [
     silks: { owner: '山路秀則', desc: '桃、紫山形一文字 (pink, a purple chevron band across the chest, pink sleeves)', colors: ['#e8579d', '#5a2a6e'] },
     saddleNumber: 4, // 1994 Kikuka Sho (the Triple Crown clincher)
     career: '1994 Triple Crown (Satsuki Sho, Tokyo Yushun, Kikuka Sho) and Arima Kinen; 1993 Asahi Hai Sansai Stakes; Hanshin Daishoten 1995 and 1996. Biwa Hayahide’s half-brother.',
-    sources: ['https://ja.wikipedia.org/wiki/ナリタブライアン', 'https://en.netkeiba.com/db/horse/result/1991108889/', 'https://www.jra.go.jp/gallery/dendo/horse24/', 'https://ja.wikipedia.org/wiki/山路秀則', 'https://tospo-keiba.jp/horse/1991108889'],
-    uncertain: ['gear.bridle'],
+    sources: ['https://ja.wikipedia.org/wiki/ナリタブライアン', 'https://en.netkeiba.com/db/horse/result/1991108889/', 'https://www.jra.go.jp/gallery/dendo/horse24/', 'https://ja.wikipedia.org/wiki/山路秀則', 'https://tospo-keiba.jp/horse/1991108889', 'https://db.netkeiba.com/horse/result/1991108889/'],
+    uncertain: ['gear.bridle'], saddleBracket: 3, saddleRace: '1994 Kikuka Sho (Japanese St. Leger) (菊花賞), 1994-11-06, Kyoto: bracket 3, number 4 of 15, finished 1'
   },
   {
     id: 'sakura-laurel', en: 'Sakura Laurel', jp: 'サクラローレル', born: 1991, sex: 'male',
@@ -659,8 +659,8 @@ window.HORSES = [
     silks: { owner: 'さくらコマース', desc: '桃、白一本輪、桃袖 (pink, one white hoop, pink sleeves)', colors: ['#f4a3bf', '#ffffff'] },
     saddleNumber: 6, // 1996 Arima Kinen
     career: '1996 Tenno Sho (Spring, beating Narita Brian) and Arima Kinen; 1996 Nakayama Kinen and All Comers. 22 starts, 9 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/サクラローレル', 'https://en.netkeiba.com/db/horse/1991103498/', 'https://jra-van.jp/fun/memorial/img/horses/l_1991103498.jpg', 'https://commons.wikimedia.org/wiki/File:Sakura_Laurel.jpg'],
-    uncertain: ['gear (two photos)'],
+    sources: ['https://ja.wikipedia.org/wiki/サクラローレル', 'https://en.netkeiba.com/db/horse/1991103498/', 'https://jra-van.jp/fun/memorial/img/horses/l_1991103498.jpg', 'https://commons.wikimedia.org/wiki/File:Sakura_Laurel.jpg', 'https://db.netkeiba.com/horse/result/1991103498/'],
+    uncertain: ['gear (two photos)'], saddleBracket: 4, saddleRace: '1996 Arima Kinen (有馬記念), 1996-12-22, Nakayama: bracket 4, number 6 of 14, finished 1'
   },
   {
     id: 'hishi-amazon', en: 'Hishi Amazon', jp: 'ヒシアマゾン', born: 1991, sex: 'female',
@@ -673,8 +673,8 @@ window.HORSES = [
     silks: { owner: '阿部雅一郎 (ヒシ)', desc: '白、青二本輪、袖青二本輪 (white, two blue hoops, white sleeves with two blue hoops)', colors: ['#f5f5f2', '#1f40a0'] },
     saddleNumber: 6, // 1994 Queen Elizabeth II Cup
     career: '1993 Hanshin Sansai Himba Stakes, 1994 Queen Elizabeth II Cup (her sixth straight graded win); 2nd in the 1994 Arima Kinen and 1995 Japan Cup. 20 starts, 10 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ヒシアマゾン', 'https://en.netkeiba.com/db/horse/result/1991109852/', 'https://ja.wikipedia.org/wiki/阿部雅一郎', 'https://commons.wikimedia.org/wiki/File:HishiAmazon.JPG', 'https://db.netkeiba.com/horse/1991109852/'],
-    uncertain: ['gear.bridle'],
+    sources: ['https://ja.wikipedia.org/wiki/ヒシアマゾン', 'https://en.netkeiba.com/db/horse/result/1991109852/', 'https://ja.wikipedia.org/wiki/阿部雅一郎', 'https://commons.wikimedia.org/wiki/File:HishiAmazon.JPG', 'https://db.netkeiba.com/horse/1991109852/', 'https://db.netkeiba.com/horse/result/1991109852/'],
+    uncertain: ['gear.bridle'], saddleBracket: 3, saddleRace: '1994 Queen Elizabeth II Commemorative Cup (エリザベス女王杯), 1994-11-13, Kyoto: bracket 3, number 6 of 18, finished 1'
   },
   {
     id: 'samson-big', en: 'Samson Big', jp: 'サムソンビッグ', born: 1991, sex: 'male',
@@ -688,7 +688,7 @@ window.HORSES = [
     saddleNumber: 8, // 1994 Kisaragi Sho
     career: '1994 Kisaragi Sho at 172/1, leading all the way; ran in all three 1994 classics behind Narita Brian; later won twice over jumps. 35 starts, 4 wins.',
     sources: ['https://db.netkeiba.com/horse/result/1991104957/', 'https://en.netkeiba.com/db/horse/1991104957/', 'https://ja.wikipedia.org/wiki/サムソンビッグ', 'https://ja.wikipedia.org/wiki/田中由子_(実業家)', 'https://commons.wikimedia.org/wiki/File:Samson-big.jpg'],
-    uncertain: ['face.type', 'legs', 'gear (no photo of the Kisaragi Sho itself)'],
+    uncertain: ['face.type', 'legs', 'gear (no photo of the Kisaragi Sho itself)'], saddleBracket: 7, saddleRace: '1994 Kisaragi Sho (きさらぎ賞), 1994-02-06, Hanshin: bracket 7, number 8 of 11, finished 1'
   },
   {
     id: 'fuji-kiseki', en: 'Fuji Kiseki', jp: 'フジキセキ', born: 1992, sex: 'male',
@@ -701,8 +701,8 @@ window.HORSES = [
     silks: { owner: '齊藤四方司', desc: '緑、黄縦縞、黒袖黄一本輪 (green with yellow stripes, black sleeves with one yellow hoop)', colors: ['#3eb370', '#ffff00', '#000000'] },
     saddleNumber: 1, // 1994 Asahi Hai Sansai Stakes
     career: 'Unbeaten in 4: the 1994 Asahi Hai Sansai Stakes and 1995 Yayoi Sho; retired with a tendon injury before the Satsuki Sho. Sunday Silence’s first G1 winner.',
-    sources: ['https://jra-van.jp/fun/memorial/1992109618.html', 'https://en.netkeiba.com/db/horse/1992109618/', 'https://ja.wikipedia.org/wiki/フジキセキ', 'https://upload.wikimedia.org/wikipedia/commons/1/13/Owner_Saito_Yomoji.svg', 'https://db.netkeiba.com/horse/1992109618/', 'https://www.jrha.or.jp/stallion/horse/?name=Fuji_Kiseki', 'https://www.jrha.or.jp/stallion_e/horse/?name=Fuji_Kiseki', 'https://en.wikipedia.org/wiki/Fuji_Kiseki'],
-    uncertain: ['gear.bridle'],
+    sources: ['https://jra-van.jp/fun/memorial/1992109618.html', 'https://en.netkeiba.com/db/horse/1992109618/', 'https://ja.wikipedia.org/wiki/フジキセキ', 'https://upload.wikimedia.org/wikipedia/commons/1/13/Owner_Saito_Yomoji.svg', 'https://db.netkeiba.com/horse/1992109618/', 'https://www.jrha.or.jp/stallion/horse/?name=Fuji_Kiseki', 'https://www.jrha.or.jp/stallion_e/horse/?name=Fuji_Kiseki', 'https://en.wikipedia.org/wiki/Fuji_Kiseki', 'https://db.netkeiba.com/horse/result/1992109618/'],
+    uncertain: ['gear.bridle'], saddleBracket: 1, saddleRace: '1994 Asahi Hai Sansai Stakes (朝日杯3歳ステークス), 1994-12-11, Nakayama: bracket 1, number 1 of 10, finished 1'
   },
   {
     id: 'yukino-bijin', en: 'Yukino Bijin', jp: 'ユキノビジン', born: 1990, sex: 'female',
@@ -715,8 +715,8 @@ window.HORSES = [
     silks: { owner: '荒井幸勝', desc: 'Yellow and red vertical stripes, blue sleeves (黄・赤縦縞、青袖)', colors: ['#ffff00', '#b01040', '#1544ff'] },
     saddleNumber: 9, // 1993 Yushun Himba (2nd to Vega)
     career: 'From Iwate (NAR) to the JRA: 2nd to Vega in the 1993 Oka Sho and Yushun Himba; won the 1993 Queen Stakes. 10 starts, 6 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ユキノビジン', 'https://en.netkeiba.com/db/horse/1990103565/', 'https://cdnv2.netkeiba.com/img/db/colours/286009.gif', 'https://db.netkeiba.com/show_photo.php?horse_id=1990103565&no=5318&tmp=no', 'https://db.netkeiba.com/horse/1990103565/'],
-    uncertain: ['silks.colors (icon)'],
+    sources: ['https://ja.wikipedia.org/wiki/ユキノビジン', 'https://en.netkeiba.com/db/horse/1990103565/', 'https://cdnv2.netkeiba.com/img/db/colours/286009.gif', 'https://db.netkeiba.com/show_photo.php?horse_id=1990103565&no=5318&tmp=no', 'https://db.netkeiba.com/horse/1990103565/', 'https://db.netkeiba.com/race/199305030210/'],
+    uncertain: ['silks.colors (icon)'], saddleBracket: 5, saddleRace: '1993 Yushun Himba (Japanese Oaks) (優駿牝馬), 1993-05-23, Tokyo: bracket 5, number 9 of 18, finished 2'
   },
   {
     id: 'biko-pegasus', en: 'Biko Pegasus', jp: 'ビコーペガサス', born: 1991, sex: 'male',
@@ -729,8 +729,8 @@ window.HORSES = [
     silks: { owner: 'レジェンド', desc: '紫、白襷、白袖赤一本輪 (purple, white sash, white sleeves with one red hoop)', colors: ['#7d3fbf', '#f2f0ea', '#d42a2a'] },
     saddleNumber: 12, // 1994 Sprinters Stakes (2nd to Sakura Bakushin O)
     career: '1994 Keisei Hai and 1995 Centaur Stakes; 2nd in the Sprinters Stakes 1994 and 1995 — three G1 seconds in all. 27 starts, 4 wins.',
-    sources: ['https://ja.wikipedia.org/wiki/ビコーペガサス', 'https://en.netkeiba.com/db/horse/result/1991109886/', 'https://en.netkeiba.com/db/race/199406050610/', 'https://commons.wikimedia.org/wiki/File:Biko-pegasasu.jpg', 'https://en.wikipedia.org/wiki/Biko_Pegasus', 'https://db.netkeiba.com/horse/1991109886/', 'https://tospo-keiba.jp/horse/1991109886'],
-    uncertain: [],
+    sources: ['https://ja.wikipedia.org/wiki/ビコーペガサス', 'https://en.netkeiba.com/db/horse/result/1991109886/', 'https://en.netkeiba.com/db/race/199406050610/', 'https://commons.wikimedia.org/wiki/File:Biko-pegasasu.jpg', 'https://en.wikipedia.org/wiki/Biko_Pegasus', 'https://db.netkeiba.com/horse/1991109886/', 'https://tospo-keiba.jp/horse/1991109886', 'https://db.netkeiba.com/race/199406050610/'],
+    uncertain: [], saddleBracket: 7, saddleRace: '1994 Sprinters Stakes (スプリンターズステークス), 1994-12-18, Nakayama: bracket 7, number 12 of 14, finished 2'
   },
   // ---- Batch 7 (2026-10): #52–59, foaled 1992–94 ----
   {
@@ -745,7 +745,7 @@ window.HORSES = [
     saddleNumber: 6, // 1995 Satsuki Sho: 枠3 馬番6 (netkeiba race table; race photo shows No.6)
     career: 'Satsuki Sho (G1) 1995, Mile Championship (G1) 1996; 2nd Tokyo Yushun 1995, Tenno Sho (Autumn) 1995, Yasuda Kinen 1997; 21 starts, 5 wins',
     sources: ['https://ja.wikipedia.org/wiki/ジェニュイン_(競走馬)', 'https://db.netkeiba.com/horse/1992109450/', 'https://db.netkeiba.com/horse/result/1992109450/', 'https://en.netkeiba.com/db/horse/1992109450/', 'https://ja.wikipedia.org/wiki/社台レースホース', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=15536&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=9216&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=1098&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=1097&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=9854&tn=no&tmp=no', 'https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=9855&tn=no&tmp=no'],
-    uncertain: ['gear.bridle', 'gear.bitLifter', 'gear.bandages.fore', 'size.build'],
+    uncertain: ['gear.bridle', 'gear.bitLifter', 'gear.bandages.fore', 'size.build'], saddleBracket: 3, saddleRace: '1995 Satsuki Sho (Japanese 2000 Guineas) (皐月賞), 1995-04-16, Nakayama: bracket 3, number 6 of 16, finished 1'
   },
   {
     id: 'hishi-akebono', en: 'Hishi Akebono', jp: 'ヒシアケボノ', born: 1992, sex: 'male',
@@ -788,7 +788,7 @@ window.HORSES = [
     saddleNumber: 4, // 1997 Tenno Sho (Spring), 2枠4番 (ja.wikipedia and the finish photo)
     career: 'Won the 1995 Kikuka Sho (record), 1995 Arima Kinen, 1996 Takarazuka Kinen and 1997 Tenno Sho (Spring) (Japanese record, 3:14.4). 21 starts, 8 wins.',
     sources: ['https://ja.wikipedia.org/wiki/マヤノトップガン', 'https://db.netkeiba.com/horse/result/1992102988/', 'https://en.netkeiba.com/db/horse/1992102988/', 'https://ja.wikipedia.org/wiki/第115回天皇賞', 'https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima1995.html', 'https://ja.wikipedia.org/wiki/田所祐', 'https://jra-van.jp/fun/memorial/img/horses/l_1992102988.jpg', 'https://commons.wikimedia.org/wiki/Category:Mayano_Top_Gun', 'https://commons.wikimedia.org/wiki/File:MayanoTopGun-1996-7-7.jpg', 'https://www.jrha.or.jp/stallion/horse/?name=Mayano_Top_Gun'],
-    uncertain: ['face.type (no "stripe + lips" type; blaze is closest)', 'style.secondary', 'gear.bridle'],
+    uncertain: ['face.type (no "stripe + lips" type; blaze is closest)', 'style.secondary', 'gear.bridle'], saddleBracket: 2, saddleRace: '1997 Tenno Sho (Spring) (天皇賞(春)), 1997-04-27, Kyoto: bracket 2, number 4 of 16, finished 1'
   },
   {
     id: 'air-groove', en: 'Air Groove', jp: 'エアグルーヴ', born: 1993, sex: 'female',

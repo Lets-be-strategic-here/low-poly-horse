@@ -1002,7 +1002,7 @@ function buildHorse(look = {}, seed = 1337) {
   }
   /* ----- racing gear (data/horses.js `gear`), authored in head space like the head itself ----- */
   const gear = look.gear;
-  if (gear || (look.racehorse && look.jockey)) buildGear(gear ?? {}); // a ridden horse always has a bridle (and reins)
+  if (gear || look.racehorse) buildGear(gear ?? {}); // a racehorse always has a bridle: ridden (with reins) or led round the paddock
   function buildGear(G) {
     const H0 = HEADP[0], HN = HEADP[HEADP.length - 1];
     const rowAt = (x) => { // [top, bot, w] of the head at x, interpolated between the rows (profile included)
@@ -3202,7 +3202,11 @@ let loopPhase = 0, playing = true, speed = 1;
 // rider in a dark vest and a blue jockey's helmet (JRA helmet colours: jockeys blue).
 function jockeyFor(h, loc) {
   if (loc.builder === 'hill') return { training: true, vest: '#2a3340', cap: '#2a4fb8' };
-  return { silks: parseSilks(h.silks), cap: BRACKET_CAP[(bracketOf(numberAt(h, loc), fieldSize(loc)) ?? 1) - 1] };
+  // The cap is the bracket colour. In a race it follows the field as drawn; alone on a racecourse the horse wears the
+  // bracket it really had in its signature race (`saddleBracket`, researched), as long as it wears its own number here.
+  const n = numberAt(h, loc), racing = state.race && loc.builder === 'track';
+  const b = !racing && h.saddleBracket && n === h.saddleNumber ? h.saddleBracket : bracketOf(n, fieldSize(loc)) ?? 1;
+  return { silks: parseSilks(h.silks), cap: BRACKET_CAP[clamp(b, 1, 8) - 1] };
 }
 
 function saddleFor(h, loc) {
@@ -4003,6 +4007,7 @@ const fieldBtn = $('fieldBtn');
 fieldBtn.addEventListener('click', () => {
   state.race = !state.race;
   raceT = 0;
+  if (rig && rig.tackKey !== tackKey()) rebuildHorse(); // the cap follows the field in a race, the signature race alone
   spawnExtras();
   setGait(state.race && state.gait !== 'race' ? 'race' : state.gait); // a race is run at the racing gallop
   syncBar();

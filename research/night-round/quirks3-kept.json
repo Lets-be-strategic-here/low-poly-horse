@@ -1,0 +1,764 @@
+[
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "Temperament: unusually docile and obedient for a Sunday Silence colt. Farm staff had braced for a difficult horse because of his pedigree, but he listened well to people [人間の言うことをよく聞く素直な馬]. Ebina's paddock impression before the 1996 Tenno Sho (Autumn) also notes a calm temperament that is rare among Sunday Silence offspring [サンデーサイレンス産駒に珍しい気性のおとなしさ]. Middle Edge says the same [非常に大人しく素直な性格だった]. A farm hand recalled that, unlike Dance in the Dark, 'Bubu' never gave any trouble [『バブ』は手がかかった記憶がひとつもない].",
+  "param": null,
+  "quote": "ところが、バブルガムフェローは、血統からのイメージとは正反対に、人間の言うことをよく聞く素直な馬だった。",
+  "sources": [
+   "https://retsuden.com/horse_information/2023/25/473/",
+   "https://retsuden.com/horse_information/2023/25/473/6/",
+   "https://middle-edge-neo.jp/articles/4927/"
+  ],
+  "verdict": "verified",
+  "note": "All four phrases found verbatim. Retsuden p.1 gives the foaling date as 11 April 1993 (Shadai Farm, by Sunday Silence) and has both the main quote and the 『バブ』 farm-hand quote, which compares him with Dance in the Dark. Retsuden p.6 confirms that Ebina first rode him in the paddock on Tenno Sho (Autumn) day, 27 Oct 1996, and has the 気性のおとなしさ line. Middle Edge has 非常に大人しく素直な性格だった, set against the usual hot temper of Sunday Silence offspring. A temperament trait, so param null is right."
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "Easy to ride, with no riding quirks, according to his regular jockey Yukio Okabe. Before the 1996 Tenno Sho (Autumn), Okabe told Ebina that the horse had no quirks and could be ridden however he liked [クセのない馬だから、好きなように乗ればいいよ]. After first riding him, Okabe called him the easiest Sunday Silence offspring he had ridden [サンデーの子で、こんなに乗りやすいのは初めてだ].",
+  "param": null,
+  "quote": "「クセのない馬だから、好きなように乗ればいいよ」",
+  "sources": [
+   "https://retsuden.com/horse_information/2023/25/473/6/",
+   "https://retsuden.com/horse_information/2023/25/473/2/"
+  ],
+  "verdict": "verified",
+  "note": "Retsuden p.6: Okabe gave this reply when Ebina asked him for advice. Retsuden p.2 has, verbatim: 初めてバブルガムフェローの乗り味を確かめた時の岡部騎手は、「サンデーの子で、こんなに乗りやすいのは初めてだ･･･」と舌を巻いた. A rideability trait, so param null is right."
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "Habit: he always 'ran while playing' [遊びながら走る くせ], meaning he did not fully apply himself, even when winning. Even before his debut he was always playing as he ran in training [デビュー前でいつも遊びながら走っている]. Of his early wins (his second start, a newcomer re-run, and the Fuchu Sansai Stakes, both by one length), Okabe said the horse was playing as he ran [馬自身が遊びながら走っていた]. He lost his debut, finishing 3rd. Middle Edge says he won these early races 'almost without being pushed, still playing' [ほとんど追うこともなくまだ遊びながらも勝ち上がる]. In the 1995 Asahi Hai Sansai Stakes he ran seriously for once.",
+  "param": null,
+  "quote": "いつも「遊びながら走る」くせがあるバブルガムフェローだったが、この日はさすがにそれどころではなく、まじめに走っていた。",
+  "sources": [
+   "https://retsuden.com/horse_information/2023/25/473/3/",
+   "https://retsuden.com/horse_information/2023/25/473/2/",
+   "https://middle-edge-neo.jp/articles/4927/"
+  ],
+  "verdict": "adjusted",
+  "note": "The quotes are all genuine. The description said Okabe's remark was about 'the debut win', which is wrong. Retsuden p.2 says the debut (新馬戦, 1800 m) was a loss: he finished 3rd as favourite. Okabe's 馬自身が遊びながら走っていた sits in a passage about his next two starts, the 折り返し新馬戦 and the 府中3歳S, both won by one length. Middle Edge agrees: debut 3rd, then wins. The description now says this, and adds the p.2 narration that he always played while running even before his debut. A habit, not a running-form parameter, so param null is right."
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "Habit: looking back, Okabe said the horse would sometimes, for no clear reason, go hard in the mouth and stop responding to control [口が難くなってコントロールが効かなくなることがあった]. 口が難く may be a typo for 口が硬く. Before the 1996 Japan Cup, Okabe also felt during the warm-up that the horse's mouth was 'off' [どうも口向きがおかしい]. This sits uneasily with Okabe's own earlier 'no quirks' remark.",
+  "param": null,
+  "quote": "「どういうわけか、口が難くなってコントロールが効かなくなることがあった。」",
+  "sources": [
+   "https://retsuden.com/horse_information/2023/25/473/12/",
+   "https://middle-edge-neo.jp/articles/4927/",
+   "https://retsuden.com/horse_information/2023/25/473/8/"
+  ],
+  "verdict": "verified",
+  "note": "Retsuden p.12 has the Okabe quote verbatim. It continues: あれがなければ、歴代の最強馬と呼ばれる馬たちとも肩を並べるくらい走れたと思うよ. Middle Edge has 「前向きな姿勢が感じられない」「どうも口向きがおかしい」 for the 1996 Japan Cup. Retsuden p.8 also has it, in the warm-up: 返し馬が終わった時には、「どうも口向きがおかしい」と厩務員を呼んだりもした. Retsuden p.8 is added as a source. The typo note on 口が難く is a fair hedge. A control or mouth habit, so param null is right."
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "Character: trainer Kazuo Fujisawa called him cheeky [生意気な奴]. Fujisawa wanted to see him rattled [アワ食っている] in a fast 1600 m race so that he would not take racing lightly after winning too easily. Japanese Wikipedia paraphrases the same remark without the word 生意気.",
+  "param": null,
+  "quote": "「生意気な奴だから、1600mの速い競馬でちょっとアワ食っているところを見たかった」",
+  "sources": [
+   "https://retsuden.com/horse_information/2023/25/473/2/",
+   "https://ja.wikipedia.org/wiki/バブルガムフェロー"
+  ],
+  "verdict": "verified",
+  "note": "Retsuden p.2 has the quote verbatim, before the Asahi Hai Sansai S. The 'take racing lightly' reading is supported by another Fujisawa quote on the same page: これまでの競馬は、楽に勝ちすぎた。このままだと、馬が競馬をなめてかかるようになってしまう。 Japanese Wikipedia has the paraphrase without 生意気, as the claim says: あまりにもいい競馬をしすぎていただけに、1600メートルの速い競馬で少し泡を食ったところを見てみたい. Character, so param null is right."
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "Look as a foal: he had clean, fine lines and looked slightly delicate as a newborn [ちょっと華奢にみえるくらい線の綺麗な馬]. A fan blog likewise calls his frame slender and fine-lined [華奢で線の細い] and his action supple [しなやかな走り]. Left unmapped because the description is of a newborn foal. His race weights of about 468-490 kg are ordinary.",
+  "param": null,
+  "quote": "生まれたばかりのバブルガムフェローは、「ちょっと華奢にみえるくらい線の綺麗な馬」だった。",
+  "sources": [
+   "https://retsuden.com/horse_information/2023/25/473/",
+   "https://ameblo.jp/isavich/entry-11387091309.html",
+   "https://ja.wikipedia.org/wiki/バブルガムフェロー"
+  ],
+  "verdict": "verified",
+  "note": "Retsuden p.1 has the quote verbatim. The Ameblo post names バブルガムフェロー and his foaling date of 11 Apr 1993: 一方、華奢で線の細い、競走馬としてのセンスの良さを馬体に現わしていたバブルガムフェロー。しなやかな走りで評判を取った。 The 468-490 kg range was unsourced in the claim. I checked it against the race-record table on Japanese Wikipedia: 468 kg at the 1997 Takarazuka Kinen, 490 kg at the 1995 Asahi Hai and the 1997 Japan Cup. Japanese Wikipedia is added as the source for that sentence. Leaving it unmapped is right: the evidence is about a newborn, or is a loose fan impression, and his adult weights do not support a lighter build or bone setting."
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "Movement as a youngster: supple, light and quick. Japanese Wikipedia's pre-debut section quotes a connection saying he was refined from birth and that his movement was soft and his way of going solid [動きも柔らかい上、走り方もしっかりしていました]. Retsuden says he moved more quickly and lightly than expected [予想以上に素早く軽い動き]. GameWith says he showed springy movement from a young age [バネのある動き].",
+  "param": null,
+  "quote": "「生まれた時からアカ抜けていたし、動きも柔らかい上、走り方もしっかりしていました」",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/バブルガムフェロー",
+   "https://retsuden.com/horse_information/2023/25/473/",
+   "https://gamewith.jp/uma-musume/article/show/470029"
+  ],
+  "verdict": "verified",
+  "note": "Japanese Wikipedia, section デビュー前 > 幼駒時代, quotes 牧場の田辺滋久 (farm staff), the 'connection' in the description. Retsuden p.1: 実際の動きを見てみると、予想以上に素早く軽い動きを見せた. The GameWith page also covers the game character, but this sentence is about the real horse's history: 幼少期から見栄えが良くバネのある動きを見せており. These describe him as a foal or youngster, not his gait at racing speed, so param null is right. Mapping this to stride or kneeAction would overreach."
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "Racing style: he could race close to the pace or come from behind [自在の脚質]. Retsuden's narration of what Okabe realised after the 1996 Spring Stakes is that either was fine [先行して良し、差しても良し]. Okabe himself said he had finally found a Sunday Silence horse he could race exactly as he wanted [やっと思いどおりの競馬ができるサンデーの子に巡り会えた]. Before the 1996 Tenno Sho (Autumn), Ebina likewise saw on video that the horse would let him race freely [「先行してよし、差してよし」の自由な競馬]. Okabe's actual advice to Ebina was only to ride however he liked.",
+  "param": null,
+  "quote": "自在の脚質で展開に対応できるバブルガムフェローならば、予想外の展開になってもそれに合わせた競馬が可能だし",
+  "sources": [
+   "https://retsuden.com/horse_information/2023/25/473/4/",
+   "https://retsuden.com/horse_information/2023/25/473/6/"
+  ],
+  "verdict": "adjusted",
+  "note": "The quotes are genuine, but the description gave the wrong speaker. It said 先行してよし、差してよし was 'Okabe's advice to Ebina'. On retsuden p.4, 先行して良し、差しても良し。 is narration of Okabe's realisation after the Spring S. On p.6 it is narration of what Ebina saw on video: なるほど、ビデオを見ても「先行してよし、差してよし」の自由な競馬をさせてもらえそうではある. Okabe's actual advice was クセのない馬だから、好きなように乗ればいいよ. The やっと思いどおり… line is a direct Okabe quote on p.4, not p.6. A tactical versatility, not a body or gait trait, so param null is right."
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "One race only, not a lasting trait: in the 1996 Japan Cup he kept avoiding the pack and trying to drift outward, showing no will to go forward [馬群を避け、外へ逃げようとばかりする]. Middle Edge says the same [馬群を嫌がり外へ外へと逃げる]. Afterwards Okabe said it was the horse's head, meaning his mind, that had 'broken' [壊れたのは、馬の頭だよ].",
+  "param": null,
+  "quote": "馬が馬群を避け、外へ逃げようとばかりするのである。",
+  "sources": [
+   "https://retsuden.com/horse_information/2023/25/473/9/",
+   "https://middle-edge-neo.jp/articles/4927/",
+   "https://ja.wikipedia.org/wiki/バブルガムフェロー"
+  ],
+  "verdict": "verified",
+  "note": "Retsuden p.9 has the quote verbatim, before the third corner of the 1996 Japan Cup. It also has 壊れたのは、馬の頭だよ･･･, Okabe's reply to a reporter. Middle Edge, on the 1996 JC: だが、馬群を嫌がり外へ外へと逃げる. Japanese Wikipedia supports only the 壊れたのは、馬の頭だよ quote; its 外 and 逃げ wording is about the 1997 JC. The description does not claim more than that. Rightly framed as a one-race episode, with param null."
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "en": "Bubble Gum Fellow",
+  "description": "Markings: a bay [鹿毛] with a narrow white blaze. The blaze is stated in English Wikipedia's Background section, where that sentence has no inline citation. The bay coat is cited to JBIS and netkeiba and also given by Japanese Wikipedia.",
+  "param": null,
+  "quote": "a bay horse with a narrow white blaze",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bubble_Gum_Fellow",
+   "https://ja.wikipedia.org/wiki/バブルガムフェロー"
+  ],
+  "verdict": "verified",
+  "note": "English Wikipedia (foaled 11 Apr 1993) has, verbatim: 'Bubble Gum Fellow was a bay horse with a narrow white blaze'. That sentence has no inline footnote; footnote [4] comes later in the same paragraph. The infobox gives the colour as Bay, citing [1] JBIS and [2] netkeiba. Japanese Wikipedia gives 鹿毛, and its text has no marking terms (流星 and 白斑 were not found), so the blaze rests only on uncited English Wikipedia. Japanese Wikipedia is added as a source for the coat colour. Keep confidence low for the blaze. A look, so param null is right."
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "en": "Tsurumaru Tsuyoshi",
+  "description": "Calm and clever by nature, as his old racing groom remembers him. Because he was quiet and sensible, he put up with the constant treatment and training without fuss [賢くて大人しい馬 / 大人しく賢い分、余計なことはせず治療や調教にも耐えてくれました]. The speaker is Shigeo Nakanishi (中西繁夫), his groom in training and later head of the Tsurumaru Tsuyoshi no Kai.",
+  "param": null,
+  "quote": "忘れもしない、1997年10月4日でした。賢くて大人しい馬でしたが、とにかく体質が弱くて…。",
+  "sources": [
+   "https://news.yahoo.co.jp/expert/articles/d1e6bd31c9d9ff25e695fc1c9d30b37e0e399e31",
+   "https://ja.wikipedia.org/wiki/ツルマルツヨシ"
+  ],
+  "verdict": "verified",
+  "note": "Yahoo expert article by Takako Hanaoka (2022-03-21) is about the real horse: it covers the Asahi Challenge Cup and Kyoto Daishoten wins and his time as a Kyoto lead pony. The two quoted sentences sit next to each other in the text. 「大人しく賢い分、余計なことはせず治療や調教にも耐えてくれました」 is also there, word for word. The article names him only as 中西氏, a former JRA groom (元JRAの厩務員) who looked after the horse when he raced and is now 会長 of ツルマルツヨシの会. The full name 中西繁夫 comes from the 厩務員 field of the Japanese Wikipedia infobox (foaled 1995-04-06, by Symboli Rudolf), so I added Wikipedia as a source for the name."
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "en": "Tsurumaru Tsuyoshi",
+  "description": "A very weak constitution with leg pain that moved around the body. In training, once the right fore was treated, the left hind hurt, then the left fore, then the right hind [体質が弱くて / 順番にあちらこちら痛くなっていく]. He was slow to recover after a race [走った後のダメージから回復するのに時間がかかるタイプ] and raced in a pattern of one start, then a layoff [出走しては休養というローテーション]. This is from his groom, a 2022 Hint-Pot feature and Japanese Wikipedia.",
+  "param": null,
+  "quote": "右前が痛い、と治療をしたら、次には左トモ(左後肢)、次は左前、今後は右トモ…と順番にあちらこちら痛くなっていく。",
+  "sources": [
+   "https://news.yahoo.co.jp/expert/articles/d1e6bd31c9d9ff25e695fc1c9d30b37e0e399e31",
+   "https://hint-pot.jp/archives/155722",
+   "https://ja.wikipedia.org/wiki/ツルマルツヨシ"
+  ],
+  "verdict": "verified",
+  "note": "All three phrases are in the sources. The Yahoo groom quote is exact; in the article it comes right after 「デビューに向けて調教を積んでいくのですが、」, so it is pre-debut training. Hint-Pot (2022-12-24, by the Hint-Pot editorial team, writer's own words) has 「元々体質が弱く、走った後のダメージから回復するのに時間がかかるタイプ。」 followed by 「なかなかレース間隔を詰められませんでした。」. Wikipedia has 「その後は体質の弱さもあり、出走しては休養というローテーションを繰り返していたが、5歳となった1999年夏から順調にレースをこなすようになり」. So the start-then-rest pattern held until summer 1999, not for his whole career. That fits the description's past tense."
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "en": "Tsurumaru Tsuyoshi",
+  "description": "His career ended when he ruptured the suspensory ligament of his LEFT FORE leg in the 2000 Arima Kinen and was pulled up in the straight [左前脚の繋靭帯を断裂]. Later, worsening leg trouble also ended his work as a Kyoto lead pony in 2007 [脚部の状態が悪化したため]. This is an injury fact for the info card, not a body shape.",
+  "param": null,
+  "quote": "左前脚の繋靭帯を断裂しており",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/ツルマルツヨシ"
+  ],
+  "verdict": "verified",
+  "note": "Wikipedia: 「2年連続の出走となった有馬記念において最後の直線走路で競走を中止」 then 「左前脚の繋靭帯を断裂しており、競走能力喪失と診断され、競走馬引退が決まった」. This was his second Arima in a row, after 1999, so it is the 2000 race; the results table shows it as 12.24, 競走中止. Also 「脚部の状態が悪化したため、2007年第4回京都開催終了とともに引退した」 (lead-pony duty). The param is correctly null."
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "en": "Tsurumaru Tsuyoshi",
+  "description": "A big eater: even when his legs kept him from debuting, his appetite stayed very good [カイバ食いはとてもよくて], his groom said. In 2026 the farm owner said his appetite had only faded in his last year [前ほどカイバをがつがつ食べなくなって].",
+  "param": null,
+  "quote": "一体、いつになったらデビューさせられるだろうか、と気を揉みましたが、幸いカイバ食いはとてもよくて。",
+  "sources": [
+   "https://news.yahoo.co.jp/expert/articles/d1e6bd31c9d9ff25e695fc1c9d30b37e0e399e31",
+   "https://news.netkeiba.com/?pid=news_view&no=338578"
+  ],
+  "verdict": "verified",
+  "note": "The Yahoo quote is exact and comes from Nakanishi. Netkeiba (Sponichi, 2026-08-02 death report: 31, of old age, won the 1999 Asahi Challenge Cup and Kyoto Daishoten, by Symboli Rudolf) quotes 吉野新作社長: 「以前は走って放牧場に行っていたけど、そういうのもしなくなり、前ほどカイバをがつがつ食べなくなって今年に入ってから体が減ってきたんです。」 This says he used to eat greedily. The time marker 今年に入ってから attaches to the weight loss in the same sentence, so 'faded in his last year' is a fair, slightly loose reading. 'Big eater' is a fair gloss of 'ate his feed very well' plus 'がつがつ'."
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "en": "Tsurumaru Tsuyoshi",
+  "description": "Face marking: a large white star in the centre of his face [顔の中央にある白く大きな星]. The writer Takako Hanaoka says the game character's forelock copies it. She has been involved with his support group, the Tsurumaru Tsuyoshi no Kai, since it began; the headline calls him 自分の関わる愛馬, and Nakanishi asked her to help when he took the horse in. This is a look for the model's face texture. The quote refers to the real horse's face.",
+  "param": null,
+  "quote": "ツルマルツヨシの場合は顔の中央にある白く大きな星が前髪に、勝負服のデザインがヘアピンに表現されている",
+  "sources": [
+   "https://news.yahoo.co.jp/expert/articles/d1e6bd31c9d9ff25e695fc1c9d30b37e0e399e31"
+  ],
+  "verdict": "adjusted",
+  "note": "The quote is exact. It is a parenthetical in the writer's own text, and it is the only mention of 星 in the article. It describes the real horse's marking as the game turns it into a design detail, so it stands as a statement about the real horse, though only one source gives it. Adjusted: the article never calls Hanaoka a 'member' of the group. The headline says 自分の関わる愛馬, and the text says Nakanishi asked her, an old acquaintance, when he took the horse in and the group began. I reworded the description to match that."
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "en": "Tsurumaru Tsuyoshi",
+  "description": "Competitive, determined temperament as a racehorse [競走馬の時の勝ち気な性格], which had completely gone by old age. Put this beside the groom's 'calm and clever': quiet to handle, but competitive when racing. It comes from a magazine article, not a named person.",
+  "param": null,
+  "quote": "競走馬の時の勝ち気な性格は、すっかりなくなりました。",
+  "sources": [
+   "https://hint-pot.jp/archives/155722"
+  ],
+  "verdict": "verified",
+  "note": "The quote is exact. It is the writer's narration (byline: Hint-Pot編集部), outside the quotation marks around Yoshino's words, so the description's 'not a named person' is right. It comes right after Yoshino's 温和な性格 quote. The page is about the real horse: he lives at Yoshino Farm in Miyazaki and ran in the October 1999 Kyoto Daishoten."
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "en": "Tsurumaru Tsuyoshi",
+  "description": "Gentle in old age. He never threatened people or other horses [人や馬を威嚇することはありません] and lived a slow, easy life, said Shinsaku Yoshino of Yoshino Farm in 2022. In 2026 Yoshino added that he sometimes fought with a horse nearby but was usually quiet [近くにいる馬とケンカする時もあったけど普段はおとなしい].",
+  "param": null,
+  "quote": "温和な性格ですね。人や馬を威嚇することはありません。のんびりと穏やかな日々を過ごしています",
+  "sources": [
+   "https://hint-pot.jp/archives/155722",
+   "https://news.netkeiba.com/?pid=news_view&no=338578"
+  ],
+  "verdict": "verified",
+  "note": "Hint-Pot 2022-12-24 quotes 吉野新作さん word for word: 「温和な性格ですね。人や馬を威嚇することはありません。のんびりと穏やかな日々を過ごしています」. Netkeiba 2026-08-02 quotes 吉野新作社長 (owner of 吉野牧場): 「近くにいる馬とケンカする時もあったけど普段はおとなしい。」 Both are attributed correctly."
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "en": "Tsurumaru Tsuyoshi",
+  "description": "Turnout habits at Yoshino Farm, from a December 2022 feature when he was 27. He went out at about 9 to 10 a.m., once it was fully light. He did not like long turnouts, so he decided himself when to go back to the barn [あまり長い時間の放牧は好まない / 厩舎に戻る時間はツヨシ次第]. The turnout time changed with the season: in August 2026 the farm owner said he was put out at 5 a.m. 'as usual' [いつも通り午前5時に放牧場に出した]. He used to run out to the paddock [以前は走って放牧場に行っていた] but stopped as he declined. The owner mentions this together with his weight loss in 2026.",
+  "param": null,
+  "quote": "朝は完全に明るくなる午前9時～10時頃に放牧に出発。あまり長い時間の放牧は好まないため、厩舎に戻る時間はツヨシ次第だそうです。",
+  "sources": [
+   "https://hint-pot.jp/archives/155722",
+   "https://news.netkeiba.com/?pid=news_view&no=338578"
+  ],
+  "verdict": "adjusted",
+  "note": "The Hint-Pot quote is exact. It is the writer reporting what the farm said (だそうです), and the article is from December, in winter. Adjusted on three points. (1) The Netkeiba article of 2026-08-02 says 「いつも通り午前5時に放牧場に出したんです」, so the 9-10 a.m. time is a winter 2022 detail, not a fixed habit. I added the date and the summer time. (2) 走って means 'running'; 'trot or' was added without support and is removed. (3) The full sentence 「以前は走って放牧場に行っていたけど、そういうのもしなくなり、前ほどカイバをがつがつ食べなくなって今年に入ってから体が減ってきたんです」 gives no date for when he stopped running out. 'Until his final year' is too exact, so the description now says only that he stopped during his decline."
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "en": "Tsurumaru Tsuyoshi",
+  "description": "A solid, sturdy build [がっちりした体つき] with a glossy dark-bay (黒鹿毛) coat, according to a 2022 photo caption about him at 27. This is a writer's general word for him as an old gelding, not a measurement or a racing-era conformation note, so it is not mapped to a build parameter. At most it would argue against making him slight.",
+  "param": null,
+  "quote": "黒鹿毛とがっちりした体つきは健在",
+  "sources": [
+   "https://hint-pot.jp/archives/155722/2/",
+   "https://hint-pot.jp/archives/155722"
+  ],
+  "verdict": "verified",
+  "note": "The caption on page 2 of the 2022-12-24 Hint-Pot article reads exactly 「黒鹿毛とがっちりした体つきは健在【写真提供：吉野牧場（@yoshinofarm）】」. 'Glossy' is not in that caption. It comes from the page-1 body text 「黒っぽく光る黒鹿毛の馬体や目力は衰えていません。」, so I added page 1 as a source. 黒鹿毛 also matches the Wikipedia infobox. Leaving param null is right: it is a general word about an old horse, with no measurement and nothing about his racing-era build. 'Gelding' was not checked in these sources; Wikipedia's infobox lists his sex as 牡."
+ },
+ {
+  "id": "fusaichi-pandora",
+  "en": "Fusaichi Pandora",
+  "description": "Big, muscular hindquarters. Keiba Book's pre-race photo note for the 2006 Shuka Sho (photo taken Oct 4, 2006) said her rump bulged like a colt's [尻の盛り上がりは牡馬のようだ] and her legs were still supple [四肢も依然柔らかい]. The other notes show how this developed. At two her hindquarters were not yet fully muscled and still looked immature [まだトモに肉がつき切ってなく、後躯に幼さは残す] (photo Nov 24, 2005). Her shoulders and rump were called well filled [肩や尻の張りも文句ない] (Mar 29, 2006). Her hindquarters had firmed up [トモもしっかりした] (Sep 6, 2006) and were firm 'this term' [今期はトモもしっかり] (Nov 1, 2006). In Aug 2007, the hindquarters that had been weak when she was young were firm [若い頃弱かったトモもしっかり].",
+  "param": {
+   "group": "conf",
+   "key": "hindquarters",
+   "value": 1.08
+  },
+  "quote": "撮影時に暴れたため、前肢が逆脚になってしまったが、馬体の張りは素晴らしい。尻の盛り上がりは牡馬のようだし、四肢も依然柔らかい。",
+  "sources": [
+   "http://old.keibado.ne.jp/keibabook/061016/photo11.html",
+   "http://old.keibado.ne.jp/keibabook/060410/photo11.html",
+   "http://old.keibado.ne.jp/keibabook/060919/photo06.html",
+   "http://old.keibado.ne.jp/keibabook/061113/photo10.html",
+   "http://old.keibado.ne.jp/keibabook/070813/photo06.html",
+   "http://old.keibado.ne.jp/keibabook/051205/photo09.html"
+  ],
+  "verdict": "adjusted",
+  "note": "I opened every page. Each is Keiba Book's note on フサイチパンドラ, a chestnut by Sunday Silence out of ロッタレース (by Nureyev), so it is the real horse. All the quotes appear word for word. Fix: it is not a 'paddock' note. The page is the 出走予定馬の最新写真＆情報 photo section, with a photo taken at the stable on Oct 4, 2006. I added the Sep 2006 Rose Stakes note (トモもしっかりした) as a source and dated each note by its photo date. Value 1.08 kept: a rump 'like a colt's' fairly supports a moderately large value, and the earlier weakness was outgrown by age three."
+ },
+ {
+  "id": "fusaichi-pandora",
+  "en": "Fusaichi Pandora",
+  "description": "A heavy, substantial body. Keiba Book's photo note for the 2007 Queen Stakes (photo taken Aug 1, 2007) said she had a weightiness no other horse had [他馬にはない重量感がある], and in Nov 2006 it called her body powerful as before [馬体は引き続き力強い]. Her netkeiba race record gives race-day weights of 480–516 kg, with 516 kg in the 2007 Sapporo Kinen and Elm Stakes. Keiba Book also said she was too heavy at Sapporo [札幌では太かった], so the top weights partly reflect condition, not frame alone.",
+  "param": {
+   "group": "conf",
+   "key": "barrel",
+   "value": 1.05
+  },
+  "quote": "久々だが空港牧場でジックリ乗られており、既に仕上がった体をしている。撮影時にはよく暴れるこの馬が、今回は落ち着きがあってスムーズに。他馬にはない重量感があるし、若い頃弱かったトモもしっかり。",
+  "sources": [
+   "http://old.keibado.ne.jp/keibabook/070813/photo06.html",
+   "http://old.keibado.ne.jp/keibabook/061113/photo10.html",
+   "https://db.netkeiba.com/horse/result/2003103043/",
+   "http://old.keibado.ne.jp/keibabook/071112/photo08.html"
+  ],
+  "verdict": "adjusted",
+  "note": "Both quotes appear word for word. The netkeiba page is フサイチパンドラ, a chestnut mare with ID 2003103043. Her weights run from 480 kg (2006 Flower Cup) to 516 kg (2007 Sapporo Kinen and Elm Stakes), so the figures are correct. Fix: I removed 'which is large for a filly', which no opened source states. I added the caveat that the Oct 2007 note says she was heavy (太かった) at Sapporo, when she weighed 516 kg. 重量感 (heft) does not name the ribcage, so mapping it to barrel is an interpretation. I kept 1.05 because it is a mild value."
+ },
+ {
+  "id": "fusaichi-pandora",
+  "en": "Fusaichi Pandora",
+  "description": "Long legs typical of her sire Sunday Silence, with soft, supple pasterns [この父特有の脚が長く、柔らかい繋]. As a two-year-old she was described as 'eight heads tall' (long-limbed and well proportioned), with springiness throughout her body [８頭身で全体にバネを感じる馬]. None of the parameters covers leg length.",
+  "param": null,
+  "quote": "この父特有の脚が長く、柔らかい繋。肩や尻の張りも文句ない。",
+  "sources": [
+   "http://old.keibado.ne.jp/keibabook/060410/photo11.html",
+   "http://old.keibado.ne.jp/keibabook/051205/photo09.html"
+  ],
+  "verdict": "verified",
+  "note": "Both quotes appear word for word: the Oka Sho note (photo Mar 29, 2006) and the Hanshin Juvenile Fillies note (photo Nov 24, 2005). 柔らかい繋 means soft or supple pasterns, so I changed 'springy' to 'supple'; the バネ (springiness) wording belongs to the 2005 whole-body comment. Param null is correct because no parameter covers leg length."
+ },
+ {
+  "id": "fusaichi-pandora",
+  "en": "Fusaichi Pandora",
+  "description": "Fractious and fiercely competitive in everyday handling [普段からうるさく、勝ち気]. Keiba Book said this made her pull hard and get keen in races [それがレースで掛かる面につながっている] (note for the 2006 Oka Sho, photo Mar 29, 2006). Later notes say she settled. In Sep 2006 she was composed and her temperament had matured [落ち着きがあり、気性は成長], and in Oct 2007 she was calm and in good shape mentally and physically [落ち着きがあって、心身ともにいい状態に].",
+  "param": null,
+  "quote": "普段からうるさく、勝ち気。それがレースで掛かる面につながっている。",
+  "sources": [
+   "http://old.keibado.ne.jp/keibabook/060410/photo11.html",
+   "http://old.keibado.ne.jp/keibabook/060919/photo06.html",
+   "http://old.keibado.ne.jp/keibabook/071112/photo08.html"
+  ],
+  "verdict": "verified",
+  "note": "All three phrases appear word for word: the Oka Sho note, the Rose Stakes note (photo Sep 6, 2006) and the Queen Elizabeth II Cup note (photo Oct 31, 2007). The only change is wording: うるさい reads better as 'fractious' than 'fussy', and the Oka Sho photo was taken about 11 days before the race. Param null is correct for temperament."
+ },
+ {
+  "id": "fusaichi-pandora",
+  "en": "Fusaichi Pandora",
+  "description": "Habitually acted up when being photographed [撮影時にはよく暴れるこの馬]. Twice in autumn 2006 her conformation photos came out with her feet out of position because she thrashed about: 撮影時に暴れたため、前肢が逆脚になってしまった (Oct 2006) and 撮影時に暴れたため足元の定まらない写真になった (Nov 2006). Keiba Book singled out Aug 2007 as an exception, when she stood calmly.",
+  "param": null,
+  "quote": "撮影時にはよく暴れるこの馬が、今回は落ち着きがあってスムーズに。",
+  "sources": [
+   "http://old.keibado.ne.jp/keibabook/070813/photo06.html",
+   "http://old.keibado.ne.jp/keibabook/061016/photo11.html",
+   "http://old.keibado.ne.jp/keibabook/061113/photo10.html"
+  ],
+  "verdict": "verified",
+  "note": "All three quotes appear word for word: Queen Stakes (photo Aug 1, 2007), Shuka Sho (photo Oct 4, 2006) and Queen Elizabeth II Cup (photo Nov 1, 2006). Param null is correct for a handling habit."
+ },
+ {
+  "id": "fusaichi-pandora",
+  "en": "Fusaichi Pandora",
+  "description": "A big eater who tended to look heavy between races [食いが旺盛過ぎて中間太く見せる]. Other notes back this up: a hearty appetite [旺盛なカイ食い] (Nov 2005), eating well [カイ食いもいい] (Mar 2006), 'somewhat heavy at this point' [この時点では幾らか太い] (Oct 2006), and 'she won, but was heavy at Sapporo' [勝ってはいるが、札幌では太かった] (Oct 2007). After Sapporo she was given long, hard work to slim down [馬体を絞るべく長目をハードにやっている].",
+  "param": null,
+  "quote": "撮影時に暴れたため足元の定まらない写真になったが、馬体は引き続き力強い。毛ヅヤもいいし、張りがある。今期はトモもしっかり。ただ、食いが旺盛過ぎて中間太く見せる。",
+  "sources": [
+   "http://old.keibado.ne.jp/keibabook/061113/photo10.html",
+   "http://old.keibado.ne.jp/keibabook/051205/photo09.html",
+   "http://old.keibado.ne.jp/keibabook/061016/photo11.html",
+   "http://old.keibado.ne.jp/keibabook/071112/photo08.html",
+   "http://old.keibado.ne.jp/keibabook/060410/photo11.html"
+  ],
+  "verdict": "verified",
+  "note": "Every phrase appears word for word on the cited pages. I added the Mar 2006 Oka Sho note (カイ食いもいいとのこと) as further support. Param null is correct: appetite and condition are not build traits."
+ },
+ {
+  "id": "fusaichi-pandora",
+  "en": "Fusaichi Pandora",
+  "description": "A quick learner whose gate manners became good almost immediately [学習能力の高い馬で、ゲートもすぐうまくなった] (Keiba Book note for the 2005 Hanshin Juvenile Fillies, photo taken Nov 24, 2005).",
+  "param": null,
+  "quote": "学習能力の高い馬で、ゲートもすぐうまくなった。",
+  "sources": [
+   "http://old.keibado.ne.jp/keibabook/051205/photo09.html"
+  ],
+  "verdict": "verified",
+  "note": "The quote appears word for word on the 阪神ＪＦ page for フサイチパンドラ (chestnut, by Sunday Silence out of ロッタレース). Param null is correct for gate behaviour."
+ },
+ {
+  "id": "curren-chan",
+  "en": "Curren Chan",
+  "description": "Calm, clever and gentle in the stable. Trainer Takayuki Yasuda called her clever, quiet and very charming [利口で大人しく、とてもチャーミングな馬]. Her stable lad Ryuji Iwamoto called her quiet and liked by everyone, cute in face and character [大人しくてみんなから好かれる顔も性格もかわいい馬]. Said at her retirement ceremony, 20 Jan 2013.",
+  "param": null,
+  "quote": "入厩してきてからもいい雰囲気の馬で、利口で大人しく、とてもチャーミングな馬でした。 / 大人しくてみんなから好かれる顔も性格もかわいい馬で、もうこんな馬には巡り合えないかもしれません。",
+  "sources": [
+   "https://www.radionikkei.jp/keiba_article/news/entry-226021.html"
+  ],
+  "verdict": "verified",
+  "note": "I re-opened the page. It is the Radio NIKKEI report of the real horse's retirement ceremony at Kyoto on 20 Jan 2013 (6-year-old mare, trainer Takayuki Yasuda, winner of the 2011 Sprinters S and 2012 Takamatsunomiya Kinen), so it fits a 2007 foal. Both phrases are on the page word for word. The first is from trainer 安田隆行 and the second from stable lad (厩務員) 岩本龍治. It is a temperament trait, so param null is correct."
+ },
+ {
+  "id": "curren-chan",
+  "en": "Curren Chan",
+  "description": "Easy to handle from birth. Owner Takashi Suzuki said she grew up letting people touch her as much as they liked, and stayed sweet the whole time [触り放題、触られ放題のずっと変わらず可愛いままで育ちました]. Said at the retirement ceremony.",
+  "param": null,
+  "quote": "カレンチャンは生まれた時から、触り放題、触られ放題のずっと変わらず可愛いままで育ちました。",
+  "sources": [
+   "https://www.radionikkei.jp/keiba_article/news/entry-226021.html"
+  ],
+  "verdict": "verified",
+  "note": "The phrase 触り放題、触られ放題 is on the same retirement-ceremony page, and the speaker is owner 鈴木隆司. 'Easy to handle' is a fair reading of 'could be touched as much as anyone liked, from birth'. It is temperament, so param null is correct."
+ },
+ {
+  "id": "curren-chan",
+  "en": "Curren Chan",
+  "description": "Easy to ride, with good early speed and a strong finish. Regular jockey Kenichi Ikezoe called her a great sprinter who was easy to ride, had early speed and finished strongly [乗りやすくて、先行力もあって、終いもしっかりしている]. This matches no build or gait parameter.",
+  "param": null,
+  "quote": "乗りやすくて、先行力もあって、終いもしっかりしている名スプリンターだと思います。",
+  "sources": [
+   "https://www.radionikkei.jp/keiba_article/news/entry-226021.html"
+  ],
+  "verdict": "verified",
+  "note": "The sentence is on the retirement page word for word, and the speaker is jockey 池添謙一. It describes rideability and racing style (early speed, a strong finish), not body or gait shape. Param null is correct."
+ },
+ {
+  "id": "curren-chan",
+  "en": "Curren Chan",
+  "description": "Good back and easy to prepare. Assistant trainer Shogo Yasuda said that in fast work she had the good back typical of horses that can really run [走る馬独特のいい背中], and that she was very easy to prepare [調整はとてもしやすい馬]. The comment gives no shape that maps to a parameter.",
+  "param": null,
+  "quote": "速い追い切りをすると走る馬独特のいい背中をしていました。調整はとてもしやすい馬でした。",
+  "sources": [
+   "https://www.radionikkei.jp/keiba_article/news/entry-226021.html"
+  ],
+  "verdict": "verified",
+  "note": "Both sentences are on the retirement page word for word, and the speaker is assistant trainer (調教助手) 安田翔伍. 'Good back' is a general quality judgement with no direction (no length, height or dip), so it gives no fair value for withers or any other parameter. Param null is correct."
+ },
+ {
+  "id": "curren-chan",
+  "en": "Curren Chan",
+  "description": "Improves sharply after one run. Before the 2012 Sprinters Stakes, Ikezoe said she had always been a horse that comes on a lot once she has had a race [もともと一度使えばグンと良くなる馬]. Trainer Yasuda said a 22 kg gain in her prep race was growth and that she did not look heavy [体つきも太くなかった].",
+  "param": null,
+  "quote": "もともと一度使えばグンと良くなる馬ですし、その通りに状態も良くなっていると聞いています。",
+  "sources": [
+   "https://www.radionikkei.jp/keiba_article/news/entry-222616.html"
+  ],
+  "verdict": "verified",
+  "note": "The page is the Radio NIKKEI preview of the 2012 Sprinters S (updated 26 Sep 2012, race on 30 Sep at Nakayama, 5-year-old mare, trainer Yasuda), so it is the right horse. Ikezoe's sentence is on the page word for word. Trainer Yasuda says 「前走のセントウルSは馬体重プラス22キロ、これは成長分だと思っていました。」 and 「体つきも太くなかったですしね。」, which supports the 22 kg growth part. Ikezoe also says he did not feel she was that heavy. This is a training and fitness habit, so param null is correct."
+ },
+ {
+  "id": "curren-chan",
+  "en": "Curren Chan",
+  "description": "Sometimes slow with her first stride from the gate, reported only for single races. At the 2011 Sprinters Stakes, Ikezoe said she was keen at the first loading, but after the delay she settled too much at the second loading and was slow away [待たされて２回目は馬が落ち着いてしまい、ゲートで遅れてしまいました]. Of the 2012 Centaur Stakes he said she was soft with her first step after the start [スタートしての1歩目でフワッとした]. Neither source calls this a habit, so it is low confidence.",
+  "param": null,
+  "quote": "１回目のゲート入りの時は気合乗りも良かったのですが、待たされて２回目は馬が落ち着いてしまい、ゲートで遅れてしまいました。 / スタートしての1歩目でフワッとしたので気合を入れました。",
+  "sources": [
+   "https://www.radionikkei.jp/keiba/entry-208938.html",
+   "https://www.radionikkei.jp/keiba_article/news/entry-222616.html"
+  ],
+  "verdict": "verified",
+  "note": "entry-208938 is the result page for the 45th Sprinters S (2 Oct 2011, won by カレンチャン under Ikezoe), and the first sentence is on it word for word. The page also mentions a start delay caused by a loose horse before the race (another rider: 「レース前の放馬によるスタートの遅れ」), so 'after the delay' is fair. In entry-222616, Ikezoe says 「前走は、スタートしての1歩目でフワッとしたので気合を入れました。」. He does not name the race, but trainer Yasuda names the 前走 as セントウルS on the same page, so the Centaur Stakes attribution holds. Both are reports of single races and neither speaker calls it a habit. The low confidence and param null are right."
+ },
+ {
+  "id": "rose-kingdom",
+  "en": "Rose Kingdom",
+  "description": "Coat and markings: dark bay or brown (黒鹿毛) with a small white star on the forehead, about 1.63 m at the withers. The coat colour is confirmed by two databases, netkeiba [抹消　牡　黒鹿毛] and 一口馬主DB [黒鹿毛]. The white star and the height come only from an English Wikipedia sentence. That sentence cites the JRHA 'Stallions in Japan 2015' page (jrha.or.jp/stallion_e/horse/?name=Rose_Kingdom), which now opens the 2026 index with no Rose Kingdom entry. Calling 1.63 m a normal Thoroughbred height is the writer's comment, not the source's.",
+  "param": null,
+  "quote": "Rose Kingdom is a dark bay or brown horse with a small white star standing 1.63 metres",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rose_Kingdom",
+   "https://db.netkeiba.com/horse/2007103404/",
+   "https://www.umadb.com/uma/au11603/"
+  ],
+  "verdict": "verified",
+  "note": "The right horse: netkeiba and umadb both give foaling date 2007-05-10, and umadb gives sire キングカメハメハ and dam ローズバド, matching English Wikipedia. The quote is word for word on English Wikipedia. I opened the cited JRHA URL and it lands on the 'Stallions in Japan 2026' index, which does not list Rose Kingdom. So the star and the 1.63 m stand on secondary sourcing only. param null is right, because this is a look."
+ },
+ {
+  "id": "rose-kingdom",
+  "en": "Rose Kingdom",
+  "description": "Race-day temperament: after the 2009 Asahi Hai Futurity at Nakayama, his jockey Futoshi Komaki said he was very relaxed from the moment he reached the course and an easy ride. The quote is from Nicholas Godfrey's Racing Post report of 20 Dec 2009. That URL now returns HTTP 404, so the quote was read from English Wikipedia, which cites it.",
+  "param": null,
+  "quote": "He was very relaxed from the moment he set foot on the course today... He's such an easy ride",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rose_Kingdom"
+  ],
+  "verdict": "verified",
+  "note": "The quote appears word for word on English Wikipedia, which credits it to Komaki after the Asahi Hai Futurity Stakes. The Racing Post reference is marked as a dead link, and I confirmed the 404. It cannot be checked against the primary article, so confidence stays moderate (about 0.45). param null is right, because this is temperament."
+ },
+ {
+  "id": "rose-kingdom",
+  "en": "Rose Kingdom",
+  "description": "Gate test as a 2-year-old: he entered the training stable on 11 September 2009 and passed the JRA gate test straight away [9月11日に入厩し、すぐにゲート試験を合格]. Every JRA horse has to pass this test, so it shows he was quick and trouble-free at the gate, not that his gate manners were unusual. On Japanese Wikipedia the sentence has no footnote of its own. The paragraph's only footnote is an archived Sponichi report of his 25 Oct 2009 debut, attached to the debut race. Claude Code could not fetch it (web.archive.org is blocked for fetching).",
+  "param": null,
+  "quote": "9月11日に入厩し、すぐにゲート試験を合格。",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/ローズキングダム"
+  ],
+  "verdict": "adjusted",
+  "note": "The quote is there. Japanese Wikipedia is about the real horse: born 2007年5月10日, 黒鹿毛. I made two changes. (1) The claim said the sentence cites the Sponichi debut report. In fact the gate-test sentence is uncited, and the Sponichi footnote supports the debut race later in the same paragraph. (2) The 'gate manners' framing is toned down, because passing the gate test is routine and only 'すぐに' (straight away) is notable. param null is right. Confidence should stay low (about 0.3)."
+ },
+ {
+  "id": "rose-kingdom",
+  "en": "Rose Kingdom",
+  "description": "Habit after retirement at Yogibo Versailles Resort Farm. GameWith says that he and his paddock neighbour Tanino Gimlet, known as the 'destroyer king', became close [放牧地が隣同士のタニノギムレットと親交を深め]. It adds that scenes of him inheriting Gimlet's fence-breaking 'technique' were often shared on social media [牧柵を破壊する技を継承する様子などが度々SNSで伝えられ]. The source does not say the farm itself made those posts. English Wikipedia's matching line [imitating his stablemate's fence-kicking habits] sits in its 'In popular culture' section on the Uma Musume character and has no footnote. No primary farm post was opened. The farm's resident-horse page lists only his name. A Number Web photo caption shows Tanino Gimlet's fence [タニノギムレットの牧柵。頑丈そう] but does not mention Rose Kingdom.",
+  "param": null,
+  "quote": "破壊王として知られるタニノギムレットから牧柵を破壊する技を継承する様子などが度々SNSで伝えられ",
+  "sources": [
+   "https://gamewith.jp/uma-musume/article/show/590733",
+   "https://en.wikipedia.org/wiki/Rose_Kingdom"
+  ],
+  "verdict": "adjusted",
+  "note": "The GameWith quote is word for word. The page covers both the game character and the real horse, and this passage is in the real-horse part: it mentions the 2018 head injury and his move to ヴェルサイユファーム (now Yogiboヴェルサイユリゾートファーム). I made two changes. (1) I removed 'as the farm often posted'; the source only says it was often shared on social media. (2) I noted that the Wikipedia line is in the game-character section and has no footnote. I tried to reach primary sources. versailles-resort.com/horse returned 403, and versailles-resort.com/在籍馬 shows only 'ローズキングダム / Rose Kingdom'. The Number Web gallery (number.bunshun.jp/articles/photo/855485?pn=8) has only the caption about Tanino Gimlet's fence. The wording '技を継承' is playful fan-site language, so confidence stays low (about 0.3). param null is right, because this is a habit."
+ },
+ {
+  "id": "rose-kingdom",
+  "en": "Rose Kingdom",
+  "description": "Small, slim build [小柄, スリム]. These are FAN-VOTED tags on the 一口馬主DB feature page. The site says a tag's text appears once it has received any vote [投票があったアイコンには文字が表示され]. Only tags above a set vote share are highlighted and shown at the top of the horse's pages [一定の割合以上の投票数を獲得しているアイコンは背景色がつき、各ページ上部に表示されます]. 小柄 and スリム are not among the tags at the top of his main page, which shows センス〇, 賢い and 根性〇. They fall below the site's own threshold and could rest on very few votes. No expert or connections source was found. No parameter is set, because the tool has no overall-size parameter and the evidence is too weak anyway.",
+  "param": null,
+  "quote": "好馬体, 小柄, スリム",
+  "sources": [
+   "https://www.umadb.com/uma/au11603/skill/",
+   "https://www.umadb.com/uma/au11603/"
+  ],
+  "verdict": "adjusted",
+  "note": "The right horse: umadb au11603 gives ローズキングダム, 2007-05-10生, by キングカメハメハ out of ローズバド, trainer 橋口弘次郎, winner of the 2009 Asahi Hai FS and the 2010 Japan Cup. The tags are present. I added that they are below the display threshold and appear on the voting page only because they got at least one vote. Confidence should drop to about 0.1. My web-search budget ran out, so I could not look again for the Keibalab interview with Komaki that the claim mentions."
+ },
+ {
+  "id": "rose-kingdom",
+  "en": "Rose Kingdom",
+  "description": "Pitch (quick, short-striding) action [ピッチ走法]. This is a FAN-VOTED tag on the 一口馬主DB feature page, and it is below the site's highlight threshold. It is not among the tags at the top of his main page (センス〇, 賢い, 根性〇), so it may rest on very few votes. The same page also lists contradictory tags (鬼脚 and ジリ脚). No jockey, trainer or conformation column backs it up. It is kept as a note only, and no stride value is set.",
+  "param": null,
+  "quote": "ピッチ走法",
+  "sources": [
+   "https://www.umadb.com/uma/au11603/skill/",
+   "https://www.umadb.com/uma/au11603/"
+  ],
+  "verdict": "adjusted",
+  "note": "The tag is on the page, and the page is about the right horse. I changed the parameter value: the claim had run.stride = 0.94, which is more than halfway from average (1.0) to the pitch end (0.9). That overstates a tag that falls below the site's own vote threshold and sits beside contradictory tags, so I set param to null. If a weak nudge is still wanted, no lower than about 0.97. My web-search budget ran out, so I could not search further for an expert description of his stride."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "In her yearling year she stood out as tall and rangy [スラッと背の高さが目立っていた / 上背があり]. By the new year she had filled out into the 'glamorous' build typical of her female line [この牝系らしいグラマラスボディ]. This describes her as a yearling, not her racing build, so no parameter is set.",
+  "param": null,
+  "quote": "イヤリング入厩時はスラッと背の高さが目立っていたマルシュロレーヌは、年が明ける頃、この牝系らしいグラマラスボディへと変化していった。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Page is about the real horse (2016年2月4日生, by Orfevre out of ヴィートマルシェ). The quote is verbatim. 上背があり is also on the page (「…大人しい馬で、上背があり、前年ウチにいたラッキーライラックと似た雰囲気…」). This is the yearling stage, so null is right."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "As a foal she was slim and rangy like her sire Orfevre [父オルフェーヴル似の細めでスラッとした馬体] and moved softly [動きも柔らかく]. Her dam Vite Marcher's other foals were mostly muscular, stiffer types [筋肉質で硬めのタイプ]. Foal stage only.",
+  "param": null,
+  "quote": "母ヴィートマルシェの産駒は総じて母に似た筋肉質で硬めのタイプが多かったが、父オルフェーヴル似の細めでスラッとした馬体、動きも柔らかく、これまでとは正反対の姿だけは印象に残っている。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. This is a barn manager remembering her at about two months old (当歳), so null is right."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "At five, farm staff saw nothing of the fragile youngster: she had a muscular, well-defined body [筋肉質でメリハリのある身体]. She was edgy but settled quickly [カリカリはしていたけどすぐ落ち着いてくれて]. The quote names no single body part, so no parameter is set.",
+  "param": null,
+  "quote": "華奢だったあの頃のイメージはどこにもなく、筋肉質でメリハリのある身体、カリカリはしていたけどすぐ落ち着いてくれて、状態はよかったです",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. The speaker is 佐藤 at Northern Farm Kuko, on seeing her again in the summer she was five, before the Breeders' Gold Cup. Null is right because no single body part is named."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "Each time she came back to the farm during her racing career, her neck was stronger [帰ってくる毎にクビの力が強くなり] and her body had bulked up into a power type [馬体もボリュームアップしてパワー型]. The same sentence says she was still finer-framed than top-class dirt horses [一線級のダート馬と比べればまだ線は細い]. That comparison is with heavy dirt horses, so it does not mean she was light for a Thoroughbred. I mapped the stronger neck to a modestly heavier crest. 'クビの力' could also mean strength in the neck when ridden.",
+  "param": {
+   "group": "conf",
+   "key": "crest",
+   "value": 1.1
+  },
+  "quote": "確かに帰ってくる毎にクビの力が強くなり、馬体もボリュームアップしてパワー型にはなってきているが、一線級のダート馬と比べればまだ線は細い。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. This is the writer's narration, not a quote from staff, about her at four on the turf at Shigaraki. It answers advice that she might suit dirt ('ダートの方が走るんじゃないか'), so 'neck strength' is read as physical power that suits dirt, which supports a body reading. The mapping is still an inference, and 1.1 is a modest value. The 'still fine-framed' clause argues against going any higher."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "Early in breaking she was placid and dozy in her stall [馬房内ではぼんやりしており]. When a person came into the stall she only pinned her ears [耳を絞るだけ] and did nothing more. This is stall behaviour, not ears at speed.",
+  "param": null,
+  "quote": "確かに馬房内ではぼんやりしており、人間が馬房内に入っても耳を絞るだけで何か仕掛けてくるわけでもない。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. It follows the handover note 「おとなしい馬だから」, when she first arrived at the breaking barn as a yearling. It is stall behaviour, so null is right (not earsAtSpeed)."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "As a yearling her light way of moving grew heavier [軽かった動きに重厚感が出て]. In the paddock she stood still and showed no wish to move about on her own [放牧地ではジッと佇み].",
+  "param": null,
+  "quote": "軽かった動きに重厚感が出て、放牧地ではジッと佇み自主的に動こうとする気配はない。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. This is the yearling stage, around the new year. It describes paddock behaviour, not her racing gait, so null is right."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "She was an easy keeper as a yearling: everything she ate turned into condition [食べたら食べただけ身になる馬] (yearling-barn staff).",
+  "param": null,
+  "quote": "食べたら食べただけ身になる馬でしたから、秋から冬に向けてたくさん食べさせてボディコンディションは良くなりました。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. The page does not name the speaker, but the passage is in the yearling-barn section, so 'yearling-barn staff' is a fair attribution."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "In breaking, working alongside other horses woke a hidden fighting instinct [秘めていた闘争本能に火が付き]. She then burned too hot and showed her strong will openly [燃え上がりすぎて気の強さを全面に出す].",
+  "param": null,
+  "quote": "燃え上がりすぎて気の強さを全面に出すようになっていった。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. The full sentence begins 「乗り始めは大抵の馬がそうであるように身体が上手く使えずモタモタしていたが、他馬と併せて行くうちに秘めていた闘争本能に火が付き、…」. That confirms the breaking stage and the trigger of working with other horses."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "She got too wound up when worked in company [他馬と併せれば気が入ってしまう], so she was sent out alone onto the track after all the other horses had finished training.",
+  "param": null,
+  "quote": "他馬と併せれば気が入ってしまう馬だけに、全ての調教が終わったあと１頭だけコースに出て調整を続けた。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. The context is Northern Farm Kuko in summer 2021 (age five), before the Breeders' Cup."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "Her urge to go forward was too strong [強すぎる前進気勢]. To hold it, the farm boxed her in with two graded-winning colts as a wall [マルシュロレーヌ包囲網]. She charged the smallest gap and broke through it anyway.",
+  "param": null,
+  "quote": "強すぎる前進気勢をコントロールするため、重賞勝ち馬の牡馬２頭を壁にするマルシュロレーヌ包囲網で調教を行なったものの、わずかな隙間に突っ込んで壁を破る荒技をやってのける。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. This was at Northern Farm Shigaraki during her dirt campaign (ages four to five). It follows a rider's line that they had to start weight training to hold her (「筋トレを始めないと腕が持ちませんでした」)."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "She had a clear on/off switch [オンオフのはっきりした馬]. After one lap of the training circuit she would stop dead [ピタッと止まり] and walk back to the barn by herself, as if to say 'we're done now, right?' [もう終わりですよね].",
+  "param": null,
+  "quote": "かと思えば周回コースを１周するとピタッと止まり「もう終わりですよね」とばかりに勝手に厩舎へ向かって帰るオンオフのはっきりした馬だった。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. It comes straight after the 包囲網 passage at Shigaraki."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "Early on she was highly strung but easy for anyone to ride. A farm barn manager thought she sized people up [人を見るようなところがある] and may have been going easy on her riders.",
+  "param": null,
+  "quote": "人を見るようなところがある馬だったので手加減していたのかも",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim. The speaker is 秋山, the Shigaraki barn manager. The full quote is 「テンションは高めだったけど最初は誰にでも任せられるような乗りやすい馬でした。それは後々猫被ってただけだったとわかるんですけどね。…」. So the early ease of riding later turned out to be an act, and she became a horse only strong riders could handle."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "She was a hard ride every day [普段から乗り難しい馬]. Her regular exercise rider, assistant trainer Oka, said a pony called Lako [ラコ] at her side helped in training at Del Mar. In the stable's Q&A he named riding her in daily training as his chief memory, saying it was tiring [毎日調教に乗るのがしんどかった（笑）].",
+  "param": null,
+  "quote": "マルシュは普段から乗り難しい馬だから、調教にもラコがいてくれて助かった",
+  "sources": [
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index3.html",
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index5.html"
+  ],
+  "verdict": "verified",
+  "note": "Source is the Carrot Club ECLIPSE, May 2022, pp. 9-13, a feature on the Yahagi-trained Orfevre mare. index3 has the quote, attributed to 岡助手. It also says the pony was arranged 'on site' (現地) to stay beside her from training through race day: 「〝ラコ〟という名のポニーに、調教からレース当日まで側についてもらえるよう手配しました」. index5 Q3 (岡助手) has 「毎日調教に乗るのがしんどかった（笑）」."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "She looked tough but was sensitive to any change of surroundings. Trainer Yahagi named this as her oddity [気が強そうに見えるのに、環境の変化に敏感なところ]. She was always fidgety during shipping and quarantine [輸送や検疫は常にちゃかちゃかしていた], and was already unsettled while staying at Miho before the US trip.",
+  "param": null,
+  "quote": "輸送や検疫は常にちゃかちゃかしていた。でも、アメリカへの出国便は成田空港から落ち着いていたラヴズと一緒に行動できたことが、マルシュにとっては大きかった",
+  "sources": [
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index3.html",
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index5.html"
+  ],
+  "verdict": "verified",
+  "note": "The quote is verbatim on index3; the speaker is not named in the OCR. The Miho point is supported by 「マルシュロレーヌは美浦滞在の時点で、すでに環境の変化に戸惑っていたといいます」 (index3). The Yahagi line is his Q5 answer on index5 (Q5 asks about 変わっているところ、ウィークポイント)."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "She was inseparable from stablemate Loves Only You. The stable said she could never have run in America without her [ラヴズがいなかったら絶対に走れなかった]. The farm writes that the two shared a paddock from their yearling days, and that at Shigaraki and at Yahagi's stable they always lived in stalls where they could see each other's faces (they were apart during breaking).",
+  "param": null,
+  "quote": "ラヴズがいなかったら絶対に走れなかった。これは断言できる",
+  "sources": [
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index3.html",
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/"
+  ],
+  "verdict": "adjusted",
+  "note": "The quote is verbatim on index3, but the speaker is not named, so 'the stable' is the safest attribution. The Northern Farm sentence is 「ノーザンファームイヤリング時代から同じ放牧地で過ごし、育成で一旦離れ離れになったものの、しがらきの厩舎、矢作厩舎でも常にお互いの顔が見える馬房で暮らしていた」. I changed the description so that 'always' covers only Shigaraki and Yahagi's stable, because they were separated during breaking."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "Her connections described her as feisty and difficult. Yahagi's first impression was a difficult-looking horse [気難しそうな馬], and Oka's was a sharp-tempered girl [気のキツい女の子]. Compared with the well-behaved Lys Gracieux, Yahagi called her a mischievous tomboy [やんちゃ、おてんば]. Oka said she was strong-willed in both a good and a bad way [良い意味で/悪い意味でも気が強い].",
+  "param": null,
+  "quote": "リスグラシューは優等生、マルシュはやんちゃ、おてんば",
+  "sources": [
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index5.html"
+  ],
+  "verdict": "verified",
+  "note": "All parts appear on index5: Q1 (Yahagi 気難しそうな馬; Oka 気のキツい女の子), Q4 (Oka 良い意味で気が強い), Q5 (Oka 悪い意味でも気が強い) and Q6 (Yahagi's line as quoted; Oka also said 「マルシュはやんちゃな女の子」)."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "She was a summer horse [夏馬]: she came into form in the summer and went off as the weather turned cold [寒くなるにつれて、状態が落ちていく馬].",
+  "param": null,
+  "quote": "寒くなるにつれて、状態が落ちていく馬。",
+  "sources": [
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index2.html",
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index3.html",
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index1.html"
+  ],
+  "verdict": "verified",
+  "note": "index2 has the quote (Yahagi's remark after her autumn defeat), plus 「夏に比べるとかなり状態が落ちていた」 and 「暖かくなってきたことで状態も上向くという計算」. index1 has Yahagi saying 「この馬は夏に調子を上げてくる馬」, and index3's narration says 「夏馬の彼女にとってはこの上ない気候だったのでしょう」 about Del Mar."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "She was a closer. She saved ground at the back as usual [いつも通り後方で脚を溜め] and accelerated at once when the field bunched on the far turn [３〜４コーナーで馬群が縮まると一気に加速]. The Carrot Club feature says she lacked early speed [テンに行くスピードはない], but that page's OCR leaves the speaker unclear. This is a race tactic, not a gait or body trait, so no parameter is set.",
+  "param": null,
+  "quote": "いつも通り後方で脚を溜め、３〜４コーナーで馬群が縮まると一気に加速。",
+  "sources": [
+   "https://www.northernfarm.jp/with-our-horses/marche-lorraine/",
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index4.html",
+   "https://www.americasbestracing.net/the-sport/2021-marche-lorraine-pulls-shocking-upset-longines-distaff"
+  ],
+  "verdict": "verified",
+  "note": "Verbatim on Northern Farm, describing the BC Distaff. index4 has 「テンに行くスピードはないから展開待ちになるけど…」 with an unclear speaker. In the ABR report on the 2021 BC Distaff (Yahagi-trained), Oisin Murphy says 'I sat out the back' and she 'surged to the lead past the three-eighths pole'. Caveat: she won her maiden from the front and won the Breeders' Gold Cup from a rail trip, so 'closer' is her usual style rather than an invariable one. It is a tactic, so null is right."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "Asked how she felt to ride (he rode her at the end of her career), Yahagi said she rode like a dirt horse and felt stiffer than he expected [ダート馬のイメージ。思っていたより硬かった]. The Q&A layout is scrambled in the OCR, but the page reader placed this answer under the ride-feel question (Q10).",
+  "param": null,
+  "quote": "ダート馬のイメージ。思っていたより硬かった（笑）",
+  "sources": [
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index5.html"
+  ],
+  "verdict": "verified",
+  "note": "A second read confirmed that the answer sits directly after Q10 (「矢作先生に質問です。マルシュロレーヌの乗り心地は、どうでしたか？（最後跨っていらっしゃったかと思うので）」) and its A. label, and before Q11. Q10 is addressed only to Yahagi. The vocabulary has no stiffness parameter, so null is right."
+ },
+ {
+  "id": "marche-lorraine",
+  "en": "Marche Lorraine",
+  "description": "Yahagi felt the body she had before the 2021 Breeders' Gold Cup, after she was rebuilt in Hokkaido, was her ideal [この馬の理想はこのくらいの体]. At Del Mar, where he expected her to look thin, she even looked on the heavy side [太いぐらいに見えた], so he felt he could work her harder.",
+  "param": null,
+  "quote": "この馬の理想はこのくらいの体なんだと思った",
+  "sources": [
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index2.html",
+   "https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index3.html"
+  ],
+  "verdict": "adjusted",
+  "note": "The original claim tied the 'ideal body' remark to a 15 kg gain, but those are two different races. On index2, the +15 kg (「前走よりもプラス15キロと馬体も戻っていましたが…3着」) is the Heian Stakes. The 'ideal' remark follows 「その後は北海道で立て直し、ブリーダーズゴールドカップへ向かいます。」「このときは状態が上がってきていて、本当に良いと感じた。」. I also dropped 'at her best carrying more flesh'. The 'ideal' line does not say heavier, and index2 also has a remark that when she was heaviest and plump she still did not win (「1番体重も増えて、ふっくらしていて状態も非常に良かったのに、それでも勝つことができなかった」). The index3 Del Mar quote (「太いぐらいに見えたから、このくらい強めにやってもいいと思った」, Yahagi) is verbatim. Null kept, because this is about condition, not build."
+ }
+]

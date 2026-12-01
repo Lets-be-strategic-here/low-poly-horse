@@ -1,0 +1,2812 @@
+{
+ "note": "Each entry carries its own \"index\" (0-based). One file per horse also exists: photo/horse-<index>.json in this folder.",
+ "horses": [
+  {
+   "id": "gold-city",
+   "en": "Gold City",
+   "jp": "ゴールドシチー",
+   "born": 1984,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "1986 Hanshin Sansai Stakes; 2nd in the 1987 Satsuki Sho and Kikuka Sho. 20 starts, 3 wins.",
+   "saddleNumber": 2,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1984105823/",
+    "https://www.jbis.or.jp/horse/0000170831/",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984105823"
+   ],
+   "index": 0
+  },
+  {
+   "id": "ines-fujin",
+   "en": "Ines Fujin",
+   "jp": "アイネスフウジン",
+   "born": 1987,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1989 Asahi Hai Sansai Stakes; 1990 Tokyo Yushun (Japanese Derby) in record time; 2nd in the 1990 Satsuki Sho. 8 starts, 4 wins.",
+   "saddleNumber": 12,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1987100579/",
+    "https://uma-furusato.com/search_horse/0000196700.html?gallery"
+   ],
+   "index": 1
+  },
+  {
+   "id": "sakura-bakushin-o",
+   "en": "Sakura Bakushin O",
+   "jp": "サクラバクシンオー",
+   "born": 1989,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Sprinters Stakes 1993 and 1994 (by 4 lengths), 1994 Swan Stakes; 2nd in the 1994 Mile Championship. 21 starts, 11 wins, all under Futoshi Kojima.",
+   "saddleNumber": 8,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1989108341/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1989108341.jpg",
+    "https://commons.wikimedia.org/wiki/File:Bakusin-o.jpg",
+    "https://uma-furusato.com/search_horse/0000225628.html?gallery"
+   ],
+   "index": 2
+  },
+  {
+   "id": "agnes-digital",
+   "en": "Agnes Digital",
+   "jp": "アグネスデジタル",
+   "born": 1997,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Mile Championship 2000, Mile Championship Nambu Hai 2001, Tenno Sho (Autumn) 2001, Hong Kong Cup 2001, February Stakes 2002, Yasuda Kinen 2003; G1 winner on turf and dirt",
+   "saddleNumber": 10,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1997110025/",
+    "https://en.netkeiba.com/db/horse/1997110025/",
+    "https://en.netkeiba.com/db/race/200105040811/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2001-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2001-2.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1997110025.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/mile/result/photo/2000-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2002-1.jpg"
+   ],
+   "index": 3
+  },
+  {
+   "id": "air-shakur",
+   "en": "Air Shakur",
+   "jp": "エアシャカール",
+   "born": 1997,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "2000 Satsuki Sho and 2000 Kikuka Sho (JRA Award Best 3yo Colt 2000); 1999 Hopeful Stakes; 2nd in the 2000 Tokyo Yushun by 7 cm; 20 starts, 4 wins",
+   "saddleNumber": 16,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1997103398/",
+    "https://en.netkeiba.com/db/horse/result/1997103398/",
+    "https://en.netkeiba.com/db/race/200006030811/",
+    "https://en.netkeiba.com/db/race/200008040611/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1997103398.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2000-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2000-1.jpg",
+    "https://uma-furusato.com/search_horse/0000316264.html"
+   ],
+   "index": 4
+  },
+  {
+   "id": "dantsu-flame",
+   "en": "Dantsu Flame",
+   "jp": "ダンツフレーム",
+   "born": 1998,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Takarazuka Kinen (G1) 2002; Arlington Cup (G3) 2001; Niigata Daishoten (G3) 2003; 2nd in Satsuki Sho and Tokyo Yushun 2001 and Yasuda Kinen 2002. 26 starts, 6 wins.",
+   "saddleNumber": 3,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1998103058/",
+    "https://en.netkeiba.com/db/race/200209030411/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2002-1.jpg",
+    "https://commons.wikimedia.org/wiki/File:DantsuFlame-2003-5-4.jpg"
+   ],
+   "index": 5
+  },
+  {
+   "id": "fine-motion",
+   "en": "Fine Motion",
+   "jp": "ファインモーション",
+   "born": 1999,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "2002 Shuka Sho (G1) and Queen Elizabeth II Cup (G1), the first horse to win an open-age G1 unbeaten (6 for 6); 2002 Rose S (G2), 2003 Hanshin Himba S (G2), 2004 Sapporo Kinen (G2); 2003 Mile CS 2nd; JRA Best Three-Year-O",
+   "saddleNumber": 12,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1999110187/",
+    "https://db.netkeiba.com/horse/result/1999110187/",
+    "https://en.netkeiba.com/db/race/200208040411/",
+    "https://uma-furusato.com/search_horse/0000704208.html",
+    "https://jra-van.jp/fun/memorial/1999110187.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1999110187.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2002-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/photo/2002-2.jpg"
+   ],
+   "index": 6
+  },
+  {
+   "id": "cesario",
+   "en": "Cesario",
+   "jp": "シーザリオ",
+   "born": 2002,
+   "sex": "female",
+   "coat": "青毛",
+   "career": "2005 Yushun Himba / Japanese Oaks (G1), 2005 American Oaks (G1, the first US G1 won by a Japan-trained horse), 2005 Flower Cup (G3); 2nd 2005 Oka Sho; 5 wins from 6 starts; dam of G1 winners Epiphaneia, Leontes and Satur",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2002100844/",
+    "https://en.netkeiba.com/db/race/200505030211/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/oaks2005.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2005-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2005-2.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2002100844.jpg",
+    "https://rcdnv2.netkeiba.com/img/db/colours/486800.gif",
+    "https://uma-furusato.com/archives/011/202103/92c6ca0c2dd0e378e750d6ee431d6824987b408563e87901804dfa6c45d4fa60.jpg"
+   ],
+   "index": 7
+  },
+  {
+   "id": "buena-vista",
+   "en": "Buena Vista",
+   "jp": "ブエナビスタ",
+   "born": 2006,
+   "sex": "female",
+   "coat": "黒鹿毛",
+   "career": "Hanshin Juvenile Fillies 2008, Oka Sho 2009, Yushun Himba (Oaks) 2009, Victoria Mile 2010, Tenno Sho (Autumn) 2010, Japan Cup 2011. 23 starts, 9 wins (2 starts in Dubai). Career earnings ¥1,478,869,700, the most by any m",
+   "saddleNumber": 2,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2006103319/",
+    "https://en.netkeiba.com/db/race/201105050810/",
+    "https://commons.wikimedia.org/wiki/Category:Buena_Vista_(horse)",
+    "https://db.netkeiba.com/photo/list.html?id=2006103319"
+   ],
+   "index": 8
+  },
+  {
+   "id": "gold-ship",
+   "en": "Gold Ship",
+   "jp": "ゴールドシップ",
+   "born": 2009,
+   "sex": "male",
+   "coat": "芦毛",
+   "career": "Satsuki Sho 2012, Kikuka Sho 2012, Arima Kinen 2012, Takarazuka Kinen 2013 and 2014 (the first repeat winner), Tenno Sho (Spring) 2015. Also won the Hanshin Daishoten 2013-2015 (three in a row), Kobe Shimbun Hai 2012 and",
+   "saddleNumber": 11,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001104811/",
+    "https://db.netkeiba.com/horse/result/2009102739/",
+    "https://commons.wikimedia.org/wiki/Category:Gold_Ship",
+    "https://commons.wikimedia.org/wiki/File:Gold_Ship_(01)_IMG_0992_20140629.JPG",
+    "https://commons.wikimedia.org/wiki/File:Gold_Ship_(02)_IMG_1065-2_20140629.JPG",
+    "https://commons.wikimedia.org/wiki/File:Gold_Ship_Takarazuka_kinen_2013.jpg",
+    "https://commons.wikimedia.org/wiki/File:Gold_Ship_Tenno_Sho(Spring)_2015.jpg",
+    "https://commons.wikimedia.org/wiki/File:Gold_Ship_IMG_6824_20140323.JPG"
+   ],
+   "index": 9
+  },
+  {
+   "id": "kitasan-black",
+   "en": "Kitasan Black",
+   "jp": "キタサンブラック",
+   "born": 2012,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Kikuka Sho 2015, Tenno Sho (Spring) 2016 and 2017, Japan Cup 2016, Osaka Hai 2017 (its first year as a GI), Tenno Sho (Autumn) 2017 and Arima Kinen 2017 (his farewell, from the front): 7 GI wins. Also won the Spring S an",
+   "saddleNumber": 2,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2012102013/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2017.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2017-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2017-4.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Kitasan_Black",
+    "https://commons.wikimedia.org/wiki/File:第62回有馬記念優勝馬キタサンブラック.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kitasan-Black_IMG_7729r_R_20151025.JPG",
+    "https://commons.wikimedia.org/wiki/File:Kitasan_Black_Japan_Cup_(38692096812).jpg"
+   ],
+   "index": 10
+  },
+  {
+   "id": "biwa-hayahide",
+   "en": "Biwa Hayahide",
+   "jp": "ビワハヤヒデ",
+   "born": 1990,
+   "sex": "male",
+   "coat": "芦毛",
+   "career": "1993 Kikuka Sho (record), 1994 Tenno Sho (Spring) and Takarazuka Kinen (record); 2nd in the 1993 Satsuki Sho, Derby and Arima Kinen. Narita Brian’s half-brother. 16 starts, 10 wins.",
+   "saddleNumber": 7,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1990103355/",
+    "https://www.jra.go.jp/gallery/3minmeiba/horse4/index.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1990103355.jpg",
+    "https://jra-van.jp/fun/memorial/1990103355.html",
+    "https://commons.wikimedia.org/wiki/File:Owner_Biwa_(forner).svg"
+   ],
+   "index": 11
+  },
+  {
+   "id": "narita-taishin",
+   "en": "Narita Taishin",
+   "jp": "ナリタタイシン",
+   "born": 1990,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1992 Radio Tampa Hai Sansai Stakes, 1993 Satsuki Sho, 1994 Meguro Kinen; 3rd in the 1993 Derby, 2nd to Biwa Hayahide in the 1994 Tenno Sho (Spring). 15 starts, 4 wins.",
+   "saddleNumber": 14,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1990102766/",
+    "https://uma-furusato.com/search_horse/0000231261.html?gallery"
+   ],
+   "index": 12
+  },
+  {
+   "id": "believe",
+   "en": "Believe",
+   "jp": "ビリーヴ",
+   "born": 1998,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Sprinters Stakes (G1, 2002, run at Niigata), Takamatsunomiya Kinen (G1, 2003); Centaur S (G3, 2002), Hakodate Sprint S (G3, 2003); JRA Award Best Older Filly or Mare 2003; 28 starts, 10 wins",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1998101038/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/photo/2003-1.jpg"
+   ],
+   "index": 13
+  },
+  {
+   "id": "hishi-miracle",
+   "en": "Hishi Miracle",
+   "jp": "ヒシミラクル",
+   "born": 1999,
+   "sex": "male",
+   "coat": "芦毛",
+   "career": "Kikuka Sho (G1) 2002, Tenno Sho (Spring) (G1) 2003, Takarazuka Kinen (G1) 2003; 28 starts, 6 wins",
+   "saddleNumber": 11,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1999104693/",
+    "https://en.netkeiba.com/db/race/200308030411/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1999104693.jpg",
+    "https://commons.wikimedia.org/wiki/File:Hishi_Miracle_20041031P1.jpg"
+   ],
+   "index": 14
+  },
+  {
+   "id": "verxina",
+   "en": "Verxina",
+   "jp": "ヴィルシーナ",
+   "born": 2009,
+   "sex": "female",
+   "coat": "青毛",
+   "career": "Victoria Mile 2013 and 2014 (the first horse to win it twice), Queen Cup 2012 (GIII). 2nd to Gentildonna in the Oka Sho, Yushun Himba and Shuka Sho 2012 (beaten a nose in the Shuka Sho) and to Rainbow Dahlia in the 2012 ",
+   "saddleNumber": 11,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001107937/",
+    "https://db.netkeiba.com/horse/result/2009106264/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/victoria/result/victoria2013.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/victoria/result/victoria2014.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/victoria/result/photo/2013-3.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/victoria/result/photo/2014-1.jpg",
+    "https://commons.wikimedia.org/wiki/File:Owner_Sasaki_Kazuhiro.svg",
+    "https://commons.wikimedia.org/wiki/File:Verxina20111211.jpg"
+   ],
+   "index": 15
+  },
+  {
+   "id": "curren-bouquetd-or",
+   "en": "Curren Bouquetd'or",
+   "jp": "カレンブーケドール",
+   "born": 2016,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Sweet Pea S. (L) 2019; G1 seconds in the 2019 Yushun Himba (a neck behind Loves Only You), Shuka Sho and Japan Cup: 17 starts, 2 wins, 7 seconds.",
+   "saddleNumber": 10,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2016105089/",
+    "https://commons.wikimedia.org/wiki/File:Curren_Bouquetd%27or_Shukasho_2019.jpg",
+    "https://www.jbis.or.jp/horse/0001221953/",
+    "https://commons.wikimedia.org/wiki/File:Curren_Bouquetd'or_Shukasho_2019.jpg"
+   ],
+   "index": 16
+  },
+  {
+   "id": "speed-symboli",
+   "en": "Speed Symboli",
+   "jp": "スピードシンボリ",
+   "born": 1963,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "Tenno Sho (Spring) 1967, Takarazuka Kinen 1970, Arima Kinen 1969 and 1970; ran in the 1969 King George VI and the Arc.",
+   "saddleNumber": 9,
+   "sources": [
+    "https://www.jra.go.jp/gallery/dendo/horse17/"
+   ],
+   "index": 17
+  },
+  {
+   "id": "sakura-chitose-o",
+   "en": "Sakura Chitose O",
+   "jp": "サクラチトセオー",
+   "born": 1990,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1995 Tenno Sho (Autumn), 1994 Nakayama Kinen, 1995 AJCC; best older male 1995. 21 starts, 9 wins.",
+   "saddleNumber": 1,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1990108898/",
+    "https://commons.wikimedia.org/wiki/File:Sakurachitoseo.JPG",
+    "https://www.jbis.or.jp/horse/0000237393/"
+   ],
+   "index": 18
+  },
+  {
+   "id": "tamamo-cross",
+   "en": "Tamamo Cross",
+   "jp": "タマモクロス",
+   "born": 1984,
+   "sex": "male",
+   "coat": "芦毛",
+   "career": "1988 Tenno Sho (Spring), Takarazuka Kinen and Tenno Sho (Autumn) in an 8-race winning streak; 2nd in the 1988 Japan Cup and Arima Kinen. 18 starts, 9 wins.",
+   "saddleNumber": 9,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1984101673/",
+    "https://en.netkeiba.com/library/detail.html?no=275",
+    "https://www.jra.go.jp/gallery/dendo/horse21/",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984101673"
+   ],
+   "index": 19
+  },
+  {
+   "id": "bamboo-memory",
+   "en": "Bamboo Memory",
+   "jp": "バンブーメモリー",
+   "born": 1985,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "1989 Yasuda Kinen and 1990 Sprinters Stakes (Japanese record); best sprinter 1989–90; beaten a nose by Oguri Cap in the 1989 Mile CS. 39 starts, 8 wins.",
+   "saddleNumber": 14,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1985104122/",
+    "https://jra-van.jp/fun/memorial/1985104122.html",
+    "https://uma-furusato.com/search_horse/0000179605.html",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985104122"
+   ],
+   "index": 20
+  },
+  {
+   "id": "mejiro-palmer",
+   "en": "Mejiro Palmer",
+   "jp": "メジロパーマー",
+   "born": 1987,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1992 Takarazuka Kinen and Arima Kinen (both from the front), 1993 Hanshin Daishoten. 38 starts, 9 wins (including a jump race).",
+   "saddleNumber": 3,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1987105372/",
+    "https://jra-van.jp/fun/memorial/1987105372.html",
+    "https://uma-furusato.com/search_horse/0000201493.html?gallery"
+   ],
+   "index": 21
+  },
+  {
+   "id": "mejiro-ryan",
+   "en": "Mejiro Ryan",
+   "jp": "メジロライアン",
+   "born": 1987,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1991 Takarazuka Kinen; 1990 Yayoi Sho and Kyoto Shimbun Hai; 2nd in the 1990 Tokyo Yushun and Arima Kinen. 19 starts, 7 wins.",
+   "saddleNumber": 1,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1987105368/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1987105368.jpg",
+    "https://uma-furusato.com/search_horse/0000201489.html?gallery",
+    "https://commons.wikimedia.org/wiki/File:メジロライアン.jpg"
+   ],
+   "index": 22
+  },
+  {
+   "id": "ks-miracle",
+   "en": "K.S.Miracle",
+   "jp": "ケイエスミラクル",
+   "born": 1988,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1991 Swan Stakes in national-record time; 3rd in the 1991 Mile Championship; broke down fatally in the 1991 Sprinters Stakes. 10 starts, 5 wins.",
+   "saddleNumber": 7,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1988107943/",
+    "https://dir.netkeiba.com/keibamatome/detail.html?no=2664",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1988107943"
+   ],
+   "index": 23
+  },
+  {
+   "id": "twin-turbo",
+   "en": "Twin Turbo",
+   "jp": "ツインターボ",
+   "born": 1988,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1991 Radio Tampa Sho, 1993 Tanabata Sho and Sankei Sho All Comer (by 5 lengths from Rice Shower); led the 1993 Tenno Sho (Autumn) by a distance before fading. 35 starts, 6 wins.",
+   "saddleNumber": 11,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1988106332/",
+    "https://jra-van.jp/fun/memorial/1988106332.html"
+   ],
+   "index": 24
+  },
+  {
+   "id": "rice-shower",
+   "en": "Rice Shower",
+   "jp": "ライスシャワー",
+   "born": 1989,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1992 Kikuka Sho (record time, ending Mihono Bourbon’s Triple Crown bid); Tenno Sho (Spring) 1993 (ending Mejiro McQueen’s three-peat) and 1995; fatally injured in the 1995 Takarazuka Kinen. 25 starts, 6 wins.",
+   "saddleNumber": 8,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1989107699/",
+    "https://db.netkeiba.com/owner/852005/",
+    "https://jra-van.jp/fun/memorial/1989107699.html",
+    "https://commons.wikimedia.org/wiki/File:Riceshower.JPG"
+   ],
+   "index": 25
+  },
+  {
+   "id": "royce-and-royce",
+   "en": "Royce and Royce",
+   "jp": "ロイスアンドロイス",
+   "born": 1990,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "The \"bronze collector\": no graded win; 3rd in the 1994 Tenno Sho (Autumn) and Japan Cup, 2nd in the 1993 St Lite Kinen. 28 starts, 3 wins.",
+   "saddleNumber": 15,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1990104491/",
+    "https://db.netkeiba.com/horse/result/1990104491/",
+    "https://cdnv2.netkeiba.com/img/db/colours/589800.gif"
+   ],
+   "index": 26
+  },
+  {
+   "id": "samson-big",
+   "en": "Samson Big",
+   "jp": "サムソンビッグ",
+   "born": 1991,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1994 Kisaragi Sho at 172/1, leading all the way; ran in all three 1994 classics behind Narita Brian; later won twice over jumps. 35 starts, 4 wins.",
+   "saddleNumber": 8,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1991104957/",
+    "https://en.netkeiba.com/db/horse/1991104957/",
+    "https://commons.wikimedia.org/wiki/File:Samson-big.jpg"
+   ],
+   "index": 27
+  },
+  {
+   "id": "hishi-akebono",
+   "en": "Hishi Akebono",
+   "jp": "ヒシアケボノ",
+   "born": 1992,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1995 Sprinters Stakes (G1, 560 kg, heaviest JRA G1 winner), 1995 Swan Stakes (G2, record time); 3rd in the 1995 Mile CS, 1996 Takamatsunomiya Hai and 1996 Yasuda Kinen; 30 starts, 6 wins",
+   "saddleNumber": 8,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1992110167/",
+    "https://en.netkeiba.com/db/horse/result/1992110167/",
+    "https://en.netkeiba.com/db/race/199506050610/",
+    "https://commons.wikimedia.org/wiki/File:HishiAkebono-1996-11-17.jpg",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=5081&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=12981&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=12196&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1992110167&no=14860&tn=no&tmp=no"
+   ],
+   "index": 28
+  },
+  {
+   "id": "matikanefukukitaru",
+   "en": "Matikanefukukitaru",
+   "jp": "マチカネフクキタル",
+   "born": 1994,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Kikuka Sho (G1, 1997), Kobe Shimbun Hai (G2, 1997), Kyoto Shimbun Hai (G2, 1997); 6 wins from 22 starts, 1996-2000",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1994100530/",
+    "https://db.netkeiba.com/horse/result/1994100530/",
+    "https://en.netkeiba.com/db/race/199708050210/",
+    "https://commons.wikimedia.org/wiki/File:Matikanefukukitaru-1997-11-2.jpg",
+    "https://commons.wikimedia.org/wiki/File:マチカネフクキタル.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1994100530.jpg",
+    "https://commons.wikimedia.org/wiki/File:Matikanefukukitaru_19990502P1.jpg"
+   ],
+   "index": 29
+  },
+  {
+   "id": "mejiro-dober",
+   "en": "Mejiro Dober",
+   "jp": "メジロドーベル",
+   "born": 1994,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "1996 Hanshin 3sai Himba S; 1997 Yushun Himba (Oaks) and Shuka Sho; 1998 and 1999 Queen Elizabeth II Cup (back-to-back), giving 5 G1 wins and JRA divisional champion four years running (1996–99)",
+   "saddleNumber": 16,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1994108393/",
+    "https://en.netkeiba.com/db/race/199705030410/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1994108393.jpg",
+    "https://uma-furusato.com/search_horse/0000286632.html",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1994108393&no=3&tn=no&tmp=no",
+    "https://db.netkeiba.com/horse/1994108393/"
+   ],
+   "index": 30
+  },
+  {
+   "id": "seiun-sky",
+   "en": "Seiun Sky",
+   "jp": "セイウンスカイ",
+   "born": 1995,
+   "sex": "male",
+   "coat": "芦毛",
+   "career": "1998 Satsuki Sho (G1), 1998 Kikuka Sho (G1, wire-to-wire, record 3:03.2), 1998 Kyoto Daishoten (G2), 1999 Nikkei Sho (G2), 1999 Sapporo Kinen (G2); 13 starts, 7 wins",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1995107393/",
+    "https://db.netkeiba.com/horse/result/1995107393/",
+    "https://en.netkeiba.com/db/race/199808060211/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1995107393.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/85800.gif"
+   ],
+   "index": 31
+  },
+  {
+   "id": "admire-vega",
+   "en": "Admire Vega",
+   "jp": "アドマイヤベガ",
+   "born": 1996,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1999 Tokyo Yushun (Japanese Derby, G1); 1999 Kyoto Shimbun Hai (G2); 1998 Radio Tampa Hai Sansai S (G3); 8 starts, 4 wins, all ridden by Yutaka Take",
+   "saddleNumber": 2,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1996107396/",
+    "https://jra-van.jp/fun/memorial/1996107396.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1996107396.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/398002.gif",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby1999.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/1999-1.jpg",
+    "https://uma-furusato.com/search_horse/0000309184.html?gallery"
+   ],
+   "index": 32
+  },
+  {
+   "id": "calstone-light-o",
+   "en": "Calstone Light O",
+   "jp": "カルストンライトオ",
+   "born": 1998,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "Sprinters Stakes (G1) 2004, won by 4 lengths on heavy ground; Ibis Summer Dash (G3) 2002 (53.7 s, a Japan record for the straight 1000 m) and 2004",
+   "saddleNumber": 5,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1998103333/",
+    "https://en.netkeiba.com/db/race/200406040811/",
+    "https://jra-van.jp/fun/memorial/1998103333.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1998103333.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/918005.gif",
+    "https://uma-furusato.com/search_horse/0000326684.html?gallery"
+   ],
+   "index": 33
+  },
+  {
+   "id": "durandal",
+   "en": "Durandal",
+   "jp": "デュランダル",
+   "born": 1999,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Sprinters Stakes 2003; Mile Championship 2003 and 2004; JRA Best Sprinter or Miler 2003 and 2004; 2nd in the 2004 Takamatsunomiya Kinen and the 2004 and 2005 Sprinters Stakes; 8 wins from 18 starts",
+   "saddleNumber": 8,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1999106756/",
+    "https://en.netkeiba.com/db/race/200306050811/",
+    "https://rcdnv2.netkeiba.com/img/db/colours/758005.gif",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1999106756.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/mile/result/photo/2003-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/mile/result/photo/2003-2.jpg",
+    "https://commons.wikimedia.org/wiki/File:Durandal-2004-11-21.jpg",
+    "https://uma-furusato.com/search_horse/0000619835.html?gallery"
+   ],
+   "index": 34
+  },
+  {
+   "id": "tanino-gimlet",
+   "en": "Tanino Gimlet",
+   "jp": "タニノギムレット",
+   "born": 1999,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Won the 2002 Tokyo Yushun (Japanese Derby, G1), 2002 Spring Stakes (G2), 2002 Shinzan Kinen (G3) and 2002 Arlington Cup (G3); 3rd in the 2002 Satsuki Sho and NHK Mile Cup; 8 starts, 5 wins; retired in Sept 2002 with tend",
+   "saddleNumber": 3,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1999100226/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1999100226.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2002-1.jpg"
+   ],
+   "index": 35
+  },
+  {
+   "id": "admire-groove",
+   "en": "Admire Groove",
+   "jp": "アドマイヤグルーヴ",
+   "born": 2000,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Queen Elizabeth II Commemorative Cup (G1) 2003 and 2004. Also won the Rose S. (G2) 2003, Mermaid S. (G3) 2004 and Hanshin Himba S. (G2) 2005. 3rd in the 2003 Oka Sho, 2nd in the 2003 Shuka Sho. JRA Best Older Filly/Mare ",
+   "saddleNumber": 7,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2000107542/",
+    "https://en.netkeiba.com/db/horse/result/2000107542/",
+    "https://en.netkeiba.com/db/race/200308050411/",
+    "https://en.netkeiba.com/db/race/200408050411/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2000107542.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/photo/2003-1.jpg",
+    "https://uma-furusato.com/archives/011/202103/7b186ef3a78fcfd76f8deba63c2cb41a9122a08311eae52b0bd5657350527fca.jpg",
+    "https://uma-furusato.com/archives/011/202103/e9ca9460f157d97b1dc2fafa66ac12b685320b42f88cb8bb887aa0758f5bde33.jpg"
+   ],
+   "index": 36
+  },
+  {
+   "id": "fusaichi-pandora",
+   "en": "Fusaichi Pandora",
+   "jp": "フサイチパンドラ",
+   "born": 2003,
+   "sex": "female",
+   "coat": "栗毛",
+   "career": "2006 Queen Elizabeth II Cup (G1, promoted from 2nd after Kawakami Princess was demoted); 2007 Sapporo Kinen (G2); 2nd 2006 Yushun Himba (Oaks) and 2007 QEII Cup",
+   "saddleNumber": 15,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2003103043/",
+    "https://en.netkeiba.com/db/race/200608060411/",
+    "https://commons.wikimedia.org/wiki/File:Fusaichi_Pandora_20071125P1.jpg",
+    "https://db.netkeiba.com/show_photo.php?horse_id=2003103043&no=1498&tn=yes&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=2003103043&no=1502&tn=yes&tmp=no",
+    "https://db.netkeiba.com/photo/list.html?id=2003103043"
+   ],
+   "index": 37
+  },
+  {
+   "id": "aston-machan",
+   "en": "Aston Machan",
+   "jp": "アストンマーチャン",
+   "born": 2004,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "2007 Sprinters Stakes (G1, wire-to-wire on heavy ground, only the second 3yo filly to win it); 2006 Kokura Nisai S (G3), 2006 Fantasy S (G3), 2007 Fillies' Revue (G2); 2nd 2006 Hanshin JF; died April 2008",
+   "saddleNumber": 7,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2004103323/",
+    "https://db.netkeiba.com/horse/2004103323/",
+    "https://commons.wikimedia.org/wiki/File:Owner_Tosa_Mayumi.svg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2004103323.jpg",
+    "https://commons.wikimedia.org/wiki/File:Aston-machan.jpg",
+    "https://commons.wikimedia.org/wiki/File:Aston_Machan_in_Ohkasho_DSCN3626_20070408.JPG",
+    "https://db.netkeiba.com/photo/list.html?id=2004103323"
+   ],
+   "index": 38
+  },
+  {
+   "id": "daiwa-scarlet",
+   "en": "Daiwa Scarlet",
+   "jp": "ダイワスカーレット",
+   "born": 2004,
+   "sex": "female",
+   "coat": "栗毛",
+   "career": "Oka Sho 2007, Shuka Sho 2007, Queen Elizabeth II Cup 2007, Arima Kinen 2008 (led all the way; first filly or mare to win it in 37 years). 12 starts: 8 wins, 4 seconds, never out of the top two.",
+   "saddleNumber": 13,
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Owner_Ohshiro_Keizo.svg",
+    "https://en.netkeiba.com/db/horse/2004103198/",
+    "https://db.netkeiba.com/horse/result/2004103198/",
+    "https://en.netkeiba.com/db/race/200806050810/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2004103198.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2008-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/photo/2007-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2007-1.jpg"
+   ],
+   "index": 39
+  },
+  {
+   "id": "furioso",
+   "en": "Furioso",
+   "jp": "フリオーソ",
+   "born": 2004,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "JpnI wins: 全日本2歳優駿 2006, ジャパンダートダービー 2007, 帝王賞 2008 & 2010, 川崎記念 2011, かしわ記念 2011. 39 starts, 11 wins; NAR earnings record ¥845,446,000.",
+   "saddleNumber": 1,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2004106867/",
+    "https://en.netkeiba.com/db/race/200844062511/",
+    "https://commons.wikimedia.org/wiki/File:Furioso-2008-11-3.jpg",
+    "https://commons.wikimedia.org/wiki/File:Furioso_20071229P1.jpg",
+    "https://commons.wikimedia.org/wiki/File:Furioso_20100923R1.jpg",
+    "https://db.netkeiba.com/photo/list.html?id=2004106867"
+   ],
+   "index": 40
+  },
+  {
+   "id": "curren-chan",
+   "en": "Curren Chan",
+   "jp": "カレンチャン",
+   "born": 2007,
+   "sex": "female",
+   "coat": "芦毛",
+   "career": "Sprinters Stakes 2011 and Takamatsunomiya Kinen 2012 (both G1, 1200m). Also won the Hanshin Himba S (G2) 2011, Hakodate Sprint S (G3) 2011 and Keeneland Cup (G3) 2011. 2nd in the 2012 Sprinters S. 18 starts, 9 wins, incl",
+   "saddleNumber": 10,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2007102807/",
+    "https://en.netkeiba.com/db/horse/result/2007102807/",
+    "https://commons.wikimedia.org/wiki/Category:Curren_Chan",
+    "https://commons.wikimedia.org/wiki/File:Curren-Chan20111002(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Curren-Chan20111002(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Curren-Chan20120325(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Curren-Chan20120325(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Curren-Chan20110409.jpg"
+   ],
+   "index": 41
+  },
+  {
+   "id": "rose-kingdom",
+   "en": "Rose Kingdom",
+   "jp": "ローズキングダム",
+   "born": 2007,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "Asahi Hai Futurity Stakes 2009 (GI, No. 8, 446 kg) and Japan Cup 2010 (GI, placed 1st after Buena Vista was demoted). Also won the Kobe Shimbun Hai 2010 (GII) and Kyoto Daishoten 2011 (GII). 2nd in the 2010 Tokyo Yushun ",
+   "saddleNumber": 6,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2007103404/",
+    "https://en.netkeiba.com/db/horse/result/2007103404/",
+    "https://commons.wikimedia.org/wiki/Category:Rose_Kingdom",
+    "https://commons.wikimedia.org/wiki/File:Rose-Kingdom20101128.jpg",
+    "https://commons.wikimedia.org/wiki/File:Rose-Kingdom20111009.jpg",
+    "https://commons.wikimedia.org/wiki/File:Rose-Kingdom20111009(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Rose-Kingdom20100418.jpg",
+    "https://commons.wikimedia.org/wiki/File:Rose_Kingdom.jpg"
+   ],
+   "index": 42
+  },
+  {
+   "id": "gentildonna",
+   "en": "Gentildonna",
+   "jp": "ジェンティルドンナ",
+   "born": 2009,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Fillies' Triple Crown 2012 (Oka Sho, Yushun Himba by 5 lengths in a race-record 2:23.6, Shuka Sho), Japan Cup 2012 (beating Orfevre) and 2013 (the first horse to win it twice), Dubai Sheema Classic 2014, Arima Kinen 2014",
+   "saddleNumber": 14,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001110862/",
+    "https://db.netkeiba.com/horse/result/2009106253/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2012.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2012-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2012-3.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2012-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2012-2.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2013-1.jpg"
+   ],
+   "index": 43
+  },
+  {
+   "id": "copano-rickey",
+   "en": "Copano Rickey",
+   "jp": "コパノリッキー",
+   "born": 2010,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "February Stakes 2014 (as the least-fancied runner) and 2015 (the first back-to-back winner), Kashiwa Kinen 2014, 2016 and 2017, JBC Classic 2014 and 2015, Teio Sho 2016, Mile Championship Nambu Hai 2016 and 2017, Tokyo D",
+   "saddleNumber": 13,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001123166/",
+    "https://db.netkeiba.com/horse/result/2010106548/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb2014.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2014-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2014-4.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb2015.html",
+    "https://commons.wikimedia.org/wiki/File:Copano-Rickey_February-Stakes_2015(IMG3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Copano_Rickey_February_Stakes_2015(IMG1).jpg"
+   ],
+   "index": 44
+  },
+  {
+   "id": "sounds-of-earth",
+   "en": "Sounds of Earth",
+   "jp": "サウンズオブアース",
+   "born": 2011,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "No graded win: 30 starts, 2 wins (a 3yo maiden and the はなみずき賞 500万下, both 2014), known as 「最強の2勝馬」. Seven graded 2nds: the Kyoto Shimbun Hai (GII) and Kobe Shimbun Hai (GII) 2014, the Kikuka Sho 2014 (to Toho Jackal), th",
+   "saddleNumber": 9,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001140030/",
+    "https://db.netkeiba.com/horse/result/2011104377/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2015.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2015-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2015-3.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2016.html",
+    "https://commons.wikimedia.org/wiki/File:Sounds_of_Earth-2016-05-01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Sounds_of_earth_and_Tanabe_Japan_Cup_(38668863886).jpg"
+   ],
+   "index": 45
+  },
+  {
+   "id": "duramente",
+   "en": "Duramente",
+   "jp": "ドゥラメンテ",
+   "born": 2012,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Satsuki Sho 2015 (after swerving from the inside to the far outside on the final turn) and Tokyo Yushun 2015 (race record 2:23.2), Nakayama Kinen 2016. Fractures of both radii found after the Derby ended his 2015 Arc pla",
+   "saddleNumber": 14,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2012104511/",
+    "https://en.netkeiba.com/db/horse/result/2012104511/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2015.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2015.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2015-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2015-2.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2012104511.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Duramente"
+   ],
+   "index": 46
+  },
+  {
+   "id": "loves-only-you",
+   "en": "Loves Only You",
+   "jp": "ラヴズオンリーユー",
+   "born": 2016,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Yushun Himba (Oaks) 2019; then the 2021 Queen Elizabeth II Cup (Hong Kong), Breeders' Cup Filly & Mare Turf and Hong Kong Cup.",
+   "saddleNumber": 13,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2016104648/",
+    "https://commons.wikimedia.org/wiki/File:Loves_Only_You(JPN)_IMG_7016-1_20191110.jpg",
+    "https://jra-van.jp/fun/memorial/2016104648.html",
+    "https://www.jbis.or.jp/horse/0001221351/"
+   ],
+   "index": 47
+  },
+  {
+   "id": "win-marilyn",
+   "en": "Win Marilyn",
+   "jp": "ウインマリリン",
+   "born": 2017,
+   "sex": "female",
+   "coat": "栗毛",
+   "career": "2020 Flora Stakes (G2), 2021 Nikkei Sho (G2) and Sankei Sho All Comers (G2), 2022 Hong Kong Vase (G1); 2nd in the 2020 Yushun Himba and 2022 Queen Elizabeth II Cup. 22 starts, 6 wins.",
+   "saddleNumber": 9,
+   "sources": [
+    "https://db.netkeiba.com/horse/2017101431/",
+    "https://db.netkeiba.com/horse/result/2017101431/",
+    "https://cdnv2.netkeiba.com/img/db/colours/494800.gif",
+    "https://commons.wikimedia.org/wiki/File:Win_Marilyn_Takarazuka_Kinen_2022.jpg",
+    "https://commons.wikimedia.org/wiki/File:Win_Marilyn_Queen_Elizabeth_II_Commemorative_Cup_2021.jpg",
+    "https://db.netkeiba.com/photo/list.html?id=2017101431"
+   ],
+   "index": 48
+  },
+  {
+   "id": "titleholder",
+   "en": "Titleholder",
+   "jp": "タイトルホルダー",
+   "born": 2018,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Kikuka Sho 2021 (from the front, under 横山武史), Tenno Sho (Spring) 2022 and Takarazuka Kinen 2022 (both under 横山和生): 3 GI wins. Also won the Yayoi Sho Deep Impact Kinen 2021 and the Nikkei Sho 2022 and 2023 (GII). 2nd in t",
+   "saddleNumber": 16,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2018103559/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2021.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2021-1.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Titleholder_(horse)",
+    "https://commons.wikimedia.org/wiki/File:Titleholder_Tenno_Sho(Spring)_2022(IMG1).JPG",
+    "https://commons.wikimedia.org/wiki/File:Titleholder_Tenno_Sho(Spring)_2022(IMG2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Titleholder_Tenno_Sho(Spring)_2022(IMG3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Titleholder_Takarazuka_Kinen_2022(IMG2).jpg"
+   ],
+   "index": 49
+  },
+  {
+   "id": "matikanetannhauser",
+   "en": "Matikanetannhauser",
+   "jp": "マチカネタンホイザ",
+   "born": 1989,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "1993 Diamond S and Meguro Kinen, 1994 AJCC, 1995 Takamatsunomiya Hai; 3rd in the 1992 Kikuka Sho and 4th in four G1s. 32 starts, 8 wins.",
+   "saddleNumber": 2,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1989103489/",
+    "https://jra-van.jp/fun/memorial/1989103489.html",
+    "https://uma-furusato.com/search_horse/0000220776.html?gallery"
+   ],
+   "index": 50
+  },
+  {
+   "id": "mayano-top-gun",
+   "en": "Mayano Top Gun",
+   "jp": "マヤノトップガン",
+   "born": 1992,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Won the 1995 Kikuka Sho (record), 1995 Arima Kinen, 1996 Takarazuka Kinen and 1997 Tenno Sho (Spring) (Japanese record, 3:14.4). 21 starts, 8 wins.",
+   "saddleNumber": 4,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1992102988/",
+    "https://en.netkeiba.com/db/horse/1992102988/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima1995.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1992102988.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Mayano_Top_Gun",
+    "https://commons.wikimedia.org/wiki/File:MayanoTopGun-1996-7-7.jpg"
+   ],
+   "index": 51
+  },
+  {
+   "id": "mejiro-bright",
+   "en": "Mejiro Bright",
+   "jp": "メジロブライト",
+   "born": 1994,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1998 Tenno Sho (Spring) (G1); G2: 1997 Stayers S, 1998 AJCC, 1998 Hanshin Daishoten, 1999 Nikkei Shinshun Hai; G3: 1996 Radio Tampa Hai Sansai S, 1997 Kyodo News Hai; 2nd 1998 Arima Kinen and 1999 Tenno Sho (Spring); 25 ",
+   "saddleNumber": 5,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1994108411/",
+    "https://en.netkeiba.com/db/horse/result/1994108411/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1994108411.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mejiro_Bright_19991226R1.jpg",
+    "https://db.netkeiba.com/horse/result/1994108411/"
+   ],
+   "index": 52
+  },
+  {
+   "id": "silence-suzuka",
+   "en": "Silence Suzuka",
+   "jp": "サイレンススズカ",
+   "born": 1994,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "1998 Takarazuka Kinen (G1); 1998 Nakayama Kinen, Kinko Sho, Mainichi Okan (G2); 1998 Kokura Daishoten (G3, run at Chukyo); fatally injured while leading the 1998 Tenno Sho (Autumn)",
+   "saddleNumber": 13,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1994103997/",
+    "https://en.netkeiba.com/db/race/199809030811/",
+    "https://jra-van.jp/fun/memorial/img/silks/382004.gif",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1994103997.jpg",
+    "https://db.netkeiba.com/horse/1994103997/"
+   ],
+   "index": 53
+  },
+  {
+   "id": "king-halo",
+   "en": "King Halo",
+   "jp": "キングヘイロー",
+   "born": 1995,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "G1 win: 2000 Takamatsunomiya Kinen. Other wins: 1997 Tokyo Sports Hai Sansai S. (G3), 1999 Tokyo Shimbun Hai (G3) and Nakayama Kinen (G2). Placed 2nd in the 1998 Satsuki Sho and the 1999 Mile Championship. Record: 27 sta",
+   "saddleNumber": 13,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1995104427/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2000.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/photo/2000-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takamatsu/result/photo/2000-2.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1995104427.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/520005.gif",
+    "https://uma-furusato.com/search_horse/0000294840.html?gallery",
+    "https://www.jbis.or.jp/horse/0000294840/"
+   ],
+   "index": 54
+  },
+  {
+   "id": "meisho-doto",
+   "en": "Meisho Doto",
+   "jp": "メイショウドトウ",
+   "born": 1996,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "2001 Takarazuka Kinen (G1, beat T.M. Opera O by 1¼ lengths); 2000 Sankei Sho All Comers and 2001 Nikkei Sho (G2); 2nd in 2000 Tenno Sho (Autumn), 2000 Japan Cup, 2000 Arima Kinen and 2001 Tenno Sho (Spring); 3rd in 2001 ",
+   "saddleNumber": 3,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1996110113/",
+    "https://en.netkeiba.com/db/horse/result/1996110113/",
+    "https://en.netkeiba.com/db/race/200109030411/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1996110113.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/523005.gif",
+    "https://uma-furusato.com/search_horse/0000310442.html?gallery"
+   ],
+   "index": 55
+  },
+  {
+   "id": "tm-opera-o",
+   "en": "T.M. Opera O",
+   "jp": "テイエムオペラオー",
+   "born": 1996,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "1999 Satsuki Sho; in 2000 he won the Tenno Sho (Spring), Takarazuka Kinen, Tenno Sho (Autumn), Japan Cup and Arima Kinen, going 8 for 8 that year; 2001 Tenno Sho (Spring). Seven G1 wins, 14 wins from 26 starts, JRA Hall ",
+   "saddleNumber": 7,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1996100292/",
+    "https://en.netkeiba.com/db/race/200006060809/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1996100292.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/356002.gif",
+    "https://www.jra.go.jp/gallery/dendo/horse27/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2000-1.jpg",
+    "https://uma-furusato.com/search_horse/0000302080.html?gallery"
+   ],
+   "index": 56
+  },
+  {
+   "id": "sweep-tosho",
+   "en": "Sweep Tosho",
+   "jp": "スイープトウショウ",
+   "born": 2001,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "2004 Shuka Sho; 2005 Takarazuka Kinen; 2005 Queen Elizabeth II Cup (2005 JRA Best Older Filly/Mare); plus 2006 Kyoto Daishoten (G2). 24 starts, 8 wins.",
+   "saddleNumber": 11,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2001104313/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takara/result/takara2005.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2001104313.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2004-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2005-1.jpg",
+    "https://db.netkeiba.com/photo/list.html?id=2001104313"
+   ],
+   "index": 57
+  },
+  {
+   "id": "vodka",
+   "en": "Vodka",
+   "jp": "ウオッカ",
+   "born": 2004,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "G1 wins: Hanshin Juvenile Fillies 2006, Tokyo Yushun (Japanese Derby) 2007, Yasuda Kinen 2008, Tenno Sho (Autumn) 2008, Victoria Mile 2009, Yasuda Kinen 2009, Japan Cup 2009. 26 starts, 10 wins. JRA Hall of Fame (顕彰馬) 20",
+   "saddleNumber": 3,
+   "sources": [
+    "https://commons.wikimedia.org/wiki/File:Owner_Tanimizu_Yuzo.svg",
+    "https://en.netkeiba.com/db/horse/result/2004104258/",
+    "https://db.netkeiba.com/horse/result/2004104258/",
+    "https://www.jra.go.jp/gallery/dendo/horse29/",
+    "https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_1.jpg",
+    "https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_2.jpg",
+    "https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_3.jpg",
+    "https://www.jra.go.jp/gallery/dendo/horse29/img/pic_gallery_8.jpg"
+   ],
+   "index": 58
+  },
+  {
+   "id": "tosen-jordan",
+   "en": "Tosen Jordan",
+   "jp": "トーセンジョーダン",
+   "born": 2006,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Tenno Sho (Autumn) 2011 at 7th favourite, in 1:56.1, a Japanese record for 2000m on turf. Also won the AJCC 2011, Sapporo Kinen 2011 and Copa Republica Argentina 2010. 2nd in the Japan Cup 2011 and Tenno Sho (Spring) 201",
+   "saddleNumber": 12,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2006103169/",
+    "https://en.netkeiba.com/db/horse/result/2006103169/",
+    "https://en.netkeiba.com/db/race/201105040911/",
+    "https://commons.wikimedia.org/wiki/Category:Tosen_Jordan",
+    "https://commons.wikimedia.org/wiki/File:Tosen-Jordan20111030(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Tosen-Jordan20111030(2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Tosen-Jordan20091114.jpg",
+    "https://commons.wikimedia.org/wiki/File:Tosen_Jordan_20121125a.jpg"
+   ],
+   "index": 59
+  },
+  {
+   "id": "win-variation",
+   "en": "Win Variation",
+   "jp": "ウインバリアシオン",
+   "born": 2008,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "No G1 win. Won the Aoba Sho (GII) 2011 and Nikkei Sho (GII) 2014. 2nd in four G1s: the Tokyo Yushun 2011, Kikuka Sho 2011 and Arima Kinen 2013 (all behind Orfevre), and the Tenno Sho (Spring) 2014 (by a nose to Fenomeno)",
+   "saddleNumber": 4,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001088803/",
+    "https://db.netkeiba.com/horse/result/2008103206/",
+    "https://db.netkeiba.com/race/201105020311/",
+    "https://db.netkeiba.com/race/201406030111/",
+    "https://commons.wikimedia.org/wiki/File:Owner_Win.svg",
+    "https://commons.wikimedia.org/wiki/File:Win-Variation20120212.jpg",
+    "https://commons.wikimedia.org/wiki/File:Win_Variation_Nikkei_Sho_2014(IMG1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Win_Variation_Nikkei_Sho_2014(IMG2).jpg"
+   ],
+   "index": 60
+  },
+  {
+   "id": "vivlos",
+   "en": "Vivlos",
+   "jp": "ヴィブロス",
+   "born": 2013,
+   "sex": "female",
+   "coat": "青毛",
+   "career": "Shuka Sho 2016 (at a record-low 414 kg) and Dubai Turf 2017. 2nd in the Dubai Turf 2018 and 2019, the Hong Kong Mile 2018, the Fuchu Himba S 2017 and the Shion S 2016. 4th in the Takarazuka Kinen 2018. JRA Award Best Old",
+   "saddleNumber": 7,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2013106007/",
+    "https://en.netkeiba.com/db/horse/2013106007/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2016.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2016-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2016-4.jpg",
+    "https://commons.wikimedia.org/wiki/File:Vivlos_IMG_8524-1_20161016.jpg",
+    "https://commons.wikimedia.org/wiki/File:Owner_Sasaki_Kazuhiro.svg",
+    "https://db.netkeiba.com/photo/list.html?id=2013106007"
+   ],
+   "index": 61
+  },
+  {
+   "id": "mr-cb",
+   "en": "Mr. C.B.",
+   "jp": "ミスターシービー",
+   "born": 1980,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1983 Triple Crown (Satsuki Sho, Tokyo Yushun, Kikuka Sho); 1984 Tenno Sho (Autumn).",
+   "saddleNumber": 9,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0000130523/",
+    "https://www.jra.go.jp/gallery/dendo/horse13/",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980107022"
+   ],
+   "index": 62
+  },
+  {
+   "id": "air-groove",
+   "en": "Air Groove",
+   "jp": "エアグルーヴ",
+   "born": 1993,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Yushun Himba (Oaks) 1996, Tenno Sho (Autumn) 1997 beating colts, JRA Horse of the Year 1997; Sapporo Kinen 1997 and 1998, Sankei Osaka Hai 1998; 2nd Japan Cup 1997. 19 starts, 9 wins.",
+   "saddleNumber": 12,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1993109154/",
+    "https://en.netkeiba.com/db/horse/1993109154/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten1997.html",
+    "https://jra-van.jp/fun/memorial/1993109154.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1993109154.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/84800.gif",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1993109154&no=14821&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1993109154&no=8113&tn=no&tmp=no"
+   ],
+   "index": 63
+  },
+  {
+   "id": "shinko-windy",
+   "en": "Shinko Windy",
+   "jp": "シンコウウインディ",
+   "born": 1993,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "17 starts, 5 wins. Won the 1996 Unicorn S (G3, placed first after the 1st-place finisher was demoted), the 1997 Heian S (G3, dead heat with Toyo Seattle) and the 1997 February S (G1, by a neck from Stone Stepper on a hea",
+   "saddleNumber": 8,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1993106964/",
+    "https://db.netkeiba.com/horse/result/1993106964/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/feb/result/feb1997.html",
+    "https://commons.wikimedia.org/wiki/File:Owner_Yasuda_Osamu.svg",
+    "https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=1206&tn=&tmp=no",
+    "https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=1205&tn=&tmp=no",
+    "https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=10939&tn=&tmp=no",
+    "https://cdnv2.netkeiba.com/img.en/db/show_photo.php?horse_id=1993106964&no=14066&tn=&tmp=no"
+   ],
+   "index": 64
+  },
+  {
+   "id": "agnes-tachyon",
+   "en": "Agnes Tachyon",
+   "jp": "アグネスタキオン",
+   "born": 1998,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Unbeaten 4 from 4: 2000 Radio Tampa Hai Sansai Stakes (G3, record 2:00.8), 2001 Yayoi Sho (G2, by 5 lengths on heavy going), 2001 Satsuki Sho (G1). Retired after a left-fore tendon injury before the Derby (the \"phantom T",
+   "saddleNumber": 7,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1998101516/",
+    "https://db.netkeiba.com/horse/1998101516/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2001.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2001-1.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1998101516.jpg",
+    "https://uma-furusato.com/search_horse/0000324933.html?gallery"
+   ],
+   "index": 65
+  },
+  {
+   "id": "manhattan-cafe",
+   "en": "Manhattan Cafe",
+   "jp": "マンハッタンカフェ",
+   "born": 1998,
+   "sex": "male",
+   "coat": "青鹿毛",
+   "career": "Kikuka Sho 2001, Arima Kinen 2001, Tenno Sho (Spring) 2002; 13th in the 2002 Arc (tendon injury); leading sire in Japan 2009",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1998101554/",
+    "https://db.netkeiba.com/horse/result/1998101554/",
+    "https://en.netkeiba.com/db/race/200208030411/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2001.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1998101554.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2001-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2001-1.jpg",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1998101554&no=11590&tmp=no"
+   ],
+   "index": 66
+  },
+  {
+   "id": "still-in-love",
+   "en": "Still in Love",
+   "jp": "スティルインラブ",
+   "born": 2000,
+   "sex": "female",
+   "coat": "栗毛",
+   "career": "2003 Oka Sho, Yushun Himba (Oaks) and Shuka Sho: the fillies' Triple Tiara, the second after Mejiro Ramonu (1986). 2003 JRA Award for Best 3yo Filly; 2nd in the 2003 QEII Cup. 16 starts, 5 wins, all under Hideaki Miyuki.",
+   "saddleNumber": 17,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2000106022/",
+    "https://db.netkeiba.com/horse/result/2000106022/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/ouka2003.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/oaks2003.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2003.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2003-1.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2000106022.jpg",
+    "https://commons.wikimedia.org/wiki/File:2003-4-13-StillinLove.JPG"
+   ],
+   "index": 67
+  },
+  {
+   "id": "espoir-city",
+   "en": "Espoir City",
+   "jp": "エスポワールシチー",
+   "born": 2005,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Japan Cup Dirt 2009 (first 4yo winner), February Stakes 2010; JpnI Kashiwa Kinen 2009/2010/2012, Mile Championship Nambu Hai 2009/2012/2013, JBC Sprint 2013. 40 starts, 17 wins.",
+   "saddleNumber": 1,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2005102837/",
+    "https://commons.wikimedia.org/wiki/File:Owner_Yushun_Horse_Club_002.svg",
+    "https://commons.wikimedia.org/wiki/File:Espoir-City-091206.jpg",
+    "https://commons.wikimedia.org/wiki/File:Espoir_City_20090505P1.jpg",
+    "https://commons.wikimedia.org/wiki/File:The_21st_Kashiwa_Kinen_20090505.jpg",
+    "https://commons.wikimedia.org/wiki/File:Espoir-City20111106.jpg",
+    "https://commons.wikimedia.org/wiki/File:Espoir-City_IMG_1801-2_20131201.JPG",
+    "https://commons.wikimedia.org/wiki/File:Espoir-city_JBC-Classic_2013(IMG1).jpg"
+   ],
+   "index": 68
+  },
+  {
+   "id": "red-desire",
+   "en": "Red Desire",
+   "jp": "レッドディザイア",
+   "born": 2006,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Shuka Sho 2009 (beat Buena Vista by a nose), Al Maktoum Challenge Round 3 (G2, Meydan) 2010. 2nd in the 2009 Oka Sho and Yushun Himba, 3rd in the 2009 Japan Cup. 14 starts, 4 wins.",
+   "saddleNumber": 5,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2006102929/",
+    "https://db.netkeiba.com/horse/result/2006102929/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2009.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2009-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2009-3.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2009-4.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2006102929.jpg",
+    "https://commons.wikimedia.org/wiki/File:Owner_Tokyo_Racing.svg"
+   ],
+   "index": 69
+  },
+  {
+   "id": "wonder-acute",
+   "en": "Wonder Acute",
+   "jp": "ワンダーアキュート",
+   "born": 2006,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "JBC Classic 2012, Teio Sho 2014 (by 2 lengths over Copano Rickey) and Kashiwa Kinen 2015, at 9 the first nine-year-old to win a Japanese G1/JpnI. Also won the Sirius S and Musashino S 2009, Tokai S 2011 and Nippon TV Hai",
+   "saddleNumber": 9,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0000990619/",
+    "https://db.netkeiba.com/horse/result/2006106794/",
+    "https://en.netkeiba.com/db/horse/result/2006106794/",
+    "https://en.netkeiba.com/db/race/201245110511/",
+    "https://commons.wikimedia.org/wiki/File:Owner_Yamamoto_Nobuyuki.svg",
+    "https://commons.wikimedia.org/wiki/File:Wonder-Acute.jpg",
+    "https://uma-furusato.com/search_horse/0000990619.html?gallery"
+   ],
+   "index": 70
+  },
+  {
+   "id": "satono-diamond",
+   "en": "Satono Diamond",
+   "jp": "サトノダイヤモンド",
+   "born": 2013,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Kikuka Sho 2016 and Arima Kinen 2016 (beating Kitasan Black by a neck as a 3yo). Also won the Kisaragi Sho 2016 (race record 1:46.9), Kobe Shimbun Hai 2016, Hanshin Daishoten 2017 and Kyoto Daishoten 2018. 2nd in the Tok",
+   "saddleNumber": 3,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001175221/",
+    "https://db.netkeiba.com/horse/result/2013106101/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2016.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2016-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2016-4.jpg",
+    "https://commons.wikimedia.org/wiki/File:Satono_Diamond_Kikuka_Sho_2016(IMG1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Satono_Diamond_IMG_9079-1_20161023.jpg",
+    "https://commons.wikimedia.org/wiki/File:第61回有馬記念を勝ったサトノダイヤモンド.jpg"
+   ],
+   "index": 71
+  },
+  {
+   "id": "daring-tact",
+   "en": "Daring Tact",
+   "jp": "デアリングタクト",
+   "born": 2017,
+   "sex": "female",
+   "coat": "青鹿毛",
+   "career": "Oka Sho, Yushun Himba (Oaks) and Shuka Sho 2020: the first unbeaten Fillies' Triple Crown in JRA history. Also won the Elfin S (L) 2020. 3rd in the 2020 Japan Cup, 2nd in the 2021 Kinko Sho, 3rd in the 2021 QEII Cup (Sha",
+   "saddleNumber": 13,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2017100720/",
+    "https://en.netkeiba.com/db/horse/result/2017100720/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/ouka2020.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2020.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2020-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2020-3.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2020-2.jpg",
+    "https://commons.wikimedia.org/wiki/File:Daring_Tact_Victoria_Mile_2022.jpg"
+   ],
+   "index": 72
+  },
+  {
+   "id": "seeking-the-pearl",
+   "en": "Seeking the Pearl",
+   "jp": "シーキングザパール",
+   "born": 1994,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "1996 Daily Hai Sansai S (G2), 1997 New Zealand Trophy (G2), 1997 NHK Mile Cup (G1), 1998 Prix Maurice de Gheest (G1, Deauville; first Japanese-trained winner of a European/French G1); 8 wins from 21 starts",
+   "saddleNumber": 13,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1994109364/",
+    "https://en.netkeiba.com/db/horse/result/1994109364/",
+    "https://en.netkeiba.com/db/race/199705020811/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1994109364.jpg",
+    "https://commons.wikimedia.org/wiki/File:SeekingThePearl-1998-11-22.jpg",
+    "https://db.netkeiba.com/horse/1994109364/"
+   ],
+   "index": 73
+  },
+  {
+   "id": "jungle-pocket",
+   "en": "Jungle Pocket",
+   "jp": "ジャングルポケット",
+   "born": 1998,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "2001 Tokyo Yushun (Japanese Derby), 2001 Japan Cup. Also 2000 Sapporo Sansai Stakes and 2001 Kyodo News Hai; 5 wins from 13 starts",
+   "saddleNumber": 18,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1998101786/",
+    "https://db.netkeiba.com/horse/result/1998101786/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2001.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2001-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2001-2.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2001-2.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1998101786.jpg",
+    "https://commons.wikimedia.org/wiki/File:Jungle_Pocket.jpg"
+   ],
+   "index": 74
+  },
+  {
+   "id": "no-reason",
+   "en": "No Reason",
+   "jp": "ノーリーズン",
+   "born": 1999,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "2002 Satsuki Sho (G1) at 15th favourite, in a race-record 1:58.5. 2nd in the 2002 Kobe Shimbun Hai (G2). Stumbled leaving the gate and unseated Yutaka Take in the 2002 Kikuka Sho. 12 starts, 3 wins.",
+   "saddleNumber": 2,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1999104198/",
+    "https://db.netkeiba.com/horse/result/1999104198/",
+    "https://en.netkeiba.com/db/race/200206020811/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2002.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2002-1.jpg",
+    "https://uma-furusato.com/search_horse/0000616476.html?gallery"
+   ],
+   "index": 75
+  },
+  {
+   "id": "smart-falcon",
+   "en": "Smart Falcon",
+   "jp": "スマートファルコン",
+   "born": 2005,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "JpnI/GI wins: JBC Classic 2010 & 2011, Tokyo Daishoten 2010 (Japanese record 2:00.4) & 2011, Teio Sho 2011, Kawasaki Kinen 2012. 34 starts: 23 wins, 4 seconds, 1 third. Ran 10th in the 2012 Dubai World Cup.",
+   "saddleNumber": 13,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2005100097/",
+    "https://en.netkeiba.com/db/horse/result/2005100097/",
+    "https://en.netkeiba.com/db/race/201044122910/",
+    "https://en.netkeiba.com/db/race/201144122910/",
+    "https://db.netkeiba.com/horse/2005100097/",
+    "https://cdnv2.netkeiba.com/img/db/colours/007803.gif",
+    "https://commons.wikimedia.org/wiki/File:The_56th_Tokyo_Daishoten_20101229.jpg",
+    "https://commons.wikimedia.org/wiki/File:Smart_Falcon.jpg"
+   ],
+   "index": 76
+  },
+  {
+   "id": "satono-crown",
+   "en": "Satono Crown",
+   "jp": "サトノクラウン",
+   "born": 2012,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "Hong Kong Vase 2016 (G1, at 20-1, catching Highland Reel near the line) and Takarazuka Kinen 2017 (GI). Also won the Tokyo Sports Hai Nisai S 2014 (GIII), Yayoi Sho 2015 (GII), and Kyoto Kinen 2016 (on heavy ground, by 3",
+   "saddleNumber": 11,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2012104668/",
+    "https://en.netkeiba.com/db/horse/2012104668/",
+    "https://commons.wikimedia.org/wiki/Category:Satono_Crown",
+    "https://commons.wikimedia.org/wiki/File:Satono_Crown_Takarazuka_kinen_2017(IMG1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Satono_Crown_Takarazuka_kinen_2017(IMG2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Satono_Crown_IMG_5697r_20160214.JPG",
+    "https://commons.wikimedia.org/wiki/File:Satono_Crown_Japan_Cup_(26948588389).jpg",
+    "https://commons.wikimedia.org/wiki/File:Satono_Crown,_Paddock_Japan_Cup_(45134871665).jpg"
+   ],
+   "index": 77
+  },
+  {
+   "id": "marche-lorraine",
+   "en": "Marche Lorraine",
+   "jp": "マルシュロレーヌ",
+   "born": 2016,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Breeders' Cup Distaff 2021 at Del Mar (G1, from the back, by a nose from Dunbar Road): the first win by a Japan-trained horse in a dirt G1 outside Japan. Also won the Ladies' Prelude 2020 (JpnII), TCK Jo-o Hai 2021 (JpnI",
+   "saddleNumber": 10,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2016104426/",
+    "https://en.netkeiba.com/db/horse/2016104426/",
+    "https://rcdnv2.netkeiba.com/img/db/colours/486800.gif",
+    "https://commons.wikimedia.org/wiki/File:Marche_Lorraine_Heihan_Stakes_2021.jpg",
+    "https://www.jbis.or.jp/horse/0001215728/"
+   ],
+   "index": 78
+  },
+  {
+   "id": "mejiro-ramonu",
+   "en": "Mejiro Ramonu",
+   "jp": "メジロラモーヌ",
+   "born": 1983,
+   "sex": "female",
+   "coat": "青鹿毛",
+   "career": "1986 Oka Sho, Yushun Himba and Queen Elizabeth II Cup: Japan’s first fillies’ Triple Crown. 12 starts, 9 wins.",
+   "saddleNumber": 13,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1983103914/",
+    "https://www.jra.go.jp/gallery/dendo/horse15/",
+    "https://commons.wikimedia.org/wiki/File:Mejiro_r.jpg"
+   ],
+   "index": 79
+  },
+  {
+   "id": "super-creek",
+   "en": "Super Creek",
+   "jp": "スーパークリーク",
+   "born": 1985,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1988 Kikuka Sho, 1989 Tenno Sho (Autumn), 1990 Tenno Sho (Spring), all under Yutaka Take; 2nd by a nose in the 1989 Arima Kinen. 16 starts, 8 wins.",
+   "saddleNumber": 14,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1985104409/",
+    "https://jra-van.jp/fun/memorial/1985104409.html",
+    "https://uma-furusato.com/search_horse/0000179892.html?gallery",
+    "https://commons.wikimedia.org/wiki/File:SuperCreek1996.jpg"
+   ],
+   "index": 80
+  },
+  {
+   "id": "yaeno-muteki",
+   "en": "Yaeno Muteki",
+   "jp": "ヤエノムテキ",
+   "born": 1985,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "1988 Satsuki Sho; 1990 Tenno Sho (Autumn) in record time, beating Mejiro Ardan by a head. 23 starts, 8 wins.",
+   "saddleNumber": 7,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1985104215/",
+    "https://jra-van.jp/fun/memorial/1985104215.html",
+    "https://uma-furusato.com/search_horse/0000179698.html",
+    "https://uma-furusato.com/search_horse/0000179698.html?gallery"
+   ],
+   "index": 81
+  },
+  {
+   "id": "daiichi-ruby",
+   "en": "Daiichi Ruby",
+   "jp": "ダイイチルビー",
+   "born": 1987,
+   "sex": "female",
+   "coat": "黒鹿毛",
+   "career": "1991 Yasuda Kinen and Sprinters Stakes; best older filly 1991. 18 starts, 6 wins.",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1987100260/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1987100260.jpg",
+    "https://www.jbis.or.jp/horse/0000196381/",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1987100260"
+   ],
+   "index": 82
+  },
+  {
+   "id": "ikuno-dictus",
+   "en": "Ikuno Dictus",
+   "jp": "イクノディクタス",
+   "born": 1987,
+   "sex": "female",
+   "coat": "栗毛",
+   "career": "1991 Keihan Hai; 1992 Kinko Sho, Kokura Kinen and Sankei Sho All Comers; 2nd in the 1993 Yasuda Kinen and Takarazuka Kinen. 51 starts, 9 wins.",
+   "saddleNumber": 1,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1987104784/",
+    "https://news.netkeiba.com/?pid=column_view&cid=42510",
+    "https://jra-van.jp/fun/memorial/1987104784.html",
+    "https://uma-furusato.com/search_horse/0000200905.html?gallery"
+   ],
+   "index": 83
+  },
+  {
+   "id": "tokai-teio",
+   "en": "Tokai Teio",
+   "jp": "トウカイテイオー",
+   "born": 1988,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1991 Satsuki Sho and Tokyo Yushun (unbeaten), 1992 Japan Cup, 1993 Arima Kinen after a year off. Horse of the Year 1991. 12 starts, 9 wins.",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1988101025/",
+    "https://www.jra.go.jp/gallery/dendo/horse23/",
+    "https://uma-furusato.com/search_horse/0000207623.html?gallery"
+   ],
+   "index": 84
+  },
+  {
+   "id": "yamanin-zephyr",
+   "en": "Yamanin Zephyr",
+   "jp": "ヤマニンゼファー",
+   "born": 1988,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Yasuda Kinen 1992 and 1993, Tenno Sho (Autumn) 1993; 2nd in the Sprinters Stakes 1992 and 1993. 20 starts, 8 wins.",
+   "saddleNumber": 8,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1988101069/",
+    "https://uma-furusato.com/search_horse/0000207667.html?gallery"
+   ],
+   "index": 85
+  },
+  {
+   "id": "mihono-bourbon",
+   "en": "Mihono Bourbon",
+   "jp": "ミホノブルボン",
+   "born": 1989,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Unbeaten through the 1991 Asahi Hai Sansai Stakes, 1992 Satsuki Sho and Tokyo Yushun (Japanese Derby); 2nd to Rice Shower in the 1992 Kikuka Sho. Horse of the Year 1992. 8 starts, 7 wins.",
+   "saddleNumber": 15,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1989103049/",
+    "https://jra-van.jp/fun/memorial/1989103049.html",
+    "https://uma-furusato.com/search_horse/0000220336.html?gallery"
+   ],
+   "index": 86
+  },
+  {
+   "id": "north-flight",
+   "en": "North Flight",
+   "jp": "ノースフライト",
+   "born": 1990,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "1994 Yasuda Kinen and Mile Championship; 2nd in the 1993 Queen Elizabeth II Cup. 11 starts, 8 wins (5 from 5 at a mile).",
+   "saddleNumber": 5,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1990100908/",
+    "https://uma-furusato.com/search_horse/0000229403.html",
+    "https://commons.wikimedia.org/wiki/File:Owner_Taihoku_Farm.svg",
+    "https://www.jbis.or.jp/horse/0000229403/",
+    "https://commons.wikimedia.org/wiki/File:North-flight.jpg"
+   ],
+   "index": 87
+  },
+  {
+   "id": "sakura-laurel",
+   "en": "Sakura Laurel",
+   "jp": "サクラローレル",
+   "born": 1991,
+   "sex": "male",
+   "coat": "栃栗毛",
+   "career": "1996 Tenno Sho (Spring, beating Narita Brian) and Arima Kinen; 1996 Nakayama Kinen and All Comers. 22 starts, 9 wins.",
+   "saddleNumber": 6,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1991103498/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1991103498.jpg",
+    "https://commons.wikimedia.org/wiki/File:Sakura_Laurel.jpg"
+   ],
+   "index": 88
+  },
+  {
+   "id": "fuji-kiseki",
+   "en": "Fuji Kiseki",
+   "jp": "フジキセキ",
+   "born": 1992,
+   "sex": "male",
+   "coat": "青鹿毛",
+   "career": "Unbeaten in 4: the 1994 Asahi Hai Sansai Stakes and 1995 Yayoi Sho; retired with a tendon injury before the Satsuki Sho. Sunday Silence’s first G1 winner.",
+   "saddleNumber": 1,
+   "sources": [
+    "https://jra-van.jp/fun/memorial/1992109618.html",
+    "https://en.netkeiba.com/db/horse/1992109618/",
+    "https://db.netkeiba.com/horse/1992109618/"
+   ],
+   "index": 89
+  },
+  {
+   "id": "marvelous-sunday",
+   "en": "Marvelous Sunday",
+   "jp": "マーベラスサンデー",
+   "born": 1992,
+   "sex": "male",
+   "coat": "栃栗毛",
+   "career": "1997 Takarazuka Kinen (G1); 1996 Kyoto Daishoten (G2), 1997 Sankei Osaka Hai (G2); 1996 Epsom Cup, Sapporo Kinen, Asahi Challenge Cup (G3); 2nd Arima Kinen 1996 & 1997, 3rd Tenno Sho (Spring) 1997; 15 starts, 10 wins; JR",
+   "saddleNumber": 8,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1992103687/",
+    "https://db.netkeiba.com/horse/result/1992103687/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takara/result/takara1997.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1992103687.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/764005.gif",
+    "https://commons.wikimedia.org/wiki/File:MarvelousSunday-1997-7-6.jpg",
+    "https://db.netkeiba.com/horse/1992103687/"
+   ],
+   "index": 90
+  },
+  {
+   "id": "stay-gold",
+   "en": "Stay Gold",
+   "jp": "ステイゴールド",
+   "born": 1994,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "2001 Hong Kong Vase (G1), 2001 Dubai Sheema Classic (G2, then), 2001 Nikkei Shinshun Hai (G2), 2000 Meguro Kinen (G2). 2nd in the 1998 Tenno Sho (Spring and Autumn), 1998 Takarazuka Kinen and 1999 Tenno Sho (Autumn). 7 w",
+   "saddleNumber": 9,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1994108729/",
+    "https://en.netkeiba.com/db/race/2001G0121605/",
+    "https://db.netkeiba.com/horse/1994108729/",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1994108729&no=14319&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1994108729&no=11996&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1994108729&no=11583&tn=no&tmp=no",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1994108729.jpg"
+   ],
+   "index": 91
+  },
+  {
+   "id": "taiki-shuttle",
+   "en": "Taiki Shuttle",
+   "jp": "タイキシャトル",
+   "born": 1994,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "13 starts, 11 wins: 1997 Unicorn S, Swan S, Mile Championship, Sprinters S; 1998 Keio Hai Spring Cup, Yasuda Kinen, Prix Jacques le Marois (G1, France), Mile Championship; 1998 JRA Horse of the Year",
+   "saddleNumber": 2,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1994109686/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda1998.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/mile/result/mile1998.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1994109686.jpg",
+    "https://commons.wikimedia.org/wiki/File:TaikiShuttle-1998-11-22.jpg"
+   ],
+   "index": 92
+  },
+  {
+   "id": "grass-wonder",
+   "en": "Grass Wonder",
+   "jp": "グラスワンダー",
+   "born": 1995,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "1997 Asahi Hai Sansai Stakes; 1998 Arima Kinen; 1999 Takarazuka Kinen; 1999 Arima Kinen (beat Special Week by a nose); also 1999 Mainichi Okan, 1999 Keio Hai Spring Cup and 1997 Keio Hai Sansai Stakes. 15 starts, 9 wins.",
+   "saddleNumber": 7,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1995108676/",
+    "https://db.netkeiba.com/horse/result/1995108676/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima1999.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1995108676.jpg",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1995108676&no=1&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1995108676&no=4&tn=no&tmp=no",
+    "https://rcdnv2.netkeiba.com/img/db/colours/541800.gif",
+    "https://db.netkeiba.com/horse/1995108676/"
+   ],
+   "index": 93
+  },
+  {
+   "id": "special-week",
+   "en": "Special Week",
+   "jp": "スペシャルウィーク",
+   "born": 1995,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1998 Tokyo Yushun (Japanese Derby); 1999 Tenno Sho (Spring), Tenno Sho (Autumn), Japan Cup; 10 wins from 17 starts",
+   "saddleNumber": 5,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1995103211/",
+    "https://en.netkeiba.com/db/horse/result/1995103211/",
+    "https://en.netkeiba.com/db/race/199805030609/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby1998.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/1998-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/1999-1.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1995103211.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/430006.gif"
+   ],
+   "index": 94
+  },
+  {
+   "id": "narita-top-road",
+   "en": "Narita Top Road",
+   "jp": "ナリタトップロード",
+   "born": 1996,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "1999 Kikuka Sho (G1); 1999 Kisaragi Sho and Yayoi Sho; 2001 and 2002 Hanshin Daishoten; 2002 Kyoto Kinen and Kyoto Daishoten. 30 starts, 8 wins, mostly ridden by Kunihiko Watanabe",
+   "saddleNumber": 1,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1996102442/",
+    "https://en.netkeiba.com/db/horse/result/1996102442/",
+    "https://jra-van.jp/fun/memorial/1996102442.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1996102442.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/90002.gif",
+    "https://uma-furusato.com/search_horse/0000304230.html?gallery"
+   ],
+   "index": 95
+  },
+  {
+   "id": "neo-universe",
+   "en": "Neo Universe",
+   "jp": "ネオユニヴァース",
+   "born": 2000,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "2003 Satsuki Sho (G1) and Tokyo Yushun / Japanese Derby (G1); also 2003 Kisaragi Sho (G3), Spring S (G2), 2004 Sankei Osaka Hai (G2); JRA Best 3yo Colt 2003; 13 starts, 7 wins",
+   "saddleNumber": 13,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2000101426/",
+    "https://en.netkeiba.com/db/race/200306040811/",
+    "https://en.netkeiba.com/db/race/200305020410/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2003.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2003-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2003-2.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2000101426.jpg",
+    "https://uma-furusato.com/search_horse/0000701577.html"
+   ],
+   "index": 96
+  },
+  {
+   "id": "rhein-kraft",
+   "en": "Rhein Kraft",
+   "jp": "ラインクラフト",
+   "born": 2002,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Oka Sho (G1) 2005, NHK Mile Cup (G1) 2005 (変則二冠); Fillies' Revue (G2) 2005, Hanshin Himba S (G2) 2006; 2nd Shuka Sho 2005, 2nd Takamatsunomiya Kinen 2006; 13 starts 6 wins; died Aug 2006 of acute heart failure",
+   "saddleNumber": 17,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2002100959/",
+    "https://en.netkeiba.com/db/race/200509020611/",
+    "https://en.netkeiba.com/db/race/200505020611/",
+    "https://en.netkeiba.com/db/race/200408050211/",
+    "https://en.netkeiba.com/db/race/200409050211/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/ouka2005.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2002100959.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/ouka/result/photo/2005-2.jpg"
+   ],
+   "index": 97
+  },
+  {
+   "id": "casino-drive",
+   "en": "Casino Drive",
+   "jp": "カジノドライヴ",
+   "born": 2005,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Peter Pan Stakes (G2, Belmont Park) 2008 by 5¾ lengths, the first US graded dirt stakes win by a Japan-trained horse. Scratched from the 2008 Belmont Stakes on race morning (stone bruise, left hind). 2nd in the 2009 Febr",
+   "saddleNumber": 1,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2005110112/",
+    "https://en.netkeiba.com/db/horse/result/2005110112/",
+    "https://commons.wikimedia.org/wiki/File:Casino_Drive.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2009-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/feb/result/photo/2009-2.jpg",
+    "https://db.netkeiba.com/photo/list.html?id=2005110112"
+   ],
+   "index": 98
+  },
+  {
+   "id": "transcend",
+   "en": "Transcend",
+   "jp": "トランセンド",
+   "born": 2006,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Japan Cup Dirt 2010 and 2011 (the first horse to win it twice), February Stakes 2011, Mile Championship Nambu Hai 2011 (JpnI, run at Tokyo). Also won the Miyako S 2010 and Leopard S 2009. 2nd to Victoire Pisa in the 2011",
+   "saddleNumber": 16,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0000989072/",
+    "https://db.netkeiba.com/horse/result/2006104736/",
+    "https://en.netkeiba.com/db/horse/result/2006104736/",
+    "https://commons.wikimedia.org/wiki/File:Owner_North_Hills_Maeda_Kouji.svg",
+    "https://commons.wikimedia.org/wiki/File:Transcend-horse.jpg",
+    "https://commons.wikimedia.org/wiki/File:Transcend-horse20101107.jpg",
+    "https://commons.wikimedia.org/wiki/File:The_11th_Japan_Cup_Dirt_20101205R1.jpg",
+    "https://commons.wikimedia.org/wiki/File:Transcend-2011nambuhai-tokyorc-002.jpg"
+   ],
+   "index": 99
+  },
+  {
+   "id": "orfevre",
+   "en": "Orfevre",
+   "jp": "オルフェーヴル",
+   "born": 2008,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Japanese Triple Crown 2011 (Satsuki Sho, Tokyo Yushun, Kikuka Sho), Arima Kinen 2011 and 2013 (by 8 lengths in his farewell), Takarazuka Kinen 2012, Prix Foy 2012 and 2013. 2nd in the Prix de l'Arc de Triomphe 2012 and 2",
+   "saddleNumber": 14,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2008102636/",
+    "https://db.netkeiba.com/horse/result/2008102636/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2011.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-2.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-3.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2011-4.jpg",
+    "https://commons.wikimedia.org/wiki/File:Orfevre_20121125a.jpg"
+   ],
+   "index": 100
+  },
+  {
+   "id": "hokko-tarumae",
+   "en": "Hokko Tarumae",
+   "jp": "ホッコータルマエ",
+   "born": 2009,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Champions Cup 2014 (GI). Also won the Kashiwa Kinen 2013, Teio Sho 2013 and 2015, JBC Classic 2013, Tokyo Daishoten 2013 and 2014, and Kawasaki Kinen 2014, 2015 and 2016 (JpnI/GI), the first horse in Japan to win 10 GI/J",
+   "saddleNumber": 8,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001107477/",
+    "https://www.jbis.or.jp/horse/0001107477/record/",
+    "https://db.netkeiba.com/horse/result/2009100921/",
+    "https://commons.wikimedia.org/wiki/Category:Hokko_Tarumae",
+    "https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_Champions_Cup_2014(IMG1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Hokko_Tarumae_Champions_Cup_2014(IMG2).jpg",
+    "https://commons.wikimedia.org/wiki/File:Tokyo_Daishoten_20141229_Hokko_Tarumae.JPG",
+    "https://commons.wikimedia.org/wiki/File:Hokko-Tarumae_IMG_1804-2_20131201.JPG"
+   ],
+   "index": 101
+  },
+  {
+   "id": "epiphaneia",
+   "en": "Epiphaneia",
+   "jp": "エピファネイア",
+   "born": 2010,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Kikuka Sho 2013 (by 5 lengths on heavy ground) and Japan Cup 2014 (by 4 lengths, WBRR 129). Also won the Kobe Shimbun Hai 2013, Radio NIKKEI Hai Nisai S 2012 and Kyoto Nisai S 2012. 2nd in the Satsuki Sho and Tokyo Yushu",
+   "saddleNumber": 4,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001124297/",
+    "https://db.netkeiba.com/horse/result/2010104155/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2014.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2014-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2014-4.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2013.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2013-2.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2013-4.jpg"
+   ],
+   "index": 102
+  },
+  {
+   "id": "cheval-grand",
+   "en": "Cheval Grand",
+   "jp": "シュヴァルグラン",
+   "born": 2012,
+   "sex": "male",
+   "coat": "栗毛",
+   "career": "Japan Cup 2017 (GI). Also won the Hanshin Daishoten 2016 and Argentina Republic Cup 2016 (GII). 2nd in the Tenno Sho (Spring) 2017 and 2018 and the Dubai Sheema Classic 2019; 3rd in the Tenno Sho (Spring) 2016, Japan Cup",
+   "saddleNumber": 1,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001152403/",
+    "https://db.netkeiba.com/horse/result/2012104759/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2017.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2017-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2017-4.jpg",
+    "https://commons.wikimedia.org/wiki/File:Owner_Sasaki_Kazuhiro.svg",
+    "https://commons.wikimedia.org/wiki/File:Cheval_Grand_Japan_Cup_2017(IMG1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Cheval_Grand_Hanshin_Daishoten_2016(IMG2).jpg"
+   ],
+   "index": 103
+  },
+  {
+   "id": "lucky-lilac",
+   "en": "Lucky Lilac",
+   "jp": "ラッキーライラック",
+   "born": 2015,
+   "sex": "female",
+   "coat": "栗毛",
+   "career": "Hanshin Juvenile Fillies 2017, Queen Elizabeth II Cup 2019 and 2020, and Osaka Hai 2020 (the first filly or mare to win it since it became a GI): 4 GI wins. Also won the Artemis S 2017 and Tulip Sho 2018, unbeaten in her",
+   "saddleNumber": 5,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001208248/",
+    "https://db.netkeiba.com/horse/result/2015105046/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/osaka/result/osaka2020.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/osaka/result/photo/2020-2.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/eliza2019.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/eliza/result/eliza2020.html",
+    "https://commons.wikimedia.org/wiki/Category:Lucky_Lilac_(horse)",
+    "https://commons.wikimedia.org/wiki/File:Lucky-Lilac_(JPN)_IMG_6405-1_20171210.jpg"
+   ],
+   "index": 104
+  },
+  {
+   "id": "gran-alegria",
+   "en": "Gran Alegria",
+   "jp": "グランアレグリア",
+   "born": 2016,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Oka Sho 2019 (race record 1:32.7), Yasuda Kinen 2020 (beating Almond Eye), Sprinters S 2020, Mile CS 2020 and 2021, and Victoria Mile 2021 (by 4 lengths): 6 GI wins. Also won the Saudi Arabia RC 2018 (GIII) and Hanshin C",
+   "saddleNumber": 11,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001220947/",
+    "https://db.netkeiba.com/horse/result/2016104532/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda2020.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/photo/2020-4.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/photo/2020-2.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Gran_Alegria",
+    "https://commons.wikimedia.org/wiki/File:Gran_Alegria_Victoria_Mile_2021.jpg",
+    "https://commons.wikimedia.org/wiki/File:Gran_Alegria_Ouka_Syo_2019.jpg"
+   ],
+   "index": 105
+  },
+  {
+   "id": "haiseiko",
+   "en": "Haiseiko",
+   "jp": "ハイセイコー",
+   "born": 1970,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Unbeaten in 6 at Oi, then the 1973 Satsuki Sho and 1974 Takarazuka Kinen: the national idol horse of the 1970s.",
+   "saddleNumber": 7,
+   "sources": [
+    "https://www.jra.go.jp/gallery/dendo/horse11/"
+   ],
+   "index": 106
+  },
+  {
+   "id": "symboli-rudolf",
+   "en": "Symboli Rudolf",
+   "jp": "シンボリルドルフ",
+   "born": 1981,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Unbeaten 1984 Triple Crown; seven G1 wins including the 1985 Japan Cup and two Arima Kinen.",
+   "saddleNumber": 10,
+   "sources": [
+    "https://www.jra.go.jp/gallery/dendo/horse14/",
+    "https://commons.wikimedia.org/wiki/File:Symboli_rudolf.jpg"
+   ],
+   "index": 107
+  },
+  {
+   "id": "sirius-symboli",
+   "en": "Sirius Symboli",
+   "jp": "シリウスシンボリ",
+   "born": 1982,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1985 Tokyo Yushun (Japanese Derby); then 14 starts in Europe without a win.",
+   "saddleNumber": 16,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0000147332/",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1982103448"
+   ],
+   "index": 108
+  },
+  {
+   "id": "mejiro-ardan",
+   "en": "Mejiro Ardan",
+   "jp": "メジロアルダン",
+   "born": 1985,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1989 Takamatsunomiya Hai; 2nd in the 1988 Tokyo Yushun and the 1990 Tenno Sho (Autumn, by a head). 14 starts, 4 wins.",
+   "saddleNumber": 8,
+   "sources": [
+    "https://db.netkeiba.com/horse/1985103406/",
+    "https://jra-van.jp/fun/memorial/1985103406.html",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985103406"
+   ],
+   "index": 109
+  },
+  {
+   "id": "daitaku-helios",
+   "en": "Daitaku Helios",
+   "jp": "ダイタクヘリオス",
+   "born": 1987,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "Mile Championship 1991 and 1992; 1992 Mainichi Okan, 1991 Takamatsunomiya Hai, Milers Cup 1991 and 1992. 35 starts, 10 wins.",
+   "saddleNumber": 18,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1987102798/",
+    "https://en.netkeiba.com/db/horse/1987102798/",
+    "https://jra-van.jp/fun/memorial/1987102798.html"
+   ],
+   "index": 110
+  },
+  {
+   "id": "yukino-bijin",
+   "en": "Yukino Bijin",
+   "jp": "ユキノビジン",
+   "born": 1990,
+   "sex": "female",
+   "coat": "栗毛",
+   "career": "From Iwate (NAR) to the JRA: 2nd to Vega in the 1993 Oka Sho and Yushun Himba; won the 1993 Queen Stakes. 10 starts, 6 wins.",
+   "saddleNumber": 9,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1990103565/",
+    "https://cdnv2.netkeiba.com/img/db/colours/286009.gif",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1990103565&no=5318&tmp=no",
+    "https://db.netkeiba.com/horse/1990103565/"
+   ],
+   "index": 111
+  },
+  {
+   "id": "zenno-rob-roy",
+   "en": "Zenno Rob Roy",
+   "jp": "ゼンノロブロイ",
+   "born": 2000,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "2004 Tenno Sho (Autumn), Japan Cup and Arima Kinen (the autumn older-horse triple), 2004 JRA Horse of the Year; 2003 Aoba Sho and Kobe Shimbun Hai; 2nd in the 2003 Tokyo Yushun and the 2005 Juddmonte International",
+   "saddleNumber": 1,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2000101517/",
+    "https://en.netkeiba.com/db/horse/result/2000101517/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2004.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten2004.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2000101517.jpg",
+    "https://db.netkeiba.com/photo/list.html?id=2000101517"
+   ],
+   "index": 112
+  },
+  {
+   "id": "victoire-pisa",
+   "en": "Victoire Pisa",
+   "jp": "ヴィクトワールピサ",
+   "born": 2007,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "Satsuki Sho 2010, Arima Kinen 2010, Dubai World Cup 2011 (the first Japanese-trained winner, two weeks after the Tohoku earthquake). Also won the Yayoi Sho 2010, Nakayama Kinen 2011 and Radio NIKKEI Hai Nisai S 2009. 3rd",
+   "saddleNumber": 1,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001046333/",
+    "https://db.netkeiba.com/horse/result/2007102923/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2010.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2010-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2010-3.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2010-4.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2010-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2010-2.jpg"
+   ],
+   "index": 113
+  },
+  {
+   "id": "fenomeno",
+   "en": "Fenomeno",
+   "jp": "フェノーメノ",
+   "born": 2009,
+   "sex": "male",
+   "coat": "青鹿毛",
+   "career": "Tenno Sho (Spring) 2013 and 2014 (the third horse to win it twice in a row, after Mejiro McQueen and T.M. Opera O). Also won the Aoba Sho 2012, St Lite Kinen 2012 and Nikkei Sho 2013 (all G2). 2nd in the Tokyo Yushun 201",
+   "saddleNumber": 6,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001110458/",
+    "https://db.netkeiba.com/horse/result/2009106599/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/haruten2013.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/photo/2013-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/photo/2013-4.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/haruten2014.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/haruten/result/photo/2014-4.jpg",
+    "https://commons.wikimedia.org/wiki/File:Fenomeno_Tenno_Sho(Spring)_2013(IMG2).jpg"
+   ],
+   "index": 114
+  },
+  {
+   "id": "efforia",
+   "en": "Efforia",
+   "jp": "エフフォーリア",
+   "born": 2018,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Satsuki Sho 2021, Tenno Sho (Autumn) 2021 (as a 3yo) and Arima Kinen 2021: 3 GI wins. Also won the Kyodo Tsushin Hai 2021 (GIII). 2nd in the 2021 Tokyo Yushun, beaten by 0.0 s. Unplaced in 2022. Pulled up in the 2023 Kyo",
+   "saddleNumber": 5,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2018105027/",
+    "https://en.netkeiba.com/db/horse/result/2018105027/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten2021.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2021-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/photo/2021-4.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2021.html",
+    "https://commons.wikimedia.org/wiki/File:Owner_Carrot_Farm.svg",
+    "https://commons.wikimedia.org/wiki/Category:Efforia"
+   ],
+   "index": 115
+  },
+  {
+   "id": "inari-one",
+   "en": "Inari One",
+   "jp": "イナリワン",
+   "born": 1984,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Oi (NAR) to the JRA: 1988 Tokyo Daishoten, then 1989 Tenno Sho (Spring), Takarazuka Kinen and Arima Kinen; 1989 Horse of the Year.",
+   "saddleNumber": 15,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1984106229/",
+    "https://jra-van.jp/fun/memorial/1984106229.html",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1984106229"
+   ],
+   "index": 116
+  },
+  {
+   "id": "narita-brian",
+   "en": "Narita Brian",
+   "jp": "ナリタブライアン",
+   "born": 1991,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1994 Triple Crown (Satsuki Sho, Tokyo Yushun, Kikuka Sho) and Arima Kinen; 1993 Asahi Hai Sansai Stakes; Hanshin Daishoten 1995 and 1996. Biwa Hayahide’s half-brother.",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1991108889/",
+    "https://www.jra.go.jp/gallery/dendo/horse24/"
+   ],
+   "index": 117
+  },
+  {
+   "id": "genuine",
+   "en": "Genuine",
+   "jp": "ジェニュイン",
+   "born": 1992,
+   "sex": "male",
+   "coat": "青鹿毛",
+   "career": "Satsuki Sho (G1) 1995, Mile Championship (G1) 1996; 2nd Tokyo Yushun 1995, Tenno Sho (Autumn) 1995, Yasuda Kinen 1997; 21 starts, 5 wins",
+   "saddleNumber": 6,
+   "sources": [
+    "https://db.netkeiba.com/horse/1992109450/",
+    "https://db.netkeiba.com/horse/result/1992109450/",
+    "https://en.netkeiba.com/db/horse/1992109450/",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=15536&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=9216&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=1098&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=1097&tn=no&tmp=no",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1992109450&no=9854&tn=no&tmp=no"
+   ],
+   "index": 118
+  },
+  {
+   "id": "bubble-gum-fellow",
+   "en": "Bubble Gum Fellow",
+   "jp": "バブルガムフェロー",
+   "born": 1993,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Asahi Hai Sansai Stakes (G1, 1995); Spring Stakes (G2, 1996); Tenno Sho (Autumn) (G1, 1996), the first post-war 3yo winner and the first since Happy Might in 1937; Naruo Kinen and Mainichi Okan (G2, 1997); 2nd in the 199",
+   "saddleNumber": 4,
+   "sources": [
+    "https://db.netkeiba.com/horse/1993109219/",
+    "https://db.netkeiba.com/horse/result/1993109219/",
+    "https://en.netkeiba.com/db/horse/1993109219/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/akiten/result/akiten1996.html",
+    "https://commons.wikimedia.org/wiki/File:BubbleGumFellow-1997-7-6.jpg",
+    "https://commons.wikimedia.org/wiki/File:Baburugamu.JPG",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1993109219.jpg",
+    "https://db.netkeiba.com/show_photo.php?horse_id=1993109219&no=11783&tmp=no"
+   ],
+   "index": 119
+  },
+  {
+   "id": "tsurumaru-tsuyoshi",
+   "en": "Tsurumaru Tsuyoshi",
+   "jp": "ツルマルツヨシ",
+   "born": 1995,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1999 Asahi Challenge Cup (G3) and 1999 Kyoto Daishoten (G2, beating Mejiro Bright and T.M. Opera O); 4th in the 1999 Arima Kinen; 11 starts, 5 wins; Kyoto Racecourse lead pony 2002-07",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1995108246/",
+    "https://db.netkeiba.com/horse/result/1995108246/",
+    "https://en.netkeiba.com/db/race/199908040211/",
+    "https://commons.wikimedia.org/wiki/File:Tsurumaru-Tsuyoshi_DSCN2874-2_20061112.JPG",
+    "https://uma-furusato.com/search_horse/0000298659.html?gallery"
+   ],
+   "index": 120
+  },
+  {
+   "id": "air-messiah",
+   "en": "Air Messiah",
+   "jp": "エアメサイア",
+   "born": 2002,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "2005 Shuka Sho (G1), 2005 Rose Stakes (G2); 2nd 2005 Yushun Himba (Oaks) and 2006 Victoria Mile; 12 starts, 4 wins",
+   "saddleNumber": 10,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2002100516/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/shuka2005.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/shuka/result/photo/2005-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2005-2.jpg",
+    "https://uma-furusato.com/archives/011/202103/948c1d486f16d37aeefd2e9c9cb70b92b29503c4d83e444c1fb78d0c1460fb1a.jpg"
+   ],
+   "index": 121
+  },
+  {
+   "id": "daring-heart",
+   "en": "Daring Heart",
+   "jp": "デアリングハート",
+   "born": 2002,
+   "sex": "female",
+   "coat": "栃栗毛",
+   "career": "Never won a G1. Graded wins: Queen Stakes (G3) 2006, Fuchu Himba Stakes (G3) 2006 and 2007. Placed 3rd in the Oka Sho 2005, 2nd in the NHK Mile Cup 2005 and 3rd in the Victoria Mile 2007. 26 starts, 4 wins. Granddam of T",
+   "saddleNumber": 8,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2002100600/",
+    "https://en.netkeiba.com/db/horse/result/2002100600/",
+    "https://en.netkeiba.com/db/race/200705040511/",
+    "https://en.netkeiba.com/db/race/200605040411/",
+    "https://en.netkeiba.com/db/race/200601010209/",
+    "https://en.netkeiba.com/db/race/200505020611/",
+    "https://cdnv2.netkeiba.com/img/db/colours/415800.gif",
+    "https://commons.wikimedia.org/wiki/File:Daring-Heart_20080224tokyo11race_paddock.jpg"
+   ],
+   "index": 122
+  },
+  {
+   "id": "nakayama-festa",
+   "en": "Nakayama Festa",
+   "jp": "ナカヤマフェスタ",
+   "born": 2006,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Takarazuka Kinen 2010 (G1, 8th favourite, beat Buena Vista). Also won the St Lite Kinen 2009 (G2) and the Tokyo Sports Hai Nisai S 2008 (G3). 2nd in the 2010 Prix de l'Arc de Triomphe, beaten a head by Workforce, and 2nd",
+   "saddleNumber": 17,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2006102424/",
+    "https://db.netkeiba.com/horse/result/2006102424/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2006102424.jpg",
+    "https://commons.wikimedia.org/wiki/File:Nakayama-Festa20100627(1).jpg",
+    "https://db.netkeiba.com/photo/list.html?id=2006102424"
+   ],
+   "index": 123
+  },
+  {
+   "id": "rulership",
+   "en": "Rulership",
+   "jp": "ルーラーシップ",
+   "born": 2007,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Queen Elizabeth II Cup (G1, Sha Tin) 2012. Also won the AJCC 2012, Kinko Sho 2011, Nikkei Shinshun Hai 2011 and Naruo Kinen 2010. 2nd in the Takarazuka Kinen 2012; 3rd in the Tenno Sho (Autumn), Japan Cup and Arima Kinen",
+   "saddleNumber": 4,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2007103143/",
+    "https://db.netkeiba.com/horse/result/2007103143/",
+    "https://commons.wikimedia.org/wiki/Category:Rulership",
+    "https://commons.wikimedia.org/wiki/File:Rulership20110116.jpg",
+    "https://commons.wikimedia.org/wiki/File:Rulership20110528(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Rulership20120324.jpg",
+    "https://commons.wikimedia.org/wiki/File:Rulership_20121125a.jpg",
+    "https://www.jbis.or.jp/horse/0001042049/"
+   ],
+   "index": 124
+  },
+  {
+   "id": "saint-lite",
+   "en": "Saint Lite",
+   "jp": "セントライト",
+   "born": 1938,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1941 Satsuki Sho, Tokyo Yushun (by 8 lengths) and Kikuka Sho: Japan’s first Triple Crown. 12 starts, 9 wins.",
+   "saddleNumber": null,
+   "sources": [
+    "https://www.jra.go.jp/gallery/dendo/horse02/"
+   ],
+   "index": 125
+  },
+  {
+   "id": "katsuragi-ace",
+   "en": "Katsuragi Ace",
+   "jp": "カツラギエース",
+   "born": 1980,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1984 Takarazuka Kinen; 1984 Japan Cup, the first Japanese-trained winner, beating Symboli Rudolf and Mr. C.B.",
+   "saddleNumber": 10,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0000124927/",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1980101425"
+   ],
+   "index": 126
+  },
+  {
+   "id": "nishino-flower",
+   "en": "Nishino Flower",
+   "jp": "ニシノフラワー",
+   "born": 1989,
+   "sex": "female",
+   "coat": "黒鹿毛",
+   "career": "1991 Hanshin Sansai Himba Stakes, 1992 Oka Sho and Sprinters Stakes. 16 starts, 7 wins.",
+   "saddleNumber": 9,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1989107262/",
+    "https://jra-van.jp/fun/memorial/1989107262.html",
+    "https://uma-furusato.com/search_horse/0000224549.html?gallery"
+   ],
+   "index": 127
+  },
+  {
+   "id": "hishi-amazon",
+   "en": "Hishi Amazon",
+   "jp": "ヒシアマゾン",
+   "born": 1991,
+   "sex": "female",
+   "coat": "黒鹿毛",
+   "career": "1993 Hanshin Sansai Himba Stakes, 1994 Queen Elizabeth II Cup (her sixth straight graded win); 2nd in the 1994 Arima Kinen and 1995 Japan Cup. 20 starts, 10 wins.",
+   "saddleNumber": 6,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1991109852/",
+    "https://commons.wikimedia.org/wiki/File:HishiAmazon.JPG",
+    "https://db.netkeiba.com/horse/1991109852/"
+   ],
+   "index": 128
+  },
+  {
+   "id": "el-condor-pasa",
+   "en": "El Condor Pasa",
+   "jp": "エルコンドルパサー",
+   "born": 1995,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1998 NHK Mile Cup (G1), 1998 Japan Cup (G1), 1999 Grand Prix de Saint-Cloud (G1), 1999 Prix Foy (G2); 2nd in the 1999 Arc by half a length; 1999 JRA Horse of the Year",
+   "saddleNumber": 11,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1995108742/",
+    "https://db.netkeiba.com/horse/result/1995108742/",
+    "https://en.netkeiba.com/db/race/199805050810/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc1998.html",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1995108742.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/1998-1.jpg",
+    "https://db.netkeiba.com/horse/1995108742/"
+   ],
+   "index": 129
+  },
+  {
+   "id": "phalaenopsis",
+   "en": "Phalaenopsis",
+   "jp": "ファレノプシス",
+   "born": 1995,
+   "sex": "female",
+   "coat": "黒鹿毛",
+   "career": "1998 Oka Sho (G1), 1998 Shuka Sho (G1), 2000 Queen Elizabeth II Cup (G1, final race); 1998 Rose S (G2); JRA Best 3yo Filly 1998 and Best Older Filly/Mare 2000; 16 starts, 7 wins",
+   "saddleNumber": 9,
+   "sources": [
+    "https://db.sp.netkeiba.com/horse/1995105092/",
+    "https://db.netkeiba.com/horse/result/1995105092/",
+    "https://en.netkeiba.com/db/horse/1995105092/",
+    "https://en.netkeiba.com/db/race/199809020611/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1995105092.jpg",
+    "https://www.jbis.or.jp/horse/0000295505/",
+    "https://uma-furusato.com/search_horse/0000295505.html?gallery"
+   ],
+   "index": 130
+  },
+  {
+   "id": "haru-urara",
+   "en": "Haru Urara",
+   "jp": "ハルウララ",
+   "born": 1996,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "113 starts, 0 wins (5 seconds, 7 thirds) at Kochi 1998–2004; national fame for her losing streak; ridden by Yutaka Take on 22 Mar 2004 (10th of 11) before a crowd of 13,000",
+   "saddleNumber": 5,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1996106177/",
+    "https://en.netkeiba.com/db/race/200454032210/",
+    "https://commons.wikimedia.org/wiki/File:Haru_Urara_20210518_1.JPG"
+   ],
+   "index": 131
+  },
+  {
+   "id": "symboli-kris-s",
+   "en": "Symboli Kris S",
+   "jp": "シンボリクリスエス",
+   "born": 1999,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "2002 Tenno Sho (Autumn) and Arima Kinen (first 3yo to win both); 2003 Tenno Sho (Autumn, record 1:58.0) and Arima Kinen (9 lengths, record 2:30.5); 2nd 2002 Tokyo Yushun; 15 starts, 8-2-4",
+   "saddleNumber": 12,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1999110099/",
+    "https://en.netkeiba.com/db/horse/1999110099/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2003.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2003-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2002-1.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1999110099.jpg",
+    "https://commons.wikimedia.org/wiki/File:Owner_Symboli_Farm.svg",
+    "https://uma-furusato.com/search_horse/0000700008.html?gallery"
+   ],
+   "index": 132
+  },
+  {
+   "id": "kawakami-princess",
+   "en": "Kawakami Princess",
+   "jp": "カワカミプリンセス",
+   "born": 2003,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Yushun Himba (Japanese Oaks) 2006 and Shuka Sho 2006, unbeaten in her first five starts (fillies' double crown); first past the post in the 2006 Queen Elizabeth II Cup but demoted to 12th; 17 starts, 5 wins",
+   "saddleNumber": 9,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2003107045/",
+    "https://db.netkeiba.com/horse/result/2003107045/",
+    "https://en.netkeiba.com/db/race/200605030211/",
+    "https://en.netkeiba.com/db/race/200608050411/",
+    "https://en.netkeiba.com/db/race/200608060411/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2003107045.jpg",
+    "https://jra-van.jp/fun/memorial/img/silks/691800.gif",
+    "https://www.jra.go.jp/datafile/seiseki/g1/oaks/result/photo/2006-3.jpg"
+   ],
+   "index": 133
+  },
+  {
+   "id": "dream-journey",
+   "en": "Dream Journey",
+   "jp": "ドリームジャーニー",
+   "born": 2004,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "2006 Asahi Hai Futurity Stakes, 2009 Takarazuka Kinen, 2009 Arima Kinen. Best 2yo colt 2006, best older male 2009. 9 wins from 31 starts.",
+   "saddleNumber": 9,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2004102753/",
+    "https://db.netkeiba.com/horse/result/2004102753/",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2004102753.jpg",
+    "https://commons.wikimedia.org/wiki/File:The_50th_Takarazuka_Kinen_20090628.jpg",
+    "https://commons.wikimedia.org/wiki/File:Dream_Journey_20070527P1.jpg",
+    "https://db.netkeiba.com/photo/list.html?id=2004102753"
+   ],
+   "index": 134
+  },
+  {
+   "id": "eishin-flash",
+   "en": "Eishin Flash",
+   "jp": "エイシンフラッシュ",
+   "born": 2007,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "Tokyo Yushun (Japanese Derby) 2010 at 7th favourite, with a record 32.7 s final 3F. Tenno Sho (Autumn) 2012 under Mirco Demuro, who knelt on the turf afterwards. Also won the Keisei Hai 2010 (G3) and Mainichi Okan 2013 (",
+   "saddleNumber": 1,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2007102951/",
+    "https://en.netkeiba.com/db/horse/result/2007102951/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/derby2010.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/derby/result/photo/2010-2.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Eishin_Flash",
+    "https://commons.wikimedia.org/wiki/File:Eishin-Flash20100418.jpg",
+    "https://commons.wikimedia.org/wiki/File:Eishin_Flash.jpg",
+    "https://commons.wikimedia.org/wiki/File:2012_Tennō_Shō_(Autumn)_002.jpg"
+   ],
+   "index": 135
+  },
+  {
+   "id": "logotype",
+   "en": "Logotype",
+   "jp": "ロゴタイプ",
+   "born": 2010,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "Asahi Hai Futurity Stakes 2012 (7th favourite), Satsuki Sho 2013 (course record 1:58.0) and Yasuda Kinen 2016 (8th favourite, led all the way and beat Maurice by 1¼ lengths). Also won the Spring S 2013 (GII). 2nd in the ",
+   "saddleNumber": 7,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0001124405/",
+    "https://db.netkeiba.com/horse/result/2010103783/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki2013.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/photo/2013-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/yasuda/result/yasuda2016.html",
+    "https://commons.wikimedia.org/wiki/Category:Logotype_(horse)",
+    "https://commons.wikimedia.org/wiki/File:Logotype_Satsuki_Sho_2013(IMG1).jpg",
+    "https://commons.wikimedia.org/wiki/File:2013年皐月賞優勝馬ロゴタイプ.JPG"
+   ],
+   "index": 136
+  },
+  {
+   "id": "kiseki",
+   "en": "Kiseki",
+   "jp": "キセキ",
+   "born": 2014,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "Kikuka Sho 2017 (GI, on 不良 ground, from 14th at the first corner). 2nd in the Japan Cup 2018 (leading until the last 150 m, beaten 1 3/4 lengths by Almond Eye in a world record), the Osaka Hai 2019, the Takarazuka Kinen ",
+   "saddleNumber": 13,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2014101976/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka2017.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2017-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/photo/2017-4.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Kiseki_(horse)",
+    "https://commons.wikimedia.org/wiki/File:Kiseki_Kikuka_Syo_2017(IMG1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Kiseki_(JPN)_IMG_5297-1_20170226.jpg",
+    "https://commons.wikimedia.org/wiki/File:Kiseki,_Paddock_Japan_Cup_(45322370344).jpg"
+   ],
+   "index": 137
+  },
+  {
+   "id": "almond-eye",
+   "en": "Almond Eye",
+   "jp": "アーモンドアイ",
+   "born": 2015,
+   "sex": "female",
+   "coat": "鹿毛",
+   "career": "Filly Triple Crown 2018 (Oka Sho, Yushun Himba, Shuka Sho); Japan Cup 2018 (record time) and 2020; Dubai Turf 2019; Tenno Sho (Autumn) 2019 and 2020; Victoria Mile 2020: 9 G1 wins from 15 starts.",
+   "saddleNumber": 1,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2015104961/",
+    "https://commons.wikimedia.org/wiki/File:Almond_Eye_Retirement_Celemony(IMG3).jpg",
+    "https://commons.wikimedia.org/wiki/File:Almond_Eye,_Paddock_Japan_Cup_(45134778585).jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_2015104961.jpg",
+    "https://www.jbis.or.jp/horse/0001203363/"
+   ],
+   "index": 138
+  },
+  {
+   "id": "chrono-genesis",
+   "en": "Chrono Genesis",
+   "jp": "クロノジェネシス",
+   "born": 2016,
+   "sex": "female",
+   "coat": "芦毛",
+   "career": "Shuka Sho 2019, Takarazuka Kinen 2020 (by 6 lengths on 稍重) and 2021, and Arima Kinen 2020: three Grand Prix wins in a row. Also won the Queen Cup 2019 (GIII) and Kyoto Kinen 2020 (GII). 2nd in the Hanshin JF 2018, Osaka ",
+   "saddleNumber": 16,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/2016104750/",
+    "https://en.netkeiba.com/db/horse/result/2016104750/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takara/result/takara2020.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2020-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2020-2.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2020-2.jpg",
+    "https://commons.wikimedia.org/wiki/Category:Chrono_Genesis",
+    "https://commons.wikimedia.org/wiki/File:Chrono_Genesis_Shukasho_2019(IMG4).jpg"
+   ],
+   "index": 139
+  },
+  {
+   "id": "forever-young",
+   "en": "Forever Young",
+   "jp": "フォーエバーヤング",
+   "born": 2021,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Wins: Zen-Nippon Nisai Yushun 2023, Saudi Derby 2024, UAE Derby 2024, Japan Dirt Classic 2024, Tokyo Daishoten 2024, Saudi Cup 2025 and 2026, Nippon TV Hai 2025, Breeders' Cup Classic 2025 (the first Japanese-trained win",
+   "saddleNumber": 5,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/2021105727/",
+    "https://en.netkeiba.com/db/horse/result/2021105727/",
+    "https://commons.wikimedia.org/wiki/File:Owner_Fujita_Susumu.svg",
+    "https://commons.wikimedia.org/wiki/Category:Forever_Young_(horse)",
+    "https://commons.wikimedia.org/wiki/File:ForeverYoung-20231014-kyotorc.jpg",
+    "https://commons.wikimedia.org/wiki/File:フォーエバーヤング_東京大賞典優勝時.jpg",
+    "https://commons.wikimedia.org/wiki/File:Forever_Young_2024_Japan_Dirt_Classic.jpg",
+    "https://www.jbis.or.jp/horse/0001339834/"
+   ],
+   "index": 140
+  },
+  {
+   "id": "maruzensky",
+   "en": "Maruzensky",
+   "jp": "マルゼンスキー",
+   "born": 1974,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Unbeaten in 8 starts; 1976 Asahi Hai Sansai Stakes in record time. Barred from the classics as a 持込馬 (foaled from an imported in-foal mare).",
+   "saddleNumber": 6,
+   "sources": [
+    "https://www.jbis.or.jp/horse/0000069360/",
+    "https://www.jra.go.jp/gallery/dendo/horse19/"
+   ],
+   "index": 141
+  },
+  {
+   "id": "oguri-cap",
+   "en": "Oguri Cap",
+   "jp": "オグリキャップ",
+   "born": 1985,
+   "sex": "male",
+   "coat": "芦毛",
+   "career": "From Kasamatsu to the JRA: Arima Kinen 1988 and 1990, Mile Championship 1989, Yasuda Kinen 1990; Horse of the Year 1990. 32 starts, 22 wins.",
+   "saddleNumber": 8,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1985102167/",
+    "https://www.jra.go.jp/gallery/dendo/horse21/"
+   ],
+   "index": 142
+  },
+  {
+   "id": "sakura-chiyono-o",
+   "en": "Sakura Chiyono O",
+   "jp": "サクラチヨノオー",
+   "born": 1985,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1987 Asahi Hai Sansai Stakes, 1988 Yayoi Sho and 1988 Tokyo Yushun (Japanese Derby). 10 starts, 5 wins.",
+   "saddleNumber": 5,
+   "sources": [
+    "https://uma-furusato.com/search_horse/0000176226.html",
+    "https://en.netkeiba.com/db/horse/horse_photo_list.html?id=1985100743"
+   ],
+   "index": 143
+  },
+  {
+   "id": "mejiro-mcqueen",
+   "en": "Mejiro McQueen",
+   "jp": "メジロマックイーン",
+   "born": 1987,
+   "sex": "male",
+   "coat": "芦毛",
+   "career": "1990 Kikuka Sho; Tenno Sho (Spring) 1991 and 1992; 1993 Takarazuka Kinen; first past the post in the 1991 Tenno Sho (Autumn) but placed last. 21 starts, 12 wins.",
+   "saddleNumber": 15,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1987107235/",
+    "https://www.jra.go.jp/gallery/dendo/horse22/",
+    "https://www.jra.go.jp/gallery/3minmeiba/horse41/"
+   ],
+   "index": 144
+  },
+  {
+   "id": "nice-nature",
+   "en": "Nice Nature",
+   "jp": "ナイスネイチャ",
+   "born": 1988,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1991 Kokura Kinen, Kyoto Shimbun Hai and Naruo Kinen; 1994 Takamatsunomiya Hai; 3rd in the Arima Kinen three years running (1991–93). 41 starts, 7 wins.",
+   "saddleNumber": 12,
+   "sources": [
+    "https://db.netkeiba.com/horse/result/1988104866/",
+    "https://jra-van.jp/fun/memorial/1988104866.html",
+    "https://commons.wikimedia.org/wiki/File:Owner_Toyoshima_Masao.svg",
+    "https://uma-furusato.com/search_horse/0000211464.html?gallery",
+    "https://commons.wikimedia.org/wiki/File:ナイスネイチャ.jpg"
+   ],
+   "index": 145
+  },
+  {
+   "id": "winning-ticket",
+   "en": "Winning Ticket",
+   "jp": "ウイニングチケット",
+   "born": 1990,
+   "sex": "male",
+   "coat": "黒鹿毛",
+   "career": "1993 Tokyo Yushun (Japanese Derby), Yayoi Sho and Kyoto Shimbun Hai; 3rd in the Kikuka Sho and Japan Cup. One of the \"BNW\" trio. 14 starts, 6 wins.",
+   "saddleNumber": 10,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1990102314/",
+    "https://commons.wikimedia.org/wiki/File:Winning_Ticket_2013.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1990102314.jpg"
+   ],
+   "index": 146
+  },
+  {
+   "id": "biko-pegasus",
+   "en": "Biko Pegasus",
+   "jp": "ビコーペガサス",
+   "born": 1991,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "1994 Keisei Hai and 1995 Centaur Stakes; 2nd in the Sprinters Stakes 1994 and 1995 — three G1 seconds in all. 27 starts, 4 wins.",
+   "saddleNumber": 12,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/1991109886/",
+    "https://en.netkeiba.com/db/race/199406050610/",
+    "https://commons.wikimedia.org/wiki/File:Biko-pegasasu.jpg",
+    "https://db.netkeiba.com/horse/1991109886/"
+   ],
+   "index": 147
+  },
+  {
+   "id": "tap-dance-city",
+   "en": "Tap Dance City",
+   "jp": "タップダンスシチー",
+   "born": 1997,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "2003 Japan Cup (by 9 lengths, a JRA G1 record), 2004 Takarazuka Kinen. Kinko Sho 2003-04-05, 2003 Kyoto Daishoten, 2002 Asahi Challenge Cup; 2nd in the 2002 and 2004 Arima Kinen",
+   "saddleNumber": 1,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/1997110043/",
+    "https://en.netkeiba.com/db/horse/result/1997110043/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/jc2003.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/jc/result/photo/2003-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/takara/result/photo/2004-1.jpg",
+    "https://jra-van.jp/fun/memorial/img/horses/l_1997110043.jpg",
+    "https://uma-furusato.com/search_horse/0000321156.html"
+   ],
+   "index": 148
+  },
+  {
+   "id": "blast-onepiece",
+   "en": "Blast Onepiece",
+   "jp": "ブラストワンピース",
+   "born": 2015,
+   "sex": "male",
+   "coat": "鹿毛",
+   "career": "Arima Kinen 2018 (his only GI, as a 3yo, beating Rey de Oro by a neck). Also won the Mainichi Hai 2018 (GIII), Niigata Kinen 2018 (GIII), Sapporo Kinen 2019 (GII) and American Jockey Club Cup 2020 (GII). 4th in the 2018 ",
+   "saddleNumber": 8,
+   "sources": [
+    "https://en.netkeiba.com/db/horse/result/2015104882/",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima2018.html",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2018-1.jpg",
+    "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/photo/2018-4.jpg",
+    "https://commons.wikimedia.org/wiki/File:Owner_Silk_Racing.svg",
+    "https://commons.wikimedia.org/wiki/Category:Blast_Onepiece",
+    "https://commons.wikimedia.org/wiki/File:Blast_Onepiece_(Arina_Kinenn).jpg",
+    "https://commons.wikimedia.org/wiki/File:Blast_Onepiece(Arima).jpg"
+   ],
+   "index": 149
+  }
+ ]
+}

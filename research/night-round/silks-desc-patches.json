@@ -1,0 +1,32 @@
+[
+ {
+  "id": "haiseiko",
+  "set": {
+   "silks.desc": "'White, purple sleeves (drawn as 白、紫袖: the pattern above in JRA notation, for the renderer; not a registry quote)'"
+  }
+ },
+ {
+  "id": "bamboo-memory",
+  "set": {
+   "silks.desc": "'Black, two white hoops, white sleeves (drawn as 黒、白二本輪、白袖: the pattern above in JRA notation, for the renderer; not a registry quote)'"
+  }
+ },
+ {
+  "id": "hishi-akebono",
+  "set": {
+   "silks.desc": "'White with two blue hoops across the body and sleeves; blue cap (cap colour from race photo) (drawn as 白、青二本輪: the pattern above in JRA notation, for the renderer; not a registry quote)'"
+  }
+ },
+ {
+  "id": "marvelous-sunday",
+  "set": {
+   "silks.desc": "'Pink body, purple sleeves (JRA-VAN silks image 764005; en.wiki \"Pink and Purple\"; matches race photo) (drawn as 桃、紫袖: the pattern above in JRA notation, for the renderer; not a registry quote)'"
+  }
+ },
+ {
+  "id": "seeking-the-pearl",
+  "set": {
+   "silks.desc": "'At the 1997 NHK Mile Cup: red body with light-blue stars and light-blue sleeves. By the 1998 Mile CS the silks were crimson with white stars on both body and sleeves, which looks like the change to 植中昌子. Caps follow the JRA bracket colour (orange for 7-枠 in the NHK Mile) (drawn as 赤、水色星散、水色袖: the pattern above in JRA notation, for the renderer; not a registry quote)'"
+  }
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "nakayama",
+  "set": {
+   "facts.maxRunners": "{ turf: 16, dirt: 16 }"
+  },
+  "addUncertain": [
+   "facts.maxRunners (16 is the Arima Kinen’s 2500 m on the A course; the turf course allows 18 only at 2000 m and 2200 m)"
+  ]
+ },
+ {
+  "id": "urawa",
+  "set": {
+   "facts.maxRunners": "{ dirt: 12 }"
+  },
+  "removeUncertain": [
+   "facts.maxRunners"
+  ],
+  "addUncertain": [
+   "facts.maxRunners (12 from ja.wikipedia: 12 at 800, 1500 and 2000 m, 11 at 1300, 1600 and 1900 m; at 1400 m graded races ran 13 from March 2025 and a first 14-runner race was held in February 2026; the official course page gives no figure)"
+  ],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/浦和競馬場"
+  ]
+ }
+]

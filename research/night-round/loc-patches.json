@@ -1,0 +1,126 @@
+[
+ {
+  "id": "tokyo",
+  "set": {
+   "facts.maxRunners": "{ turf: 18, dirt: 16 }"
+  },
+  "addSources": [
+   "https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf"
+  ]
+ },
+ {
+  "id": "nakayama",
+  "set": {
+   "facts.maxRunners": "{ turf: 18, dirt: 16 }"
+  },
+  "addSources": [
+   "https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf"
+  ]
+ },
+ {
+  "id": "kyoto",
+  "set": {
+   "facts.maxRunners": "{ turf: 18, dirt: 16 }"
+  },
+  "addSources": [
+   "https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf"
+  ]
+ },
+ {
+  "id": "hanshin",
+  "set": {
+   "facts.maxRunners": "{ turf: 18, dirt: 16 }"
+  },
+  "addSources": [
+   "https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf"
+  ]
+ },
+ {
+  "id": "chukyo",
+  "set": {
+   "facts.maxRunners": "{ turf: 18, dirt: 16 }"
+  },
+  "addSources": [
+   "https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf"
+  ]
+ },
+ {
+  "id": "oi",
+  "set": {
+   "facts.maxRunners": "{ dirt: 16 }"
+  }
+ },
+ {
+  "id": "kawasaki",
+  "set": {
+   "facts.maxRunners": "{ dirt: 14 }"
+  }
+ },
+ {
+  "id": "funabashi",
+  "set": {
+   "facts.maxRunners": "{ dirt: 14 }"
+  }
+ },
+ {
+  "id": "morioka",
+  "set": {
+   "facts.maxRunners": "{ turf: 14, dirt: 16 }"
+  },
+  "removeUncertain": [
+   "JBC Sprint / Ladies"
+  ]
+ },
+ {
+  "id": "kanazawa",
+  "set": {
+   "facts.maxRunners": "{ dirt: 12 }"
+  }
+ },
+ {
+  "id": "saga",
+  "set": {
+   "facts.maxRunners": "{ dirt: 14 }"
+  }
+ },
+ {
+  "id": "urawa",
+  "set": {
+   "dirt.widthM": "21.5"
+  },
+  "removeUncertain": [
+   "JBC 2019"
+  ],
+  "addUncertain": [
+   "dirt.widthM (the official page gives 16–21.5 m; the home straight is taken as the widest, 21.5; ja.wikipedia says 24 m there without a source)",
+   "facts.maxRunners (no official page gives the full gate; the engine uses 18)"
+  ],
+  "addSources": [
+   "https://www.urawa-keiba.jp/guide/course_paddock/"
+  ]
+ },
+ {
+  "id": "nakayama",
+  "addUncertain": [
+   "turf.widthM / dirt.widthM (JRA gives ranges: turf A course inner 20–32 m, dirt 20–25 m; 30 and 25 are used for the home straight)"
+  ]
+ },
+ {
+  "id": "kyoto",
+  "addUncertain": [
+   "turf.widthM (JRA gives the A course outer as 24–38 m; 30 is used for the home straight)"
+  ]
+ },
+ {
+  "id": "hanshin",
+  "addUncertain": [
+   "turf.widthM / dirt.widthM (JRA gives ranges: turf A course outer 24–29 m, dirt 22–25 m; 27 and 24 are used)"
+  ]
+ },
+ {
+  "id": "beach",
+  "set": {
+   "reference": "'Kujukuri-hama (九十九里浜), Chiba: a Pacific sand arc of about 60 km (Chiba Prefecture; ja.wikipedia gives 66 km) from 刑部岬 to 太東崎, as seen near Kujukuri town / Toyoumi (不動堂海岸). Riding: 九十九里浜一宮乗馬センター at the south end (Ichinomiya).'"
+  }
+ }
+]
