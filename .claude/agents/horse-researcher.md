@@ -20,6 +20,11 @@ loaded, load them with ToolSearch `select:WebFetch,WebSearch`.
 3. JRA 名馬の肖像 / 顕彰馬 pages (jra.go.jp) and Japanese Wikipedia (ja.wikipedia.org): 体高・胸囲・管囲,
    markings (額の星・流星・白斑), gear (シャドーロール・メンコ・ブリンカー), anecdotes.
 4. English Wikipedia only to cross-check.
+5. For a stallion's adult 体高 (withers height): the JRHA 「Stallions in Japan」 catalogue,
+   `https://www.jrha.or.jp/stallion/horse/?name=<English_Name_With_Underscores>` (older editions:
+   `https://cdn.jrha.or.jp/stallion_<2019-2024>/pdf/black/<Name>.pdf`), and the stallion station's own profile
+   (Shadai SS, Rex Stud and Breeders' SS give 体高; Breeders' SS also 胸囲 and 管囲). A yearling or sale
+   measurement is not the adult height.
 Budget: about 8 fetches. Don't chase a field forever — mark it uncertain instead.
 
 Rules learned from earlier runs:
@@ -28,6 +33,10 @@ Rules learned from earlier runs:
 - JBIS race-record pages may return 403 — use netkeiba (`https://db.netkeiba.com/horse/<id>/`, the id comes
   from a search result) or the 競走成績 table on Japanese Wikipedia instead.
 - **Never fill a value from memory.** If no fetched page states it, set it to null/'none' and list it in `uncertain`.
+- **Left and right legs get mirrored more than anything else.** In a side photo one white leg is usually the near
+  leg and another the far leg: say which side of the horse each photo shows (head to the left edge = its left side)
+  and how you told near from far, and use a front view or a photo from the other side to settle it. The entry is
+  re-read afterwards by two blind readers (`research/workflows/horse-photo-audit.js`).
 - Markings are rarely in text. If no text source states them, open one photo page with Playwright (JRA
   顕彰馬 gallery `https://www.jra.go.jp/gallery/dendo/`, Wikimedia Commons, or the Wikipedia infobox image),
   take a screenshot and read the face and legs from it; say "photo" in `face.notes` / `uncertain`.
