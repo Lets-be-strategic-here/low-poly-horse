@@ -80,10 +80,10 @@ window.LOCATIONS = [
         { name: 'Yasuda Kinen', jp: '安田記念', surface: 'turf', distM: 1600, month: 6 },
         { name: 'Tenno Sho (Autumn)', jp: '天皇賞(秋)', surface: 'turf', distM: 2000, month: 10 },
         { name: 'Japan Cup', jp: 'ジャパンカップ', surface: 'turf', distM: 2400, month: 11 },
-      ],
+      ], maxRunners: { turf: 18, dirt: 16 }
     },
     signature: 'Japan’s biggest grandstand, the 525.9 m home straight with its rise 460–300 m out, the 66 m infield screen, and Mt Fuji beyond the first turn.',
-    sources: ['https://www.jra.go.jp/facilities/race/tokyo/course/index.html', 'https://ja.wikipedia.org/wiki/東京競馬場', 'https://www.tokyokeibajo.com/s/fvs.html', 'https://www.openstreetmap.org/way/566666105', 'https://www.openstreetmap.org/way/1426167545', 'https://www.openstreetmap.org/way/1540198715', 'https://commons.wikimedia.org/wiki/File:東京競馬場.jpg'],
+    sources: ['https://www.jra.go.jp/facilities/race/tokyo/course/index.html', 'https://ja.wikipedia.org/wiki/東京競馬場', 'https://www.tokyokeibajo.com/s/fvs.html', 'https://www.openstreetmap.org/way/566666105', 'https://www.openstreetmap.org/way/1426167545', 'https://www.openstreetmap.org/way/1540198715', 'https://commons.wikimedia.org/wiki/File:東京競馬場.jpg', 'https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf'],
     uncertain: ['stand.colors (roof and seats not re-sampled)', 'backdrop.landmarks[1] / [2] (screen and tree positions measured from the stand centre; a few degrees different from the finish post)', 'backdrop.ranges and skyline heights (by eye)', 'missing: the elevated Chuo Expressway along the far side of the course, about 460 m across'],
   },
   {
@@ -184,11 +184,11 @@ window.LOCATIONS = [
         { name: 'Nakayama Daishogai', jp: '中山大障害', surface: 'jump', distM: 4100, month: 12 },
         { name: 'Hopeful Stakes', jp: 'ホープフルステークス', surface: 'turf', distM: 2000, month: 12 },
         { name: 'Arima Kinen', jp: '有馬記念', surface: 'turf', distM: 2500, month: 12 },
-      ],
+      ], maxRunners: { turf: 18, dirt: 16 }
     },
     signature: 'A short 310 m straight ending in the JRA’s steepest hill (+2.2 m), and the giant hedge and brush jumps of the steeplechase course in the infield.',
-    sources: ['https://www.jra.go.jp/facilities/race/nakayama/course/index.html', 'https://ja.wikipedia.org/wiki/中山競馬場', 'https://www.openstreetmap.org/way/145659834', 'https://www.openstreetmap.org/way/145659840', 'https://commons.wikimedia.org/wiki/File:中山競馬場スタンド20260124-P1079041.jpg'],
-    uncertain: ['stand.colors.seats (mostly blue, with red, green and orange blocks; not sampled)', 'backdrop.ranges and skyline (by eye)', 'backdrop.landmarks[0] (the screen looks to stand inside the dirt course near the 1st corner, about +50° and ~170 m out, from a GSI aerial and a 2024 photo; not moved)'],
+    sources: ['https://www.jra.go.jp/facilities/race/nakayama/course/index.html', 'https://ja.wikipedia.org/wiki/中山競馬場', 'https://www.openstreetmap.org/way/145659834', 'https://www.openstreetmap.org/way/145659840', 'https://commons.wikimedia.org/wiki/File:中山競馬場スタンド20260124-P1079041.jpg', 'https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf'],
+    uncertain: ['stand.colors.seats (mostly blue, with red, green and orange blocks; not sampled)', 'backdrop.ranges and skyline (by eye)', 'backdrop.landmarks[0] (the screen looks to stand inside the dirt course near the 1st corner, about +50° and ~170 m out, from a GSI aerial and a 2024 photo; not moved)', 'turf.widthM / dirt.widthM (JRA gives ranges: turf A course inner 20–32 m, dirt 20–25 m; 30 and 25 are used for the home straight)'],
   },
   {
     // Seasonal variant: Nakayama on Satsuki Sho day (皐月賞). `variantOf` takes the 'nakayama' entry (stand, course, jumps, backdrop, facts)
@@ -277,11 +277,11 @@ window.LOCATIONS = [
         { name: 'Kikuka Sho', jp: '菊花賞', surface: 'turf', distM: 3000, month: 10 },
         { name: 'Queen Elizabeth II Cup', jp: 'エリザベス女王杯', surface: 'turf', distM: 2200, month: 11 },
         { name: 'Mile Championship', jp: 'マイルチャンピオンシップ', surface: 'turf', distM: 1600, month: 11 },
-      ],
+      ], maxRunners: { turf: 18, dirt: 16 }
     },
     signature: 'A huge infield lake with wooded Benten island beyond a flat 403.7 m straight, the 4.3 m 淀の坂 hill on the far 3rd corner, and the 2023 Goal Side stand with its long blue glass band and thin cantilevered roof.',
-    sources: ['https://www.jra.go.jp/facilities/race/kyoto/course/index.html', 'https://ja.wikipedia.org/wiki/京都競馬場', 'https://en.wikipedia.org/wiki/Kyoto_Racecourse', 'https://www.obayashi.co.jp/thinking/detail/project78.html', 'https://commons.wikimedia.org/wiki/File:Kyoto_Racecourse_Aerial_photograph_2020_cropped.jpg'],
-    uncertain: ['stand.colors (2023 photos; glass looks darker, about #263d4b, in shade)', 'stand.depthM (estimated)', 'backdrop.ranges', 'backdrop.landmarks[0] (the screen really stands on the lake\'s near shore ~78 m out; drawn at 300 m because the backdrop does not scroll)', 'facts.races[0].month (late April or early May)', 'needs new kits: Benten island, fountains, 淀の坂, the poplar wall along the back straight'],
+    sources: ['https://www.jra.go.jp/facilities/race/kyoto/course/index.html', 'https://ja.wikipedia.org/wiki/京都競馬場', 'https://en.wikipedia.org/wiki/Kyoto_Racecourse', 'https://www.obayashi.co.jp/thinking/detail/project78.html', 'https://commons.wikimedia.org/wiki/File:Kyoto_Racecourse_Aerial_photograph_2020_cropped.jpg', 'https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf'],
+    uncertain: ['stand.colors (2023 photos; glass looks darker, about #263d4b, in shade)', 'stand.depthM (estimated)', 'backdrop.ranges', 'backdrop.landmarks[0] (the screen really stands on the lake\'s near shore ~78 m out; drawn at 300 m because the backdrop does not scroll)', 'facts.races[0].month (late April or early May)', 'needs new kits: Benten island, fountains, 淀の坂, the poplar wall along the back straight', 'turf.widthM (JRA gives the A course outer as 24–38 m; 30 is used for the home straight)'],
   },
   {
     // Seasonal variant: Kyoto on Tenno Sho (Spring) day (天皇賞（春）). `variantOf` takes the 'kyoto' entry (stand, lake, backdrop, facts)
@@ -368,11 +368,11 @@ window.LOCATIONS = [
         { name: 'Takarazuka Kinen', jp: '宝塚記念', surface: 'turf', distM: 2200, month: 6 },
         { name: 'Hanshin Juvenile Fillies', jp: '阪神ジュベナイルフィリーズ', surface: 'turf', distM: 1600, month: 12 },
         { name: 'Asahi Hai Futurity Stakes', jp: '朝日杯フューチュリティステークス', surface: 'turf', distM: 1600, month: 12 },
-      ],
+      ], maxRunners: { turf: 18, dirt: 16 }
     },
     signature: 'The Oka Sho under full cherry blossom, the long glass grandstand with its thin flat roof, the 473.6 m outer straight that dips and then climbs a 1.8 m hill, and the green Rokko hills close behind the back straight.',
-    sources: ['https://www.jra.go.jp/facilities/race/hanshin/course/index.html', 'https://ja.wikipedia.org/wiki/阪神競馬場', 'https://en.wikipedia.org/wiki/Hanshin_Racecourse', 'https://ja.wikipedia.org/wiki/桜花賞', 'https://commons.wikimedia.org/wiki/File:Hanshin_Racecourse_Aerial_photograph_2012.jpg'],
-    uncertain: ['stand.colors (c.2009 photo)', 'stand.lengthM / depthM (from the aerial)', 'time (computed sun)', 'backdrop.ranges (map geography)', 'backdrop.landmarks', 'infield[0] jump count', 'facts.straightProfile (±0.2 m, read off the JRA chart)', 'lawn / verge', 'needs a new kit: a cherry-tree row along the outer rail and the 1600 m start pocket'],
+    sources: ['https://www.jra.go.jp/facilities/race/hanshin/course/index.html', 'https://ja.wikipedia.org/wiki/阪神競馬場', 'https://en.wikipedia.org/wiki/Hanshin_Racecourse', 'https://ja.wikipedia.org/wiki/桜花賞', 'https://commons.wikimedia.org/wiki/File:Hanshin_Racecourse_Aerial_photograph_2012.jpg', 'https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf'],
+    uncertain: ['stand.colors (c.2009 photo)', 'stand.lengthM / depthM (from the aerial)', 'time (computed sun)', 'backdrop.ranges (map geography)', 'backdrop.landmarks', 'infield[0] jump count', 'facts.straightProfile (±0.2 m, read off the JRA chart)', 'lawn / verge', 'needs a new kit: a cherry-tree row along the outer rail and the 1600 m start pocket', 'turf.widthM / dirt.widthM (JRA gives ranges: turf A course outer 24–29 m, dirt 22–25 m; 27 and 24 are used)'],
   },
   {
     // Seasonal variant: Hanshin in the rainy season (梅雨) for the Takarazuka Kinen. `variantOf` takes the 'hanshin' entry
@@ -471,10 +471,10 @@ window.LOCATIONS = [
       races: [
         { name: 'Takamatsunomiya Kinen', jp: '高松宮記念', surface: 'turf', distM: 1200, month: 3 },
         { name: 'Champions Cup', jp: 'チャンピオンズカップ', surface: 'dirt', distM: 1800, month: 12 },
-      ],
+      ], maxRunners: { turf: 18, dirt: 16 }
     },
     signature: 'A long 412.5 m straight that climbs a 2.0 m hill right at its start; the Pegasus stand’s huge one-way cantilevered roof of steel ribs and white membrane fins (Pegasus’s wings), with the tower-shaped Twin Hat behind it.',
-    sources: ['https://www.jra.go.jp/facilities/race/chukyo/course/index.html', 'https://ja.wikipedia.org/wiki/中京競馬場', 'https://en.wikipedia.org/wiki/Chukyo_Racecourse', 'https://ja.wikipedia.org/wiki/高松宮記念_(競馬)', 'https://ja.wikipedia.org/wiki/チャンピオンズカップ_(競馬)', 'https://www.yamashitasekkei.co.jp/project/post_4/', 'https://commons.wikimedia.org/wiki/File:Chukyo_Racecourse_Main-Stand_PEGASUS,_Toyoake_2018.jpg'],
+    sources: ['https://www.jra.go.jp/facilities/race/chukyo/course/index.html', 'https://ja.wikipedia.org/wiki/中京競馬場', 'https://en.wikipedia.org/wiki/Chukyo_Racecourse', 'https://ja.wikipedia.org/wiki/高松宮記念_(競馬)', 'https://ja.wikipedia.org/wiki/チャンピオンズカップ_(競馬)', 'https://www.yamashitasekkei.co.jp/project/post_4/', 'https://commons.wikimedia.org/wiki/File:Chukyo_Racecourse_Main-Stand_PEGASUS,_Toyoake_2018.jpg', 'https://jra.jp/keiba/program/2026/pdf/bangumi_ippan.pdf'],
     uncertain: ['time (computed sun; sunAzimDeg 70–78: OSM has no track ways at Chukyo to re-measure the stand facing)','stand.colors and size (photos, aerial)', 'stand.floors', 'infield[0] jump count', 'backdrop (flat horizon; heights are guesses)', 'backdrop.landmarks[0] (the screen is really ~60 m away; size estimated)', 'facts.straightProfile (only the 340→240 m climb is sourced)', 'needs new kits: the Pegasus membrane-fin roof, Twin Hat, power pylons'],
   },
   {
@@ -519,7 +519,7 @@ window.LOCATIONS = [
         { name: 'JBC Sprint (host years)', jp: 'JBCスプリント', surface: 'dirt', distM: 1200, month: 11 },
         { name: 'JBC Ladies’ Classic (host years)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: 1800, month: 11 },
         { name: 'Tokyo Daishoten', jp: '東京大賞典', surface: 'dirt', distM: 2000, month: 12 },
-      ],
+      ], maxRunners: { dirt: 16 }
     },
     signature: 'Twinkle night racing (Japan’s first, 1986): a flat, near-white sand oval glowing under tall floodlight masts, a 386 m straight, the L-WING’s white cantilevered roof beside the G-FRONT glass stand, and the lit city all around.',
     sources: ['https://ja.wikipedia.org/wiki/大井競馬場', 'https://www.oddspark.com/keiba/racetrack/33/course.html', 'https://keibajo.jp/oi/top.html', 'https://ja.wikipedia.org/wiki/帝王賞', 'https://ja.wikipedia.org/wiki/ジャパンダートクラシック', 'https://ja.wikipedia.org/wiki/東京大賞典', 'https://ja.wikipedia.org/wiki/ナイター競走', 'https://commons.wikimedia.org/wiki/File:大井競馬場.jpg'],
@@ -623,7 +623,7 @@ window.LOCATIONS = [
         { name: 'JBC Classic (host years)', jp: 'JBCクラシック', surface: 'dirt', distM: 2100, month: 11 },
         { name: 'JBC Sprint (host years)', jp: 'JBCスプリント', surface: 'dirt', distM: 1400, month: 11 },
         { name: 'JBC Ladies’ Classic (host years)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: 1600, month: 11 },
-      ],
+      ], maxRunners: { dirt: 14 }
     },
     signature: 'Sparking Night: a tight, flat 1,200 m left-handed sand oval with a 300 m straight, the 72 m Kawasaki Dream Vision across the infield, and the city’s lights all round.',
     sources: ['https://ja.wikipedia.org/wiki/川崎競馬場', 'https://en.wikipedia.org/wiki/Kawasaki_Racecourse', 'https://www.oddspark.com/keiba/racetrack/34/course.html', 'https://ja.wikipedia.org/wiki/川崎記念', 'https://nar.netkeiba.com/race/result.html?race_id=202545040911', 'https://en.wikipedia.org/wiki/List_of_largest_video_screens'],
@@ -667,7 +667,7 @@ window.LOCATIONS = [
         { name: 'JBC Classic (host years)', jp: 'JBCクラシック', surface: 'dirt', distM: 1800, month: 11 },
         { name: 'JBC Sprint (host years)', jp: 'JBCスプリント', surface: 'dirt', distM: 1000, month: 11 },
         { name: 'JBC Ladies’ Classic (host years)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: 1800, month: 11 },
-      ],
+      ], maxRunners: { dirt: 14 }
     },
     signature: 'Heartbeat Nighter: a flat, grey-sand, left-handed oval with banked spiral turns and a short 308 m straight, floodlight masts on both sides, the 2022–24 stand of white slabs and dark glass, and LaLaport TOKYO-BAY next door.',
     sources: ['https://ja.wikipedia.org/wiki/船橋競馬場', 'https://en.wikipedia.org/wiki/Funabashi_Racecourse', 'https://ja.wikipedia.org/wiki/かしわ記念', 'https://nar.netkeiba.com/race/result.html?race_id=202543050511', 'https://ja.wikipedia.org/wiki/ナイター競走', 'https://commons.wikimedia.org/wiki/File:Funabashi_Racecourse_Aerial_view.jpg'],
@@ -686,7 +686,7 @@ window.LOCATIONS = [
       sunColor: '#ffb46e', sunIntensity: 1.9, hemiSky: '#b9c3d8', hemiGround: '#6e6248', hemiIntensity: 1.0,
     },
     floodlights: { count: 22, heightM: 20, color: '#f4f6f8', intensity: 1.0, poleColor: '#b8bcc0' }, // slim lamp poles ~35 m apart
-    dirt: { color: '#b5a088', widthM: 24 }, // light beige-grey sand
+    dirt: { color: '#b5a088', widthM: 21.5 }, // light beige-grey sand
     rails: { color: '#f4f4f0' },
     lawn: '#62903f', apron: '#a3a29c', leaf: ['#3f6436', '#4d7340', '#5a7d45'], autumn: 0, dust: '#a8957c',
     saddleCloth: { cloth: '#3a2a96', ink: '#f5c800' }, // 2025 Sakitama Hai: 紫紺 with yellow text (ja.wikipedia ゼッケン (競馬): yellow 2017-2025, white only from 2026)
@@ -712,13 +712,13 @@ window.LOCATIONS = [
       races: [
         { name: 'Sakitama Hai', jp: 'さきたま杯', surface: 'dirt', distM: 1400, month: 6 },
         { name: 'JBC Classic (2019)', jp: 'JBCクラシック', surface: 'dirt', distM: 2000, month: 11 },
-        { name: 'JBC Sprint (2019)', jp: 'JBCスプリント', surface: 'dirt', distM: null, month: 11 },
-        { name: 'JBC Ladies’ Classic (2019)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: null, month: 11 },
+        { name: 'JBC Sprint (2019)', jp: 'JBCスプリント', surface: 'dirt', distM: 1400, month: 11 },
+        { name: 'JBC Ladies’ Classic (2019)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: 1400, month: 11 },
       ],
     },
     signature: 'A tight, flat 1,200 m left-handed sand oval with a 220 m straight packed into Saitama housing; an infield memorial park of clipped shrubs and a pond; glass stands with dark slab roofs; twilight (薄暮) racing under new floodlights since 2023.',
-    sources: ['https://ja.wikipedia.org/wiki/浦和競馬場', 'https://en.wikipedia.org/wiki/Urawa_Racecourse', 'https://ja.wikipedia.org/wiki/さきたま杯', 'https://nar.netkeiba.com/race/result.html?race_id=202542062511', 'https://ja.wikipedia.org/wiki/ゼッケン_(競馬)', 'https://commons.wikimedia.org/wiki/File:Urawa_Racecourse_Aerial_photograph.1989.jpg'],
-    uncertain: ['time (computed; sun raised from 1.5° to 8° for readable shading)', 'sky / light values (the 2025 Sakitama Hai was run 曇 (overcast) on 不良 going per netkeiba; the clear golden sunset is artistic)', 'floodlights (from a photo)', 'dirt.color', 'lawn (June assumed)', 'stand size and colours', 'infield pond size and position', 'backdrop.landmarks (screen size estimated; really ~140 m away)', 'skyline bearings and heights', 'JBC 2019 Sprint / Ladies’ distances not fetched', 'needs new kits: topiary, the dark slab stand roof, the narrower back straight'],
+    sources: ['https://ja.wikipedia.org/wiki/浦和競馬場', 'https://en.wikipedia.org/wiki/Urawa_Racecourse', 'https://ja.wikipedia.org/wiki/さきたま杯', 'https://nar.netkeiba.com/race/result.html?race_id=202542062511', 'https://ja.wikipedia.org/wiki/ゼッケン_(競馬)', 'https://commons.wikimedia.org/wiki/File:Urawa_Racecourse_Aerial_photograph.1989.jpg', 'https://www.urawa-keiba.jp/guide/course_paddock/'],
+    uncertain: ['time (computed; sun raised from 1.5° to 8° for readable shading)', 'sky / light values (the 2025 Sakitama Hai was run 曇 (overcast) on 不良 going per netkeiba; the clear golden sunset is artistic)', 'floodlights (from a photo)', 'dirt.color', 'lawn (June assumed)', 'stand size and colours', 'infield pond size and position', 'backdrop.landmarks (screen size estimated; really ~140 m away)', 'skyline bearings and heights', 'needs new kits: topiary, the dark slab stand roof, the narrower back straight', 'dirt.widthM (the official page gives 16–21.5 m; the home straight is taken as the widest, 21.5; ja.wikipedia says 24 m there without a source)', 'facts.maxRunners (no official page gives the full gate; the engine uses 18)'],
   },
   {
     id: 'morioka', en: 'Morioka Racecourse (night)', jp: '盛岡競馬場', group: 'NAR JpnI', builder: 'track', gait: 'race',
@@ -760,13 +760,13 @@ window.LOCATIONS = [
       races: [
         { name: 'Mile Championship Nambu Hai', jp: 'マイルチャンピオンシップ南部杯', surface: 'dirt', distM: 1600, month: 10 },
         { name: 'JBC Classic (host years: 2002, 2014, 2022)', jp: 'JBCクラシック', surface: 'dirt', distM: 2000, month: 11 },
-        { name: 'JBC Sprint (host years)', jp: 'JBCスプリント', surface: 'dirt', distM: null, month: 11 },
-        { name: 'JBC Ladies’ Classic (host years)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: null, month: 11 },
-      ],
+        { name: 'JBC Sprint (host years)', jp: 'JBCスプリント', surface: 'dirt', distM: 1200, month: 11 },
+        { name: 'JBC Ladies’ Classic (host years)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: 1800, month: 11 },
+      ], maxRunners: { turf: 14, dirt: 16 }
     },
     signature: 'OROパーク: a big, hilly left-handed 1,600 m dirt oval with Japan’s only NAR turf course inside it, a 4.4 m hill over the 3rd–4th corner and a rise from ~150 m out on a 300 m straight. The 1996 stand is clad in silver aluminium, with angular cantilevered decks and a V-shaped glass atrium. Forest runs right behind the back straight, Mt Iwate stands to the NW, and the Nambu Hai is now run under floodlights.',
     sources: ['https://ja.wikipedia.org/wiki/盛岡競馬場', 'https://www.oddspark.com/keiba/racetrack/11/course.html', 'https://en.wikipedia.org/wiki/Morioka_Racecourse', 'https://ja.wikipedia.org/wiki/マイルチャンピオンシップ南部杯', 'https://nar.netkeiba.com/race/result.html?race_id=202535101312', 'https://nar.netkeiba.com/race/result.html?race_id=202435101412', 'https://ja.wikipedia.org/wiki/ゼッケン_(競馬)', 'https://ja.wikipedia.org/wiki/JBCクラシック', 'https://www.openstreetmap.org/way/566989957', 'https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/16/58476/24883.jpg', 'https://commons.wikimedia.org/wiki/File:Morioka_racecourse_grandstand.JPG', 'https://commons.wikimedia.org/wiki/File:Morioka_Racecourse_2024.jpg', 'https://commons.wikimedia.org/wiki/File:11R_南部杯_トウホクビジン_(10287637683).jpg'],
-    uncertain: ['time.post (18:15 in 2024 and 2025; earlier years ran ~16:30 in daylight)', 'sky / light values', 'floodlights (count, height, colour: only “towers on the dirt course since Sept 2018” is sourced)', 'backdrop.landmarks[0]: Mt Iwate really stands at true 313.6°, 25.8 km (OSM node 5214573299), scene bearing +179, behind the stand; it is moved to -28 (across the infield) as artistic licence. Its height is computed', 'backdrop.landmarks[1]: screen size and position are guessed. A ~55 m dark structure on the aerial, opposite the stand and ~65 m from the dirt rail, is probably the screen', 'backdrop.ranges (heights are guesses; Mt Hayachine lies ~123° (scene -13) but is probably hidden by the near hills)', 'stand.lengthM / depthM (from the aerial, ±15 m) and colours (2015 and 2024 photos)', 'infield[0] (pond reading, size and position from the aerial)', 'turf.color / lawn / leaf / autumn (October in Iwate)', 'facts.straightProfile (only the shape is sourced: the 3rd–4th-corner hill and a climb from ~150 m out; the heights are guesses)', 'JBC Sprint / Ladies’ Classic distances at Morioka (not fetched)', 'needs new kits: the V-shaped glass atrium and angular cantilevered stand decks; the pale inner ring (~20 m) inside the turf and a small loop at the NE end of the infield; the 芝スタンド grass bank near the 4th corner; the forest close behind the back straight'],
+    uncertain: ['time.post (18:15 in 2024 and 2025; earlier years ran ~16:30 in daylight)', 'sky / light values', 'floodlights (count, height, colour: only “towers on the dirt course since Sept 2018” is sourced)', 'backdrop.landmarks[0]: Mt Iwate really stands at true 313.6°, 25.8 km (OSM node 5214573299), scene bearing +179, behind the stand; it is moved to -28 (across the infield) as artistic licence. Its height is computed', 'backdrop.landmarks[1]: screen size and position are guessed. A ~55 m dark structure on the aerial, opposite the stand and ~65 m from the dirt rail, is probably the screen', 'backdrop.ranges (heights are guesses; Mt Hayachine lies ~123° (scene -13) but is probably hidden by the near hills)', 'stand.lengthM / depthM (from the aerial, ±15 m) and colours (2015 and 2024 photos)', 'infield[0] (pond reading, size and position from the aerial)', 'turf.color / lawn / leaf / autumn (October in Iwate)', 'facts.straightProfile (only the shape is sourced: the 3rd–4th-corner hill and a climb from ~150 m out; the heights are guesses)', 'needs new kits: the V-shaped glass atrium and angular cantilevered stand decks; the pale inner ring (~20 m) inside the turf and a small loop at the NE end of the infield; the 芝スタンド grass bank near the 4th corner; the forest close behind the back straight'],
   },
   {
     id: 'kanazawa', en: 'Kanazawa Racecourse (JBC years)', jp: '金沢競馬場', group: 'NAR JpnI', builder: 'track', gait: 'race',
@@ -808,7 +808,7 @@ window.LOCATIONS = [
         { name: 'JBC Classic (host years)', jp: 'JBCクラシック', surface: 'dirt', distM: 2100, month: 11 },
         { name: 'JBC Sprint (host years)', jp: 'JBCスプリント', surface: 'dirt', distM: 1400, month: 11 },
         { name: 'JBC Ladies’ Classic (host years)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: 1500, month: 11 },
-      ],
+      ], maxRunners: { dirt: 12 }
     },
     signature: 'Hokuriku’s only local track, by the Kahokugata lagoon near the Sea of Japan: a flat 1,200 m right-handed oval of pale sand with a short 236 m straight. Across the infield the big screen and the results board both wear traditional grey kawara tiled roofs, among clipped topiary and a tall tree belt. The 5-storey 1973 stand has a deep cantilevered roof, and Hakusan stands far to the SSE.',
     sources: ['https://ja.wikipedia.org/wiki/金沢競馬場', 'https://www.kanazawakeiba.com/race/course/', 'https://www.kanazawakeiba.com/facilities/outline/', 'https://www.kanazawakeiba.com/race/info-37700/', 'https://ja.wikipedia.org/wiki/JBCクラシック', 'https://ja.wikipedia.org/wiki/ジャパンブリーディングファームズカップ', 'https://ja.wikipedia.org/wiki/ゼッケン_(競馬)', 'https://commons.wikimedia.org/wiki/File:Kanazawa_racecourse_vision.JPG', 'https://commons.wikimedia.org/wiki/File:Kanazawa_racecourse_stand.jpg', 'https://commons.wikimedia.org/wiki/File:Kanazawa_Racecourse_Aerial_photograph.1975.jpg', 'https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/17/115297/51182.jpg'],
@@ -850,7 +850,7 @@ window.LOCATIONS = [
         { name: 'JBC Classic (2024)', jp: 'JBCクラシック', surface: 'dirt', distM: 2000, month: 11 },          // post 18:30
         { name: 'JBC Sprint (2024)', jp: 'JBCスプリント', surface: 'dirt', distM: 1400, month: 11 },          // post 17:20, at sunset
         { name: 'JBC Ladies’ Classic (2024)', jp: 'JBCレディスクラシック', surface: 'dirt', distM: 1860, month: 11 }, // post 16:40, daylight
-      ],
+      ], maxRunners: { dirt: 14 }
     },
     signature: 'Hotomeki Nighter (ほとめきナイター): a tiny, flat 1,100 m right-handed oval of pale coarse sand with only 200 m to the post, a long red-brick stand, slim floodlight masts, and a dark wooded ridge right behind the back straight. It staged its first JpnI races at the 2024 JBC.',
     sources: ['https://ja.wikipedia.org/wiki/佐賀競馬場', 'https://www.sagakeiba.net/raceinfo/course/', 'https://www.sagakeiba.net/guide/', 'https://www.oddspark.com/keiba/racetrack/61/course.html', 'https://ja.wikipedia.org/wiki/JBCクラシック', 'https://nar.netkeiba.com/race/result.html?race_id=202455110411', 'https://nar.netkeiba.com/race/result.html?race_id=202455110410', 'https://nar.netkeiba.com/race/result.html?race_id=202455110409', 'https://ja.wikipedia.org/wiki/ゼッケン_(競馬)', 'https://ja.wikipedia.org/wiki/ナイター競走', 'https://www.openstreetmap.org/way/850680074', 'https://commons.wikimedia.org/wiki/File:Saga_Racecourse_Aerial_photograph.1987.jpg', 'https://commons.wikimedia.org/wiki/File:Saga_Racecourse._20080815.jpg', 'https://commons.wikimedia.org/wiki/File:Vaincre_Tateyama_in_Saga_Race_Cource.jpg', 'https://commons.wikimedia.org/wiki/File:UMATENAデビューステージにて(2024年4月28日).jpg', 'https://cyberjapandata2.gsi.go.jp/general/dem/scripts/getelevation.php'],
@@ -912,7 +912,7 @@ window.LOCATIONS = [
   },
   {
     id: 'beach', en: 'Beach at dawn', jp: '夜明けの浜辺', group: 'Strolling', builder: 'beach', gait: 'canter', W: 120, seed: 2060,
-    reference: 'Kujukuri-hama (九十九里浜), Chiba: a 66 km Pacific sand arc from 刑部岬 to 太東崎, as seen near Kujukuri town / Toyoumi (不動堂海岸). Riding: 九十九里浜一宮乗馬センター at the south end (Ichinomiya).',
+    reference: 'Kujukuri-hama (九十九里浜), Chiba: a Pacific sand arc of about 60 km (Chiba Prefecture; ja.wikipedia gives 66 km) from 刑部岬 to 太東崎, as seen near Kujukuri town / Toyoumi (不動堂海岸). Riding: 九十九里浜一宮乗馬センター at the south end (Ichinomiya).',
     // 23 Sep, ~05:50 JST: the sun is 4° up (sunrise 05:25), rising out of the sea at azimuth ~93°. The shoreline bears ~34° (OSM
     // coastline ways 130931900 / 130930669 along the Kujukuri-machi coast), so the beach faces ~124° (SE). The camera is on the land
     // side looking out to sea, +X = SW: the sun stands ~31° left of straight out to sea, inside the default three-quarter view, so
