@@ -2,7 +2,8 @@
 // Extracts the race code straight from index.html, so it always tests what the page runs.
 // usage: node research/race-check.js . [--heroes N] [--races N] [--width M] [--verbose]
 //   --heroes N: how many roster horses to try as the hero (default: all); --races N: races per hero (default 2);
-//   --width M: the course width, rail to rail (default 30); --verbose: list runners far from their story spot at t = 21 s
+//   --width M: the course width, rail to rail (default 30); --runners N: the field size (default 18);
+//   --verbose: list runners far from their story spot at t = 21 s
 const fs = require('fs'), path = require('path')
 const dir = process.argv[2]
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? Number(process.argv[i + 1]) : d }
@@ -24,9 +25,11 @@ function mulberry32(a) { return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.i
 const V = () => ({}); const state = { race: true, loc: { builder: 'track' }, gait: 'race' };
 `
 const api = new Function('ROSTER', 'WIDTH', stubs + stall + '\n' + block +
-  '\nreturn { RACE, planRace, raceSpot, raceLayout, raceField, setPlan: (p) => { racePlan = p }, hasWidth: typeof raceWidth !== "undefined" ? (m) => { raceWidth = m } : null }')(ROSTER, arg('width', 30))
+  '\nreturn { RACE, planRace, raceSpot, raceLayout, raceField, setPlan: (p) => { racePlan = p }, hasWidth: typeof raceWidth !== "undefined" ? (m) => { raceWidth = m } : null, setRunners: typeof setField !== "undefined" ? setField : null }')(ROSTER, arg('width', 30))
 const { RACE } = api
 if (api.hasWidth) api.hasWidth(arg('width', 30))
+const RUNNERS = arg('runners', 18)
+if (api.setRunners) api.setRunners(RUNNERS)
 
 // body outline used for the check (independent of whatever shape the page's solver uses): the convex hull of a
 // runner with its jockey seen from above, measured from the model above 0.9 m (El Condor Pasa in the race gallop):
@@ -61,7 +64,7 @@ const t0 = Date.now()
 for (let hi = 0; hi < NH; hi++) {
   const hero = heroes[Math.floor((hi * heroes.length) / NH)]
   for (let rn = 0; rn < NR; rn++) {
-    const entries = [{ h: hero, number: Math.min(18, Math.max(1, hero.saddleNumber ?? 1)), hero: true }, ...api.raceField(hero).map((e) => ({ ...e }))]
+    const entries = [{ h: hero, number: Math.min(RUNNERS, Math.max(1, hero.saddleNumber ?? 1)), hero: true }, ...api.raceField(hero).map((e) => ({ ...e }))]
     const plan = api.planRace(entries, 101 + rn)
     api.setPlan(plan)
     tot.races++
