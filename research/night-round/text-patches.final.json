@@ -1,0 +1,923 @@
+[
+ {
+  "id": "maruzensky",
+  "set": {
+   "size.typicalKg": "498"
+  },
+  "removeUncertain": [
+   "size.typicalKg",
+   "size.weightKg"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/マルゼンスキー"
+  ]
+ },
+ {
+  "id": "daitaku-helios",
+  "set": {},
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1987102798"
+  ]
+ },
+ {
+  "id": "ikuno-dictus",
+  "set": {
+   "silks.desc": "'緑、鼠縦縞、袖赤一本輪 (green with grey vertical stripes, red hoop on the sleeves)'",
+   "silks.colors": "['#1f9e6e', '#8c8c8c', '#d7262e']"
+  },
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/241002/",
+   "https://tospo-keiba.jp/horse/1987104784",
+   "https://db.netkeiba.com/horse/1987104784/"
+  ]
+ },
+ {
+  "id": "ks-miracle",
+  "set": {
+   "silks.desc": "'Blue, yellow sash, black sleeves with one yellow hoop (青、黄襷、黒袖黄一本輪)'"
+  },
+  "removeUncertain": [
+   "silks.desc"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/444009/"
+  ]
+ },
+ {
+  "id": "twin-turbo",
+  "set": {
+   "career": "'1991 Radio Tampa Sho, 1993 Tanabata Sho and Sankei Sho All Comer (by 5 lengths from Hashiru Shogun, with Rice Shower 3rd); led the 1993 Tenno Sho (Autumn) by a distance before fading. 35 starts, 6 wins.'"
+  },
+  "removeUncertain": [
+   "career"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/ツインターボ_(競走馬)"
+  ]
+ },
+ {
+  "id": "matikanetannhauser",
+  "set": {
+   "career": "'1993 Diamond S and Meguro Kinen, 1994 AJCC, 1995 Takamatsunomiya Hai; 3rd in the 1992 Kikuka Sho and 4th in five G1s. 32 starts, 8 wins.'"
+  },
+  "removeUncertain": [
+   "career"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1989103489/"
+  ]
+ },
+ {
+  "id": "rice-shower",
+  "set": {
+   "silks.desc": "'Blue, red sash, brown sleeves (青、赤襷、茶袖)'",
+   "silks.colors": "['#2f62c8', '#c8302a', '#8b5a3c']"
+  },
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/852005/"
+  ]
+ },
+ {
+  "id": "north-flight",
+  "set": {
+   "silks.desc": "'海老、水色一本輪、海老袖 (shrimp red, one light-blue hoop, shrimp-red sleeves)'"
+  },
+  "removeUncertain": [
+   "silks.desc"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/234800/"
+  ]
+ },
+ {
+  "id": "winning-ticket",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/太田美實"
+  ]
+ },
+ {
+  "id": "biko-pegasus",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1991109886"
+  ]
+ },
+ {
+  "id": "narita-brian",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1991108889"
+  ]
+ },
+ {
+  "id": "mayano-top-gun",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/田所祐"
+  ]
+ },
+ {
+  "id": "air-groove",
+  "set": {
+   "silks.desc": "'Yellow, a single blue hoop, blue sleeves (黄、青一本輪、青袖)'"
+  },
+  "removeUncertain": [
+   "silks.desc",
+   "coat.reg"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1993109154",
+   "https://db.netkeiba.com/horse/1993109154/"
+  ]
+ },
+ {
+  "id": "bubble-gum-fellow",
+  "set": {},
+  "removeUncertain": [
+   "coat.reg"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/1993109219/",
+   "https://tospo-keiba.jp/horse/1993109219"
+  ]
+ },
+ {
+  "id": "shinko-windy",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1993106964/"
+  ]
+ },
+ {
+  "id": "mejiro-bright",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/メジロ牧場"
+  ]
+ },
+ {
+  "id": "seeking-the-pearl",
+  "set": {},
+  "removeUncertain": [
+   "silks.owner"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/race/199705020811/"
+  ]
+ },
+ {
+  "id": "taiki-shuttle",
+  "set": {
+   "silks.desc": "'Green with scattered white stars; green sleeves with white vertical stripes (緑、白星散、袖白縦縞)'"
+  },
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/大樹ファーム"
+  ]
+ },
+ {
+  "id": "el-condor-pasa",
+  "set": {
+   "silks.desc": "'Yellow, one blue hoop, red sleeves (黄、青一本輪、赤袖). The cap was the frame colour in Japan (green in the Japan Cup) and red with blue in France.'"
+  },
+  "removeUncertain": [
+   "silks.desc"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/渡邊隆"
+  ]
+ },
+ {
+  "id": "grass-wonder",
+  "set": {
+   "career": "'1997 Asahi Hai Sansai Stakes; 1998 Arima Kinen; 1999 Takarazuka Kinen; 1999 Arima Kinen (beat Special Week by a nose); also 1999 Mainichi Okan, 1999 Keio Hai Spring Cup and 1997 Keisei Hai Sansai Stakes. 15 starts, 9 wins.'",
+   "silks.desc": "'White, red sash, blue sleeves with a red hoop (白、赤襷、青袖赤一本輪)'"
+  },
+  "removeUncertain": [
+   "career",
+   "silks.desc"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1995108676/",
+   "https://db.netkeiba.com/owner/541800/",
+   "https://tospo-keiba.jp/horse/1995108676/pedigree"
+  ]
+ },
+ {
+  "id": "phalaenopsis",
+  "set": {
+   "silks.desc": "'Light blue body, red cross-sashes, red sleeves (水色、赤十字襷、赤袖)'"
+  },
+  "removeUncertain": [
+   "silks.desc",
+   "size.typicalKg"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/513800/",
+   "https://tospo-keiba.jp/horse/1995105092/pedigree",
+   "https://db.netkeiba.com/horse/result/1995105092/"
+  ]
+ },
+ {
+  "id": "seiun-sky",
+  "set": {
+   "silks.desc": "'黄、青三本輪、白袖 (yellow body, three blue hoops, white sleeves)'",
+   "silks.colors": "['#f2d81e', '#1e50a2', '#f2f0ea']"
+  },
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors",
+   "silks.owner"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/085800/",
+   "https://tospo-keiba.jp/horse/1995107393",
+   "https://ja.wikipedia.org/wiki/西山牧場",
+   "https://db.netkeiba.com/race/199808060211/",
+   "https://ja.wikipedia.org/wiki/セイウンスカイ"
+  ]
+ },
+ {
+  "id": "tsurumaru-tsuyoshi",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1995108246"
+  ]
+ },
+ {
+  "id": "admire-vega",
+  "set": {},
+  "removeUncertain": [
+   "coat.reg",
+   "style.primary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/1996107396/",
+   "https://ja.wikipedia.org/wiki/アドマイヤベガ"
+  ]
+ },
+ {
+  "id": "haru-urara",
+  "set": {},
+  "removeUncertain": [
+   "silks.owner"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/ハルウララ"
+  ]
+ },
+ {
+  "id": "meisho-doto",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/松本好雄"
+  ]
+ },
+ {
+  "id": "agnes-digital",
+  "set": {
+   "silks.desc": "'黄、赤袖、水色二本輪: yellow with red sleeves and two light-blue hoops. The hoops run across the body and the sleeves, so the sleeves look red with light-blue bands. ja.wiki says the colours come from the three primary colours (色の三原色, the subtractive/pigment primaries).'"
+  },
+  "removeUncertain": [
+   "silks.desc"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/w/index.php?title=%E6%B8%A1%E8%BE%BA%E5%AD%9D%E7%94%B7_(%E5%AE%9F%E6%A5%AD%E5%AE%B6)&action=raw",
+   "https://ja.wikipedia.org/wiki/渡辺孝男_(実業家)"
+  ]
+ },
+ {
+  "id": "air-shakur",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors",
+   "style.primary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1997103398",
+   "https://db.netkeiba.com/horse/result/1997103398/"
+  ]
+ },
+ {
+  "id": "tap-dance-city",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors",
+   "size.typicalKg"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1997110043",
+   "https://db.netkeiba.com/horse/result/1997110043/"
+  ]
+ },
+ {
+  "id": "agnes-tachyon",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1998101516"
+  ]
+ },
+ {
+  "id": "calstone-light-o",
+  "set": {
+   "silks.desc": "'White body, red sawtooth pattern, blue sleeves with two red hoops (白、赤鋸歯形、青袖赤二本輪)'"
+  },
+  "removeUncertain": [
+   "silks.desc"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1998103333"
+  ]
+ },
+ {
+  "id": "dantsu-flame",
+  "set": {
+   "silks.desc": "'Pink body, green Genroku checks, black sleeves (桃、緑元禄、黒袖)'"
+  },
+  "removeUncertain": [
+   "silks.desc"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1998103058"
+  ]
+ },
+ {
+  "id": "tanino-gimlet",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/1999100226"
+  ]
+ },
+ {
+  "id": "admire-groove",
+  "set": {},
+  "removeUncertain": [
+   "silks.desc"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://tospo-keiba.jp/horse/2000107542",
+   "https://ja.wikipedia.org/wiki/近藤利一"
+  ]
+ },
+ {
+  "id": "still-in-love",
+  "set": {},
+  "removeUncertain": [
+   "silks.owner"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/2000106022/",
+   "https://ja.wikipedia.org/wiki/スティルインラブ"
+  ]
+ },
+ {
+  "id": "zenno-rob-roy",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/大迫忍"
+  ]
+ },
+ {
+  "id": "sweep-tosho",
+  "set": {
+   "silks.desc": "'海老、黄ダイヤモンド、紫袖 — maroon (海老, ebi) body with yellow diamonds and purple sleeves.'",
+   "silks.colors": "['#b31e3a', '#f4d23a', '#7d3c98']"
+  },
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/o_0ERjRzTEF0d/",
+   "https://db.netkeiba.com/owner/078800/"
+  ]
+ },
+ {
+  "id": "cesario",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/486800/"
+  ]
+ },
+ {
+  "id": "rhein-kraft",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/大澤繁昌"
+  ]
+ },
+ {
+  "id": "aston-machan",
+  "set": {
+   "career": "'2007 Sprinters Stakes (G1, wire-to-wire on heavy ground, only the second 3yo filly to win it since it became a G1, after Nishino Flower in 1992); 2006 Kokura Nisai S (G3), 2006 Fantasy S (G3), 2007 Fillies\\' Revue (G2); 2nd 2006 Hanshin JF; died April 2008'"
+  },
+  "removeUncertain": [
+   "career"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/アストンマーチャン"
+  ]
+ },
+ {
+  "id": "dream-journey",
+  "set": {},
+  "removeUncertain": [
+   "size.weightKg"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2004102753/"
+  ]
+ },
+ {
+  "id": "vodka",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors",
+   "size.weightKg",
+   "size.typicalKg",
+   "style.primary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/谷水雄三",
+   "https://db.netkeiba.com/horse/result/2004104258/"
+  ]
+ },
+ {
+  "id": "casino-drive",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/124008/"
+  ]
+ },
+ {
+  "id": "espoir-city",
+  "set": {},
+  "removeUncertain": [
+   "coat.reg",
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/2005102837/",
+   "https://db.netkeiba.com/owner/321800/"
+  ]
+ },
+ {
+  "id": "smart-falcon",
+  "set": {
+   "silks.desc": "'桃、黒ダイヤモンド、袖黒一本輪'"
+  },
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors",
+   "size.typicalKg"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/007803/",
+   "https://db.netkeiba.com/horse/result/2005100097/"
+  ]
+ },
+ {
+  "id": "buena-vista",
+  "set": {},
+  "removeUncertain": [
+   "size.weightKg",
+   "size.typicalKg"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2006103319/"
+  ]
+ },
+ {
+  "id": "nakayama-festa",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/和泉信一"
+  ]
+ },
+ {
+  "id": "red-desire",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2006102929/"
+  ]
+ },
+ {
+  "id": "transcend",
+  "set": {
+   "career": "'Japan Cup Dirt 2010 and 2011 (the first horse to win it in consecutive years), February Stakes 2011, Mile Championship Nambu Hai 2011 (JpnI, run at Tokyo). Also won the Miyako S 2010 and Leopard S 2009. 2nd to Victoire Pisa in the 2011 Dubai World Cup and 2nd in the 2011 JBC Classic. JRA Best Dirt Horse 2011. 24 starts, 10 wins.'"
+  },
+  "removeUncertain": [
+   "career"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/トランセンド_(競走馬)"
+  ]
+ },
+ {
+  "id": "curren-chan",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/鈴木隆司"
+  ]
+ },
+ {
+  "id": "eishin-flash",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/平井豊光"
+  ]
+ },
+ {
+  "id": "rose-kingdom",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2007103404/"
+  ]
+ },
+ {
+  "id": "orfevre",
+  "set": {},
+  "removeUncertain": [
+   "silks.desc",
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/サンデーレーシング",
+   "https://db.netkeiba.com/horse/result/2008102636/"
+  ]
+ },
+ {
+  "id": "win-variation",
+  "set": {
+   "career": "'No G1 win. Won the Aoba Sho (GII) 2011 and Nikkei Sho (GII) 2014. 2nd in four G1s: the Tokyo Yushun 2011, Kikuka Sho 2011 and Arima Kinen 2013 (all behind Orfevre), and the Tenno Sho (Spring) 2014 (by a neck to Fenomeno). 3rd in the Tenno Sho (Spring) 2012, the one race where he finished ahead of Orfevre. Two bouts of tendon injury (2012, 2014), retired after the 2015 Tenno Sho (Spring). 23 starts, 4 wins.'"
+  },
+  "removeUncertain": [
+   "career",
+   "silks.colors",
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/race/201408030411/",
+   "https://ja.wikipedia.org/wiki/ウイン",
+   "https://db.netkeiba.com/horse/result/2008103206/"
+  ]
+ },
+ {
+  "id": "fenomeno",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2009106599/"
+  ]
+ },
+ {
+  "id": "gentildonna",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors",
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/サンデーレーシング",
+   "https://db.netkeiba.com/horse/result/2009106253/"
+  ]
+ },
+ {
+  "id": "gold-ship",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors",
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2009102739/",
+   "https://ja.wikipedia.org/wiki/小林英一_(実業家)"
+  ]
+ },
+ {
+  "id": "hokko-tarumae",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/矢部幸一"
+  ]
+ },
+ {
+  "id": "verxina",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2009106264/"
+  ]
+ },
+ {
+  "id": "copano-rickey",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2010106548/"
+  ]
+ },
+ {
+  "id": "epiphaneia",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors",
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/w/index.php?title=%E3%82%AD%E3%83%A3%E3%83%AD%E3%83%83%E3%83%88%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0&action=raw",
+   "https://db.netkeiba.com/horse/result/2010104155/"
+  ]
+ },
+ {
+  "id": "logotype",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors",
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/w/index.php?title=%E5%90%89%E7%94%B0%E7%85%A7%E5%93%89&action=raw",
+   "https://db.netkeiba.com/horse/result/2010103783/"
+  ]
+ },
+ {
+  "id": "sounds-of-earth",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors",
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/吉田照哉",
+   "https://db.netkeiba.com/horse/result/2011104377/"
+  ]
+ },
+ {
+  "id": "cheval-grand",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2012104759/"
+  ]
+ },
+ {
+  "id": "duramente",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors",
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/サンデーレーシング",
+   "https://db.netkeiba.com/horse/result/2012104511/"
+  ]
+ },
+ {
+  "id": "kitasan-black",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2012102013/"
+  ]
+ },
+ {
+  "id": "satono-crown",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2012104668/"
+  ]
+ },
+ {
+  "id": "satono-diamond",
+  "set": {},
+  "removeUncertain": [
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2013106101/"
+  ]
+ },
+ {
+  "id": "vivlos",
+  "set": {},
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors",
+   "style.secondary"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/006030/",
+   "https://db.netkeiba.com/horse/result/2013106007/"
+  ]
+ },
+ {
+  "id": "kiseki",
+  "set": {},
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/owner/248030/"
+  ]
+ },
+ {
+  "id": "efforia",
+  "set": {},
+  "removeUncertain": [
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/キャロットファーム"
+  ]
+ },
+ {
+  "id": "titleholder",
+  "set": {},
+  "removeUncertain": [
+   "silks.desc",
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/2018103559/",
+   "https://ja.wikipedia.org/wiki/山田弘_(馬主)"
+  ]
+ },
+ {
+  "id": "forever-young",
+  "set": {
+   "career": "'Wins: Zen-Nippon Nisai Yushun 2023, Saudi Derby 2024, UAE Derby 2024, Japan Dirt Classic 2024, Tokyo Daishoten 2024, Saudi Cup 2025 and 2026, Nippon TV Hai 2025, Breeders\\' Cup Classic 2025 (the first Japanese-trained winner) and Jockey Club Gold Cup 2026. 3rd in the 2024 Kentucky Derby, the 2024 BC Classic and the 2025 Dubai World Cup; 2nd in the 2026 Dubai World Cup; 5th in the 2026 BC Classic (Keeneland). JRA Horse of the Year 2025 and Eclipse champion older dirt male 2025. 17 starts, 12 wins.'"
+  },
+  "removeUncertain": [
+   "career",
+   "silks.colors"
+  ],
+  "addUncertain": [],
+  "addSources": [
+   "https://db.netkeiba.com/horse/2021105727/",
+   "https://ja.wikipedia.org/wiki/藤田晋"
+  ]
+ }
+]

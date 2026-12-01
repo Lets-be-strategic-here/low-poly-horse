@@ -1,7 +1,8 @@
 # Roadmap
 
-> **Status (4 Oct 2026).** The roster is complete: **all 152 horses** are built (the last three, Almond Eye, Curren
-> Bouquetd'or and Loves Only You, joined in batch 18), and **Oi on Tokyo Daishoten day** is the fifth seasonal variant
+> **Status (4 Oct 2026).** The roster is complete: **all 153 horses** are built (Almond Eye, Curren Bouquetd'or and
+> Loves Only You joined in batch 18; Win Marilyn joined the official page in October 2026 and was added in
+> November), and **Oi on Tokyo Daishoten day** is the fifth seasonal variant
 > (23 locations). The build and running-style controls, `data/quirks.js` (318 verified quirks on 122 horses) and the
 > anatomy review were merged into `main` on 3 Oct (PR #1). **Next is the owner's call:** tick fix options in
 > [research/anatomy-review/ANATOMY-TODO.md](research/anatomy-review/ANATOMY-TODO.md) (124 verified items: 13 high,
@@ -22,7 +23,7 @@ order, a location or two, and one engine item. Horses come from the official cha
 | Race-day crowds (B16) | Racecourses now have their **crowd** (`crowd` 0..1, 0.4 by default): people pressed two deep against the outer rail, scattered across the apron, and two rows to every terrace step of the stand, all along its length. Each figure is a jacket in one of a few clothing colours over dark trousers, and a head, about 32 triangles, drawn as two instanced meshes. Derby day is the full crowd (`crowd: 1`); the wet Takarazuka Kinen a thin one. A **tail ribbon** (`gear.tailRibbon`), the red bow tied in the top of a kicker's tail, is drawn for Gold Ship. The third seasonal variant is **Kyoto for the Tenno Sho (Spring)** (`kyoto-tenno-spring`): a high Golden Week sun, the overseeded turf at its freshest, new-leaf trees round the lake (no blossom, no autumn colour) and a 0.6 crowd. |
 | Reins and a quieter rider (B15) | **Reins** run from the bit rings to the jockey's hands (`gear.reins` colour, else the bridle's). Each end rides on its own node, a marker on the head and one at the rider's hands, and the strap between is skinned to both with the weight sliding along it, so it stays taut between them however the head nods (one extra draw call per ridden horse). The **rider now hangs from a pivot at the irons** and turns against about 70% of the back's pitch, so the upper body stays quieter over a horse that rocks under it. Each **arm** is its own node: the hands give and take along the rein as the head nods out and back (up to 6 cm about a slow running mean, so the rein keeps its length within about 3 cm at racing speed), and in race mode the riders **push** in the home straight, the hands pumping once a stride until past the post. **Puddles** (`wet.puddles`) lie on the dirt course and the apron of a soaked racecourse: flat glossy patches the colour of the grey sky. The second seasonal variant is **Tokyo on Derby day** (`tokyo-derby`): a bright, hazy early-summer afternoon with a higher, whiter sun, the overseeded turf at its greenest, trees in fresh leaf, Fuji faint with snow only near the top, and the Derby's white saddle cloths with black text and gold edging. Changing location now rebuilds the hero whenever its tack changes (a Derby cloth to a G1 cloth, not only cloth to no cloth). |
 | Rain and seasonal variants (B14) | **Location variants:** `variantOf: 'hanshin'` takes an existing entry and merges the variant's fields over it (objects key by key; arrays, colours and `null` replace), so a season or a race day reuses the course, stand and backdrop and changes only the light, colours and weather. **Rain** (`rain` { intensity, slantDeg }): fine streaks in a box that rides with the horse, a whole number of box lengths per scenery period and box heights per loop, so the loop stays seamless. Each streak is the path its drop sweeps in a 35 ms exposure as seen from the camera, so it falls nearly straight at a walk and rakes back past the horse at racing speed; wind slants it across the course. On a soaked course the hooves throw dark clods instead of dust. The first variant is **Hanshin for the Takarazuka Kinen in the rainy season** (梅雨): a flat grey overcast with soft, almost shadowless light, fog that swallows the Rokko hills, deep-green summer noshiba, dark wet dirt and the standard G1 cloth. Silks: hoops named after the sleeves now run across the sleeves too (「青、赤袖、白三本輪」). |
-| Race mode (B13) | On a racecourse the **Field** button runs a race: the hero against the **17 roster racehorses foaled closest to it**, each in its own coat, gear, silks and cap, numbered 1–18 round the hero's own number. A race is a ~52 s story told in metres behind a virtual leader. The field breaks from an 18-stall **starting gate** (it stays on the ground and slides away behind), settles into **running-style order** (逃げ in front, 先行, 差し, 追込 at the back, with a 30% chance of a horse's secondary style) in lanes off the inner rail, then fans out across the course off the home turn while the finishing order is decided (front-runners fade, closers kick; seeded per race). The leader passes the **winning post** (ゴール板) and the next race starts. The story is only where each runner wants to be: the **runners are solid** (an ellipse 3.5 m by 0.9 m each; the model is 3.46 m by 0.70 m), so the race is played step by step with bodies that cannot pass through each other. A runner steers for its story spot at a limited speed, brakes before it touches another, gives way to one alongside (easing back to cross behind it, or going on to cross in front) and pulls out to pass one in its way; the lanes keep the order the field left the gate in and the fan keeps the order of the lanes, so nobody is asked to cross a runner it is alongside. `research/race-check.js` measures it and fails if it breaks: over 447 races (every roster horse as the hero, three races each) no two bodies overlap (before: about 0.14 overlapping pairs in every frame, up to a full body width deep), the hero is never off its story spot for more than about 3 s, and nobody runs abreast outside it in the back straight. Every runner's gait phase follows the ground it covers, so hooves stay planted while it gains or drops back, and it turns along its path. The camera side is kept clear: the hero sits just outside its row, runners from stalls outside the hero's keep clear of that row (in front of it or behind), and the hero comes wide in the straight (a front-runner keeps its line). The race clock waits while the field is away (another gait). A line under the hint shows the hero's place and the leader, then the result. The field shows at the race and gallop gaits (the story slows with the gait); the hash stores it as `race=1`. The gate is JRA's JSS40 as photographed: white posts, grey padded stalls, a green truss with yellow number plates (stall 1 on the inner rail) and the course's name on a white sign band, in two sections of 10 and 8. 18 horses with riders draw in about 115 calls. |
+| Race mode (B13) | On a racecourse the **Field** button runs a race: the hero against the **roster racehorses foaled closest to it**, each in its own coat, gear, silks and cap, numbered round the hero's own number. The field is the course's full gate (`facts.maxRunners`: 18 on JRA turf, 16 at Oi, 14 at Kawasaki, Funabashi and Saga, 12 at Kanazawa; 18 where it is not known), with as many stalls in the gate and the bracket colours of a field that size; a hero whose signature number is higher than the course has wears the course's highest. A race is a ~52 s story told in metres behind a virtual leader. The field breaks from an 18-stall **starting gate** (it stays on the ground and slides away behind), settles into **running-style order** (逃げ in front, 先行, 差し, 追込 at the back, with a 30% chance of a horse's secondary style) in lanes off the inner rail, then fans out across the course off the home turn while the finishing order is decided (front-runners fade, closers kick; seeded per race). The leader passes the **winning post** (ゴール板) and the next race starts. The story is only where each runner wants to be: the **runners are solid** (an ellipse 3.5 m by 0.9 m each; the model is 3.46 m by 0.70 m), so the race is played step by step with bodies that cannot pass through each other. A runner steers for its story spot at a limited speed, brakes before it touches another, gives way to one alongside (easing back to cross behind it, or going on to cross in front) and pulls out to pass one in its way; the lanes keep the order the field left the gate in and the fan keeps the order of the lanes, so nobody is asked to cross a runner it is alongside. `research/race-check.js` measures it and fails if it breaks: over 447 races (every roster horse as the hero, three races each) no two bodies overlap (before: about 0.14 overlapping pairs in every frame, up to a full body width deep), the hero is never off its story spot for more than about 3 s, and nobody runs abreast outside it in the back straight. Every runner's gait phase follows the ground it covers, so hooves stay planted while it gains or drops back, and it turns along its path. The camera side is kept clear: the hero sits just outside its row, runners from stalls outside the hero's keep clear of that row (in front of it or behind), and the hero comes wide in the straight (a front-runner keeps its line). The race clock waits while the field is away (another gait). A line under the hint shows the hero's place and the leader, then the result. The field shows at the race and gallop gaits (the story slows with the gait); the hash stores it as `race=1`. The gate is JRA's JSS40 as photographed: white posts, grey padded stalls, a green truss with yellow number plates (stall 1 on the inner rail) and the course's name on a white sign band, in two sections of 10 and 8. 18 horses with riders draw in about 115 calls. |
 | Limb ranges (B13) | The **front legs** looked wrong at speed: the swing path was a cubic Hermite carrying the ground's speed at both ends, which overshoots by 0.1 × the stride, so at racing speed the forefoot was flung half a metre past its landing spot and the IK pushed the elbow out in front of the chest (humerus +49° forward) or up level with the point of shoulder. The swing now spends the ground's speed in short windows at each end (`flick` after lift-off, `retract` before landing, per gait), and in the swing the **humerus keeps to −76°…+2°** and the **femur to 0°…76°**: past a limit the bone stops and the knee or hock bends to reach instead (the same pose at the limit, so nothing jumps). The race gait's fore lift is a little lower (forearm at most 65° forward). Stance slip is unchanged at 0.00 mm. |
 | Jockey (B12) | A low-poly **jockey in the owner's silks** rides on racecourses: crouched over the withers in short irons, hands at the crest, white breeches and black boots, goggles and a cap in the colour of the gate bracket (枠; an 18-runner field is assumed). The silks are **parsed from the JRA notation** in `silks.desc` (「黄、青一本輪、袖青」): the body colour, the body pattern (hoops 一本輪/二本輪/三本輪, band 一文字, chevrons 山形, sash 襷, cross-sash 十字襷, stripes 縦縞, checks 元禄/格子, sawtooth yoke 鋸歯形, spots 玉霰/銭形, stars 星散 (B13), diamonds 菱, ring 蛇目) and the sleeves (X袖, 袖X一本輪, 袖X縦縞, 段). Colour words snap to the researched `silks.colors`. Patterns are painted per face on a subdivided torso, so they need no texture. On the training hill a work rider in a dark vest and a blue jockey's helmet rides the hero and the work partner. The rider is carried by the spine bone and merged into the horse's single skinned mesh. A **Rider** toggle in the panel. |
 | Snow (B11) | `builder: 'snow'`: a trampled track through fetlock-deep snow with sunlit and blue-shaded drifts, mud and hay where the horses dig, half-buried board fences, bare birches (twig crowns), firs with snow on their tiers, barns with snow on the roofs (`buildings`), and snow caps on the far ranges above `snowline`. **Winter rugs** (`rug`, 馬着): a draped blanket with a binding and belly straps, on the hero and the turned-out horses. **Breath** (`breath`): a puff from the nostrils at each exhale, once per stride at a canter or gallop (locomotor-respiratory coupling) and about every 2.5 s at a walk. **Falling snow** (`snow.falling`) is supported but the researched morning is clear. Cloths (rug, saddle cloth) are now **draped**: each cross-section of the barrel is clipped to the cloth's band and resampled, so hems run straight instead of zig-zagging across faces. |
@@ -41,7 +42,7 @@ order, a location or two, and one engine item. Horses come from the official cha
 | Forelimbs (B2) | Deeper, broader brisket so the elbow and forearm tuck into the chest instead of hanging off a rounded barrel; a broad flat shoulder blade, a triceps mass and a muscular forearm top; at the gallop the forefoot flips up into a hook behind the knee (deeper fetlock curl, higher fore lift). |
 | Colour | All 8 JBIS registry coats (鹿毛 … 白毛), pickers for coat, mane/tail and lower legs, 10 face markings, white height per leg, and Reset. **Greys (B2):** greyness slider with a slow-greying curve, **dapples** (cellular noise painted on 16× subdivided coplanar faces, strongest at mid grey, with their own slider), lighter faces and dark lower legs on young greys, and a separate `coat.tail` colour. |
 | Parts | Mane and tail length, height (uniform scale) and weight (bulk of trunk, neck and upper limbs). |
-| Horses | **152 of 152**, the whole roster, from Byerley Turk (c.1680) to Forever Young (2021). 135 carry their verified number (馬番) in their signature win (Haru Urara's is from her famous 2004 race with Yutaka Take). |
+| Horses | **153 of 153**, the whole roster, from Byerley Turk (c.1680) to Forever Young (2021), with Win Marilyn (2017) added in November 2026. 135 carry their verified number (馬番) in their signature win (Haru Urara's is from her famous 2004 race with Yutaka Take). |
 | Locations | **Hidaka stud farm** (walk, with a companion and grazing horses), **Countryside trail** (the original scene), and the JRA G1 courses **Tokyo**, **Nakayama**, **Kyoto** (infield lake), **Hanshin** (cherry blossom: `blossom` colours flowering broadleaf trees only) and **Chukyo** (B3); the NAR tracks **Oi** (B4), **Kawasaki** and **Funabashi** (B5) at night, **Urawa** at twilight and **Morioka** at night with the turf course inside the dirt (`innerTurf`, B6), **Kanazawa** in low November sun and **Saga** at night (B7); the **Tokyo Racecourse paddock** on Derby day, walked in path mode with the rest of the field (B8); a **beach at dawn** modelled on Kujukuri, the sun rising out of the Pacific behind the horse (B9); the **Ritto hill gallop** (坂路), an endless climb up the wood chips (B10); a **snowy Hidaka farm** on a clear February morning (B11); **Hanshin in the rain** for the Takarazuka Kinen, the first seasonal variant (B14). |
 | Research | Two reusable agent templates in `.claude/agents/`, run for every horse and track since batch 2 (8–10 agents in parallel, about 3–9 minutes each). |
 
@@ -77,7 +78,8 @@ Engine items are placed before the first horse that needs them.
 | ✅ 17 | #132–139 · 2010–13 · Logotype, Sounds of Earth, Cheval Grand, Duramente, Kitasan Black, Satono Crown, Satono Diamond, Vivlos | Nakayama for the Satsuki Sho | Hood patterns (stripes, hoops, checks, centre, band, x) |
 | ✅ 18 | #140–147 · 2014–16 · Kiseki, Almond Eye, Blast Onepiece, Lucky Lilac, Chrono Genesis, Curren Bouquetd'or, Gran Alegria, Loves Only You | Oi on Tokyo Daishoten day (a low winter sun in daylight; the last races under the lights) | Smooth gait changes; **build and running-style controls**; **anatomy review** (to-do list, no fixes yet) |
 | ✅ 19 | #148–152 · 2016–21 · Marche Lorraine, Daring Tact, Efforia, Titleholder, Forever Young | — | **Quirk research** over the whole roster (`data/quirks.js`) |
-| 20 | Re-check the official list for new characters | — | Fixes chosen by the owner from ANATOMY-TODO.md |
+| ✅ 20 | #150 · 2017 · Win Marilyn (on the official page since 24 Oct 2026) | — | **Solid runners** in race mode (no more running through each other); the **browser-confirm round** (every research uncertainty re-checked in a real browser) and **gap research** (withers heights, bridle colours, quirks) |
+| 21 | Re-check the official list for new characters | — | Fixes chosen by the owner from ANATOMY-TODO.md |
 
 Before every batch, re-read the official list. New characters are added over time, and they slot into the roster by foaling year.
 
@@ -206,7 +208,7 @@ The earlier plan, for history:
   - Both run on Sonnet. In the smoke tests a horse took about 1 minute and a track about 35 seconds.
 - **Quirks** (since B19): the horse-researcher template now also returns documented build and running-style quirks as
   `conf`, `run` and `knownFor` (every value with a source). For the whole roster at once, the **quirk-research
-  workflow** splits the 152 horses into 12 groups, one researcher each, then a skeptic re-reads every cited page; what
+  workflow** splits the 153 horses into 12 groups, one researcher each, then a skeptic re-reads every cited page; what
   survives is written to `data/quirks.js`, with the evidence in `research/quirks/`.
 - **Per batch:**
   1. Read the official list again and take the next 8 names from `data/roster.js`.
@@ -274,7 +276,7 @@ Ticked items say what settled them; a "Settled:" line under an open item lists t
 ### Horses (batch 2)
 JBIS returned 403 for every batch-2 horse, so the registry colours come from netkeiba and Japanese Wikipedia. In the browser-confirm round JBIS opened in a real browser and confirmed Gold City's 栗毛.
 - [x] **Mejiro Ramonu.** Settled: a star and stripe, and white only on LF (pastern) and LH (sock), from the JRA hall-of-fame portrait and a Commons photo.
-- [ ] **Gold City.** Face width: the re-check made the stripe a blaze, about a third of the face wide, from one unhooded 1989 photo. LH height: fetlock, or pastern as one check read. The sides of the four whites are medium confidence.
+- [ ] **Gold City.** Face width: the re-check made the stripe a blaze, about a third of the face wide, from one unhooded 1989 photo. LH height: fetlock, or pastern as one check read. The sides of the four whites are medium confidence. Hood trim: one check saw pale blue-grey edging round the eye cups of the white hood.
   - Settled: the whites are not all fetlock-high: LF stocking, RF pastern, RH sock, from several netkeiba photos.
 - [x] **Inari One.** Settled: the LH coronet is his only leg white and there is no face marking (netkeiba photos); the hood's eye openings are flat, so no blinker cups (a netkeiba race photo).
 - [ ] **Tamamo Cross.** Mane and tail colours from photos; is there a face marking under the hood?
@@ -290,7 +292,8 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
 - [x] **Yaeno Muteki.** Settled: the star-stripe-snip and four socks, the hinds a little higher, from the JRA-VAN memorial photo and uma-furusato stud photos.
 - [ ] **Daiichi Ruby.** Face: no white seen, but not confirmed.
   - Settled: no leg white (netkeiba photos); the owner is 辻本春雄 (JBIS); the silks match the JRA-VAN registry image.
-- [x] **Daitaku Helios.** Settled: no leg white, and the hood has no blinker cups, from the JRA-VAN photo of the 1992 Mile CS.
+- [ ] **Daitaku Helios.** Silks: the JRA-VAN silks image draws the yellow band across the sleeves too, but the data has plain blue sleeves (青、黄一文字).
+  - Settled: no leg white, and the hood has no blinker cups, from the JRA-VAN photo of the 1992 Mile CS.
 - [x] **Ikuno Dictus.** Settled: the LF coronet is his only leg white, and the stripe does end in a snip (star-stripe-snip), from an uma-furusato stud photo of his head.
 - [ ] **Ines Fujin.** The star (en.wikipedia only) was always under his hood; the LF coronet comes from photo angles.
 - [ ] **Mejiro McQueen.** Greyness, dapple strength, and mane and tail colours from photos (greying from near black in 1990 to a dappled mid-dark grey by 1993).
@@ -314,11 +317,12 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
 - [x] **Nishino Flower.** Settled: no face or leg white, from uma-furusato stud photos.
 - [ ] **Rice Shower.** Gear changed race by race (the 1993 set is used).
   - Settled: he raced in blue, brown sash, red sleeves (a JRA-VAN photo of the 1992 Kikuka Sho and a dated 1993 Commons photo); the registry image has the red sash and brown sleeves.
-- [ ] **Sakura Bakushin O.** Which hind is white: the re-check moved it from LH to RH (a coronet), but the photos only lean RH. LF height: coronet, or pastern as one check read.
+- [ ] **Sakura Bakushin O.** Which hind is white: the re-check moved it from LH to RH (a coronet), but the photos only lean RH. LF height: coronet, or pastern as one check read. Face: one check saw a snip as well as the star, in a head-on stud photo.
   - Settled: the white fore is the LF, from uma-furusato stud photos from the front and both sides.
 - [ ] **Biwa Hayahide.** Leg whites from near-side photos (sides inferred); the JRA wording of his 1993–94 silks is inferred from photos.
   - Settled: the coat values (greyness, dapples, head lightness) hold up in photos; the 1993–94 silks are black with a pink sawtooth yoke (a JRA-VAN photo of the 1993 Kikuka Sho and the Commons owner silks image), and the white, red-diamond image is the later registry silks.
-- [x] **Narita Taishin.** Settled: the LH (pastern), not the RH, from uma-furusato stud photos of both sides.
+- [ ] **Narita Taishin.** Face: one check saw a snip in stud photos. LF: one check saw a white coronet.
+  - Settled: the white hind is the LH (pastern), not the RH, from uma-furusato stud photos of both sides.
 - [x] **North Flight.** Settled: えんじ、水色一本輪、えんじ袖, matching the JRA-VAN registry silks image and the owner on JBIS.
 - [ ] **Royce and Royce.** Face hidden by his hood.
   - Settled: the silks (yellow, two blue hoops, red sleeves) match the netkeiba registry image and race photos.
@@ -398,9 +402,9 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
 - [ ] **Dantsu Flame.** Both hinds white, one to the fetlock and one to mid-cannon; which is which is still open (four checks split 2-2, so the data keeps LH fetlock, RH sock); the hood hides the top of the blaze.
 - [x] **Jungle Pocket.** Settled: no leg white, from a large Commons photo of the 2001 Derby.
 - [ ] **Manhattan Cafe.** Bandaged in every race; the bandages' black stripes and his tail-root tuft are not drawn.
-- [ ] **Durandal.** RF height (pastern or fetlock) and LH height (fetlock or sock): the checks split; the black stripes on his yellow hood are not drawn.
+- [ ] **Durandal.** RF height (pastern or fetlock) and LH height (fetlock or sock): the checks split; the black stripes on his yellow hood are drawn poll to nose, but their number and width are by eye.
   - Settled: the leg sides were mirrored; the white is on RF and LH, not LF and RH (front views in uma-furusato and netkeiba stud photos).
-- [ ] **Fine Motion.** Silks from the netkeiba graphic; the fore heights (pastern, or fetlock as one check read).
+- [ ] **Fine Motion.** Silks from the netkeiba graphic; the fore heights (pastern, or fetlock as one check read); face: one check saw a stripe joining the star and the snip.
   - Settled: the white hind is the LH (fetlock) and the RH is clean, from uma-furusato stud photos of both sides.
 - [ ] **Hishi Miracle.** The white hind pastern placed as LH.
   - Settled: greyness 0.25, from dated 2004 Commons photos.
@@ -433,7 +437,7 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
 - [ ] **Daiwa Scarlet.** RH height: sock (two checks) or fetlock (one).
   - Settled: the star-stripe, and white on both hinds with dark fores, from uma-furusato and netkeiba photos.
 - [x] **Dream Journey.** Settled: the small star, from several netkeiba photos.
-- [ ] **Furioso.** His checkerboard (市松) hood is drawn plain.
+- [ ] **Furioso.** His checkerboard (市松) hood is drawn with checks now, but its colours are still open (blue and white in 2007–08; light blue, then purple, with white later).
   - Settled: 戸崎圭太's NAR silks are 青、赤星散 (ja.wikipedia and a 2008 Commons photo).
 
 ### Horses (batch 14)
@@ -441,7 +445,8 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
 - [ ] **Casino Drive.** His silks in the US races are not checked.
   - Settled: the blaze, LF sock and RH fetlock (netkeiba photos), and number 1 in the 2008 Peter Pan (a New York Times race photo).
 - [x] **Espoir City.** Settled: a star-stripe-snip (a head-on netkeiba stud photo), and senko from his netkeiba corner positions (first at the first call in 14 races, second or third in 17).
-- [x] **Smart Falcon.** Settled: 桃、黒元禄 with plain pink sleeves (a netkeiba photo of the 2010 Tokyo Daishoten), and no leg white (netkeiba photos).
+- [ ] **Smart Falcon.** Face: the stripe is faint and broken; one check read star-snip (the data has star-stripe-snip).
+  - Settled: 桃、黒元禄 with plain pink sleeves (a netkeiba photo of the 2010 Tokyo Daishoten), and no leg white (netkeiba photos).
 - [ ] **Buena Vista.** The white hind pastern shows only in left-side photos (LH inferred); her paddock hood is not drawn.
 - [x] **Nakayama Festa.** Settled: the star, from several netkeiba photos; a netkeiba photo of the 2009 St Lite Kinen confirms the earlier 和泉信子 silks.
 - [ ] **Red Desire.** Legs from the 2009 Shuka Sho photos only (bandaged).
@@ -485,16 +490,18 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
   - Settled: the small star and white on both hinds (JBIS photos); number 9 in the 2015 Arima Kinen (netkeiba race table); Durandal's entry now uses the same wording, 「黄、黒縦縞、赤袖」 (ja.wikipedia).
 - [ ] **Cheval Grand.** His paddock hood with the X is left off.
   - Settled: a blaze (a JBIS photo of the 2017 Japan Cup); JBIS lists him as 牡 (entire).
-- [x] **Duramente.** Settled: the brown hood with brown ear covers (four JBIS race photos from 2015), and a small star under it (a 2019 netkeiba stud photo).
-- [ ] **Kitasan Black.** Height (170 cm) and girth (190 cm) were measured at two, before he raced; the white hind is put on LH from two photos.
+- [ ] **Duramente.** LH height: one check read pastern in the 2015 Derby winner's photo (the data has a coronet).
+  - Settled: the brown hood with brown ear covers (four JBIS race photos from 2015), and a small star under it (a 2019 netkeiba stud photo).
+- [ ] **Kitasan Black.** Girth (190 cm) was measured at two, before he raced; the white hind is put on LH from two photos.
+  - Settled: an adult withers height of 172 cm (JRHA Stallions in Japan 2026) replaces the 170 cm measured at two.
 - [ ] **Satono Crown.** The sheepskin tufts on his noseband are not drawn.
   - Settled: no star; the pale flecks are only flecks in uma-furusato stud photos.
 - [x] **Satono Diamond.** Settled: a star only, no stripe, from uma-furusato stud photos.
 - [ ] **Vivlos.** The coronet/pastern split between the hinds is read from which leg overlaps the other; the white label on her hood is not drawn.
 
 ### Horses (batch 18)
-- [ ] **Kiseki** (キセキ): size.build, size.withersCm, size.girthCm, size.cannonCm, silks.desc, silks.colors.
-  - Settled: coat.reg 黒鹿毛 (JBIS), coat.tone, face.type (star), legs (no white), style.secondary, gear.bridle, gear.bitLifter (none) and gear.bandages (white with two green bands), from netkeiba and Commons Japan Cup paddock photos.
+- [ ] **Kiseki** (キセキ): size.build, silks.desc, silks.colors.
+  - Settled: coat.reg 黒鹿毛 (JBIS), coat.tone, face.type (star), legs (no white), style.secondary, gear.bridle, gear.bitLifter (none) and gear.bandages (white with two green bands), from netkeiba and Commons Japan Cup paddock photos. Also size.withersCm, size.girthCm and size.cannonCm (164, 183 and 21 cm), from the Breeders' Stallion Station profile.
 - [ ] **Blast Onepiece** (ブラストワンピース): conf.head (magnitude), size.build, size.withersCm, size.girthCm, size.cannonCm, silks.colors (light blue sampled #38c8ee to #5ec4e8 across six photos; the hazy Arima light washes it out).
   - Settled: coat.reg 鹿毛 (JBIS), coat.tone, face.type (none), legs (no white), style.secondary, gear.shadowRoll (green), gear.bridle and gear.bitLifter (none), from Commons photos and netkeiba.
 - [ ] **Lucky Lilac** (ラッキーライラック): face.type, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.hoodColors, silks.colors.
@@ -515,12 +522,16 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
   - Settled: coat.reg 鹿毛 (JBIS), legs (no white), the white hood with red trim, a red bridle, no blinkers and no bandages at Del Mar, from JRA photos of the 2021 Breeders' Cup Distaff.
 - [ ] **Daring Tact** (デアリングタクト): coat.tone, legs.LH, legs.RH, size.build, size.withersCm, size.girthCm, size.cannonCm, gear.bitLifter, silks.colors.
   - Settled: coat.reg 青鹿毛 (JBIS), a tiny star and clean forelegs (netkeiba photos), style.secondary, a black bridle.
-- [ ] **Efforia** (エフフォーリア): coat.tone, size.build, size.withersCm (only a yearling figure, 158.0), size.girthCm (only a yearling figure, 176.5), size.cannonCm (only a yearling figure, 20.8), gear.reins, silks.colors.
-  - Settled: coat.reg 鹿毛 (JBIS), face.type (none), the white hind is the LH (pastern), not the RH (Commons photos of the 2021 Derby paddock), style.secondary, gear.shadowRoll, gear.bridle and gear.bitLifter (none).
-- [ ] **Titleholder** (タイトルホルダー): coat.tone, legs.LF, legs.RF (the RF may have a small white coronet), legs.LH / legs.RH (the white hind coronet is put on RH from one head-on stud photo), size.build, size.withersCm, size.girthCm, size.cannonCm, gear.shadowRoll (a white sheepskin pad on a crossed noseband, not a shadow roll; not drawn), gear.bitLifter, silks.desc (word order), silks.colors.
-  - Settled: coat.reg 鹿毛 (JBIS), face.type (star-stripe-snip, from a Commons close-up in the 2021 Derby paddock), style.secondary, gear.hoodColors.ears, gear.blinkers (none) and gear.bridle.
+- [ ] **Efforia** (エフフォーリア): coat.tone, size.build, size.girthCm (only a yearling figure, 176.5), size.cannonCm (only a yearling figure, 20.8), gear.reins, silks.colors.
+  - Settled: coat.reg 鹿毛 (JBIS), face.type (none), the white hind is the LH (pastern), not the RH (Commons photos of the 2021 Derby paddock), style.secondary, gear.shadowRoll, gear.bridle and gear.bitLifter (none). Also size.withersCm (an adult 165 cm), from the Shadai Stallion Station profile.
+- [ ] **Titleholder** (タイトルホルダー): coat.tone, legs.LF, legs.RF (the RF may have a small white coronet), legs.LH / legs.RH (the white hind coronet is put on RH from one head-on stud photo), size.build, size.girthCm, size.cannonCm, gear.shadowRoll (a white sheepskin pad on a crossed noseband, not a shadow roll; not drawn), gear.bitLifter, silks.desc (word order), silks.colors.
+  - Settled: coat.reg 鹿毛 (JBIS), face.type (star-stripe-snip, from a Commons close-up in the 2021 Derby paddock), style.secondary, gear.hoodColors.ears, gear.blinkers (none) and gear.bridle. Also size.withersCm (163 cm), from the Rex Stud profile.
 - [ ] **Forever Young** (フォーエバーヤング): coat.tone, size.typicalKg (prep-race weight; not weighed abroad), size.build, size.withersCm, size.girthCm, size.cannonCm, gear.bitLifter, silks.colors.
   - Settled: coat.reg 鹿毛 (JBIS), no face or leg white (JRA photos of the 2025 Breeders' Cup Classic), the red hood with a white centre panel (Commons), a red bridle with white piping, no bandages.
+
+### Horses (batch 20)
+- [ ] **Win Marilyn** (ウインマリリン): hoodColors (shades from photos), silks.colors (hex from the netkeiba icon and photos), legs.RH height (pastern; one of three checks read fetlock).
+  - Settled: three independent readers agree on her small star, her single white hind (the RH) and her navy hood, from a netkeiba farm photo, Commons race and paddock photos and photos of the 2022 Hong Kong Vase.
 
 ### Hood patterns
 - [ ] Not drawn: lettering (Ines Fujin's "AF", Nice Nature, Gold Ship, Copano Rickey), King Halo's polka dots, Haru Urara's Hello Kitty face, emblems (Dantsu Flame, Gentildonna, Curren Chan), Admire Groove's "RK" monogram, Twin Turbo's ringed ear covers, Wonder Acute's second (red) stripe colour. Paddock-only patterned hoods (Air Groove's band, Sweep Tosho's checks, Still in Love's cross) stay off because those horses raced bare-headed.
@@ -531,7 +542,9 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
 ### Race mode
 - [ ] The gate (JRA's JSS40: green truss, yellow number plates, white posts, grey padded stalls, two sections of 10 + 8) is drawn from Commons photos; no source gives its sizes, so the ~1.15 m stalls, ~2.9 m depth and ~4.3 m truss are read off photos against the tractor. The tractor and the starter's stand are not drawn.
 - [ ] The winning post uses Tokyo's style (white pylons, the dark mirror box of the photo-finish camera, a sky-blue badge) at every course; Kyoto, Nakayama and the NAR tracks have their own frames.
-- [ ] Field sizes are always 18 (smaller real fields change the bracket colours); the field is the hero's contemporaries, not a real race card.
+- [ ] The field is the hero's contemporaries, not a real race card.
+  - Settled: the field size is the course's full gate now (`facts.maxRunners`, from the JRA programme rules and the NAR courses' own pages), with the bracket colours of a field that size.
+  - Urawa's full gate was not found on an official page; the engine uses 18 there.
 - [ ] No turns, no flying lead changes, no whips or riders urging in the straight.
 
 ### Jockey
@@ -540,7 +553,7 @@ JBIS returned 403 for every batch-2 horse, so the registry colours come from net
 - [ ] The rider turns against the back's pitch at the irons and the hands follow the mouth (B15), but the body still rises and falls with the back; a jockey's knees take up the bounce too. The arms slide as rigid pieces (no elbow). Reins and pushing are in (B15); the whip, rein covers and a rider for the paddock (mounting at 「とまれ」) are still to do.
 
 ### Locations
-- [ ] **Tokyo.** The stand's roof and seat colours are not re-sampled.
+- [ ] **Tokyo.** The stand's roof and seat colours are not re-sampled; the screen and tree positions are measured from the stand centre, a few degrees off the finish post; the backdrop ranges and skyline heights are by eye; the elevated Chuo Expressway along the far side of the course, about 460 m across, is missing.
   - Settled: the stand's body and glass colours (2022 Commons photos); Mt Fuji's bearing (+66 in the scene frame, from OSM); there is no infield pond (the garden pond is behind the stands, per ja.wikipedia and the GSI aerial), so it is gone.
 - [ ] **Nakayama.** Seat colours (mostly blue with red, green and orange blocks) are not sampled; the backdrop's ranges and skyline are by eye; the screen may really stand inside the dirt course near the 1st corner (not moved).
   - Settled: the stand's body, roof and glass colours (a 2026 Commons photo) and its length, ~320 m (OSM).

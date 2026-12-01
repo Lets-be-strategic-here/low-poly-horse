@@ -1,0 +1,482 @@
+[
+ {
+  "id": "ines-fujin",
+  "set": {
+   "saddleBracket": "5",
+   "saddleRace": "'1990 Tokyo Yushun (Japanese Derby) (東京優駿), 1990-05-27, Tokyo: bracket 5, number 12 of 22, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1987100579/"
+  ]
+ },
+ {
+  "id": "mejiro-mcqueen",
+  "set": {
+   "saddleBracket": "7",
+   "saddleRace": "'1991 Tenno Sho (Spring) (天皇賞(春)), 1991-04-28, Kyoto: bracket 7, number 15 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1987107235/"
+  ]
+ },
+ {
+  "id": "mejiro-palmer",
+  "set": {
+   "saddleBracket": "2",
+   "saddleRace": "'1992 Arima Kinen (有馬記念), 1992-12-27, Nakayama: bracket 2, number 3 of 16, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1987105372/"
+  ]
+ },
+ {
+  "id": "gold-city",
+  "set": {
+   "saddleBracket": "2",
+   "saddleRace": "'1986 Hanshin Sansai Stakes (Hanshin 3-sai Stakes, G1) (阪神3歳ステークス), 1986-12-14, Hanshin: bracket 2, number 2 of 8, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/198609050610/"
+  ]
+ },
+ {
+  "id": "inari-one",
+  "set": {
+   "saddleBracket": "8",
+   "saddleRace": "'1989 Arima Kinen (有馬記念), 1989-12-24, Nakayama: bracket 8, number 15 of 16, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/198906050809/"
+  ]
+ },
+ {
+  "id": "tamamo-cross",
+  "set": {
+   "saddleBracket": "6",
+   "saddleRace": "'1988 Tenno Sho (Autumn) (天皇賞(秋)), 1988-10-30, Tokyo: bracket 6, number 9 of 13, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/198805060810/"
+  ]
+ },
+ {
+  "id": "daiichi-ruby",
+  "set": {
+   "saddleBracket": "2",
+   "saddleRace": "'1991 Yasuda Kinen (安田記念), 1991-05-12, Tokyo: bracket 2, number 4 of 16, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1987100260/"
+  ]
+ },
+ {
+  "id": "daitaku-helios",
+  "set": {
+   "saddleBracket": "8",
+   "saddleRace": "'1992 Mile Championship (マイルチャンピオンシップ), 1992-11-22, Kyoto: bracket 8, number 18 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1987102798/"
+  ]
+ },
+ {
+  "id": "ikuno-dictus",
+  "set": {
+   "saddleBracket": "1",
+   "saddleRace": "'1992 Kokura Kinen (小倉記念), 1992-08-30, Kokura: bracket 1, number 1 of 10, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1987104784/"
+  ]
+ },
+ {
+  "id": "sakura-chiyono-o",
+  "set": {
+   "saddleBracket": "2",
+   "saddleRace": "'1988 Tokyo Yushun (Japanese Derby) (東京優駿), 1988-05-29, Tokyo: bracket 2, number 5 of 24, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/198805050410/"
+  ]
+ },
+ {
+  "id": "super-creek",
+  "set": {
+   "saddleBracket": "8",
+   "saddleRace": "'1989 Tenno Sho (Autumn) (天皇賞(秋)), 1989-10-29, Tokyo: bracket 8, number 14 of 14, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/198905040810/"
+  ]
+ },
+ {
+  "id": "yaeno-muteki",
+  "set": {
+   "saddleBracket": "4",
+   "saddleRace": "'1990 Tenno Sho (Autumn) (天皇賞(秋)), 1990-10-28, Tokyo: bracket 4, number 7 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199005040810/"
+  ]
+ },
+ {
+  "id": "mejiro-ryan",
+  "set": {
+   "saddleBracket": "1",
+   "saddleRace": "'1991 Takarazuka Kinen (宝塚記念), 1991-06-09, Kyoto: bracket 1, number 1 of 10, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199108050810/"
+  ]
+ },
+ {
+  "id": "ks-miracle",
+  "set": {
+   "saddleBracket": "4",
+   "saddleRace": "'1991 Swan Stakes (スワンステークス), 1991-10-26, Kyoto: bracket 4, number 7 of 16, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199108060711/"
+  ]
+ },
+ {
+  "id": "nice-nature",
+  "set": {
+   "saddleBracket": "8",
+   "saddleRace": "'1994 Takamatsunomiya Hai (高松宮杯), 1994-07-10, Chukyo: bracket 8, number 12 of 13, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199407020811/"
+  ]
+ },
+ {
+  "id": "bamboo-memory",
+  "set": {
+   "saddleBracket": "7",
+   "saddleRace": "'1989 Yasuda Kinen (安田記念(GI)), 1989-05-14, Tokyo: bracket 7, number 14 of 17, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1985104122/"
+  ]
+ },
+ {
+  "id": "mejiro-ardan",
+  "set": {
+   "saddleBracket": "5",
+   "saddleRace": "'1989 Takamatsunomiya Hai (高松宮杯(GII)), 1989-07-09, Chukyo: bracket 5, number 8 of 14, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/198907020811/"
+  ]
+ },
+ {
+  "id": "oguri-cap",
+  "set": {
+   "saddleBracket": "4",
+   "saddleRace": "'1990 Arima Kinen (有馬記念(GI)), 1990-12-23, Nakayama: bracket 4, number 8 of 16, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199006050809/"
+  ]
+ },
+ {
+  "id": "speed-symboli",
+  "set": {
+   "saddleBracket": "5",
+   "saddleRace": "'1969 Arima Kinen (有馬記念), 1969-12-21, Nakayama: bracket 5, number 9 of 15, finished 1'"
+  },
+  "addSources": [
+   "https://www.jra.go.jp/datafile/seiseki/g1/arima/result/arima1969.html"
+  ]
+ },
+ {
+  "id": "haiseiko",
+  "set": {
+   "saddleBracket": "4",
+   "saddleRace": "'1973 Satsuki Sho (皐月賞), 1973-04-15, Nakayama: bracket 4, number 7 of 16, finished 1'"
+  },
+  "addSources": [
+   "https://www.jra.go.jp/datafile/seiseki/g1/satsuki/result/satsuki1973.html"
+  ]
+ },
+ {
+  "id": "tokai-teio",
+  "set": {
+   "saddleBracket": "3",
+   "saddleRace": "'1993 Arima Kinen (有馬記念), 1993-12-26, Nakayama: bracket 3, number 4 of 14, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199306050809/"
+  ]
+ },
+ {
+  "id": "twin-turbo",
+  "set": {
+   "saddleBracket": "7",
+   "saddleRace": "'1993 Sankei Sho All Comer (産經賞オールカマー), 1993-09-19, Nakayama: bracket 7, number 11 of 13, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199306040411/"
+  ]
+ },
+ {
+  "id": "yamanin-zephyr",
+  "set": {
+   "saddleBracket": "4",
+   "saddleRace": "'1993 Tenno Sho (Autumn) (天皇賞(秋)), 1993-10-31, Tokyo: bracket 4, number 8 of 17, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199305040810/"
+  ]
+ },
+ {
+  "id": "matikanetannhauser",
+  "set": {
+   "saddleBracket": "2",
+   "saddleRace": "'1995 Takamatsunomiya Hai (G2) (高松宮杯), 1995-07-09, Chukyo: bracket 2, number 2 of 12, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199507030811/"
+  ]
+ },
+ {
+  "id": "mihono-bourbon",
+  "set": {
+   "saddleBracket": "7",
+   "saddleRace": "'1992 Tokyo Yushun (Japanese Derby) (東京優駿), 1992-05-31, Tokyo: bracket 7, number 15 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199205030409/"
+  ]
+ },
+ {
+  "id": "nishino-flower",
+  "set": {
+   "saddleBracket": "5",
+   "saddleRace": "'1992 Oka Sho (Japanese 1000 Guineas) (桜花賞), 1992-04-12, Hanshin: bracket 5, number 9 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199209020610/"
+  ]
+ },
+ {
+  "id": "sakura-laurel",
+  "set": {
+   "saddleBracket": "4",
+   "saddleRace": "'1996 Arima Kinen (有馬記念), 1996-12-22, Nakayama: bracket 4, number 6 of 14, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1991103498/"
+  ]
+ },
+ {
+  "id": "samson-big",
+  "set": {
+   "saddleBracket": "7",
+   "saddleRace": "'1994 Kisaragi Sho (きさらぎ賞), 1994-02-06, Hanshin: bracket 7, number 8 of 11, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1991104957/"
+  ]
+ },
+ {
+  "id": "fuji-kiseki",
+  "set": {
+   "saddleBracket": "1",
+   "saddleRace": "'1994 Asahi Hai Sansai Stakes (朝日杯3歳ステークス), 1994-12-11, Nakayama: bracket 1, number 1 of 10, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1992109618/"
+  ]
+ },
+ {
+  "id": "narita-taishin",
+  "set": {
+   "saddleBracket": "7",
+   "saddleRace": "'1993 Satsuki Sho (Japanese 2000 Guineas) (皐月賞), 1993-04-18, Nakayama: bracket 7, number 14 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1990102766/"
+  ]
+ },
+ {
+  "id": "north-flight",
+  "set": {
+   "saddleBracket": "3",
+   "saddleRace": "'1994 Yasuda Kinen (安田記念), 1994-05-15, Tokyo: bracket 3, number 5 of 16, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1990100908/"
+  ]
+ },
+ {
+  "id": "royce-and-royce",
+  "set": {
+   "saddleBracket": "8",
+   "saddleRace": "'1994 Japan Cup (ジャパンカップ), 1994-11-27, Tokyo: bracket 8, number 15 of 14, finished 3'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199405050810/"
+  ]
+ },
+ {
+  "id": "rice-shower",
+  "set": {
+   "saddleBracket": "4",
+   "saddleRace": "'1992 Kikuka Sho (Japanese St. Leger) (菊花賞), 1992-11-08, Kyoto: bracket 4, number 8 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1989107699/"
+  ]
+ },
+ {
+  "id": "sakura-bakushin-o",
+  "set": {
+   "saddleBracket": "5",
+   "saddleRace": "'1994 Sprinters Stakes (スプリンターズステークス), 1994-12-18, Nakayama: bracket 5, number 8 of 14, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199406050610/"
+  ]
+ },
+ {
+  "id": "biwa-hayahide",
+  "set": {
+   "saddleBracket": "4",
+   "saddleRace": "'1993 Kikuka Sho (Japanese St. Leger) (菊花賞), 1993-11-07, Kyoto: bracket 4, number 7 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1990103355/"
+  ]
+ },
+ {
+  "id": "sakura-chitose-o",
+  "set": {
+   "saddleBracket": "1",
+   "saddleRace": "'1995 Tenno Sho (Autumn) (天皇賞(秋)), 1995-10-29, Tokyo: bracket 1, number 1 of 17, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1990108898/"
+  ]
+ },
+ {
+  "id": "winning-ticket",
+  "set": {
+   "saddleBracket": "5",
+   "saddleRace": "'1993 Tokyo Yushun (Japanese Derby) (東京優駿), 1993-05-30, Tokyo: bracket 5, number 10 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/ウイニングチケット"
+  ]
+ },
+ {
+  "id": "yukino-bijin",
+  "set": {
+   "saddleBracket": "5",
+   "saddleRace": "'1993 Yushun Himba (Japanese Oaks) (優駿牝馬), 1993-05-23, Tokyo: bracket 5, number 9 of 18, finished 2'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199305030210/"
+  ]
+ },
+ {
+  "id": "biko-pegasus",
+  "set": {
+   "saddleBracket": "7",
+   "saddleRace": "'1994 Sprinters Stakes (スプリンターズステークス), 1994-12-18, Nakayama: bracket 7, number 12 of 14, finished 2'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/199406050610/"
+  ]
+ },
+ {
+  "id": "hishi-amazon",
+  "set": {
+   "saddleBracket": "3",
+   "saddleRace": "'1994 Queen Elizabeth II Commemorative Cup (エリザベス女王杯), 1994-11-13, Kyoto: bracket 3, number 6 of 18, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1991109852/"
+  ]
+ },
+ {
+  "id": "narita-brian",
+  "set": {
+   "saddleBracket": "3",
+   "saddleRace": "'1994 Kikuka Sho (Japanese St. Leger) (菊花賞), 1994-11-06, Kyoto: bracket 3, number 4 of 15, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1991108889/"
+  ]
+ },
+ {
+  "id": "sirius-symboli",
+  "set": {
+   "saddleBracket": "6",
+   "saddleRace": "'1985 Tokyo Yushun (Japanese Derby) (東京優駿), 1985-05-26, Tokyo: bracket 6, number 16 of 26, finished 1'"
+  },
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/シリウスシンボリ"
+  ]
+ },
+ {
+  "id": "mejiro-ramonu",
+  "set": {
+   "saddleBracket": "6",
+   "saddleRace": "'1986 Queen Elizabeth II Cup (エリザベス女王杯), 1986-11-02, Kyoto: bracket 6, number 13 of 19, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/race/198608050210/"
+  ]
+ },
+ {
+  "id": "maruzensky",
+  "set": {
+   "saddleBracket": "6",
+   "saddleRace": "'1976 Asahi Hai Sansai Stakes (朝日杯3歳ステークス), 1976-12-12, Nakayama: bracket 6, number 6 of 6, finished 1'"
+  },
+  "addSources": [
+   "https://ja.wikipedia.org/wiki/マルゼンスキー"
+  ]
+ },
+ {
+  "id": "katsuragi-ace",
+  "set": {
+   "saddleBracket": "6",
+   "saddleRace": "'1984 Japan Cup (ジャパンカップ), 1984-11-25, Tokyo: bracket 6, number 10 of 14, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1980101425/"
+  ]
+ },
+ {
+  "id": "mr-cb",
+  "set": {
+   "saddleBracket": "4",
+   "saddleRace": "'1983 Kikuka Sho (Japanese St. Leger) (菊花賞), 1983-11-13, Kyoto: bracket 4, number 9 of 21, finished 1'"
+  },
+  "addSources": [
+   "https://www.jra.go.jp/datafile/seiseki/g1/kikka/result/kikka1983.html"
+  ]
+ },
+ {
+  "id": "genuine",
+  "set": {
+   "saddleBracket": "3",
+   "saddleRace": "'1995 Satsuki Sho (Japanese 2000 Guineas) (皐月賞), 1995-04-16, Nakayama: bracket 3, number 6 of 16, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1992109450/"
+  ]
+ },
+ {
+  "id": "mayano-top-gun",
+  "set": {
+   "saddleBracket": "2",
+   "saddleRace": "'1997 Tenno Sho (Spring) (天皇賞(春)), 1997-04-27, Kyoto: bracket 2, number 4 of 16, finished 1'"
+  },
+  "addSources": [
+   "https://db.netkeiba.com/horse/result/1992102988/"
+  ]
+ }
+]

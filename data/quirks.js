@@ -9,7 +9,10 @@
    Precedence: build default < quirks < the horse's own conf / run in data/horses.js < the viewer's sliders.
    Second pass (research/workflows/horse-gap-research.js, 30 Nov 2026): the horses the first pass found nothing for were
    researched again from interviews, race reviews and conformation columns, and each claim re-read by a skeptic; that
-   added 58 quirks on 24 more horses (146 horses in all). The #numbers are the horses' places in the roster. */
+   added 58 quirks on 24 more horses (146 horses in all). The #numbers are the horses' places in the roster.
+   Third pass (research/workflows/quirks-third-pass.js, 30 Nov 2026): the six horses still without one got a researcher
+   each, and each claim was re-read by a skeptic; that added 58 quirks on 6 more horses (152 horses in all; only the
+   Byerley Turk has none). */
 
 window.QUIRKS = {
   // #2 Darley Arabian ダーレーアラビアン
@@ -469,6 +472,21 @@ window.QUIRKS = {
       {"text":"Long, free-reaching stride in the stretch, as described for her 1996 Oaks win [伸びやかなストライド].","source":"https://jra-van.jp/fun/memorial/1993109154.html","param":"run.stride"},
     ],
   },
+  // #57 Bubble Gum Fellow バブルガムフェロー
+  "bubble-gum-fellow": {
+    notes: [
+      {"text":"Temperament: unusually docile and obedient for a Sunday Silence colt.","source":"https://retsuden.com/horse_information/2023/25/473/","param":null},
+      {"text":"Easy to ride, with no riding quirks, according to his regular jockey Yukio Okabe.","source":"https://retsuden.com/horse_information/2023/25/473/6/","param":null},
+      {"text":"Habit: he always 'ran while playing' [遊びながら走る くせ], meaning he did not fully apply himself, even when winning.","source":"https://retsuden.com/horse_information/2023/25/473/3/","param":null},
+      {"text":"Habit: looking back, Okabe said the horse would sometimes, for no clear reason, go hard in the mouth and stop responding to control [口が難くなってコントロールが効かなくなることがあった].","source":"https://retsuden.com/horse_information/2023/25/473/12/","param":null},
+      {"text":"Character: trainer Kazuo Fujisawa called him cheeky [生意気な奴].","source":"https://retsuden.com/horse_information/2023/25/473/2/","param":null},
+      {"text":"Look as a foal: he had clean, fine lines and looked slightly delicate as a newborn [ちょっと華奢にみえるくらい線の綺麗な馬].","source":"https://retsuden.com/horse_information/2023/25/473/","param":null},
+      {"text":"Movement as a youngster: supple, light and quick.","source":"https://ja.wikipedia.org/wiki/バブルガムフェロー","param":null},
+      {"text":"Racing style: he could race close to the pace or come from behind [自在の脚質].","source":"https://retsuden.com/horse_information/2023/25/473/4/","param":null},
+      {"text":"One race only, not a lasting trait: in the 1996 Japan Cup he kept avoiding the pack and trying to drift outward, showing no will to go forward [馬群を避け、外へ逃げようとばかりする].","source":"https://retsuden.com/horse_information/2023/25/473/9/","param":null},
+      {"text":"Markings: a bay [鹿毛] with a narrow white blaze.","source":"https://en.wikipedia.org/wiki/Bubble_Gum_Fellow","param":null},
+    ],
+  },
   // #58 Shinko Windy シンコウウインディ
   "shinko-windy": {
     notes: [
@@ -589,6 +607,20 @@ window.QUIRKS = {
       {"text":"In his debut race he pricked his ears and looked around once he hit the front (先頭に立つと耳を立ててキョロキョロ).","source":"https://news.netkeiba.com/?pid=column_view&cid=40362","param":"run.earsAtSpeed"},
       {"text":"A free-flowing, extended running action (伸びやかな走り), in the columnist's own words.","source":"https://news.netkeiba.com/?pid=column_view&cid=40362","param":"run.stride"},
       {"text":"Long-legged (脚の長い / 脚長), according to both Take and Shirai.","source":"https://news.netkeiba.com/?pid=column_view&cid=40362","param":null},
+    ],
+  },
+  // #72 Tsurumaru Tsuyoshi ツルマルツヨシ
+  "tsurumaru-tsuyoshi": {
+    notes: [
+      {"text":"Calm and clever by nature, as his old racing groom remembers him.","source":"https://news.yahoo.co.jp/expert/articles/d1e6bd31c9d9ff25e695fc1c9d30b37e0e399e31","param":null},
+      {"text":"A very weak constitution with leg pain that moved around the body.","source":"https://news.yahoo.co.jp/expert/articles/d1e6bd31c9d9ff25e695fc1c9d30b37e0e399e31","param":null},
+      {"text":"His career ended when he ruptured the suspensory ligament of his LEFT FORE leg in the 2000 Arima Kinen and was pulled up in the straight [左前脚の繋靭帯を断裂].","source":"https://ja.wikipedia.org/wiki/ツルマルツヨシ","param":null},
+      {"text":"A big eater: even when his legs kept him from debuting, his appetite stayed very good [カイバ食いはとてもよくて], his groom said.","source":"https://news.yahoo.co.jp/expert/articles/d1e6bd31c9d9ff25e695fc1c9d30b37e0e399e31","param":null},
+      {"text":"Face marking: a large white star in the centre of his face [顔の中央にある白く大きな星].","source":"https://news.yahoo.co.jp/expert/articles/d1e6bd31c9d9ff25e695fc1c9d30b37e0e399e31","param":null},
+      {"text":"Competitive, determined temperament as a racehorse [競走馬の時の勝ち気な性格], which had completely gone by old age.","source":"https://hint-pot.jp/archives/155722","param":null},
+      {"text":"Gentle in old age. He never threatened people or other horses [人や馬を威嚇することはありません] and lived a slow, easy life, said Shinsaku Yoshino of Yoshino Farm in 2022. In 2026 Yoshino…","source":"https://hint-pot.jp/archives/155722","param":null},
+      {"text":"Turnout habits at Yoshino Farm, from a December 2022 feature when he was 27.","source":"https://hint-pot.jp/archives/155722","param":null},
+      {"text":"A solid, sturdy build [がっちりした体つき] with a glossy dark-bay (黒鹿毛) coat, according to a 2022 photo caption about him at 27.","source":"https://hint-pot.jp/archives/155722/2/","param":null},
     ],
   },
   // #73 Admire Vega アドマイヤベガ
@@ -816,6 +848,19 @@ window.QUIRKS = {
       {"text":"A temporary head-raising habit while racing in spring 2005.","source":"https://www.radionikkei.jp/keiba_article/news/entry-129368.html","param":null},
     ],
   },
+  // #102 Fusaichi Pandora フサイチパンドラ
+  "fusaichi-pandora": {
+    conf: {hindquarters: 1.08, barrel: 1.05},
+    notes: [
+      {"text":"Big, muscular hindquarters. Keiba Book's pre-race photo note for the 2006 Shuka Sho (photo taken Oct 4, 2006) said her rump bulged like a colt's [尻の盛り上がりは牡馬のようだ] and her legs…","source":"http://old.keibado.ne.jp/keibabook/061016/photo11.html","param":"conf.hindquarters"},
+      {"text":"A heavy, substantial body. Keiba Book's photo note for the 2007 Queen Stakes (photo taken Aug 1, 2007) said she had a weightiness no other horse had [他馬にはない重量感がある], and in Nov…","source":"http://old.keibado.ne.jp/keibabook/070813/photo06.html","param":"conf.barrel"},
+      {"text":"Long legs typical of her sire Sunday Silence, with soft, supple pasterns [この父特有の脚が長く、柔らかい繋].","source":"http://old.keibado.ne.jp/keibabook/060410/photo11.html","param":null},
+      {"text":"Fractious and fiercely competitive in everyday handling [普段からうるさく、勝ち気].","source":"http://old.keibado.ne.jp/keibabook/060410/photo11.html","param":null},
+      {"text":"Habitually acted up when being photographed [撮影時にはよく暴れるこの馬].","source":"http://old.keibado.ne.jp/keibabook/070813/photo06.html","param":null},
+      {"text":"A big eater who tended to look heavy between races [食いが旺盛過ぎて中間太く見せる].","source":"http://old.keibado.ne.jp/keibabook/061113/photo10.html","param":null},
+      {"text":"A quick learner whose gate manners became good almost immediately [学習能力の高い馬で、ゲートもすぐうまくなった] (Keiba Book note for the 2005 Hanshin Juvenile Fillies, photo taken Nov 24, 2005).","source":"http://old.keibado.ne.jp/keibabook/051205/photo09.html","param":null},
+    ],
+  },
   // #103 Kawakami Princess カワカミプリンセス
   "kawakami-princess": {
     notes: [
@@ -936,10 +981,32 @@ window.QUIRKS = {
       {"text":"A big horse of over 500 kg [500キロを超える大型馬].","source":"https://gamewith.jp/uma-musume/article/show/378125","param":null},
     ],
   },
+  // #118 Curren Chan カレンチャン
+  "curren-chan": {
+    notes: [
+      {"text":"Calm, clever and gentle in the stable.","source":"https://www.radionikkei.jp/keiba_article/news/entry-226021.html","param":null},
+      {"text":"Easy to handle from birth. Owner Takashi Suzuki said she grew up letting people touch her as much as they liked, and stayed sweet the whole time…","source":"https://www.radionikkei.jp/keiba_article/news/entry-226021.html","param":null},
+      {"text":"Easy to ride, with good early speed and a strong finish.","source":"https://www.radionikkei.jp/keiba_article/news/entry-226021.html","param":null},
+      {"text":"Good back and easy to prepare. Assistant trainer Shogo Yasuda said that in fast work she had the good back typical of horses that can really run [走る馬独特のいい背中], and that she was…","source":"https://www.radionikkei.jp/keiba_article/news/entry-226021.html","param":null},
+      {"text":"Improves sharply after one run.","source":"https://www.radionikkei.jp/keiba_article/news/entry-222616.html","param":null},
+      {"text":"Sometimes slow with her first stride from the gate, reported only for single races.","source":"https://www.radionikkei.jp/keiba/entry-208938.html","param":null},
+    ],
+  },
   // #119 Eishin Flash エイシンフラッシュ
   "eishin-flash": {
     notes: [
       {"text":"Known for a jet-black, glossy coat and a handsome, well-featured face [漆黒の艶やかな馬体と端正な顔立ち].","source":"https://www.sanspo.com/race/article/general/20251031-ASC5N2YMUNLMPHAOBXQGGMJK4Y/","param":null},
+    ],
+  },
+  // #120 Rose Kingdom ローズキングダム
+  "rose-kingdom": {
+    notes: [
+      {"text":"Coat and markings: dark bay or brown (黒鹿毛) with a small white star on the forehead, about 1.63 m at the withers.","source":"https://en.wikipedia.org/wiki/Rose_Kingdom","param":null},
+      {"text":"Race-day temperament: after the 2009 Asahi Hai Futurity at Nakayama, his jockey Futoshi Komaki said he was very relaxed from the moment he reached the course and an easy ride.","source":"https://en.wikipedia.org/wiki/Rose_Kingdom","param":null},
+      {"text":"Gate test as a 2-year-old: he entered the training stable on 11 September 2009 and passed the JRA gate test straight away [9月11日に入厩し、すぐにゲート試験を合格].","source":"https://ja.wikipedia.org/wiki/ローズキングダム","param":null},
+      {"text":"Habit after retirement at Yogibo Versailles Resort Farm.","source":"https://gamewith.jp/uma-musume/article/show/590733","param":null},
+      {"text":"Small, slim build [小柄, スリム]. These are FAN-VOTED tags on the 一口馬主DB feature page. The site says a tag's text appears once it has received any vote [投票があったアイコンには文字が表示され]. Only…","source":"https://www.umadb.com/uma/au11603/skill/","param":null},
+      {"text":"Pitch (quick, short-striding) action [ピッチ走法].","source":"https://www.umadb.com/uma/au11603/skill/","param":null},
     ],
   },
   // #121 Rulership ルーラーシップ
@@ -1175,6 +1242,32 @@ window.QUIRKS = {
       {"text":"Yahagi says that when she lowers her neck she first sinks and then stretches out [首を下げる時に沈んでから伸ばす走法], which reads as a pronounced dip-and-reach neck action.","source":"https://www.keibalab.jp/column/interview/1935/","param":"run.neckPump"},
       {"text":"Upright front pasterns [両前のつなぎは立ち気味].","source":"https://www.sponichi.co.jp/gamble/news/2020/05/12/kiji/20200511s00004048334000c.html","param":null},
       {"text":"Habitually stands with both hind legs stretched out behind her [両トモを流した立ち方].","source":"https://www.sponichi.co.jp/gamble/news/2020/05/12/kiji/20200511s00004048334000c.html","param":null},
+    ],
+  },
+  // #148 Marche Lorraine マルシュロレーヌ
+  "marche-lorraine": {
+    conf: {crest: 1.1},
+    notes: [
+      {"text":"Each time she came back to the farm during her racing career, her neck was stronger [帰ってくる毎にクビの力が強くなり] and her body had bulked up into a power type [馬体もボリュームアップしてパワー型].","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":"conf.crest"},
+      {"text":"In her yearling year she stood out as tall and rangy [スラッと背の高さが目立っていた / 上背があり].","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"As a foal she was slim and rangy like her sire Orfevre [父オルフェーヴル似の細めでスラッとした馬体] and moved softly [動きも柔らかく].","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"At five, farm staff saw nothing of the fragile youngster: she had a muscular, well-defined body [筋肉質でメリハリのある身体].","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"Early in breaking she was placid and dozy in her stall [馬房内ではぼんやりしており].","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"As a yearling her light way of moving grew heavier [軽かった動きに重厚感が出て].","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"She was an easy keeper as a yearling: everything she ate turned into condition [食べたら食べただけ身になる馬] (yearling-barn staff).","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"In breaking, working alongside other horses woke a hidden fighting instinct [秘めていた闘争本能に火が付き].","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"She got too wound up when worked in company [他馬と併せれば気が入ってしまう], so she was sent out alone onto the track after all the other horses had finished training.","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"Her urge to go forward was too strong [強すぎる前進気勢].","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"She had a clear on/off switch [オンオフのはっきりした馬].","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"Early on she was highly strung but easy for anyone to ride.","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"She was a hard ride every day [普段から乗り難しい馬].","source":"https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index3.html","param":null},
+      {"text":"She looked tough but was sensitive to any change of surroundings.","source":"https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index3.html","param":null},
+      {"text":"She was inseparable from stablemate Loves Only You.","source":"https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index3.html","param":null},
+      {"text":"Her connections described her as feisty and difficult.","source":"https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index5.html","param":null},
+      {"text":"She was a summer horse [夏馬]: she came into form in the summer and went off as the weather turned cold [寒くなるにつれて、状態が落ちていく馬].","source":"https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index2.html","param":null},
+      {"text":"She was a closer. She saved ground at the back as usual [いつも通り後方で脚を溜め] and accelerated at once when the field bunched on the far turn [３〜４コーナーで馬群が縮まると一気に加速]. The Carrot Club…","source":"https://www.northernfarm.jp/with-our-horses/marche-lorraine/","param":null},
+      {"text":"Asked how she felt to ride (he rode her at the end of her career), Yahagi said she rode like a dirt horse and felt stiffer than he expected [ダート馬のイメージ。思っていたより硬かった].","source":"https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index5.html","param":null},
+      {"text":"Yahagi felt the body she had before the 2021 Breeders' Gold Cup, after she was rebuilt in Hokkaido, was her ideal [この馬の理想はこのくらいの体].","source":"https://carrotclub.net/eclipse/ebook/202205_9-13/pageindices/index2.html","param":null},
     ],
   },
   // #149 Daring Tact デアリングタクト
