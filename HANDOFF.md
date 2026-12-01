@@ -9,7 +9,7 @@ Where the work stands and how to pick it up. Say "resume" in a new session start
 |---|---|---|
 | Race mode: runners no longer pass through each other | PR #3, merged to `main` | Done. `node research/race-check.js .` must print `PASS` (447 races, 0 overlaps). |
 | The stopped verification run (batches 1-2 and 9-11) | PR #4, merged to `main` | Done. Votes in `research/confirm-round/decisions-g1g4.json`, applied to `data/horses.js`. |
-| New horses on the official page | `data/roster.js`, `data/horses.js` | One: **Win Marilyn** (#153, added 24 Oct 2026; the page had 175 characters = 153 real horses on 30 Nov). Checked by three independent readers. |
+| New horses on the official page | `data/roster.js`, `data/horses.js` | One: **Win Marilyn** (the 153rd horse, #150 in generation order; added 24 Oct 2026; the page had 175 characters = 153 real horses on 30 Nov). Checked by three independent readers. |
 | Missing research data | `data/horses.js`, `data/quirks.js` | 58 more quirks (146 of 153 horses have one), adult withers heights for 30 more stallions (41 have one), bridle colours for 14 early entries. |
 | ROADMAP research to-dos | `ROADMAP.md`, last section | First pass done: 57 ticked, 85 partly settled. |
 | Everything above | PR #3 and PR #4 | Both merged to `main` on 30 Nov 2026. |
